@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.locationPlaceIndex.LocationPlaceIndex.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationplaceindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationplaceindex"
 
 locationplaceindex.NewLocationPlaceIndex(scope Construct, id *string, config LocationPlaceIndexConfig) LocationPlaceIndex
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.locationPlaceIndex.LocationPlaceIndex.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationplaceindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationplaceindex"
 
 locationplaceindex.LocationPlaceIndex_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.locationPlaceIndex.LocationPlaceIndex.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationplaceindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationplaceindex"
 
 locationplaceindex.LocationPlaceIndex_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ locationplaceindex.LocationPlaceIndex_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.locationPlaceIndex.LocationPlaceIndex.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationplaceindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationplaceindex"
 
 locationplaceindex.LocationPlaceIndex_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ locationplaceindex.LocationPlaceIndex_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.locationPlaceIndex.LocationPlaceIndex.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationplaceindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationplaceindex"
 
 locationplaceindex.LocationPlaceIndex_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -965,7 +965,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.locationPlaceIndex.LocationPlaceIndexConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationplaceindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationplaceindex"
 
 &locationplaceindex.LocationPlaceIndexConfig {
 	Connection: interface{},
@@ -977,7 +977,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationplaceindex"
 	Provisioners: *[]interface{},
 	DataSource: *string,
 	IndexName: *string,
-	DataSourceConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.locationPlaceIndex.LocationPlaceIndexDataSourceConfiguration,
+	DataSourceConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/location/v3.locationPlaceIndex.LocationPlaceIndexDataSourceConfiguration,
 	Description: *string,
 	PricingPlan: *string,
 	Tags: interface{},
@@ -1153,7 +1153,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.locationPlaceIndex.LocationPlaceIndexDataSourceConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationplaceindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationplaceindex"
 
 &locationplaceindex.LocationPlaceIndexDataSourceConfiguration {
 	IntendedUse: *string,
@@ -1185,7 +1185,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.locationPlaceIndex.LocationPlaceIndexTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationplaceindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationplaceindex"
 
 &locationplaceindex.LocationPlaceIndexTags {
 	Key: *string,
@@ -1241,7 +1241,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.locationPlaceIndex.LocationPlaceIndexDataSourceConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationplaceindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationplaceindex"
 
 locationplaceindex.NewLocationPlaceIndexDataSourceConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LocationPlaceIndexDataSourceConfigurationOutputReference
 ```
@@ -1519,7 +1519,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.locationPlaceIndex.LocationPlaceIndexTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationplaceindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationplaceindex"
 
 locationplaceindex.NewLocationPlaceIndexTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LocationPlaceIndexTagsList
 ```
@@ -1679,7 +1679,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.locationPlaceIndex.LocationPlaceIndexTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationplaceindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationplaceindex"
 
 locationplaceindex.NewLocationPlaceIndexTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LocationPlaceIndexTagsOutputReference
 ```

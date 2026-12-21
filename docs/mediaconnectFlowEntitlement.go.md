@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectFlowEntitlement.MediaconnectFlowEntitlement.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowentitlement"
 
 mediaconnectflowentitlement.NewMediaconnectFlowEntitlement(scope Construct, id *string, config MediaconnectFlowEntitlementConfig) MediaconnectFlowEntitlement
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mediaconnectFlowEntitlement.MediaconnectFlowEntitlement.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowentitlement"
 
 mediaconnectflowentitlement.MediaconnectFlowEntitlement_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mediaconnectFlowEntitlement.MediaconnectFlowEntitlement.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowentitlement"
 
 mediaconnectflowentitlement.MediaconnectFlowEntitlement_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ mediaconnectflowentitlement.MediaconnectFlowEntitlement_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mediaconnectFlowEntitlement.MediaconnectFlowEntitlement.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowentitlement"
 
 mediaconnectflowentitlement.MediaconnectFlowEntitlement_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ mediaconnectflowentitlement.MediaconnectFlowEntitlement_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mediaconnectFlowEntitlement.MediaconnectFlowEntitlement.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowentitlement"
 
 mediaconnectflowentitlement.MediaconnectFlowEntitlement_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -976,7 +976,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconnectFlowEntitlement.MediaconnectFlowEntitlementConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowentitlement"
 
 &mediaconnectflowentitlement.MediaconnectFlowEntitlementConfig {
 	Connection: interface{},
@@ -991,7 +991,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowent
 	Name: *string,
 	Subscribers: *[]*string,
 	DataTransferSubscriberFeePercent: *f64,
-	Encryption: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediaconnectFlowEntitlement.MediaconnectFlowEntitlementEncryption,
+	Encryption: github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3.mediaconnectFlowEntitlement.MediaconnectFlowEntitlementEncryption,
 	EntitlementStatus: *string,
 	Tags: interface{},
 }
@@ -1208,7 +1208,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconnectFlowEntitlement.MediaconnectFlowEntitlementEncryption.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowentitlement"
 
 &mediaconnectflowentitlement.MediaconnectFlowEntitlementEncryption {
 	Algorithm: *string,
@@ -1384,7 +1384,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconnectFlowEntitlement.MediaconnectFlowEntitlementTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowentitlement"
 
 &mediaconnectflowentitlement.MediaconnectFlowEntitlementTags {
 	Key: *string,
@@ -1432,7 +1432,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectFlowEntitlement.MediaconnectFlowEntitlementEncryptionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowentitlement"
 
 mediaconnectflowentitlement.NewMediaconnectFlowEntitlementEncryptionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediaconnectFlowEntitlementEncryptionOutputReference
 ```
@@ -1942,7 +1942,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectFlowEntitlement.MediaconnectFlowEntitlementTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowentitlement"
 
 mediaconnectflowentitlement.NewMediaconnectFlowEntitlementTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MediaconnectFlowEntitlementTagsList
 ```
@@ -2102,7 +2102,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectFlowEntitlement.MediaconnectFlowEntitlementTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowentitlement"
 
 mediaconnectflowentitlement.NewMediaconnectFlowEntitlementTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MediaconnectFlowEntitlementTagsOutputReference
 ```

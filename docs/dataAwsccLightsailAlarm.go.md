@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailAlarm.DataAwsccLightsailAlarm.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailalarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailalarm"
 
 dataawscclightsailalarm.NewDataAwsccLightsailAlarm(scope Construct, id *string, config DataAwsccLightsailAlarmConfig) DataAwsccLightsailAlarm
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLightsailAlarm.DataAwsccLightsailAlarm.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailalarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailalarm"
 
 dataawscclightsailalarm.DataAwsccLightsailAlarm_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLightsailAlarm.DataAwsccLightsailAlarm.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailalarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailalarm"
 
 dataawscclightsailalarm.DataAwsccLightsailAlarm_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclightsailalarm.DataAwsccLightsailAlarm_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLightsailAlarm.DataAwsccLightsailAlarm.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailalarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailalarm"
 
 dataawscclightsailalarm.DataAwsccLightsailAlarm_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclightsailalarm.DataAwsccLightsailAlarm_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLightsailAlarm.DataAwsccLightsailAlarm.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailalarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailalarm"
 
 dataawscclightsailalarm.DataAwsccLightsailAlarm_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -765,7 +765,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLightsailAlarm.DataAwsccLightsailAlarmConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailalarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailalarm"
 
 &dataawscclightsailalarm.DataAwsccLightsailAlarmConfig {
 	Connection: interface{},

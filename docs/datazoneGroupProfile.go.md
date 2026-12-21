@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneGroupProfile.DatazoneGroupProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazonegroupprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazonegroupprofile"
 
 datazonegroupprofile.NewDatazoneGroupProfile(scope Construct, id *string, config DatazoneGroupProfileConfig) DatazoneGroupProfile
 ```
@@ -463,7 +463,7 @@ func ResetStatus()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.datazoneGroupProfile.DatazoneGroupProfile.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazonegroupprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazonegroupprofile"
 
 datazonegroupprofile.DatazoneGroupProfile_IsConstruct(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.datazoneGroupProfile.DatazoneGroupProfile.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazonegroupprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazonegroupprofile"
 
 datazonegroupprofile.DatazoneGroupProfile_IsTerraformElement(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ datazonegroupprofile.DatazoneGroupProfile_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.datazoneGroupProfile.DatazoneGroupProfile.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazonegroupprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazonegroupprofile"
 
 datazonegroupprofile.DatazoneGroupProfile_IsTerraformResource(x interface{}) *bool
 ```
@@ -523,7 +523,7 @@ datazonegroupprofile.DatazoneGroupProfile_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.datazoneGroupProfile.DatazoneGroupProfile.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazonegroupprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazonegroupprofile"
 
 datazonegroupprofile.DatazoneGroupProfile_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -917,7 +917,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneGroupProfile.DatazoneGroupProfileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazonegroupprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazonegroupprofile"
 
 &datazonegroupprofile.DatazoneGroupProfileConfig {
 	Connection: interface{},

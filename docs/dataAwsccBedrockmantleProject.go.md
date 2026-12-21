@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBedrockmantleProject.DataAwsccBedrockmantleProject.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockmantleproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockmantle/v3/dataawsccbedrockmantleproject"
 
 dataawsccbedrockmantleproject.NewDataAwsccBedrockmantleProject(scope Construct, id *string, config DataAwsccBedrockmantleProjectConfig) DataAwsccBedrockmantleProject
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBedrockmantleProject.DataAwsccBedrockmantleProject.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockmantleproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockmantle/v3/dataawsccbedrockmantleproject"
 
 dataawsccbedrockmantleproject.DataAwsccBedrockmantleProject_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBedrockmantleProject.DataAwsccBedrockmantleProject.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockmantleproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockmantle/v3/dataawsccbedrockmantleproject"
 
 dataawsccbedrockmantleproject.DataAwsccBedrockmantleProject_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbedrockmantleproject.DataAwsccBedrockmantleProject_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBedrockmantleProject.DataAwsccBedrockmantleProject.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockmantleproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockmantle/v3/dataawsccbedrockmantleproject"
 
 dataawsccbedrockmantleproject.DataAwsccBedrockmantleProject_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbedrockmantleproject.DataAwsccBedrockmantleProject_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBedrockmantleProject.DataAwsccBedrockmantleProject.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockmantleproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockmantle/v3/dataawsccbedrockmantleproject"
 
 dataawsccbedrockmantleproject.DataAwsccBedrockmantleProject_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBedrockmantleProject.DataAwsccBedrockmantleProjectConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockmantleproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockmantle/v3/dataawsccbedrockmantleproject"
 
 &dataawsccbedrockmantleproject.DataAwsccBedrockmantleProjectConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBedrockmantleProject.DataAwsccBedrockmantleProjectTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockmantleproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockmantle/v3/dataawsccbedrockmantleproject"
 
 &dataawsccbedrockmantleproject.DataAwsccBedrockmantleProjectTags {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockman
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBedrockmantleProject.DataAwsccBedrockmantleProjectTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockmantleproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockmantle/v3/dataawsccbedrockmantleproject"
 
 dataawsccbedrockmantleproject.NewDataAwsccBedrockmantleProjectTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccBedrockmantleProjectTagsList
 ```
@@ -962,7 +962,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBedrockmantleProject.DataAwsccBedrockmantleProjectTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockmantleproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockmantle/v3/dataawsccbedrockmantleproject"
 
 dataawsccbedrockmantleproject.NewDataAwsccBedrockmantleProjectTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccBedrockmantleProjectTagsOutputReference
 ```

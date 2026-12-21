@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunction.DataAwsccLambdaWebFunction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunction"
 
 dataawscclambdawebfunction.NewDataAwsccLambdaWebFunction(scope Construct, id *string, config DataAwsccLambdaWebFunctionConfig) DataAwsccLambdaWebFunction
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunction.DataAwsccLambdaWebFunction.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunction"
 
 dataawscclambdawebfunction.DataAwsccLambdaWebFunction_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunction.DataAwsccLambdaWebFunction.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunction"
 
 dataawscclambdawebfunction.DataAwsccLambdaWebFunction_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclambdawebfunction.DataAwsccLambdaWebFunction_IsTerraformElement(x inter
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunction.DataAwsccLambdaWebFunction.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunction"
 
 dataawscclambdawebfunction.DataAwsccLambdaWebFunction_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclambdawebfunction.DataAwsccLambdaWebFunction_IsTerraformDataSource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunction.DataAwsccLambdaWebFunction.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunction"
 
 dataawscclambdawebfunction.DataAwsccLambdaWebFunction_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunction.DataAwsccLambdaWebFunctionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunction"
 
 &dataawscclambdawebfunction.DataAwsccLambdaWebFunctionConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunction.DataAwsccLambdaWebFunctionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunction"
 
 &dataawscclambdawebfunction.DataAwsccLambdaWebFunctionTags {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebf
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunction.DataAwsccLambdaWebFunctionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunction"
 
 dataawscclambdawebfunction.NewDataAwsccLambdaWebFunctionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccLambdaWebFunctionTagsList
 ```
@@ -984,7 +984,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunction.DataAwsccLambdaWebFunctionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunction"
 
 dataawscclambdawebfunction.NewDataAwsccLambdaWebFunctionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccLambdaWebFunctionTagsOutputReference
 ```

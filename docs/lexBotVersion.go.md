@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotVersion.LexBotVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotversion"
 
 lexbotversion.NewLexBotVersion(scope Construct, id *string, config LexBotVersionConfig) LexBotVersion
 ```
@@ -455,7 +455,7 @@ func ResetDescription()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lexBotVersion.LexBotVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotversion"
 
 lexbotversion.LexBotVersion_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lexBotVersion.LexBotVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotversion"
 
 lexbotversion.LexBotVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ lexbotversion.LexBotVersion_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lexBotVersion.LexBotVersion.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotversion"
 
 lexbotversion.LexBotVersion_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ lexbotversion.LexBotVersion_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lexBotVersion.LexBotVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotversion"
 
 lexbotversion.LexBotVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -832,10 +832,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lexBotVersion.LexBotVersionBotVersionLocaleSpecification.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotversion"
 
 &lexbotversion.LexBotVersionBotVersionLocaleSpecification {
-	BotVersionLocaleDetails: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lexBotVersion.LexBotVersionBotVersionLocaleSpecificationBotVersionLocaleDetails,
+	BotVersionLocaleDetails: github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3.lexBotVersion.LexBotVersionBotVersionLocaleSpecificationBotVersionLocaleDetails,
 	LocaleId: *string,
 }
 ```
@@ -882,7 +882,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lexBotVersion.LexBotVersionBotVersionLocaleSpecificationBotVersionLocaleDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotversion"
 
 &lexbotversion.LexBotVersionBotVersionLocaleSpecificationBotVersionLocaleDetails {
 	SourceBotVersion: *string,
@@ -916,7 +916,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lexBotVersion.LexBotVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotversion"
 
 &lexbotversion.LexBotVersionConfig {
 	Connection: interface{},
@@ -1070,7 +1070,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotVersion.LexBotVersionBotVersionLocaleSpecificationBotVersionLocaleDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotversion"
 
 lexbotversion.NewLexBotVersionBotVersionLocaleSpecificationBotVersionLocaleDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LexBotVersionBotVersionLocaleSpecificationBotVersionLocaleDetailsOutputReference
 ```
@@ -1341,7 +1341,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotVersion.LexBotVersionBotVersionLocaleSpecificationList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotversion"
 
 lexbotversion.NewLexBotVersionBotVersionLocaleSpecificationList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LexBotVersionBotVersionLocaleSpecificationList
 ```
@@ -1501,7 +1501,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotVersion.LexBotVersionBotVersionLocaleSpecificationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotversion"
 
 lexbotversion.NewLexBotVersionBotVersionLocaleSpecificationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LexBotVersionBotVersionLocaleSpecificationOutputReference
 ```

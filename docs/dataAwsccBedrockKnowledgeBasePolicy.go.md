@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBedrockKnowledgeBasePolicy.DataAwsccBedrockKnowledgeBasePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockknowledgebasepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockknowledgebasepolicy"
 
 dataawsccbedrockknowledgebasepolicy.NewDataAwsccBedrockKnowledgeBasePolicy(scope Construct, id *string, config DataAwsccBedrockKnowledgeBasePolicyConfig) DataAwsccBedrockKnowledgeBasePolicy
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBedrockKnowledgeBasePolicy.DataAwsccBedrockKnowledgeBasePolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockknowledgebasepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockknowledgebasepolicy"
 
 dataawsccbedrockknowledgebasepolicy.DataAwsccBedrockKnowledgeBasePolicy_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBedrockKnowledgeBasePolicy.DataAwsccBedrockKnowledgeBasePolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockknowledgebasepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockknowledgebasepolicy"
 
 dataawsccbedrockknowledgebasepolicy.DataAwsccBedrockKnowledgeBasePolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbedrockknowledgebasepolicy.DataAwsccBedrockKnowledgeBasePolicy_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBedrockKnowledgeBasePolicy.DataAwsccBedrockKnowledgeBasePolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockknowledgebasepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockknowledgebasepolicy"
 
 dataawsccbedrockknowledgebasepolicy.DataAwsccBedrockKnowledgeBasePolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbedrockknowledgebasepolicy.DataAwsccBedrockKnowledgeBasePolicy_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBedrockKnowledgeBasePolicy.DataAwsccBedrockKnowledgeBasePolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockknowledgebasepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockknowledgebasepolicy"
 
 dataawsccbedrockknowledgebasepolicy.DataAwsccBedrockKnowledgeBasePolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBedrockKnowledgeBasePolicy.DataAwsccBedrockKnowledgeBasePolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockknowledgebasepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockknowledgebasepolicy"
 
 &dataawsccbedrockknowledgebasepolicy.DataAwsccBedrockKnowledgeBasePolicyConfig {
 	Connection: interface{},

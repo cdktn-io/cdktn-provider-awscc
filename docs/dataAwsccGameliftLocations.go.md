@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGameliftLocations.DataAwsccGameliftLocations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftlocations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftlocations"
 
 dataawsccgameliftlocations.NewDataAwsccGameliftLocations(scope Construct, id *string, config DataAwsccGameliftLocationsConfig) DataAwsccGameliftLocations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGameliftLocations.DataAwsccGameliftLocations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftlocations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftlocations"
 
 dataawsccgameliftlocations.DataAwsccGameliftLocations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGameliftLocations.DataAwsccGameliftLocations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftlocations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftlocations"
 
 dataawsccgameliftlocations.DataAwsccGameliftLocations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccgameliftlocations.DataAwsccGameliftLocations_IsTerraformElement(x inter
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGameliftLocations.DataAwsccGameliftLocations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftlocations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftlocations"
 
 dataawsccgameliftlocations.DataAwsccGameliftLocations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccgameliftlocations.DataAwsccGameliftLocations_IsTerraformDataSource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGameliftLocations.DataAwsccGameliftLocations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftlocations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftlocations"
 
 dataawsccgameliftlocations.DataAwsccGameliftLocations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGameliftLocations.DataAwsccGameliftLocationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftlocations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftlocations"
 
 &dataawsccgameliftlocations.DataAwsccGameliftLocationsConfig {
 	Connection: interface{},

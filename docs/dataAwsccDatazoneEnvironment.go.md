@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatazoneEnvironment.DataAwsccDatazoneEnvironment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazoneenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazoneenvironment"
 
 dataawsccdatazoneenvironment.NewDataAwsccDatazoneEnvironment(scope Construct, id *string, config DataAwsccDatazoneEnvironmentConfig) DataAwsccDatazoneEnvironment
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDatazoneEnvironment.DataAwsccDatazoneEnvironment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazoneenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazoneenvironment"
 
 dataawsccdatazoneenvironment.DataAwsccDatazoneEnvironment_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDatazoneEnvironment.DataAwsccDatazoneEnvironment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazoneenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazoneenvironment"
 
 dataawsccdatazoneenvironment.DataAwsccDatazoneEnvironment_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdatazoneenvironment.DataAwsccDatazoneEnvironment_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDatazoneEnvironment.DataAwsccDatazoneEnvironment.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazoneenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazoneenvironment"
 
 dataawsccdatazoneenvironment.DataAwsccDatazoneEnvironment_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdatazoneenvironment.DataAwsccDatazoneEnvironment_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDatazoneEnvironment.DataAwsccDatazoneEnvironment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazoneenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazoneenvironment"
 
 dataawsccdatazoneenvironment.DataAwsccDatazoneEnvironment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -897,7 +897,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatazoneEnvironment.DataAwsccDatazoneEnvironmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazoneenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazoneenvironment"
 
 &dataawsccdatazoneenvironment.DataAwsccDatazoneEnvironmentConfig {
 	Connection: interface{},
@@ -1018,7 +1018,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatazoneEnvironment.DataAwsccDatazoneEnvironmentUserParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazoneenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazoneenvironment"
 
 &dataawsccdatazoneenvironment.DataAwsccDatazoneEnvironmentUserParameters {
 
@@ -1033,7 +1033,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazoneen
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatazoneEnvironment.DataAwsccDatazoneEnvironmentUserParametersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazoneenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazoneenvironment"
 
 dataawsccdatazoneenvironment.NewDataAwsccDatazoneEnvironmentUserParametersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDatazoneEnvironmentUserParametersList
 ```
@@ -1182,7 +1182,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatazoneEnvironment.DataAwsccDatazoneEnvironmentUserParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazoneenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazoneenvironment"
 
 dataawsccdatazoneenvironment.NewDataAwsccDatazoneEnvironmentUserParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDatazoneEnvironmentUserParametersOutputReference
 ```

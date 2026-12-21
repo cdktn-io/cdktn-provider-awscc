@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudhsmCluster.CloudhsmCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/cloudhsmcluster"
 
 cloudhsmcluster.NewCloudhsmCluster(scope Construct, id *string, config CloudhsmClusterConfig) CloudhsmCluster
 ```
@@ -496,7 +496,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cloudhsmCluster.CloudhsmCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/cloudhsmcluster"
 
 cloudhsmcluster.CloudhsmCluster_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cloudhsmCluster.CloudhsmCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/cloudhsmcluster"
 
 cloudhsmcluster.CloudhsmCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ cloudhsmcluster.CloudhsmCluster_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cloudhsmCluster.CloudhsmCluster.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/cloudhsmcluster"
 
 cloudhsmcluster.CloudhsmCluster_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ cloudhsmcluster.CloudhsmCluster_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cloudhsmCluster.CloudhsmCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/cloudhsmcluster"
 
 cloudhsmcluster.CloudhsmCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1005,7 +1005,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudhsmCluster.CloudhsmClusterBackupRetentionPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/cloudhsmcluster"
 
 &cloudhsmcluster.CloudhsmClusterBackupRetentionPolicy {
 	Type: *string,
@@ -1055,7 +1055,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudhsmCluster.CloudhsmClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/cloudhsmcluster"
 
 &cloudhsmcluster.CloudhsmClusterConfig {
 	Connection: interface{},
@@ -1066,7 +1066,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudhsmcluster"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	HsmType: *string,
-	BackupRetentionPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudhsmCluster.CloudhsmClusterBackupRetentionPolicy,
+	BackupRetentionPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3.cloudhsmCluster.CloudhsmClusterBackupRetentionPolicy,
 	Mode: *string,
 	NetworkType: *string,
 	SubnetIds: *[]*string,
@@ -1253,7 +1253,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudhsmCluster.CloudhsmClusterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/cloudhsmcluster"
 
 &cloudhsmcluster.CloudhsmClusterTags {
 	Key: *string,
@@ -1305,7 +1305,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudhsmCluster.CloudhsmClusterBackupRetentionPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/cloudhsmcluster"
 
 cloudhsmcluster.NewCloudhsmClusterBackupRetentionPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudhsmClusterBackupRetentionPolicyOutputReference
 ```
@@ -1612,7 +1612,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudhsmCluster.CloudhsmClusterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/cloudhsmcluster"
 
 cloudhsmcluster.NewCloudhsmClusterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CloudhsmClusterTagsList
 ```
@@ -1772,7 +1772,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudhsmCluster.CloudhsmClusterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/cloudhsmcluster"
 
 cloudhsmcluster.NewCloudhsmClusterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CloudhsmClusterTagsOutputReference
 ```

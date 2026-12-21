@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccHealthagentDomains.DataAwsccHealthagentDomains.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscchealthagentdomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthagent/v3/dataawscchealthagentdomains"
 
 dataawscchealthagentdomains.NewDataAwsccHealthagentDomains(scope Construct, id *string, config DataAwsccHealthagentDomainsConfig) DataAwsccHealthagentDomains
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccHealthagentDomains.DataAwsccHealthagentDomains.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscchealthagentdomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthagent/v3/dataawscchealthagentdomains"
 
 dataawscchealthagentdomains.DataAwsccHealthagentDomains_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccHealthagentDomains.DataAwsccHealthagentDomains.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscchealthagentdomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthagent/v3/dataawscchealthagentdomains"
 
 dataawscchealthagentdomains.DataAwsccHealthagentDomains_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscchealthagentdomains.DataAwsccHealthagentDomains_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccHealthagentDomains.DataAwsccHealthagentDomains.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscchealthagentdomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthagent/v3/dataawscchealthagentdomains"
 
 dataawscchealthagentdomains.DataAwsccHealthagentDomains_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscchealthagentdomains.DataAwsccHealthagentDomains_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccHealthagentDomains.DataAwsccHealthagentDomains.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscchealthagentdomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthagent/v3/dataawscchealthagentdomains"
 
 dataawscchealthagentdomains.DataAwsccHealthagentDomains_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccHealthagentDomains.DataAwsccHealthagentDomainsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscchealthagentdomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthagent/v3/dataawscchealthagentdomains"
 
 &dataawscchealthagentdomains.DataAwsccHealthagentDomainsConfig {
 	Connection: interface{},

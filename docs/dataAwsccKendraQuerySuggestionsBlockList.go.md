@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraQuerySuggestionsBlockList.DataAwsccKendraQuerySuggestionsBlockList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraquerysuggestionsblocklist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraquerysuggestionsblocklist"
 
 dataawscckendraquerysuggestionsblocklist.NewDataAwsccKendraQuerySuggestionsBlockList(scope Construct, id *string, config DataAwsccKendraQuerySuggestionsBlockListConfig) DataAwsccKendraQuerySuggestionsBlockList
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccKendraQuerySuggestionsBlockList.DataAwsccKendraQuerySuggestionsBlockList.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraquerysuggestionsblocklist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraquerysuggestionsblocklist"
 
 dataawscckendraquerysuggestionsblocklist.DataAwsccKendraQuerySuggestionsBlockList_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccKendraQuerySuggestionsBlockList.DataAwsccKendraQuerySuggestionsBlockList.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraquerysuggestionsblocklist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraquerysuggestionsblocklist"
 
 dataawscckendraquerysuggestionsblocklist.DataAwsccKendraQuerySuggestionsBlockList_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscckendraquerysuggestionsblocklist.DataAwsccKendraQuerySuggestionsBlockLis
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccKendraQuerySuggestionsBlockList.DataAwsccKendraQuerySuggestionsBlockList.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraquerysuggestionsblocklist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraquerysuggestionsblocklist"
 
 dataawscckendraquerysuggestionsblocklist.DataAwsccKendraQuerySuggestionsBlockList_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscckendraquerysuggestionsblocklist.DataAwsccKendraQuerySuggestionsBlockLis
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccKendraQuerySuggestionsBlockList.DataAwsccKendraQuerySuggestionsBlockList.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraquerysuggestionsblocklist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraquerysuggestionsblocklist"
 
 dataawscckendraquerysuggestionsblocklist.DataAwsccKendraQuerySuggestionsBlockList_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendraQuerySuggestionsBlockList.DataAwsccKendraQuerySuggestionsBlockListConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraquerysuggestionsblocklist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraquerysuggestionsblocklist"
 
 &dataawscckendraquerysuggestionsblocklist.DataAwsccKendraQuerySuggestionsBlockListConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendraQuerySuggestionsBlockList.DataAwsccKendraQuerySuggestionsBlockListSourceS3Path.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraquerysuggestionsblocklist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraquerysuggestionsblocklist"
 
 &dataawscckendraquerysuggestionsblocklist.DataAwsccKendraQuerySuggestionsBlockListSourceS3Path {
 
@@ -844,7 +844,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraquer
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendraQuerySuggestionsBlockList.DataAwsccKendraQuerySuggestionsBlockListTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraquerysuggestionsblocklist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraquerysuggestionsblocklist"
 
 &dataawscckendraquerysuggestionsblocklist.DataAwsccKendraQuerySuggestionsBlockListTags {
 
@@ -859,7 +859,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraquer
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraQuerySuggestionsBlockList.DataAwsccKendraQuerySuggestionsBlockListSourceS3PathOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraquerysuggestionsblocklist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraquerysuggestionsblocklist"
 
 dataawscckendraquerysuggestionsblocklist.NewDataAwsccKendraQuerySuggestionsBlockListSourceS3PathOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccKendraQuerySuggestionsBlockListSourceS3PathOutputReference
 ```
@@ -1130,7 +1130,7 @@ func InternalValue() DataAwsccKendraQuerySuggestionsBlockListSourceS3Path
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraQuerySuggestionsBlockList.DataAwsccKendraQuerySuggestionsBlockListTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraquerysuggestionsblocklist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraquerysuggestionsblocklist"
 
 dataawscckendraquerysuggestionsblocklist.NewDataAwsccKendraQuerySuggestionsBlockListTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccKendraQuerySuggestionsBlockListTagsList
 ```
@@ -1279,7 +1279,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraQuerySuggestionsBlockList.DataAwsccKendraQuerySuggestionsBlockListTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraquerysuggestionsblocklist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraquerysuggestionsblocklist"
 
 dataawscckendraquerysuggestionsblocklist.NewDataAwsccKendraQuerySuggestionsBlockListTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccKendraQuerySuggestionsBlockListTagsOutputReference
 ```

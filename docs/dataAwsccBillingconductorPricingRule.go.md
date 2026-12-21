@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingRule.DataAwsccBillingconductorPricingRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingrule"
 
 dataawsccbillingconductorpricingrule.NewDataAwsccBillingconductorPricingRule(scope Construct, id *string, config DataAwsccBillingconductorPricingRuleConfig) DataAwsccBillingconductorPricingRule
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingRule.DataAwsccBillingconductorPricingRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingrule"
 
 dataawsccbillingconductorpricingrule.DataAwsccBillingconductorPricingRule_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingRule.DataAwsccBillingconductorPricingRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingrule"
 
 dataawsccbillingconductorpricingrule.DataAwsccBillingconductorPricingRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbillingconductorpricingrule.DataAwsccBillingconductorPricingRule_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingRule.DataAwsccBillingconductorPricingRule.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingrule"
 
 dataawsccbillingconductorpricingrule.DataAwsccBillingconductorPricingRule_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbillingconductorpricingrule.DataAwsccBillingconductorPricingRule_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingRule.DataAwsccBillingconductorPricingRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingrule"
 
 dataawsccbillingconductorpricingrule.DataAwsccBillingconductorPricingRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -787,7 +787,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingRule.DataAwsccBillingconductorPricingRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingrule"
 
 &dataawsccbillingconductorpricingrule.DataAwsccBillingconductorPricingRuleConfig {
 	Connection: interface{},
@@ -908,7 +908,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingRule.DataAwsccBillingconductorPricingRuleTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingrule"
 
 &dataawsccbillingconductorpricingrule.DataAwsccBillingconductorPricingRuleTags {
 
@@ -921,7 +921,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingcon
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingRule.DataAwsccBillingconductorPricingRuleTiering.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingrule"
 
 &dataawsccbillingconductorpricingrule.DataAwsccBillingconductorPricingRuleTiering {
 
@@ -934,7 +934,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingcon
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingRule.DataAwsccBillingconductorPricingRuleTieringCustomTiers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingrule"
 
 &dataawsccbillingconductorpricingrule.DataAwsccBillingconductorPricingRuleTieringCustomTiers {
 
@@ -947,7 +947,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingcon
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingRule.DataAwsccBillingconductorPricingRuleTieringFreeTier.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingrule"
 
 &dataawsccbillingconductorpricingrule.DataAwsccBillingconductorPricingRuleTieringFreeTier {
 
@@ -962,7 +962,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingcon
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingRule.DataAwsccBillingconductorPricingRuleTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingrule"
 
 dataawsccbillingconductorpricingrule.NewDataAwsccBillingconductorPricingRuleTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccBillingconductorPricingRuleTagsList
 ```
@@ -1111,7 +1111,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingRule.DataAwsccBillingconductorPricingRuleTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingrule"
 
 dataawsccbillingconductorpricingrule.NewDataAwsccBillingconductorPricingRuleTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccBillingconductorPricingRuleTagsOutputReference
 ```
@@ -1400,7 +1400,7 @@ func InternalValue() DataAwsccBillingconductorPricingRuleTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingRule.DataAwsccBillingconductorPricingRuleTieringCustomTiersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingrule"
 
 dataawsccbillingconductorpricingrule.NewDataAwsccBillingconductorPricingRuleTieringCustomTiersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccBillingconductorPricingRuleTieringCustomTiersList
 ```
@@ -1549,7 +1549,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingRule.DataAwsccBillingconductorPricingRuleTieringCustomTiersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingrule"
 
 dataawsccbillingconductorpricingrule.NewDataAwsccBillingconductorPricingRuleTieringCustomTiersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccBillingconductorPricingRuleTieringCustomTiersOutputReference
 ```
@@ -1849,7 +1849,7 @@ func InternalValue() DataAwsccBillingconductorPricingRuleTieringCustomTiers
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingRule.DataAwsccBillingconductorPricingRuleTieringFreeTierOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingrule"
 
 dataawsccbillingconductorpricingrule.NewDataAwsccBillingconductorPricingRuleTieringFreeTierOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccBillingconductorPricingRuleTieringFreeTierOutputReference
 ```
@@ -2109,7 +2109,7 @@ func InternalValue() DataAwsccBillingconductorPricingRuleTieringFreeTier
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingRule.DataAwsccBillingconductorPricingRuleTieringOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingrule"
 
 dataawsccbillingconductorpricingrule.NewDataAwsccBillingconductorPricingRuleTieringOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccBillingconductorPricingRuleTieringOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchor.DataAwsccRolesanywhereTrustAnchor.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchor"
 
 dataawsccrolesanywheretrustanchor.NewDataAwsccRolesanywhereTrustAnchor(scope Construct, id *string, config DataAwsccRolesanywhereTrustAnchorConfig) DataAwsccRolesanywhereTrustAnchor
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchor.DataAwsccRolesanywhereTrustAnchor.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchor"
 
 dataawsccrolesanywheretrustanchor.DataAwsccRolesanywhereTrustAnchor_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchor.DataAwsccRolesanywhereTrustAnchor.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchor"
 
 dataawsccrolesanywheretrustanchor.DataAwsccRolesanywhereTrustAnchor_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccrolesanywheretrustanchor.DataAwsccRolesanywhereTrustAnchor_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchor.DataAwsccRolesanywhereTrustAnchor.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchor"
 
 dataawsccrolesanywheretrustanchor.DataAwsccRolesanywhereTrustAnchor_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccrolesanywheretrustanchor.DataAwsccRolesanywhereTrustAnchor_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchor.DataAwsccRolesanywhereTrustAnchor.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchor"
 
 dataawsccrolesanywheretrustanchor.DataAwsccRolesanywhereTrustAnchor_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchor.DataAwsccRolesanywhereTrustAnchorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchor"
 
 &dataawsccrolesanywheretrustanchor.DataAwsccRolesanywhereTrustAnchorConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchor.DataAwsccRolesanywhereTrustAnchorNotificationSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchor"
 
 &dataawsccrolesanywheretrustanchor.DataAwsccRolesanywhereTrustAnchorNotificationSettings {
 
@@ -844,7 +844,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywh
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchor.DataAwsccRolesanywhereTrustAnchorSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchor"
 
 &dataawsccrolesanywheretrustanchor.DataAwsccRolesanywhereTrustAnchorSource {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywh
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchor.DataAwsccRolesanywhereTrustAnchorSourceSourceData.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchor"
 
 &dataawsccrolesanywheretrustanchor.DataAwsccRolesanywhereTrustAnchorSourceSourceData {
 
@@ -870,7 +870,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywh
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchor.DataAwsccRolesanywhereTrustAnchorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchor"
 
 &dataawsccrolesanywheretrustanchor.DataAwsccRolesanywhereTrustAnchorTags {
 
@@ -885,7 +885,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywh
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchor.DataAwsccRolesanywhereTrustAnchorNotificationSettingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchor"
 
 dataawsccrolesanywheretrustanchor.NewDataAwsccRolesanywhereTrustAnchorNotificationSettingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRolesanywhereTrustAnchorNotificationSettingsList
 ```
@@ -1034,7 +1034,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchor.DataAwsccRolesanywhereTrustAnchorNotificationSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchor"
 
 dataawsccrolesanywheretrustanchor.NewDataAwsccRolesanywhereTrustAnchorNotificationSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRolesanywhereTrustAnchorNotificationSettingsOutputReference
 ```
@@ -1345,7 +1345,7 @@ func InternalValue() DataAwsccRolesanywhereTrustAnchorNotificationSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchor.DataAwsccRolesanywhereTrustAnchorSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchor"
 
 dataawsccrolesanywheretrustanchor.NewDataAwsccRolesanywhereTrustAnchorSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRolesanywhereTrustAnchorSourceOutputReference
 ```
@@ -1616,7 +1616,7 @@ func InternalValue() DataAwsccRolesanywhereTrustAnchorSource
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchor.DataAwsccRolesanywhereTrustAnchorSourceSourceDataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchor"
 
 dataawsccrolesanywheretrustanchor.NewDataAwsccRolesanywhereTrustAnchorSourceSourceDataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRolesanywhereTrustAnchorSourceSourceDataOutputReference
 ```
@@ -1887,7 +1887,7 @@ func InternalValue() DataAwsccRolesanywhereTrustAnchorSourceSourceData
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchor.DataAwsccRolesanywhereTrustAnchorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchor"
 
 dataawsccrolesanywheretrustanchor.NewDataAwsccRolesanywhereTrustAnchorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRolesanywhereTrustAnchorTagsList
 ```
@@ -2036,7 +2036,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchor.DataAwsccRolesanywhereTrustAnchorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchor"
 
 dataawsccrolesanywheretrustanchor.NewDataAwsccRolesanywhereTrustAnchorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRolesanywhereTrustAnchorTagsOutputReference
 ```

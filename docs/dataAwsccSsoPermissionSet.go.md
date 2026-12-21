@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSet.DataAwsccSsoPermissionSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionset"
 
 dataawsccssopermissionset.NewDataAwsccSsoPermissionSet(scope Construct, id *string, config DataAwsccSsoPermissionSetConfig) DataAwsccSsoPermissionSet
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSet.DataAwsccSsoPermissionSet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionset"
 
 dataawsccssopermissionset.DataAwsccSsoPermissionSet_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSet.DataAwsccSsoPermissionSet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionset"
 
 dataawsccssopermissionset.DataAwsccSsoPermissionSet_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccssopermissionset.DataAwsccSsoPermissionSet_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSet.DataAwsccSsoPermissionSet.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionset"
 
 dataawsccssopermissionset.DataAwsccSsoPermissionSet_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccssopermissionset.DataAwsccSsoPermissionSet_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSet.DataAwsccSsoPermissionSet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionset"
 
 dataawsccssopermissionset.DataAwsccSsoPermissionSet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSet.DataAwsccSsoPermissionSetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionset"
 
 &dataawsccssopermissionset.DataAwsccSsoPermissionSetConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSet.DataAwsccSsoPermissionSetCustomerManagedPolicyReferences.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionset"
 
 &dataawsccssopermissionset.DataAwsccSsoPermissionSetCustomerManagedPolicyReferences {
 
@@ -877,7 +877,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermiss
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSet.DataAwsccSsoPermissionSetPermissionsBoundary.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionset"
 
 &dataawsccssopermissionset.DataAwsccSsoPermissionSetPermissionsBoundary {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermiss
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSet.DataAwsccSsoPermissionSetPermissionsBoundaryCustomerManagedPolicyReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionset"
 
 &dataawsccssopermissionset.DataAwsccSsoPermissionSetPermissionsBoundaryCustomerManagedPolicyReference {
 
@@ -903,7 +903,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermiss
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSet.DataAwsccSsoPermissionSetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionset"
 
 &dataawsccssopermissionset.DataAwsccSsoPermissionSetTags {
 
@@ -918,7 +918,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermiss
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSet.DataAwsccSsoPermissionSetCustomerManagedPolicyReferencesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionset"
 
 dataawsccssopermissionset.NewDataAwsccSsoPermissionSetCustomerManagedPolicyReferencesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSsoPermissionSetCustomerManagedPolicyReferencesList
 ```
@@ -1067,7 +1067,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSet.DataAwsccSsoPermissionSetCustomerManagedPolicyReferencesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionset"
 
 dataawsccssopermissionset.NewDataAwsccSsoPermissionSetCustomerManagedPolicyReferencesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSsoPermissionSetCustomerManagedPolicyReferencesOutputReference
 ```
@@ -1356,7 +1356,7 @@ func InternalValue() DataAwsccSsoPermissionSetCustomerManagedPolicyReferences
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSet.DataAwsccSsoPermissionSetPermissionsBoundaryCustomerManagedPolicyReferenceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionset"
 
 dataawsccssopermissionset.NewDataAwsccSsoPermissionSetPermissionsBoundaryCustomerManagedPolicyReferenceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSsoPermissionSetPermissionsBoundaryCustomerManagedPolicyReferenceOutputReference
 ```
@@ -1627,7 +1627,7 @@ func InternalValue() DataAwsccSsoPermissionSetPermissionsBoundaryCustomerManaged
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSet.DataAwsccSsoPermissionSetPermissionsBoundaryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionset"
 
 dataawsccssopermissionset.NewDataAwsccSsoPermissionSetPermissionsBoundaryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSsoPermissionSetPermissionsBoundaryOutputReference
 ```
@@ -1898,7 +1898,7 @@ func InternalValue() DataAwsccSsoPermissionSetPermissionsBoundary
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSet.DataAwsccSsoPermissionSetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionset"
 
 dataawsccssopermissionset.NewDataAwsccSsoPermissionSetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSsoPermissionSetTagsList
 ```
@@ -2047,7 +2047,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSet.DataAwsccSsoPermissionSetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionset"
 
 dataawsccssopermissionset.NewDataAwsccSsoPermissionSetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSsoPermissionSetTagsOutputReference
 ```

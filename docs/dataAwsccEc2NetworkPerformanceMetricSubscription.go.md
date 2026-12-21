@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2NetworkPerformanceMetricSubscription.DataAwsccEc2NetworkPerformanceMetricSubscription.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkperformancemetricsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkperformancemetricsubscription"
 
 dataawsccec2networkperformancemetricsubscription.NewDataAwsccEc2NetworkPerformanceMetricSubscription(scope Construct, id *string, config DataAwsccEc2NetworkPerformanceMetricSubscriptionConfig) DataAwsccEc2NetworkPerformanceMetricSubscription
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2NetworkPerformanceMetricSubscription.DataAwsccEc2NetworkPerformanceMetricSubscription.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkperformancemetricsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkperformancemetricsubscription"
 
 dataawsccec2networkperformancemetricsubscription.DataAwsccEc2NetworkPerformanceMetricSubscription_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2NetworkPerformanceMetricSubscription.DataAwsccEc2NetworkPerformanceMetricSubscription.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkperformancemetricsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkperformancemetricsubscription"
 
 dataawsccec2networkperformancemetricsubscription.DataAwsccEc2NetworkPerformanceMetricSubscription_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2networkperformancemetricsubscription.DataAwsccEc2NetworkPerformanceM
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2NetworkPerformanceMetricSubscription.DataAwsccEc2NetworkPerformanceMetricSubscription.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkperformancemetricsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkperformancemetricsubscription"
 
 dataawsccec2networkperformancemetricsubscription.DataAwsccEc2NetworkPerformanceMetricSubscription_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2networkperformancemetricsubscription.DataAwsccEc2NetworkPerformanceM
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2NetworkPerformanceMetricSubscription.DataAwsccEc2NetworkPerformanceMetricSubscription.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkperformancemetricsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkperformancemetricsubscription"
 
 dataawsccec2networkperformancemetricsubscription.DataAwsccEc2NetworkPerformanceMetricSubscription_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2NetworkPerformanceMetricSubscription.DataAwsccEc2NetworkPerformanceMetricSubscriptionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkperformancemetricsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkperformancemetricsubscription"
 
 &dataawsccec2networkperformancemetricsubscription.DataAwsccEc2NetworkPerformanceMetricSubscriptionConfig {
 	Connection: interface{},

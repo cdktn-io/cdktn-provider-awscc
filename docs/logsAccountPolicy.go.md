@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.logsAccountPolicy.LogsAccountPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsaccountpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsaccountpolicy"
 
 logsaccountpolicy.NewLogsAccountPolicy(scope Construct, id *string, config LogsAccountPolicyConfig) LogsAccountPolicy
 ```
@@ -449,7 +449,7 @@ func ResetSelectionCriteria()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.logsAccountPolicy.LogsAccountPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsaccountpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsaccountpolicy"
 
 logsaccountpolicy.LogsAccountPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.logsAccountPolicy.LogsAccountPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsaccountpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsaccountpolicy"
 
 logsaccountpolicy.LogsAccountPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ logsaccountpolicy.LogsAccountPolicy_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.logsAccountPolicy.LogsAccountPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsaccountpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsaccountpolicy"
 
 logsaccountpolicy.LogsAccountPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ logsaccountpolicy.LogsAccountPolicy_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.logsAccountPolicy.LogsAccountPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsaccountpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsaccountpolicy"
 
 logsaccountpolicy.LogsAccountPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -870,7 +870,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.logsAccountPolicy.LogsAccountPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsaccountpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsaccountpolicy"
 
 &logsaccountpolicy.LogsAccountPolicyConfig {
 	Connection: interface{},

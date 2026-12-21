@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53RecordSet.Route53RecordSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53recordset"
 
 route53recordset.NewRoute53RecordSet(scope Construct, id *string, config Route53RecordSetConfig) Route53RecordSet
 ```
@@ -592,7 +592,7 @@ func ResetWeight()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.route53RecordSet.Route53RecordSet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53recordset"
 
 route53recordset.Route53RecordSet_IsConstruct(x interface{}) *bool
 ```
@@ -624,7 +624,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.route53RecordSet.Route53RecordSet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53recordset"
 
 route53recordset.Route53RecordSet_IsTerraformElement(x interface{}) *bool
 ```
@@ -638,7 +638,7 @@ route53recordset.Route53RecordSet_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.route53RecordSet.Route53RecordSet.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53recordset"
 
 route53recordset.Route53RecordSet_IsTerraformResource(x interface{}) *bool
 ```
@@ -652,7 +652,7 @@ route53recordset.Route53RecordSet_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.route53RecordSet.Route53RecordSet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53recordset"
 
 route53recordset.Route53RecordSet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1266,7 +1266,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53RecordSet.Route53RecordSetAliasTarget.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53recordset"
 
 &route53recordset.Route53RecordSetAliasTarget {
 	DnsName: *string,
@@ -1332,7 +1332,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53RecordSet.Route53RecordSetAzAffinity.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53recordset"
 
 &route53recordset.Route53RecordSetAzAffinity {
 	LocationId: *string,
@@ -1382,7 +1382,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53RecordSet.Route53RecordSetCidrRoutingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53recordset"
 
 &route53recordset.Route53RecordSetCidrRoutingConfig {
 	CollectionId: *string,
@@ -1432,7 +1432,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53RecordSet.Route53RecordSetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53recordset"
 
 &route53recordset.Route53RecordSetConfig {
 	Connection: interface{},
@@ -1444,12 +1444,12 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordset"
 	Provisioners: *[]interface{},
 	Name: *string,
 	Type: *string,
-	AliasTarget: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.route53RecordSet.Route53RecordSetAliasTarget,
-	AzAffinity: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.route53RecordSet.Route53RecordSetAzAffinity,
-	CidrRoutingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.route53RecordSet.Route53RecordSetCidrRoutingConfig,
+	AliasTarget: github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3.route53RecordSet.Route53RecordSetAliasTarget,
+	AzAffinity: github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3.route53RecordSet.Route53RecordSetAzAffinity,
+	CidrRoutingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3.route53RecordSet.Route53RecordSetCidrRoutingConfig,
 	Comment: *string,
 	Failover: *string,
-	GeoLocation: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.route53RecordSet.Route53RecordSetGeoLocation,
+	GeoLocation: github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3.route53RecordSet.Route53RecordSetGeoLocation,
 	HealthCheckId: *string,
 	HostedZoneId: *string,
 	HostedZoneName: *string,
@@ -1812,7 +1812,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53RecordSet.Route53RecordSetGeoLocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53recordset"
 
 &route53recordset.Route53RecordSetGeoLocation {
 	ContinentCode: *string,
@@ -1880,7 +1880,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53RecordSet.Route53RecordSetAliasTargetOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53recordset"
 
 route53recordset.NewRoute53RecordSetAliasTargetOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Route53RecordSetAliasTargetOutputReference
 ```
@@ -2216,7 +2216,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53RecordSet.Route53RecordSetAzAffinityOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53recordset"
 
 route53recordset.NewRoute53RecordSetAzAffinityOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Route53RecordSetAzAffinityOutputReference
 ```
@@ -2523,7 +2523,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53RecordSet.Route53RecordSetCidrRoutingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53recordset"
 
 route53recordset.NewRoute53RecordSetCidrRoutingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Route53RecordSetCidrRoutingConfigOutputReference
 ```
@@ -2830,7 +2830,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53RecordSet.Route53RecordSetGeoLocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53recordset"
 
 route53recordset.NewRoute53RecordSetGeoLocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Route53RecordSetGeoLocationOutputReference
 ```

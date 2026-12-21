@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbCloudAutonomousVmCluster.OdbCloudAutonomousVmCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudautonomousvmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudautonomousvmcluster"
 
 odbcloudautonomousvmcluster.NewOdbCloudAutonomousVmCluster(scope Construct, id *string, config OdbCloudAutonomousVmClusterConfig) OdbCloudAutonomousVmCluster
 ```
@@ -593,7 +593,7 @@ func ResetTotalContainerDatabases()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.odbCloudAutonomousVmCluster.OdbCloudAutonomousVmCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudautonomousvmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudautonomousvmcluster"
 
 odbcloudautonomousvmcluster.OdbCloudAutonomousVmCluster_IsConstruct(x interface{}) *bool
 ```
@@ -625,7 +625,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.odbCloudAutonomousVmCluster.OdbCloudAutonomousVmCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudautonomousvmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudautonomousvmcluster"
 
 odbcloudautonomousvmcluster.OdbCloudAutonomousVmCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -639,7 +639,7 @@ odbcloudautonomousvmcluster.OdbCloudAutonomousVmCluster_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.odbCloudAutonomousVmCluster.OdbCloudAutonomousVmCluster.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudautonomousvmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudautonomousvmcluster"
 
 odbcloudautonomousvmcluster.OdbCloudAutonomousVmCluster_IsTerraformResource(x interface{}) *bool
 ```
@@ -653,7 +653,7 @@ odbcloudautonomousvmcluster.OdbCloudAutonomousVmCluster_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.odbCloudAutonomousVmCluster.OdbCloudAutonomousVmCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudautonomousvmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudautonomousvmcluster"
 
 odbcloudautonomousvmcluster.OdbCloudAutonomousVmCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1575,7 +1575,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.odbCloudAutonomousVmCluster.OdbCloudAutonomousVmClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudautonomousvmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudautonomousvmcluster"
 
 &odbcloudautonomousvmcluster.OdbCloudAutonomousVmClusterConfig {
 	Connection: interface{},
@@ -1594,7 +1594,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudautonomousv
 	IamRoles: interface{},
 	IsMtlsEnabledVmCluster: interface{},
 	LicenseModel: *string,
-	MaintenanceWindow: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.odbCloudAutonomousVmCluster.OdbCloudAutonomousVmClusterMaintenanceWindow,
+	MaintenanceWindow: github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3.odbCloudAutonomousVmCluster.OdbCloudAutonomousVmClusterMaintenanceWindow,
 	MemoryPerOracleComputeUnitInGBs: *f64,
 	OdbNetworkId: *string,
 	ScanListenerPortNonTls: *f64,
@@ -1949,7 +1949,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.odbCloudAutonomousVmCluster.OdbCloudAutonomousVmClusterIamRoles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudautonomousvmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudautonomousvmcluster"
 
 &odbcloudautonomousvmcluster.OdbCloudAutonomousVmClusterIamRoles {
 	AwsIntegration: *string,
@@ -2015,7 +2015,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.odbCloudAutonomousVmCluster.OdbCloudAutonomousVmClusterMaintenanceWindow.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudautonomousvmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudautonomousvmcluster"
 
 &odbcloudautonomousvmcluster.OdbCloudAutonomousVmClusterMaintenanceWindow {
 	DaysOfWeek: *[]*string,
@@ -2129,7 +2129,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.odbCloudAutonomousVmCluster.OdbCloudAutonomousVmClusterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudautonomousvmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudautonomousvmcluster"
 
 &odbcloudautonomousvmcluster.OdbCloudAutonomousVmClusterTags {
 	Key: *string,
@@ -2183,7 +2183,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbCloudAutonomousVmCluster.OdbCloudAutonomousVmClusterIamRolesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudautonomousvmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudautonomousvmcluster"
 
 odbcloudautonomousvmcluster.NewOdbCloudAutonomousVmClusterIamRolesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) OdbCloudAutonomousVmClusterIamRolesList
 ```
@@ -2343,7 +2343,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbCloudAutonomousVmCluster.OdbCloudAutonomousVmClusterIamRolesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudautonomousvmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudautonomousvmcluster"
 
 odbcloudautonomousvmcluster.NewOdbCloudAutonomousVmClusterIamRolesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) OdbCloudAutonomousVmClusterIamRolesOutputReference
 ```
@@ -2697,7 +2697,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbCloudAutonomousVmCluster.OdbCloudAutonomousVmClusterMaintenanceWindowOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudautonomousvmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudautonomousvmcluster"
 
 odbcloudautonomousvmcluster.NewOdbCloudAutonomousVmClusterMaintenanceWindowOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OdbCloudAutonomousVmClusterMaintenanceWindowOutputReference
 ```
@@ -3120,7 +3120,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbCloudAutonomousVmCluster.OdbCloudAutonomousVmClusterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudautonomousvmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudautonomousvmcluster"
 
 odbcloudautonomousvmcluster.NewOdbCloudAutonomousVmClusterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) OdbCloudAutonomousVmClusterTagsList
 ```
@@ -3280,7 +3280,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbCloudAutonomousVmCluster.OdbCloudAutonomousVmClusterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudautonomousvmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudautonomousvmcluster"
 
 odbcloudautonomousvmcluster.NewOdbCloudAutonomousVmClusterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) OdbCloudAutonomousVmClusterTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 verifiedpermissionsidentitysource.NewVerifiedpermissionsIdentitySource(scope Construct, id *string, config VerifiedpermissionsIdentitySourceConfig) VerifiedpermissionsIdentitySource
 ```
@@ -455,7 +455,7 @@ func ResetPrincipalEntityType()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySource.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 verifiedpermissionsidentitysource.VerifiedpermissionsIdentitySource_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySource.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 verifiedpermissionsidentitysource.VerifiedpermissionsIdentitySource_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ verifiedpermissionsidentitysource.VerifiedpermissionsIdentitySource_IsTerraformE
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySource.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 verifiedpermissionsidentitysource.VerifiedpermissionsIdentitySource_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ verifiedpermissionsidentitysource.VerifiedpermissionsIdentitySource_IsTerraformR
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySource.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 verifiedpermissionsidentitysource.VerifiedpermissionsIdentitySource_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -843,7 +843,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 &verifiedpermissionsidentitysource.VerifiedpermissionsIdentitySourceConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissions
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfiguration,
+	Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfiguration,
 	PolicyStoreId: *string,
 	PrincipalEntityType: *string,
 }
@@ -987,11 +987,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 &verifiedpermissionsidentitysource.VerifiedpermissionsIdentitySourceConfiguration {
-	CognitoUserPoolConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationCognitoUserPoolConfiguration,
-	OpenIdConnectConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfiguration,
+	CognitoUserPoolConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationCognitoUserPoolConfiguration,
+	OpenIdConnectConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfiguration,
 }
 ```
 
@@ -1033,11 +1033,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationCognitoUserPoolConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 &verifiedpermissionsidentitysource.VerifiedpermissionsIdentitySourceConfigurationCognitoUserPoolConfiguration {
 	ClientIds: *[]*string,
-	GroupConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationCognitoUserPoolConfigurationGroupConfiguration,
+	GroupConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationCognitoUserPoolConfigurationGroupConfiguration,
 	UserPoolArn: *string,
 }
 ```
@@ -1093,7 +1093,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationCognitoUserPoolConfigurationGroupConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 &verifiedpermissionsidentitysource.VerifiedpermissionsIdentitySourceConfigurationCognitoUserPoolConfigurationGroupConfiguration {
 	GroupEntityType: *string,
@@ -1125,13 +1125,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 &verifiedpermissionsidentitysource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfiguration {
 	EntityIdPrefix: *string,
-	GroupConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationGroupConfiguration,
+	GroupConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationGroupConfiguration,
 	Issuer: *string,
-	TokenSelection: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelection,
+	TokenSelection: github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelection,
 }
 ```
 
@@ -1199,7 +1199,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationGroupConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 &verifiedpermissionsidentitysource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationGroupConfiguration {
 	GroupClaim: *string,
@@ -1245,11 +1245,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 &verifiedpermissionsidentitysource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelection {
-	AccessTokenOnly: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelectionAccessTokenOnly,
-	IdentityTokenOnly: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelectionIdentityTokenOnly,
+	AccessTokenOnly: github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelectionAccessTokenOnly,
+	IdentityTokenOnly: github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelectionIdentityTokenOnly,
 }
 ```
 
@@ -1291,7 +1291,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelectionAccessTokenOnly.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 &verifiedpermissionsidentitysource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelectionAccessTokenOnly {
 	Audiences: *[]*string,
@@ -1337,7 +1337,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelectionIdentityTokenOnly.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 &verifiedpermissionsidentitysource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelectionIdentityTokenOnly {
 	ClientIds: *[]*string,
@@ -1383,7 +1383,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 &verifiedpermissionsidentitysource.VerifiedpermissionsIdentitySourceDetails {
 
@@ -1398,7 +1398,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationCognitoUserPoolConfigurationGroupConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 verifiedpermissionsidentitysource.NewVerifiedpermissionsIdentitySourceConfigurationCognitoUserPoolConfigurationGroupConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VerifiedpermissionsIdentitySourceConfigurationCognitoUserPoolConfigurationGroupConfigurationOutputReference
 ```
@@ -1676,7 +1676,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationCognitoUserPoolConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 verifiedpermissionsidentitysource.NewVerifiedpermissionsIdentitySourceConfigurationCognitoUserPoolConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VerifiedpermissionsIdentitySourceConfigurationCognitoUserPoolConfigurationOutputReference
 ```
@@ -2025,7 +2025,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationGroupConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 verifiedpermissionsidentitysource.NewVerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationGroupConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationGroupConfigurationOutputReference
 ```
@@ -2332,7 +2332,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 verifiedpermissionsidentitysource.NewVerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationOutputReference
 ```
@@ -2723,7 +2723,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelectionAccessTokenOnlyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 verifiedpermissionsidentitysource.NewVerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelectionAccessTokenOnlyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelectionAccessTokenOnlyOutputReference
 ```
@@ -3030,7 +3030,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelectionIdentityTokenOnlyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 verifiedpermissionsidentitysource.NewVerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelectionIdentityTokenOnlyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelectionIdentityTokenOnlyOutputReference
 ```
@@ -3337,7 +3337,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelectionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 verifiedpermissionsidentitysource.NewVerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelectionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VerifiedpermissionsIdentitySourceConfigurationOpenIdConnectConfigurationTokenSelectionOutputReference
 ```
@@ -3670,7 +3670,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 verifiedpermissionsidentitysource.NewVerifiedpermissionsIdentitySourceConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VerifiedpermissionsIdentitySourceConfigurationOutputReference
 ```
@@ -4003,7 +4003,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.verifiedpermissionsIdentitySource.VerifiedpermissionsIdentitySourceDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionsidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionsidentitysource"
 
 verifiedpermissionsidentitysource.NewVerifiedpermissionsIdentitySourceDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VerifiedpermissionsIdentitySourceDetailsOutputReference
 ```

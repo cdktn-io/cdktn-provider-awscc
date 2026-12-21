@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediapackagev2Channel.DataAwsccMediapackagev2Channel.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channel"
 
 dataawsccmediapackagev2channel.NewDataAwsccMediapackagev2Channel(scope Construct, id *string, config DataAwsccMediapackagev2ChannelConfig) DataAwsccMediapackagev2Channel
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMediapackagev2Channel.DataAwsccMediapackagev2Channel.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channel"
 
 dataawsccmediapackagev2channel.DataAwsccMediapackagev2Channel_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMediapackagev2Channel.DataAwsccMediapackagev2Channel.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channel"
 
 dataawsccmediapackagev2channel.DataAwsccMediapackagev2Channel_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmediapackagev2channel.DataAwsccMediapackagev2Channel_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMediapackagev2Channel.DataAwsccMediapackagev2Channel.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channel"
 
 dataawsccmediapackagev2channel.DataAwsccMediapackagev2Channel_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmediapackagev2channel.DataAwsccMediapackagev2Channel_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMediapackagev2Channel.DataAwsccMediapackagev2Channel.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channel"
 
 dataawsccmediapackagev2channel.DataAwsccMediapackagev2Channel_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -787,7 +787,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediapackagev2Channel.DataAwsccMediapackagev2ChannelConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channel"
 
 &dataawsccmediapackagev2channel.DataAwsccMediapackagev2ChannelConfig {
 	Connection: interface{},
@@ -908,7 +908,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediapackagev2Channel.DataAwsccMediapackagev2ChannelIngestEndpoints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channel"
 
 &dataawsccmediapackagev2channel.DataAwsccMediapackagev2ChannelIngestEndpoints {
 
@@ -921,7 +921,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapacka
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediapackagev2Channel.DataAwsccMediapackagev2ChannelInputSwitchConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channel"
 
 &dataawsccmediapackagev2channel.DataAwsccMediapackagev2ChannelInputSwitchConfiguration {
 
@@ -934,7 +934,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapacka
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediapackagev2Channel.DataAwsccMediapackagev2ChannelMultiviewConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channel"
 
 &dataawsccmediapackagev2channel.DataAwsccMediapackagev2ChannelMultiviewConfiguration {
 
@@ -947,7 +947,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapacka
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediapackagev2Channel.DataAwsccMediapackagev2ChannelOutputHeaderConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channel"
 
 &dataawsccmediapackagev2channel.DataAwsccMediapackagev2ChannelOutputHeaderConfiguration {
 
@@ -960,7 +960,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapacka
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediapackagev2Channel.DataAwsccMediapackagev2ChannelTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channel"
 
 &dataawsccmediapackagev2channel.DataAwsccMediapackagev2ChannelTags {
 
@@ -975,7 +975,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapacka
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediapackagev2Channel.DataAwsccMediapackagev2ChannelIngestEndpointsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channel"
 
 dataawsccmediapackagev2channel.NewDataAwsccMediapackagev2ChannelIngestEndpointsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccMediapackagev2ChannelIngestEndpointsList
 ```
@@ -1124,7 +1124,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediapackagev2Channel.DataAwsccMediapackagev2ChannelIngestEndpointsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channel"
 
 dataawsccmediapackagev2channel.NewDataAwsccMediapackagev2ChannelIngestEndpointsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccMediapackagev2ChannelIngestEndpointsOutputReference
 ```
@@ -1413,7 +1413,7 @@ func InternalValue() DataAwsccMediapackagev2ChannelIngestEndpoints
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediapackagev2Channel.DataAwsccMediapackagev2ChannelInputSwitchConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channel"
 
 dataawsccmediapackagev2channel.NewDataAwsccMediapackagev2ChannelInputSwitchConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccMediapackagev2ChannelInputSwitchConfigurationOutputReference
 ```
@@ -1684,7 +1684,7 @@ func InternalValue() DataAwsccMediapackagev2ChannelInputSwitchConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediapackagev2Channel.DataAwsccMediapackagev2ChannelMultiviewConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channel"
 
 dataawsccmediapackagev2channel.NewDataAwsccMediapackagev2ChannelMultiviewConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccMediapackagev2ChannelMultiviewConfigurationOutputReference
 ```
@@ -1955,7 +1955,7 @@ func InternalValue() DataAwsccMediapackagev2ChannelMultiviewConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediapackagev2Channel.DataAwsccMediapackagev2ChannelOutputHeaderConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channel"
 
 dataawsccmediapackagev2channel.NewDataAwsccMediapackagev2ChannelOutputHeaderConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccMediapackagev2ChannelOutputHeaderConfigurationOutputReference
 ```
@@ -2215,7 +2215,7 @@ func InternalValue() DataAwsccMediapackagev2ChannelOutputHeaderConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediapackagev2Channel.DataAwsccMediapackagev2ChannelTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channel"
 
 dataawsccmediapackagev2channel.NewDataAwsccMediapackagev2ChannelTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccMediapackagev2ChannelTagsList
 ```
@@ -2364,7 +2364,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediapackagev2Channel.DataAwsccMediapackagev2ChannelTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channel"
 
 dataawsccmediapackagev2channel.NewDataAwsccMediapackagev2ChannelTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccMediapackagev2ChannelTagsOutputReference
 ```

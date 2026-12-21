@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppstreamUsers.DataAwsccAppstreamUsers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamusers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamusers"
 
 dataawsccappstreamusers.NewDataAwsccAppstreamUsers(scope Construct, id *string, config DataAwsccAppstreamUsersConfig) DataAwsccAppstreamUsers
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAppstreamUsers.DataAwsccAppstreamUsers.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamusers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamusers"
 
 dataawsccappstreamusers.DataAwsccAppstreamUsers_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAppstreamUsers.DataAwsccAppstreamUsers.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamusers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamusers"
 
 dataawsccappstreamusers.DataAwsccAppstreamUsers_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccappstreamusers.DataAwsccAppstreamUsers_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAppstreamUsers.DataAwsccAppstreamUsers.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamusers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamusers"
 
 dataawsccappstreamusers.DataAwsccAppstreamUsers_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccappstreamusers.DataAwsccAppstreamUsers_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAppstreamUsers.DataAwsccAppstreamUsers.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamusers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamusers"
 
 dataawsccappstreamusers.DataAwsccAppstreamUsers_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppstreamUsers.DataAwsccAppstreamUsersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamusers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamusers"
 
 &dataawsccappstreamusers.DataAwsccAppstreamUsersConfig {
 	Connection: interface{},

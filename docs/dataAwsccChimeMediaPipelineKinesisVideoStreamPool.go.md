@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeMediaPipelineKinesisVideoStreamPool.DataAwsccChimeMediaPipelineKinesisVideoStreamPool.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimemediapipelinekinesisvideostreampool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimemediapipelinekinesisvideostreampool"
 
 dataawsccchimemediapipelinekinesisvideostreampool.NewDataAwsccChimeMediaPipelineKinesisVideoStreamPool(scope Construct, id *string, config DataAwsccChimeMediaPipelineKinesisVideoStreamPoolConfig) DataAwsccChimeMediaPipelineKinesisVideoStreamPool
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccChimeMediaPipelineKinesisVideoStreamPool.DataAwsccChimeMediaPipelineKinesisVideoStreamPool.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimemediapipelinekinesisvideostreampool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimemediapipelinekinesisvideostreampool"
 
 dataawsccchimemediapipelinekinesisvideostreampool.DataAwsccChimeMediaPipelineKinesisVideoStreamPool_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccChimeMediaPipelineKinesisVideoStreamPool.DataAwsccChimeMediaPipelineKinesisVideoStreamPool.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimemediapipelinekinesisvideostreampool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimemediapipelinekinesisvideostreampool"
 
 dataawsccchimemediapipelinekinesisvideostreampool.DataAwsccChimeMediaPipelineKinesisVideoStreamPool_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccchimemediapipelinekinesisvideostreampool.DataAwsccChimeMediaPipelineKin
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccChimeMediaPipelineKinesisVideoStreamPool.DataAwsccChimeMediaPipelineKinesisVideoStreamPool.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimemediapipelinekinesisvideostreampool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimemediapipelinekinesisvideostreampool"
 
 dataawsccchimemediapipelinekinesisvideostreampool.DataAwsccChimeMediaPipelineKinesisVideoStreamPool_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccchimemediapipelinekinesisvideostreampool.DataAwsccChimeMediaPipelineKin
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccChimeMediaPipelineKinesisVideoStreamPool.DataAwsccChimeMediaPipelineKinesisVideoStreamPool.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimemediapipelinekinesisvideostreampool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimemediapipelinekinesisvideostreampool"
 
 dataawsccchimemediapipelinekinesisvideostreampool.DataAwsccChimeMediaPipelineKinesisVideoStreamPool_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccChimeMediaPipelineKinesisVideoStreamPool.DataAwsccChimeMediaPipelineKinesisVideoStreamPoolConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimemediapipelinekinesisvideostreampool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimemediapipelinekinesisvideostreampool"
 
 &dataawsccchimemediapipelinekinesisvideostreampool.DataAwsccChimeMediaPipelineKinesisVideoStreamPoolConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccChimeMediaPipelineKinesisVideoStreamPool.DataAwsccChimeMediaPipelineKinesisVideoStreamPoolStreamConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimemediapipelinekinesisvideostreampool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimemediapipelinekinesisvideostreampool"
 
 &dataawsccchimemediapipelinekinesisvideostreampool.DataAwsccChimeMediaPipelineKinesisVideoStreamPoolStreamConfiguration {
 
@@ -844,7 +844,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimemedia
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccChimeMediaPipelineKinesisVideoStreamPool.DataAwsccChimeMediaPipelineKinesisVideoStreamPoolTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimemediapipelinekinesisvideostreampool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimemediapipelinekinesisvideostreampool"
 
 &dataawsccchimemediapipelinekinesisvideostreampool.DataAwsccChimeMediaPipelineKinesisVideoStreamPoolTags {
 
@@ -859,7 +859,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimemedia
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeMediaPipelineKinesisVideoStreamPool.DataAwsccChimeMediaPipelineKinesisVideoStreamPoolStreamConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimemediapipelinekinesisvideostreampool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimemediapipelinekinesisvideostreampool"
 
 dataawsccchimemediapipelinekinesisvideostreampool.NewDataAwsccChimeMediaPipelineKinesisVideoStreamPoolStreamConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccChimeMediaPipelineKinesisVideoStreamPoolStreamConfigurationOutputReference
 ```
@@ -1130,7 +1130,7 @@ func InternalValue() DataAwsccChimeMediaPipelineKinesisVideoStreamPoolStreamConf
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeMediaPipelineKinesisVideoStreamPool.DataAwsccChimeMediaPipelineKinesisVideoStreamPoolTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimemediapipelinekinesisvideostreampool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimemediapipelinekinesisvideostreampool"
 
 dataawsccchimemediapipelinekinesisvideostreampool.NewDataAwsccChimeMediaPipelineKinesisVideoStreamPoolTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccChimeMediaPipelineKinesisVideoStreamPoolTagsList
 ```
@@ -1279,7 +1279,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeMediaPipelineKinesisVideoStreamPool.DataAwsccChimeMediaPipelineKinesisVideoStreamPoolTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimemediapipelinekinesisvideostreampool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimemediapipelinekinesisvideostreampool"
 
 dataawsccchimemediapipelinekinesisvideostreampool.NewDataAwsccChimeMediaPipelineKinesisVideoStreamPoolTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccChimeMediaPipelineKinesisVideoStreamPoolTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProductSharingPolicy.ApiportalProductSharingPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductsharingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductsharingpolicy"
 
 apiportalproductsharingpolicy.NewApiportalProductSharingPolicy(scope Construct, id *string, config ApiportalProductSharingPolicyConfig) ApiportalProductSharingPolicy
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apiportalProductSharingPolicy.ApiportalProductSharingPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductsharingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductsharingpolicy"
 
 apiportalproductsharingpolicy.ApiportalProductSharingPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apiportalProductSharingPolicy.ApiportalProductSharingPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductsharingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductsharingpolicy"
 
 apiportalproductsharingpolicy.ApiportalProductSharingPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ apiportalproductsharingpolicy.ApiportalProductSharingPolicy_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apiportalProductSharingPolicy.ApiportalProductSharingPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductsharingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductsharingpolicy"
 
 apiportalproductsharingpolicy.ApiportalProductSharingPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ apiportalproductsharingpolicy.ApiportalProductSharingPolicy_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apiportalProductSharingPolicy.ApiportalProductSharingPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductsharingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductsharingpolicy"
 
 apiportalproductsharingpolicy.ApiportalProductSharingPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -821,7 +821,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalProductSharingPolicy.ApiportalProductSharingPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductsharingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductsharingpolicy"
 
 &apiportalproductsharingpolicy.ApiportalProductSharingPolicyConfig {
 	Connection: interface{},
@@ -971,7 +971,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalProductSharingPolicy.ApiportalProductSharingPolicyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductsharingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductsharingpolicy"
 
 &apiportalproductsharingpolicy.ApiportalProductSharingPolicyTags {
 	Key: *string,
@@ -1019,7 +1019,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProductSharingPolicy.ApiportalProductSharingPolicyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductsharingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductsharingpolicy"
 
 apiportalproductsharingpolicy.NewApiportalProductSharingPolicyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApiportalProductSharingPolicyTagsList
 ```
@@ -1179,7 +1179,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProductSharingPolicy.ApiportalProductSharingPolicyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductsharingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductsharingpolicy"
 
 apiportalproductsharingpolicy.NewApiportalProductSharingPolicyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApiportalProductSharingPolicyTagsOutputReference
 ```

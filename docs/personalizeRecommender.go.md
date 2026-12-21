@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommender.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizerecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizerecommender"
 
 personalizerecommender.NewPersonalizeRecommender(scope Construct, id *string, config PersonalizeRecommenderConfig) PersonalizeRecommender
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommender.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizerecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizerecommender"
 
 personalizerecommender.PersonalizeRecommender_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommender.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizerecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizerecommender"
 
 personalizerecommender.PersonalizeRecommender_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ personalizerecommender.PersonalizeRecommender_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommender.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizerecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizerecommender"
 
 personalizerecommender.PersonalizeRecommender_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ personalizerecommender.PersonalizeRecommender_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommender.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizerecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizerecommender"
 
 personalizerecommender.PersonalizeRecommender_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -929,7 +929,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommenderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizerecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizerecommender"
 
 &personalizerecommender.PersonalizeRecommenderConfig {
 	Connection: interface{},
@@ -942,7 +942,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizerecommen
 	DatasetGroupArn: *string,
 	Name: *string,
 	RecipeArn: *string,
-	RecommenderConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.personalizeRecommender.PersonalizeRecommenderRecommenderConfig,
+	RecommenderConfig: github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3.personalizeRecommender.PersonalizeRecommenderRecommenderConfig,
 	Tags: interface{},
 }
 ```
@@ -1111,13 +1111,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommenderRecommenderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizerecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizerecommender"
 
 &personalizerecommender.PersonalizeRecommenderRecommenderConfig {
 	EnableMetadataWithRecommendations: interface{},
 	ItemExplorationConfig: *map[string]*string,
 	MinRecommendationRequestsPerSecond: *f64,
-	TrainingDataConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.personalizeRecommender.PersonalizeRecommenderRecommenderConfigTrainingDataConfig,
+	TrainingDataConfig: github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3.personalizeRecommender.PersonalizeRecommenderRecommenderConfigTrainingDataConfig,
 }
 ```
 
@@ -1193,7 +1193,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommenderRecommenderConfigTrainingDataConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizerecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizerecommender"
 
 &personalizerecommender.PersonalizeRecommenderRecommenderConfigTrainingDataConfig {
 	ExcludedDatasetColumns: interface{},
@@ -1229,7 +1229,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommenderTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizerecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizerecommender"
 
 &personalizerecommender.PersonalizeRecommenderTags {
 	Key: *string,
@@ -1281,7 +1281,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommenderRecommenderConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizerecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizerecommender"
 
 personalizerecommender.NewPersonalizeRecommenderRecommenderConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PersonalizeRecommenderRecommenderConfigOutputReference
 ```
@@ -1659,7 +1659,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommenderRecommenderConfigTrainingDataConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizerecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizerecommender"
 
 personalizerecommender.NewPersonalizeRecommenderRecommenderConfigTrainingDataConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PersonalizeRecommenderRecommenderConfigTrainingDataConfigOutputReference
 ```
@@ -1937,7 +1937,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommenderTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizerecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizerecommender"
 
 personalizerecommender.NewPersonalizeRecommenderTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) PersonalizeRecommenderTagsList
 ```
@@ -2097,7 +2097,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommenderTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizerecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizerecommender"
 
 personalizerecommender.NewPersonalizeRecommenderTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) PersonalizeRecommenderTagsOutputReference
 ```

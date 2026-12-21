@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmincidentsReplicationSet.DataAwsccSsmincidentsReplicationSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmincidentsreplicationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmincidents/v3/dataawsccssmincidentsreplicationset"
 
 dataawsccssmincidentsreplicationset.NewDataAwsccSsmincidentsReplicationSet(scope Construct, id *string, config DataAwsccSsmincidentsReplicationSetConfig) DataAwsccSsmincidentsReplicationSet
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSsmincidentsReplicationSet.DataAwsccSsmincidentsReplicationSet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmincidentsreplicationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmincidents/v3/dataawsccssmincidentsreplicationset"
 
 dataawsccssmincidentsreplicationset.DataAwsccSsmincidentsReplicationSet_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSsmincidentsReplicationSet.DataAwsccSsmincidentsReplicationSet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmincidentsreplicationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmincidents/v3/dataawsccssmincidentsreplicationset"
 
 dataawsccssmincidentsreplicationset.DataAwsccSsmincidentsReplicationSet_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccssmincidentsreplicationset.DataAwsccSsmincidentsReplicationSet_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSsmincidentsReplicationSet.DataAwsccSsmincidentsReplicationSet.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmincidentsreplicationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmincidents/v3/dataawsccssmincidentsreplicationset"
 
 dataawsccssmincidentsreplicationset.DataAwsccSsmincidentsReplicationSet_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccssmincidentsreplicationset.DataAwsccSsmincidentsReplicationSet_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSsmincidentsReplicationSet.DataAwsccSsmincidentsReplicationSet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmincidentsreplicationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmincidents/v3/dataawsccssmincidentsreplicationset"
 
 dataawsccssmincidentsreplicationset.DataAwsccSsmincidentsReplicationSet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmincidentsReplicationSet.DataAwsccSsmincidentsReplicationSetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmincidentsreplicationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmincidents/v3/dataawsccssmincidentsreplicationset"
 
 &dataawsccssmincidentsreplicationset.DataAwsccSsmincidentsReplicationSetConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmincidentsReplicationSet.DataAwsccSsmincidentsReplicationSetRegions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmincidentsreplicationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmincidents/v3/dataawsccssmincidentsreplicationset"
 
 &dataawsccssmincidentsreplicationset.DataAwsccSsmincidentsReplicationSetRegions {
 
@@ -800,7 +800,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssminciden
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmincidentsReplicationSet.DataAwsccSsmincidentsReplicationSetRegionsRegionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmincidentsreplicationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmincidents/v3/dataawsccssmincidentsreplicationset"
 
 &dataawsccssmincidentsreplicationset.DataAwsccSsmincidentsReplicationSetRegionsRegionConfiguration {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssminciden
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmincidentsReplicationSet.DataAwsccSsmincidentsReplicationSetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmincidentsreplicationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmincidents/v3/dataawsccssmincidentsreplicationset"
 
 &dataawsccssmincidentsreplicationset.DataAwsccSsmincidentsReplicationSetTags {
 
@@ -828,7 +828,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssminciden
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmincidentsReplicationSet.DataAwsccSsmincidentsReplicationSetRegionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmincidentsreplicationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmincidents/v3/dataawsccssmincidentsreplicationset"
 
 dataawsccssmincidentsreplicationset.NewDataAwsccSsmincidentsReplicationSetRegionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSsmincidentsReplicationSetRegionsList
 ```
@@ -977,7 +977,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmincidentsReplicationSet.DataAwsccSsmincidentsReplicationSetRegionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmincidentsreplicationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmincidents/v3/dataawsccssmincidentsreplicationset"
 
 dataawsccssmincidentsreplicationset.NewDataAwsccSsmincidentsReplicationSetRegionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSsmincidentsReplicationSetRegionsOutputReference
 ```
@@ -1266,7 +1266,7 @@ func InternalValue() DataAwsccSsmincidentsReplicationSetRegions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmincidentsReplicationSet.DataAwsccSsmincidentsReplicationSetRegionsRegionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmincidentsreplicationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmincidents/v3/dataawsccssmincidentsreplicationset"
 
 dataawsccssmincidentsreplicationset.NewDataAwsccSsmincidentsReplicationSetRegionsRegionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSsmincidentsReplicationSetRegionsRegionConfigurationOutputReference
 ```
@@ -1526,7 +1526,7 @@ func InternalValue() DataAwsccSsmincidentsReplicationSetRegionsRegionConfigurati
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmincidentsReplicationSet.DataAwsccSsmincidentsReplicationSetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmincidentsreplicationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmincidents/v3/dataawsccssmincidentsreplicationset"
 
 dataawsccssmincidentsreplicationset.NewDataAwsccSsmincidentsReplicationSetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSsmincidentsReplicationSetTagsList
 ```
@@ -1675,7 +1675,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmincidentsReplicationSet.DataAwsccSsmincidentsReplicationSetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmincidentsreplicationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmincidents/v3/dataawsccssmincidentsreplicationset"
 
 dataawsccssmincidentsreplicationset.NewDataAwsccSsmincidentsReplicationSetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSsmincidentsReplicationSetTagsOutputReference
 ```

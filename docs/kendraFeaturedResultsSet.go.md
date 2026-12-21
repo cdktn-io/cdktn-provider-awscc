@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrafeaturedresultsset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrafeaturedresultsset"
 
 kendrafeaturedresultsset.NewKendraFeaturedResultsSet(scope Construct, id *string, config KendraFeaturedResultsSetConfig) KendraFeaturedResultsSet
 ```
@@ -496,7 +496,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrafeaturedresultsset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrafeaturedresultsset"
 
 kendrafeaturedresultsset.KendraFeaturedResultsSet_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrafeaturedresultsset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrafeaturedresultsset"
 
 kendrafeaturedresultsset.KendraFeaturedResultsSet_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ kendrafeaturedresultsset.KendraFeaturedResultsSet_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSet.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrafeaturedresultsset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrafeaturedresultsset"
 
 kendrafeaturedresultsset.KendraFeaturedResultsSet_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ kendrafeaturedresultsset.KendraFeaturedResultsSet_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrafeaturedresultsset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrafeaturedresultsset"
 
 kendrafeaturedresultsset.KendraFeaturedResultsSet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -972,7 +972,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrafeaturedresultsset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrafeaturedresultsset"
 
 &kendrafeaturedresultsset.KendraFeaturedResultsSetConfig {
 	Connection: interface{},
@@ -1188,7 +1188,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSetFeaturedDocuments.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrafeaturedresultsset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrafeaturedresultsset"
 
 &kendrafeaturedresultsset.KendraFeaturedResultsSetFeaturedDocuments {
 	Id: *string,
@@ -1225,7 +1225,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrafeaturedresultsset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrafeaturedresultsset"
 
 &kendrafeaturedresultsset.KendraFeaturedResultsSetTags {
 	Key: *string,
@@ -1277,7 +1277,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSetFeaturedDocumentsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrafeaturedresultsset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrafeaturedresultsset"
 
 kendrafeaturedresultsset.NewKendraFeaturedResultsSetFeaturedDocumentsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) KendraFeaturedResultsSetFeaturedDocumentsList
 ```
@@ -1437,7 +1437,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSetFeaturedDocumentsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrafeaturedresultsset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrafeaturedresultsset"
 
 kendrafeaturedresultsset.NewKendraFeaturedResultsSetFeaturedDocumentsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) KendraFeaturedResultsSetFeaturedDocumentsOutputReference
 ```
@@ -1733,7 +1733,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrafeaturedresultsset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrafeaturedresultsset"
 
 kendrafeaturedresultsset.NewKendraFeaturedResultsSetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) KendraFeaturedResultsSetTagsList
 ```
@@ -1893,7 +1893,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrafeaturedresultsset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrafeaturedresultsset"
 
 kendrafeaturedresultsset.NewKendraFeaturedResultsSetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) KendraFeaturedResultsSetTagsOutputReference
 ```

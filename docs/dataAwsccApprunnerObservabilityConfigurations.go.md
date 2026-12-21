@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApprunnerObservabilityConfigurations.DataAwsccApprunnerObservabilityConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnerobservabilityconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnerobservabilityconfigurations"
 
 dataawsccapprunnerobservabilityconfigurations.NewDataAwsccApprunnerObservabilityConfigurations(scope Construct, id *string, config DataAwsccApprunnerObservabilityConfigurationsConfig) DataAwsccApprunnerObservabilityConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApprunnerObservabilityConfigurations.DataAwsccApprunnerObservabilityConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnerobservabilityconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnerobservabilityconfigurations"
 
 dataawsccapprunnerobservabilityconfigurations.DataAwsccApprunnerObservabilityConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApprunnerObservabilityConfigurations.DataAwsccApprunnerObservabilityConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnerobservabilityconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnerobservabilityconfigurations"
 
 dataawsccapprunnerobservabilityconfigurations.DataAwsccApprunnerObservabilityConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapprunnerobservabilityconfigurations.DataAwsccApprunnerObservabilityCon
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApprunnerObservabilityConfigurations.DataAwsccApprunnerObservabilityConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnerobservabilityconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnerobservabilityconfigurations"
 
 dataawsccapprunnerobservabilityconfigurations.DataAwsccApprunnerObservabilityConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapprunnerobservabilityconfigurations.DataAwsccApprunnerObservabilityCon
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApprunnerObservabilityConfigurations.DataAwsccApprunnerObservabilityConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnerobservabilityconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnerobservabilityconfigurations"
 
 dataawsccapprunnerobservabilityconfigurations.DataAwsccApprunnerObservabilityConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApprunnerObservabilityConfigurations.DataAwsccApprunnerObservabilityConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnerobservabilityconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnerobservabilityconfigurations"
 
 &dataawsccapprunnerobservabilityconfigurations.DataAwsccApprunnerObservabilityConfigurationsConfig {
 	Connection: interface{},

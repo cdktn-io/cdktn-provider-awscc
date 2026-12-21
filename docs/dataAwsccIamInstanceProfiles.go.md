@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamInstanceProfiles.DataAwsccIamInstanceProfiles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciaminstanceprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciaminstanceprofiles"
 
 dataawscciaminstanceprofiles.NewDataAwsccIamInstanceProfiles(scope Construct, id *string, config DataAwsccIamInstanceProfilesConfig) DataAwsccIamInstanceProfiles
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIamInstanceProfiles.DataAwsccIamInstanceProfiles.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciaminstanceprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciaminstanceprofiles"
 
 dataawscciaminstanceprofiles.DataAwsccIamInstanceProfiles_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIamInstanceProfiles.DataAwsccIamInstanceProfiles.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciaminstanceprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciaminstanceprofiles"
 
 dataawscciaminstanceprofiles.DataAwsccIamInstanceProfiles_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciaminstanceprofiles.DataAwsccIamInstanceProfiles_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIamInstanceProfiles.DataAwsccIamInstanceProfiles.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciaminstanceprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciaminstanceprofiles"
 
 dataawscciaminstanceprofiles.DataAwsccIamInstanceProfiles_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciaminstanceprofiles.DataAwsccIamInstanceProfiles_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIamInstanceProfiles.DataAwsccIamInstanceProfiles.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciaminstanceprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciaminstanceprofiles"
 
 dataawscciaminstanceprofiles.DataAwsccIamInstanceProfiles_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIamInstanceProfiles.DataAwsccIamInstanceProfilesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciaminstanceprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciaminstanceprofiles"
 
 &dataawscciaminstanceprofiles.DataAwsccIamInstanceProfilesConfig {
 	Connection: interface{},

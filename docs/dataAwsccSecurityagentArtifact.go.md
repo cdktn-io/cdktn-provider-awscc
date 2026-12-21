@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityagentArtifact.DataAwsccSecurityagentArtifact.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentartifact"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentartifact"
 
 dataawsccsecurityagentartifact.NewDataAwsccSecurityagentArtifact(scope Construct, id *string, config DataAwsccSecurityagentArtifactConfig) DataAwsccSecurityagentArtifact
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSecurityagentArtifact.DataAwsccSecurityagentArtifact.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentartifact"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentartifact"
 
 dataawsccsecurityagentartifact.DataAwsccSecurityagentArtifact_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSecurityagentArtifact.DataAwsccSecurityagentArtifact.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentartifact"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentartifact"
 
 dataawsccsecurityagentartifact.DataAwsccSecurityagentArtifact_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsecurityagentartifact.DataAwsccSecurityagentArtifact_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSecurityagentArtifact.DataAwsccSecurityagentArtifact.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentartifact"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentartifact"
 
 dataawsccsecurityagentartifact.DataAwsccSecurityagentArtifact_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsecurityagentartifact.DataAwsccSecurityagentArtifact_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSecurityagentArtifact.DataAwsccSecurityagentArtifact.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentartifact"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentartifact"
 
 dataawsccsecurityagentartifact.DataAwsccSecurityagentArtifact_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecurityagentArtifact.DataAwsccSecurityagentArtifactConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentartifact"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentartifact"
 
 &dataawsccsecurityagentartifact.DataAwsccSecurityagentArtifactConfig {
 	Connection: interface{},

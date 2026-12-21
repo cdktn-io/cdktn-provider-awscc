@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProductApiPage.ApiportalProductApiPage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapipage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductapipage"
 
 apiportalproductapipage.NewApiportalProductApiPage(scope Construct, id *string, config ApiportalProductApiPageConfig) ApiportalProductApiPage
 ```
@@ -489,7 +489,7 @@ func ResetTryItState()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apiportalProductApiPage.ApiportalProductApiPage.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapipage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductapipage"
 
 apiportalproductapipage.ApiportalProductApiPage_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apiportalProductApiPage.ApiportalProductApiPage.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapipage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductapipage"
 
 apiportalproductapipage.ApiportalProductApiPage_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ apiportalproductapipage.ApiportalProductApiPage_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apiportalProductApiPage.ApiportalProductApiPage.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapipage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductapipage"
 
 apiportalproductapipage.ApiportalProductApiPage_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ apiportalproductapipage.ApiportalProductApiPage_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apiportalProductApiPage.ApiportalProductApiPage.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapipage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductapipage"
 
 apiportalproductapipage.ApiportalProductApiPage_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -965,7 +965,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalProductApiPage.ApiportalProductApiPageApiId.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapipage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductapipage"
 
 &apiportalproductapipage.ApiportalProductApiPageApiId {
 
@@ -978,7 +978,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalProductApiPage.ApiportalProductApiPageApiIdIdentifierParts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapipage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductapipage"
 
 &apiportalproductapipage.ApiportalProductApiPageApiIdIdentifierParts {
 
@@ -991,7 +991,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalProductApiPage.ApiportalProductApiPageConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapipage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductapipage"
 
 &apiportalproductapipage.ApiportalProductApiPageConfig {
 	Connection: interface{},
@@ -1002,7 +1002,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapi
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	ProductId: *string,
-	DisplayContent: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apiportalProductApiPage.ApiportalProductApiPageDisplayContent,
+	DisplayContent: github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3.apiportalProductApiPage.ApiportalProductApiPageDisplayContent,
 	ManagedApiId: *string,
 	Tags: interface{},
 	TryItState: *string,
@@ -1173,11 +1173,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalProductApiPage.ApiportalProductApiPageDisplayContent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapipage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductapipage"
 
 &apiportalproductapipage.ApiportalProductApiPageDisplayContent {
 	None: *string,
-	Overrides: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apiportalProductApiPage.ApiportalProductApiPageDisplayContentOverrides,
+	Overrides: github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3.apiportalProductApiPage.ApiportalProductApiPageDisplayContentOverrides,
 }
 ```
 
@@ -1223,7 +1223,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalProductApiPage.ApiportalProductApiPageDisplayContentOverrides.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapipage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductapipage"
 
 &apiportalproductapipage.ApiportalProductApiPageDisplayContentOverrides {
 	ApiUrl: *string,
@@ -1289,7 +1289,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalProductApiPage.ApiportalProductApiPageStatusException.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapipage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductapipage"
 
 &apiportalproductapipage.ApiportalProductApiPageStatusException {
 
@@ -1302,7 +1302,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalProductApiPage.ApiportalProductApiPageTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapipage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductapipage"
 
 &apiportalproductapipage.ApiportalProductApiPageTags {
 	Key: *string,
@@ -1350,7 +1350,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProductApiPage.ApiportalProductApiPageApiIdIdentifierPartsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapipage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductapipage"
 
 apiportalproductapipage.NewApiportalProductApiPageApiIdIdentifierPartsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApiportalProductApiPageApiIdIdentifierPartsOutputReference
 ```
@@ -1632,7 +1632,7 @@ func InternalValue() ApiportalProductApiPageApiIdIdentifierParts
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProductApiPage.ApiportalProductApiPageApiIdOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapipage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductapipage"
 
 apiportalproductapipage.NewApiportalProductApiPageApiIdOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApiportalProductApiPageApiIdOutputReference
 ```
@@ -1892,7 +1892,7 @@ func InternalValue() ApiportalProductApiPageApiId
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProductApiPage.ApiportalProductApiPageDisplayContentOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapipage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductapipage"
 
 apiportalproductapipage.NewApiportalProductApiPageDisplayContentOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApiportalProductApiPageDisplayContentOutputReference
 ```
@@ -2245,7 +2245,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProductApiPage.ApiportalProductApiPageDisplayContentOverridesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapipage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductapipage"
 
 apiportalproductapipage.NewApiportalProductApiPageDisplayContentOverridesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApiportalProductApiPageDisplayContentOverridesOutputReference
 ```
@@ -2581,7 +2581,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProductApiPage.ApiportalProductApiPageStatusExceptionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapipage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductapipage"
 
 apiportalproductapipage.NewApiportalProductApiPageStatusExceptionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApiportalProductApiPageStatusExceptionOutputReference
 ```
@@ -2852,7 +2852,7 @@ func InternalValue() ApiportalProductApiPageStatusException
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProductApiPage.ApiportalProductApiPageTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapipage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductapipage"
 
 apiportalproductapipage.NewApiportalProductApiPageTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApiportalProductApiPageTagsList
 ```
@@ -3012,7 +3012,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProductApiPage.ApiportalProductApiPageTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproductapipage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproductapipage"
 
 apiportalproductapipage.NewApiportalProductApiPageTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApiportalProductApiPageTagsOutputReference
 ```

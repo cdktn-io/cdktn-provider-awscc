@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmplifyWebhook.DataAwsccAmplifyWebhook.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifywebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifywebhook"
 
 dataawsccamplifywebhook.NewDataAwsccAmplifyWebhook(scope Construct, id *string, config DataAwsccAmplifyWebhookConfig) DataAwsccAmplifyWebhook
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAmplifyWebhook.DataAwsccAmplifyWebhook.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifywebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifywebhook"
 
 dataawsccamplifywebhook.DataAwsccAmplifyWebhook_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAmplifyWebhook.DataAwsccAmplifyWebhook.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifywebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifywebhook"
 
 dataawsccamplifywebhook.DataAwsccAmplifyWebhook_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccamplifywebhook.DataAwsccAmplifyWebhook_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAmplifyWebhook.DataAwsccAmplifyWebhook.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifywebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifywebhook"
 
 dataawsccamplifywebhook.DataAwsccAmplifyWebhook_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccamplifywebhook.DataAwsccAmplifyWebhook_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAmplifyWebhook.DataAwsccAmplifyWebhook.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifywebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifywebhook"
 
 dataawsccamplifywebhook.DataAwsccAmplifyWebhook_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAmplifyWebhook.DataAwsccAmplifyWebhookConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifywebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifywebhook"
 
 &dataawsccamplifywebhook.DataAwsccAmplifyWebhookConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAmplifyWebhook.DataAwsccAmplifyWebhookTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifywebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifywebhook"
 
 &dataawsccamplifywebhook.DataAwsccAmplifyWebhookTags {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifyweb
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmplifyWebhook.DataAwsccAmplifyWebhookTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifywebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifywebhook"
 
 dataawsccamplifywebhook.NewDataAwsccAmplifyWebhookTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAmplifyWebhookTagsList
 ```
@@ -984,7 +984,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmplifyWebhook.DataAwsccAmplifyWebhookTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifywebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifywebhook"
 
 dataawsccamplifywebhook.NewDataAwsccAmplifyWebhookTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAmplifyWebhookTagsOutputReference
 ```

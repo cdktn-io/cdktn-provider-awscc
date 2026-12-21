@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ceAnomalySubscription.CeAnomalySubscription.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalysubscription"
 
 ceanomalysubscription.NewCeAnomalySubscription(scope Construct, id *string, config CeAnomalySubscriptionConfig) CeAnomalySubscription
 ```
@@ -482,7 +482,7 @@ func ResetThresholdExpression()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ceAnomalySubscription.CeAnomalySubscription.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalysubscription"
 
 ceanomalysubscription.CeAnomalySubscription_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ceAnomalySubscription.CeAnomalySubscription.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalysubscription"
 
 ceanomalysubscription.CeAnomalySubscription_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ ceanomalysubscription.CeAnomalySubscription_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ceAnomalySubscription.CeAnomalySubscription.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalysubscription"
 
 ceanomalysubscription.CeAnomalySubscription_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ ceanomalysubscription.CeAnomalySubscription_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ceAnomalySubscription.CeAnomalySubscription.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalysubscription"
 
 ceanomalysubscription.CeAnomalySubscription_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -958,7 +958,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ceAnomalySubscription.CeAnomalySubscriptionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalysubscription"
 
 &ceanomalysubscription.CeAnomalySubscriptionConfig {
 	Connection: interface{},
@@ -1172,7 +1172,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ceAnomalySubscription.CeAnomalySubscriptionResourceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalysubscription"
 
 &ceanomalysubscription.CeAnomalySubscriptionResourceTags {
 	Key: *string,
@@ -1222,7 +1222,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ceAnomalySubscription.CeAnomalySubscriptionSubscribers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalysubscription"
 
 &ceanomalysubscription.CeAnomalySubscriptionSubscribers {
 	Address: *string,
@@ -1284,7 +1284,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ceAnomalySubscription.CeAnomalySubscriptionResourceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalysubscription"
 
 ceanomalysubscription.NewCeAnomalySubscriptionResourceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CeAnomalySubscriptionResourceTagsList
 ```
@@ -1444,7 +1444,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ceAnomalySubscription.CeAnomalySubscriptionResourceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalysubscription"
 
 ceanomalysubscription.NewCeAnomalySubscriptionResourceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CeAnomalySubscriptionResourceTagsOutputReference
 ```
@@ -1769,7 +1769,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ceAnomalySubscription.CeAnomalySubscriptionSubscribersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalysubscription"
 
 ceanomalysubscription.NewCeAnomalySubscriptionSubscribersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CeAnomalySubscriptionSubscribersList
 ```
@@ -1929,7 +1929,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ceAnomalySubscription.CeAnomalySubscriptionSubscribersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalysubscription"
 
 ceanomalysubscription.NewCeAnomalySubscriptionSubscribersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CeAnomalySubscriptionSubscribersOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnWave.MgnWave.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnwave"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnwave"
 
 mgnwave.NewMgnWave(scope Construct, id *string, config MgnWaveConfig) MgnWave
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mgnWave.MgnWave.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnwave"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnwave"
 
 mgnwave.MgnWave_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mgnWave.MgnWave.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnwave"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnwave"
 
 mgnwave.MgnWave_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ mgnwave.MgnWave_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mgnWave.MgnWave.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnwave"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnwave"
 
 mgnwave.MgnWave_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ mgnwave.MgnWave_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mgnWave.MgnWave.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnwave"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnwave"
 
 mgnwave.MgnWave_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -894,7 +894,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mgnWave.MgnWaveConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnwave"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnwave"
 
 &mgnwave.MgnWaveConfig {
 	Connection: interface{},
@@ -1044,7 +1044,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mgnWave.MgnWaveTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnwave"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnwave"
 
 &mgnwave.MgnWaveTags {
 	Key: *string,
@@ -1094,7 +1094,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mgnWave.MgnWaveWaveAggregatedStatus.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnwave"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnwave"
 
 &mgnwave.MgnWaveWaveAggregatedStatus {
 
@@ -1109,7 +1109,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnwave"
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnWave.MgnWaveTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnwave"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnwave"
 
 mgnwave.NewMgnWaveTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MgnWaveTagsList
 ```
@@ -1269,7 +1269,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnWave.MgnWaveTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnwave"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnwave"
 
 mgnwave.NewMgnWaveTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MgnWaveTagsOutputReference
 ```
@@ -1594,7 +1594,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnWave.MgnWaveWaveAggregatedStatusOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnwave"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnwave"
 
 mgnwave.NewMgnWaveWaveAggregatedStatusOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MgnWaveWaveAggregatedStatusOutputReference
 ```

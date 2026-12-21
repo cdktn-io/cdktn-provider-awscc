@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appfabricAppBundle.AppfabricAppBundle.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappbundle"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappbundle"
 
 appfabricappbundle.NewAppfabricAppBundle(scope Construct, id *string, config AppfabricAppBundleConfig) AppfabricAppBundle
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.appfabricAppBundle.AppfabricAppBundle.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappbundle"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappbundle"
 
 appfabricappbundle.AppfabricAppBundle_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.appfabricAppBundle.AppfabricAppBundle.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappbundle"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappbundle"
 
 appfabricappbundle.AppfabricAppBundle_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ appfabricappbundle.AppfabricAppBundle_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.appfabricAppBundle.AppfabricAppBundle.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappbundle"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappbundle"
 
 appfabricappbundle.AppfabricAppBundle_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ appfabricappbundle.AppfabricAppBundle_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.appfabricAppBundle.AppfabricAppBundle.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappbundle"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappbundle"
 
 appfabricappbundle.AppfabricAppBundle_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -817,7 +817,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appfabricAppBundle.AppfabricAppBundleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappbundle"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappbundle"
 
 &appfabricappbundle.AppfabricAppBundleConfig {
 	Connection: interface{},
@@ -953,7 +953,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appfabricAppBundle.AppfabricAppBundleTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappbundle"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappbundle"
 
 &appfabricappbundle.AppfabricAppBundleTags {
 	Key: *string,
@@ -1005,7 +1005,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appfabricAppBundle.AppfabricAppBundleTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappbundle"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappbundle"
 
 appfabricappbundle.NewAppfabricAppBundleTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AppfabricAppBundleTagsList
 ```
@@ -1165,7 +1165,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appfabricAppBundle.AppfabricAppBundleTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappbundle"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappbundle"
 
 appfabricappbundle.NewAppfabricAppBundleTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AppfabricAppBundleTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsClusterCapacityProviderAssociationsPlural.DataAwsccEcsClusterCapacityProviderAssociationsPlural.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsclustercapacityproviderassociationsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsclustercapacityproviderassociationsplural"
 
 dataawsccecsclustercapacityproviderassociationsplural.NewDataAwsccEcsClusterCapacityProviderAssociationsPlural(scope Construct, id *string, config DataAwsccEcsClusterCapacityProviderAssociationsPluralConfig) DataAwsccEcsClusterCapacityProviderAssociationsPlural
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEcsClusterCapacityProviderAssociationsPlural.DataAwsccEcsClusterCapacityProviderAssociationsPlural.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsclustercapacityproviderassociationsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsclustercapacityproviderassociationsplural"
 
 dataawsccecsclustercapacityproviderassociationsplural.DataAwsccEcsClusterCapacityProviderAssociationsPlural_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEcsClusterCapacityProviderAssociationsPlural.DataAwsccEcsClusterCapacityProviderAssociationsPlural.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsclustercapacityproviderassociationsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsclustercapacityproviderassociationsplural"
 
 dataawsccecsclustercapacityproviderassociationsplural.DataAwsccEcsClusterCapacityProviderAssociationsPlural_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccecsclustercapacityproviderassociationsplural.DataAwsccEcsClusterCapacit
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEcsClusterCapacityProviderAssociationsPlural.DataAwsccEcsClusterCapacityProviderAssociationsPlural.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsclustercapacityproviderassociationsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsclustercapacityproviderassociationsplural"
 
 dataawsccecsclustercapacityproviderassociationsplural.DataAwsccEcsClusterCapacityProviderAssociationsPlural_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccecsclustercapacityproviderassociationsplural.DataAwsccEcsClusterCapacit
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEcsClusterCapacityProviderAssociationsPlural.DataAwsccEcsClusterCapacityProviderAssociationsPlural.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsclustercapacityproviderassociationsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsclustercapacityproviderassociationsplural"
 
 dataawsccecsclustercapacityproviderassociationsplural.DataAwsccEcsClusterCapacityProviderAssociationsPlural_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsClusterCapacityProviderAssociationsPlural.DataAwsccEcsClusterCapacityProviderAssociationsPluralConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsclustercapacityproviderassociationsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsclustercapacityproviderassociationsplural"
 
 &dataawsccecsclustercapacityproviderassociationsplural.DataAwsccEcsClusterCapacityProviderAssociationsPluralConfig {
 	Connection: interface{},

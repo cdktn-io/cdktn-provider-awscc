@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccShieldProtection.DataAwsccShieldProtection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldprotection"
 
 dataawsccshieldprotection.NewDataAwsccShieldProtection(scope Construct, id *string, config DataAwsccShieldProtectionConfig) DataAwsccShieldProtection
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccShieldProtection.DataAwsccShieldProtection.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldprotection"
 
 dataawsccshieldprotection.DataAwsccShieldProtection_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccShieldProtection.DataAwsccShieldProtection.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldprotection"
 
 dataawsccshieldprotection.DataAwsccShieldProtection_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccshieldprotection.DataAwsccShieldProtection_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccShieldProtection.DataAwsccShieldProtection.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldprotection"
 
 dataawsccshieldprotection.DataAwsccShieldProtection_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccshieldprotection.DataAwsccShieldProtection_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccShieldProtection.DataAwsccShieldProtection.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldprotection"
 
 dataawsccshieldprotection.DataAwsccShieldProtection_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccShieldProtection.DataAwsccShieldProtectionApplicationLayerAutomaticResponseConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldprotection"
 
 &dataawsccshieldprotection.DataAwsccShieldProtectionApplicationLayerAutomaticResponseConfiguration {
 
@@ -712,7 +712,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprot
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccShieldProtection.DataAwsccShieldProtectionApplicationLayerAutomaticResponseConfigurationAction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldprotection"
 
 &dataawsccshieldprotection.DataAwsccShieldProtectionApplicationLayerAutomaticResponseConfigurationAction {
 
@@ -725,7 +725,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprot
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccShieldProtection.DataAwsccShieldProtectionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldprotection"
 
 &dataawsccshieldprotection.DataAwsccShieldProtectionConfig {
 	Connection: interface{},
@@ -846,7 +846,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccShieldProtection.DataAwsccShieldProtectionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldprotection"
 
 &dataawsccshieldprotection.DataAwsccShieldProtectionTags {
 
@@ -861,7 +861,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprot
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccShieldProtection.DataAwsccShieldProtectionApplicationLayerAutomaticResponseConfigurationActionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldprotection"
 
 dataawsccshieldprotection.NewDataAwsccShieldProtectionApplicationLayerAutomaticResponseConfigurationActionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccShieldProtectionApplicationLayerAutomaticResponseConfigurationActionOutputReference
 ```
@@ -1132,7 +1132,7 @@ func InternalValue() DataAwsccShieldProtectionApplicationLayerAutomaticResponseC
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccShieldProtection.DataAwsccShieldProtectionApplicationLayerAutomaticResponseConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldprotection"
 
 dataawsccshieldprotection.NewDataAwsccShieldProtectionApplicationLayerAutomaticResponseConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccShieldProtectionApplicationLayerAutomaticResponseConfigurationOutputReference
 ```
@@ -1403,7 +1403,7 @@ func InternalValue() DataAwsccShieldProtectionApplicationLayerAutomaticResponseC
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccShieldProtection.DataAwsccShieldProtectionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldprotection"
 
 dataawsccshieldprotection.NewDataAwsccShieldProtectionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccShieldProtectionTagsList
 ```
@@ -1552,7 +1552,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccShieldProtection.DataAwsccShieldProtectionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldprotection"
 
 dataawsccshieldprotection.NewDataAwsccShieldProtectionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccShieldProtectionTagsOutputReference
 ```

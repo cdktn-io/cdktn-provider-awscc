@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmDocuments.DataAwsccSsmDocuments.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmdocuments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmdocuments"
 
 dataawsccssmdocuments.NewDataAwsccSsmDocuments(scope Construct, id *string, config DataAwsccSsmDocumentsConfig) DataAwsccSsmDocuments
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSsmDocuments.DataAwsccSsmDocuments.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmdocuments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmdocuments"
 
 dataawsccssmdocuments.DataAwsccSsmDocuments_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSsmDocuments.DataAwsccSsmDocuments.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmdocuments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmdocuments"
 
 dataawsccssmdocuments.DataAwsccSsmDocuments_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccssmdocuments.DataAwsccSsmDocuments_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSsmDocuments.DataAwsccSsmDocuments.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmdocuments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmdocuments"
 
 dataawsccssmdocuments.DataAwsccSsmDocuments_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccssmdocuments.DataAwsccSsmDocuments_IsTerraformDataSource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSsmDocuments.DataAwsccSsmDocuments.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmdocuments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmdocuments"
 
 dataawsccssmdocuments.DataAwsccSsmDocuments_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmDocuments.DataAwsccSsmDocumentsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmdocuments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmdocuments"
 
 &dataawsccssmdocuments.DataAwsccSsmDocumentsConfig {
 	Connection: interface{},

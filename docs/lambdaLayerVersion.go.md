@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaLayerVersion.LambdaLayerVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdalayerversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdalayerversion"
 
 lambdalayerversion.NewLambdaLayerVersion(scope Construct, id *string, config LambdaLayerVersionConfig) LambdaLayerVersion
 ```
@@ -483,7 +483,7 @@ func ResetLicenseInfo()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lambdaLayerVersion.LambdaLayerVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdalayerversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdalayerversion"
 
 lambdalayerversion.LambdaLayerVersion_IsConstruct(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lambdaLayerVersion.LambdaLayerVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdalayerversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdalayerversion"
 
 lambdalayerversion.LambdaLayerVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ lambdalayerversion.LambdaLayerVersion_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lambdaLayerVersion.LambdaLayerVersion.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdalayerversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdalayerversion"
 
 lambdalayerversion.LambdaLayerVersion_IsTerraformResource(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ lambdalayerversion.LambdaLayerVersion_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lambdaLayerVersion.LambdaLayerVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdalayerversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdalayerversion"
 
 lambdalayerversion.LambdaLayerVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -926,7 +926,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaLayerVersion.LambdaLayerVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdalayerversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdalayerversion"
 
 &lambdalayerversion.LambdaLayerVersionConfig {
 	Connection: interface{},
@@ -936,7 +936,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdalayerversion"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Content: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaLayerVersion.LambdaLayerVersionContent,
+	Content: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaLayerVersion.LambdaLayerVersionContent,
 	CompatibleArchitectures: *[]*string,
 	CompatibleRuntimes: *[]*string,
 	Description: *string,
@@ -1124,7 +1124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaLayerVersion.LambdaLayerVersionContent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdalayerversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdalayerversion"
 
 &lambdalayerversion.LambdaLayerVersionContent {
 	S3Bucket: *string,
@@ -1208,7 +1208,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaLayerVersion.LambdaLayerVersionContentOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdalayerversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdalayerversion"
 
 lambdalayerversion.NewLambdaLayerVersionContentOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaLayerVersionContentOutputReference
 ```

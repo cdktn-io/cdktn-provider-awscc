@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventschemasRegistry.EventschemasRegistry.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventschemasregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/eventschemasregistry"
 
 eventschemasregistry.NewEventschemasRegistry(scope Construct, id *string, config EventschemasRegistryConfig) EventschemasRegistry
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.eventschemasRegistry.EventschemasRegistry.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventschemasregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/eventschemasregistry"
 
 eventschemasregistry.EventschemasRegistry_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.eventschemasRegistry.EventschemasRegistry.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventschemasregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/eventschemasregistry"
 
 eventschemasregistry.EventschemasRegistry_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ eventschemasregistry.EventschemasRegistry_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.eventschemasRegistry.EventschemasRegistry.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventschemasregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/eventschemasregistry"
 
 eventschemasregistry.EventschemasRegistry_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ eventschemasregistry.EventschemasRegistry_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.eventschemasRegistry.EventschemasRegistry.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventschemasregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/eventschemasregistry"
 
 eventschemasregistry.EventschemasRegistry_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -846,7 +846,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eventschemasRegistry.EventschemasRegistryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventschemasregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/eventschemasregistry"
 
 &eventschemasregistry.EventschemasRegistryConfig {
 	Connection: interface{},
@@ -996,7 +996,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eventschemasRegistry.EventschemasRegistryTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventschemasregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/eventschemasregistry"
 
 &eventschemasregistry.EventschemasRegistryTags {
 	Key: *string,
@@ -1044,7 +1044,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventschemasRegistry.EventschemasRegistryTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventschemasregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/eventschemasregistry"
 
 eventschemasregistry.NewEventschemasRegistryTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EventschemasRegistryTagsList
 ```
@@ -1204,7 +1204,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventschemasRegistry.EventschemasRegistryTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventschemasregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/eventschemasregistry"
 
 eventschemasregistry.NewEventschemasRegistryTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EventschemasRegistryTagsOutputReference
 ```

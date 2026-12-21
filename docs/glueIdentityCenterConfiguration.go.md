@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueIdentityCenterConfiguration.GlueIdentityCenterConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueidentitycenterconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueidentitycenterconfiguration"
 
 glueidentitycenterconfiguration.NewGlueIdentityCenterConfiguration(scope Construct, id *string, config GlueIdentityCenterConfigurationConfig) GlueIdentityCenterConfiguration
 ```
@@ -449,7 +449,7 @@ func ResetUserBackgroundSessionsEnabled()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.glueIdentityCenterConfiguration.GlueIdentityCenterConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueidentitycenterconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueidentitycenterconfiguration"
 
 glueidentitycenterconfiguration.GlueIdentityCenterConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.glueIdentityCenterConfiguration.GlueIdentityCenterConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueidentitycenterconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueidentitycenterconfiguration"
 
 glueidentitycenterconfiguration.GlueIdentityCenterConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ glueidentitycenterconfiguration.GlueIdentityCenterConfiguration_IsTerraformEleme
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.glueIdentityCenterConfiguration.GlueIdentityCenterConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueidentitycenterconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueidentitycenterconfiguration"
 
 glueidentitycenterconfiguration.GlueIdentityCenterConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ glueidentitycenterconfiguration.GlueIdentityCenterConfiguration_IsTerraformResou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.glueIdentityCenterConfiguration.GlueIdentityCenterConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueidentitycenterconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueidentitycenterconfiguration"
 
 glueidentitycenterconfiguration.GlueIdentityCenterConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -837,7 +837,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueIdentityCenterConfiguration.GlueIdentityCenterConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueidentitycenterconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueidentitycenterconfiguration"
 
 &glueidentitycenterconfiguration.GlueIdentityCenterConfigurationConfig {
 	Connection: interface{},

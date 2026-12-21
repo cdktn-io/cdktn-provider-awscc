@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsDbProxyTargetGroup.DataAwsccRdsDbProxyTargetGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxytargetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxytargetgroup"
 
 dataawsccrdsdbproxytargetgroup.NewDataAwsccRdsDbProxyTargetGroup(scope Construct, id *string, config DataAwsccRdsDbProxyTargetGroupConfig) DataAwsccRdsDbProxyTargetGroup
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRdsDbProxyTargetGroup.DataAwsccRdsDbProxyTargetGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxytargetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxytargetgroup"
 
 dataawsccrdsdbproxytargetgroup.DataAwsccRdsDbProxyTargetGroup_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRdsDbProxyTargetGroup.DataAwsccRdsDbProxyTargetGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxytargetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxytargetgroup"
 
 dataawsccrdsdbproxytargetgroup.DataAwsccRdsDbProxyTargetGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccrdsdbproxytargetgroup.DataAwsccRdsDbProxyTargetGroup_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRdsDbProxyTargetGroup.DataAwsccRdsDbProxyTargetGroup.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxytargetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxytargetgroup"
 
 dataawsccrdsdbproxytargetgroup.DataAwsccRdsDbProxyTargetGroup_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccrdsdbproxytargetgroup.DataAwsccRdsDbProxyTargetGroup_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRdsDbProxyTargetGroup.DataAwsccRdsDbProxyTargetGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxytargetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxytargetgroup"
 
 dataawsccrdsdbproxytargetgroup.DataAwsccRdsDbProxyTargetGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRdsDbProxyTargetGroup.DataAwsccRdsDbProxyTargetGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxytargetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxytargetgroup"
 
 &dataawsccrdsdbproxytargetgroup.DataAwsccRdsDbProxyTargetGroupConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRdsDbProxyTargetGroup.DataAwsccRdsDbProxyTargetGroupConnectionPoolConfigurationInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxytargetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxytargetgroup"
 
 &dataawsccrdsdbproxytargetgroup.DataAwsccRdsDbProxyTargetGroupConnectionPoolConfigurationInfo {
 
@@ -833,7 +833,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxy
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRdsDbProxyTargetGroup.DataAwsccRdsDbProxyTargetGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxytargetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxytargetgroup"
 
 &dataawsccrdsdbproxytargetgroup.DataAwsccRdsDbProxyTargetGroupTags {
 
@@ -848,7 +848,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxy
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsDbProxyTargetGroup.DataAwsccRdsDbProxyTargetGroupConnectionPoolConfigurationInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxytargetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxytargetgroup"
 
 dataawsccrdsdbproxytargetgroup.NewDataAwsccRdsDbProxyTargetGroupConnectionPoolConfigurationInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRdsDbProxyTargetGroupConnectionPoolConfigurationInfoOutputReference
 ```
@@ -1152,7 +1152,7 @@ func InternalValue() DataAwsccRdsDbProxyTargetGroupConnectionPoolConfigurationIn
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsDbProxyTargetGroup.DataAwsccRdsDbProxyTargetGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxytargetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxytargetgroup"
 
 dataawsccrdsdbproxytargetgroup.NewDataAwsccRdsDbProxyTargetGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRdsDbProxyTargetGroupTagsList
 ```
@@ -1301,7 +1301,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsDbProxyTargetGroup.DataAwsccRdsDbProxyTargetGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxytargetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxytargetgroup"
 
 dataawsccrdsdbproxytargetgroup.NewDataAwsccRdsDbProxyTargetGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRdsDbProxyTargetGroupTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayv2VpcLink.Apigatewayv2VpcLink.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2vpclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2vpclink"
 
 apigatewayv2vpclink.NewApigatewayv2VpcLink(scope Construct, id *string, config Apigatewayv2VpcLinkConfig) Apigatewayv2VpcLink
 ```
@@ -449,7 +449,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apigatewayv2VpcLink.Apigatewayv2VpcLink.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2vpclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2vpclink"
 
 apigatewayv2vpclink.Apigatewayv2VpcLink_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apigatewayv2VpcLink.Apigatewayv2VpcLink.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2vpclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2vpclink"
 
 apigatewayv2vpclink.Apigatewayv2VpcLink_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ apigatewayv2vpclink.Apigatewayv2VpcLink_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apigatewayv2VpcLink.Apigatewayv2VpcLink.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2vpclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2vpclink"
 
 apigatewayv2vpclink.Apigatewayv2VpcLink_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ apigatewayv2vpclink.Apigatewayv2VpcLink_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apigatewayv2VpcLink.Apigatewayv2VpcLink.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2vpclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2vpclink"
 
 apigatewayv2vpclink.Apigatewayv2VpcLink_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -848,7 +848,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayv2VpcLink.Apigatewayv2VpcLinkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2vpclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2vpclink"
 
 &apigatewayv2vpclink.Apigatewayv2VpcLinkConfig {
 	Connection: interface{},

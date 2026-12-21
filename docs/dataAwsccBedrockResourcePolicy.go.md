@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBedrockResourcePolicy.DataAwsccBedrockResourcePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockresourcepolicy"
 
 dataawsccbedrockresourcepolicy.NewDataAwsccBedrockResourcePolicy(scope Construct, id *string, config DataAwsccBedrockResourcePolicyConfig) DataAwsccBedrockResourcePolicy
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBedrockResourcePolicy.DataAwsccBedrockResourcePolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockresourcepolicy"
 
 dataawsccbedrockresourcepolicy.DataAwsccBedrockResourcePolicy_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBedrockResourcePolicy.DataAwsccBedrockResourcePolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockresourcepolicy"
 
 dataawsccbedrockresourcepolicy.DataAwsccBedrockResourcePolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbedrockresourcepolicy.DataAwsccBedrockResourcePolicy_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBedrockResourcePolicy.DataAwsccBedrockResourcePolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockresourcepolicy"
 
 dataawsccbedrockresourcepolicy.DataAwsccBedrockResourcePolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbedrockresourcepolicy.DataAwsccBedrockResourcePolicy_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBedrockResourcePolicy.DataAwsccBedrockResourcePolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockresourcepolicy"
 
 dataawsccbedrockresourcepolicy.DataAwsccBedrockResourcePolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -644,7 +644,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBedrockResourcePolicy.DataAwsccBedrockResourcePolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockresourcepolicy"
 
 &dataawsccbedrockresourcepolicy.DataAwsccBedrockResourcePolicyConfig {
 	Connection: interface{},

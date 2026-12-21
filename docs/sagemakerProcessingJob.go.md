@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJob.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJob(scope Construct, id *string, config SagemakerProcessingJobConfig) SagemakerProcessingJob
 ```
@@ -595,7 +595,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJob.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.SagemakerProcessingJob_IsConstruct(x interface{}) *bool
 ```
@@ -627,7 +627,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJob.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.SagemakerProcessingJob_IsTerraformElement(x interface{}) *bool
 ```
@@ -641,7 +641,7 @@ sagemakerprocessingjob.SagemakerProcessingJob_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJob.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.SagemakerProcessingJob_IsTerraformResource(x interface{}) *bool
 ```
@@ -655,7 +655,7 @@ sagemakerprocessingjob.SagemakerProcessingJob_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJob.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.SagemakerProcessingJob_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1258,7 +1258,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobAppSpecification.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 &sagemakerprocessingjob.SagemakerProcessingJobAppSpecification {
 	ImageUri: *string,
@@ -1324,7 +1324,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 &sagemakerprocessingjob.SagemakerProcessingJobConfig {
 	Connection: interface{},
@@ -1334,16 +1334,16 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessing
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	AppSpecification: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerProcessingJob.SagemakerProcessingJobAppSpecification,
-	ProcessingResources: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerProcessingJob.SagemakerProcessingJobProcessingResources,
+	AppSpecification: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerProcessingJob.SagemakerProcessingJobAppSpecification,
+	ProcessingResources: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerProcessingJob.SagemakerProcessingJobProcessingResources,
 	RoleArn: *string,
 	Environment: *map[string]*string,
-	ExperimentConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerProcessingJob.SagemakerProcessingJobExperimentConfig,
-	NetworkConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerProcessingJob.SagemakerProcessingJobNetworkConfig,
+	ExperimentConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerProcessingJob.SagemakerProcessingJobExperimentConfig,
+	NetworkConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerProcessingJob.SagemakerProcessingJobNetworkConfig,
 	ProcessingInputs: interface{},
 	ProcessingJobName: *string,
-	ProcessingOutputConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerProcessingJob.SagemakerProcessingJobProcessingOutputConfig,
-	StoppingCondition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerProcessingJob.SagemakerProcessingJobStoppingCondition,
+	ProcessingOutputConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerProcessingJob.SagemakerProcessingJobProcessingOutputConfig,
+	StoppingCondition: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerProcessingJob.SagemakerProcessingJobStoppingCondition,
 	Tags: interface{},
 }
 ```
@@ -1608,7 +1608,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobExperimentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 &sagemakerprocessingjob.SagemakerProcessingJobExperimentConfig {
 	ExperimentName: *string,
@@ -1694,12 +1694,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobNetworkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 &sagemakerprocessingjob.SagemakerProcessingJobNetworkConfig {
 	EnableInterContainerTrafficEncryption: interface{},
 	EnableNetworkIsolation: interface{},
-	VpcConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerProcessingJob.SagemakerProcessingJobNetworkConfigVpcConfig,
+	VpcConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerProcessingJob.SagemakerProcessingJobNetworkConfigVpcConfig,
 }
 ```
 
@@ -1764,7 +1764,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobNetworkConfigVpcConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 &sagemakerprocessingjob.SagemakerProcessingJobNetworkConfigVpcConfig {
 	SecurityGroupIds: *[]*string,
@@ -1818,13 +1818,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingInputs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 &sagemakerprocessingjob.SagemakerProcessingJobProcessingInputs {
 	AppManaged: interface{},
-	DatasetDefinition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerProcessingJob.SagemakerProcessingJobProcessingInputsDatasetDefinition,
+	DatasetDefinition: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerProcessingJob.SagemakerProcessingJobProcessingInputsDatasetDefinition,
 	InputName: *string,
-	S3Input: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerProcessingJob.SagemakerProcessingJobProcessingInputsS3Input,
+	S3Input: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerProcessingJob.SagemakerProcessingJobProcessingInputsS3Input,
 }
 ```
 
@@ -1902,14 +1902,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingInputsDatasetDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 &sagemakerprocessingjob.SagemakerProcessingJobProcessingInputsDatasetDefinition {
-	AthenaDatasetDefinition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerProcessingJob.SagemakerProcessingJobProcessingInputsDatasetDefinitionAthenaDatasetDefinition,
+	AthenaDatasetDefinition: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerProcessingJob.SagemakerProcessingJobProcessingInputsDatasetDefinitionAthenaDatasetDefinition,
 	DataDistributionType: *string,
 	InputMode: *string,
 	LocalPath: *string,
-	RedshiftDatasetDefinition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerProcessingJob.SagemakerProcessingJobProcessingInputsDatasetDefinitionRedshiftDatasetDefinition,
+	RedshiftDatasetDefinition: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerProcessingJob.SagemakerProcessingJobProcessingInputsDatasetDefinitionRedshiftDatasetDefinition,
 }
 ```
 
@@ -2004,7 +2004,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingInputsDatasetDefinitionAthenaDatasetDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 &sagemakerprocessingjob.SagemakerProcessingJobProcessingInputsDatasetDefinitionAthenaDatasetDefinition {
 	Catalog: *string,
@@ -2150,7 +2150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingInputsDatasetDefinitionRedshiftDatasetDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 &sagemakerprocessingjob.SagemakerProcessingJobProcessingInputsDatasetDefinitionRedshiftDatasetDefinition {
 	ClusterId: *string,
@@ -2312,7 +2312,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingInputsS3Input.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 &sagemakerprocessingjob.SagemakerProcessingJobProcessingInputsS3Input {
 	LocalPath: *string,
@@ -2434,7 +2434,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingOutputConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 &sagemakerprocessingjob.SagemakerProcessingJobProcessingOutputConfig {
 	KmsKeyId: *string,
@@ -2486,13 +2486,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingOutputConfigOutputs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 &sagemakerprocessingjob.SagemakerProcessingJobProcessingOutputConfigOutputs {
 	AppManaged: interface{},
-	FeatureStoreOutput: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerProcessingJob.SagemakerProcessingJobProcessingOutputConfigOutputsFeatureStoreOutput,
+	FeatureStoreOutput: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerProcessingJob.SagemakerProcessingJobProcessingOutputConfigOutputsFeatureStoreOutput,
 	OutputName: *string,
-	S3Output: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerProcessingJob.SagemakerProcessingJobProcessingOutputConfigOutputsS3Output,
+	S3Output: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerProcessingJob.SagemakerProcessingJobProcessingOutputConfigOutputsS3Output,
 }
 ```
 
@@ -2570,7 +2570,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingOutputConfigOutputsFeatureStoreOutput.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 &sagemakerprocessingjob.SagemakerProcessingJobProcessingOutputConfigOutputsFeatureStoreOutput {
 	FeatureGroupName: *string,
@@ -2606,7 +2606,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingOutputConfigOutputsS3Output.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 &sagemakerprocessingjob.SagemakerProcessingJobProcessingOutputConfigOutputsS3Output {
 	LocalPath: *string,
@@ -2674,10 +2674,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingResources.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 &sagemakerprocessingjob.SagemakerProcessingJobProcessingResources {
-	ClusterConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerProcessingJob.SagemakerProcessingJobProcessingResourcesClusterConfig,
+	ClusterConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerProcessingJob.SagemakerProcessingJobProcessingResourcesClusterConfig,
 }
 ```
 
@@ -2708,7 +2708,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingResourcesClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 &sagemakerprocessingjob.SagemakerProcessingJobProcessingResourcesClusterConfig {
 	InstanceCount: *f64,
@@ -2794,7 +2794,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobStoppingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 &sagemakerprocessingjob.SagemakerProcessingJobStoppingCondition {
 	MaxRuntimeInSeconds: *f64,
@@ -2828,7 +2828,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 &sagemakerprocessingjob.SagemakerProcessingJobTags {
 	Key: *string,
@@ -2880,7 +2880,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobAppSpecificationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJobAppSpecificationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerProcessingJobAppSpecificationOutputReference
 ```
@@ -3209,7 +3209,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobExperimentConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJobExperimentConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerProcessingJobExperimentConfigOutputReference
 ```
@@ -3574,7 +3574,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobNetworkConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJobNetworkConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerProcessingJobNetworkConfigOutputReference
 ```
@@ -3923,7 +3923,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobNetworkConfigVpcConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJobNetworkConfigVpcConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerProcessingJobNetworkConfigVpcConfigOutputReference
 ```
@@ -4230,7 +4230,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingInputsDatasetDefinitionAthenaDatasetDefinitionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJobProcessingInputsDatasetDefinitionAthenaDatasetDefinitionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerProcessingJobProcessingInputsDatasetDefinitionAthenaDatasetDefinitionOutputReference
 ```
@@ -4711,7 +4711,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingInputsDatasetDefinitionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJobProcessingInputsDatasetDefinitionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerProcessingJobProcessingInputsDatasetDefinitionOutputReference
 ```
@@ -5131,7 +5131,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingInputsDatasetDefinitionRedshiftDatasetDefinitionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJobProcessingInputsDatasetDefinitionRedshiftDatasetDefinitionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerProcessingJobProcessingInputsDatasetDefinitionRedshiftDatasetDefinitionOutputReference
 ```
@@ -5641,7 +5641,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingInputsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJobProcessingInputsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerProcessingJobProcessingInputsList
 ```
@@ -5801,7 +5801,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingInputsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJobProcessingInputsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerProcessingJobProcessingInputsOutputReference
 ```
@@ -6210,7 +6210,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingInputsS3InputOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJobProcessingInputsS3InputOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerProcessingJobProcessingInputsS3InputOutputReference
 ```
@@ -6633,7 +6633,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingOutputConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJobProcessingOutputConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerProcessingJobProcessingOutputConfigOutputReference
 ```
@@ -6953,7 +6953,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingOutputConfigOutputsFeatureStoreOutputOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJobProcessingOutputConfigOutputsFeatureStoreOutputOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerProcessingJobProcessingOutputConfigOutputsFeatureStoreOutputOutputReference
 ```
@@ -7231,7 +7231,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingOutputConfigOutputsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJobProcessingOutputConfigOutputsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerProcessingJobProcessingOutputConfigOutputsList
 ```
@@ -7391,7 +7391,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingOutputConfigOutputsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJobProcessingOutputConfigOutputsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerProcessingJobProcessingOutputConfigOutputsOutputReference
 ```
@@ -7800,7 +7800,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingOutputConfigOutputsS3OutputOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJobProcessingOutputConfigOutputsS3OutputOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerProcessingJobProcessingOutputConfigOutputsS3OutputOutputReference
 ```
@@ -8136,7 +8136,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingResourcesClusterConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJobProcessingResourcesClusterConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerProcessingJobProcessingResourcesClusterConfigOutputReference
 ```
@@ -8480,7 +8480,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobProcessingResourcesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJobProcessingResourcesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerProcessingJobProcessingResourcesOutputReference
 ```
@@ -8764,7 +8764,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobStoppingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJobStoppingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerProcessingJobStoppingConditionOutputReference
 ```
@@ -9042,7 +9042,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJobTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerProcessingJobTagsList
 ```
@@ -9202,7 +9202,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerProcessingJob.SagemakerProcessingJobTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerprocessingjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerprocessingjob"
 
 sagemakerprocessingjob.NewSagemakerProcessingJobTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerProcessingJobTagsOutputReference
 ```

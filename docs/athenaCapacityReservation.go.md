@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.athenaCapacityReservation.AthenaCapacityReservation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenacapacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenacapacityreservation"
 
 athenacapacityreservation.NewAthenaCapacityReservation(scope Construct, id *string, config AthenaCapacityReservationConfig) AthenaCapacityReservation
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.athenaCapacityReservation.AthenaCapacityReservation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenacapacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenacapacityreservation"
 
 athenacapacityreservation.AthenaCapacityReservation_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.athenaCapacityReservation.AthenaCapacityReservation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenacapacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenacapacityreservation"
 
 athenacapacityreservation.AthenaCapacityReservation_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ athenacapacityreservation.AthenaCapacityReservation_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.athenaCapacityReservation.AthenaCapacityReservation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenacapacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenacapacityreservation"
 
 athenacapacityreservation.AthenaCapacityReservation_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ athenacapacityreservation.AthenaCapacityReservation_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.athenaCapacityReservation.AthenaCapacityReservation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenacapacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenacapacityreservation"
 
 athenacapacityreservation.AthenaCapacityReservation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -918,7 +918,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.athenaCapacityReservation.AthenaCapacityReservationCapacityAssignmentConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenacapacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenacapacityreservation"
 
 &athenacapacityreservation.AthenaCapacityReservationCapacityAssignmentConfiguration {
 	CapacityAssignments: interface{},
@@ -952,7 +952,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.athenaCapacityReservation.AthenaCapacityReservationCapacityAssignmentConfigurationCapacityAssignments.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenacapacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenacapacityreservation"
 
 &athenacapacityreservation.AthenaCapacityReservationCapacityAssignmentConfigurationCapacityAssignments {
 	WorkgroupNames: *[]*string,
@@ -984,7 +984,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.athenaCapacityReservation.AthenaCapacityReservationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenacapacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenacapacityreservation"
 
 &athenacapacityreservation.AthenaCapacityReservationConfig {
 	Connection: interface{},
@@ -996,7 +996,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenacapacityreser
 	Provisioners: *[]interface{},
 	Name: *string,
 	TargetDpus: *f64,
-	CapacityAssignmentConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.athenaCapacityReservation.AthenaCapacityReservationCapacityAssignmentConfiguration,
+	CapacityAssignmentConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3.athenaCapacityReservation.AthenaCapacityReservationCapacityAssignmentConfiguration,
 	Tags: interface{},
 }
 ```
@@ -1150,7 +1150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.athenaCapacityReservation.AthenaCapacityReservationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenacapacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenacapacityreservation"
 
 &athenacapacityreservation.AthenaCapacityReservationTags {
 	Key: *string,
@@ -1198,7 +1198,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.athenaCapacityReservation.AthenaCapacityReservationCapacityAssignmentConfigurationCapacityAssignmentsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenacapacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenacapacityreservation"
 
 athenacapacityreservation.NewAthenaCapacityReservationCapacityAssignmentConfigurationCapacityAssignmentsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AthenaCapacityReservationCapacityAssignmentConfigurationCapacityAssignmentsList
 ```
@@ -1358,7 +1358,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.athenaCapacityReservation.AthenaCapacityReservationCapacityAssignmentConfigurationCapacityAssignmentsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenacapacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenacapacityreservation"
 
 athenacapacityreservation.NewAthenaCapacityReservationCapacityAssignmentConfigurationCapacityAssignmentsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AthenaCapacityReservationCapacityAssignmentConfigurationCapacityAssignmentsOutputReference
 ```
@@ -1654,7 +1654,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.athenaCapacityReservation.AthenaCapacityReservationCapacityAssignmentConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenacapacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenacapacityreservation"
 
 athenacapacityreservation.NewAthenaCapacityReservationCapacityAssignmentConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AthenaCapacityReservationCapacityAssignmentConfigurationOutputReference
 ```
@@ -1945,7 +1945,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.athenaCapacityReservation.AthenaCapacityReservationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenacapacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenacapacityreservation"
 
 athenacapacityreservation.NewAthenaCapacityReservationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AthenaCapacityReservationTagsList
 ```
@@ -2105,7 +2105,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.athenaCapacityReservation.AthenaCapacityReservationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenacapacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenacapacityreservation"
 
 athenacapacityreservation.NewAthenaCapacityReservationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AthenaCapacityReservationTagsOutputReference
 ```

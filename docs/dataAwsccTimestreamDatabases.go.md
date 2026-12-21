@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTimestreamDatabases.DataAwsccTimestreamDatabases.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreamdatabases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreamdatabases"
 
 dataawscctimestreamdatabases.NewDataAwsccTimestreamDatabases(scope Construct, id *string, config DataAwsccTimestreamDatabasesConfig) DataAwsccTimestreamDatabases
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccTimestreamDatabases.DataAwsccTimestreamDatabases.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreamdatabases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreamdatabases"
 
 dataawscctimestreamdatabases.DataAwsccTimestreamDatabases_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccTimestreamDatabases.DataAwsccTimestreamDatabases.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreamdatabases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreamdatabases"
 
 dataawscctimestreamdatabases.DataAwsccTimestreamDatabases_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscctimestreamdatabases.DataAwsccTimestreamDatabases_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccTimestreamDatabases.DataAwsccTimestreamDatabases.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreamdatabases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreamdatabases"
 
 dataawscctimestreamdatabases.DataAwsccTimestreamDatabases_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscctimestreamdatabases.DataAwsccTimestreamDatabases_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccTimestreamDatabases.DataAwsccTimestreamDatabases.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreamdatabases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreamdatabases"
 
 dataawscctimestreamdatabases.DataAwsccTimestreamDatabases_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTimestreamDatabases.DataAwsccTimestreamDatabasesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreamdatabases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreamdatabases"
 
 &dataawscctimestreamdatabases.DataAwsccTimestreamDatabasesConfig {
 	Connection: interface{},

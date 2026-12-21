@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaRuntime.LambdaRuntime.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaruntime"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaruntime"
 
 lambdaruntime.NewLambdaRuntime(scope Construct, id *string, config LambdaRuntimeConfig) LambdaRuntime
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lambdaRuntime.LambdaRuntime.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaruntime"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaruntime"
 
 lambdaruntime.LambdaRuntime_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lambdaRuntime.LambdaRuntime.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaruntime"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaruntime"
 
 lambdaruntime.LambdaRuntime_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ lambdaruntime.LambdaRuntime_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lambdaRuntime.LambdaRuntime.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaruntime"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaruntime"
 
 lambdaruntime.LambdaRuntime_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ lambdaruntime.LambdaRuntime_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lambdaRuntime.LambdaRuntime.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaruntime"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaruntime"
 
 lambdaruntime.LambdaRuntime_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -943,7 +943,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaRuntime.LambdaRuntimeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaruntime"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaruntime"
 
 &lambdaruntime.LambdaRuntimeConfig {
 	Connection: interface{},
@@ -956,7 +956,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaruntime"
 	Name: *string,
 	Description: *string,
 	LicenseInfo: *string,
-	ReleaseLifecycle: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaRuntime.LambdaRuntimeReleaseLifecycle,
+	ReleaseLifecycle: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaRuntime.LambdaRuntimeReleaseLifecycle,
 	Tags: interface{},
 }
 ```
@@ -1125,7 +1125,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaRuntime.LambdaRuntimeReleaseLifecycle.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaruntime"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaruntime"
 
 &lambdaruntime.LambdaRuntimeReleaseLifecycle {
 	DeprecationDate: *string,
@@ -1209,7 +1209,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaRuntime.LambdaRuntimeTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaruntime"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaruntime"
 
 &lambdaruntime.LambdaRuntimeTags {
 	Key: *string,
@@ -1263,7 +1263,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaRuntime.LambdaRuntimeReleaseLifecycleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaruntime"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaruntime"
 
 lambdaruntime.NewLambdaRuntimeReleaseLifecycleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaRuntimeReleaseLifecycleOutputReference
 ```
@@ -1628,7 +1628,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaRuntime.LambdaRuntimeTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaruntime"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaruntime"
 
 lambdaruntime.NewLambdaRuntimeTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdaRuntimeTagsList
 ```
@@ -1788,7 +1788,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaRuntime.LambdaRuntimeTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaruntime"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaruntime"
 
 lambdaruntime.NewLambdaRuntimeTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdaRuntimeTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailDomain.DataAwsccLightsailDomain.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildomain"
 
 dataawscclightsaildomain.NewDataAwsccLightsailDomain(scope Construct, id *string, config DataAwsccLightsailDomainConfig) DataAwsccLightsailDomain
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLightsailDomain.DataAwsccLightsailDomain.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildomain"
 
 dataawscclightsaildomain.DataAwsccLightsailDomain_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLightsailDomain.DataAwsccLightsailDomain.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildomain"
 
 dataawscclightsaildomain.DataAwsccLightsailDomain_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclightsaildomain.DataAwsccLightsailDomain_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLightsailDomain.DataAwsccLightsailDomain.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildomain"
 
 dataawscclightsaildomain.DataAwsccLightsailDomain_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclightsaildomain.DataAwsccLightsailDomain_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLightsailDomain.DataAwsccLightsailDomain.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildomain"
 
 dataawscclightsaildomain.DataAwsccLightsailDomain_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLightsailDomain.DataAwsccLightsailDomainConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildomain"
 
 &dataawscclightsaildomain.DataAwsccLightsailDomainConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLightsailDomain.DataAwsccLightsailDomainDomainEntries.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildomain"
 
 &dataawscclightsaildomain.DataAwsccLightsailDomainDomainEntries {
 
@@ -844,7 +844,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaild
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLightsailDomain.DataAwsccLightsailDomainLocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildomain"
 
 &dataawscclightsaildomain.DataAwsccLightsailDomainLocation {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaild
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLightsailDomain.DataAwsccLightsailDomainTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildomain"
 
 &dataawscclightsaildomain.DataAwsccLightsailDomainTags {
 
@@ -872,7 +872,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaild
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailDomain.DataAwsccLightsailDomainDomainEntriesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildomain"
 
 dataawscclightsaildomain.NewDataAwsccLightsailDomainDomainEntriesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccLightsailDomainDomainEntriesList
 ```
@@ -1021,7 +1021,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailDomain.DataAwsccLightsailDomainDomainEntriesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildomain"
 
 dataawscclightsaildomain.NewDataAwsccLightsailDomainDomainEntriesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccLightsailDomainDomainEntriesOutputReference
 ```
@@ -1343,7 +1343,7 @@ func InternalValue() DataAwsccLightsailDomainDomainEntries
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailDomain.DataAwsccLightsailDomainLocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildomain"
 
 dataawscclightsaildomain.NewDataAwsccLightsailDomainLocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccLightsailDomainLocationOutputReference
 ```
@@ -1614,7 +1614,7 @@ func InternalValue() DataAwsccLightsailDomainLocation
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailDomain.DataAwsccLightsailDomainTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildomain"
 
 dataawscclightsaildomain.NewDataAwsccLightsailDomainTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccLightsailDomainTagsList
 ```
@@ -1763,7 +1763,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailDomain.DataAwsccLightsailDomainTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildomain"
 
 dataawscclightsaildomain.NewDataAwsccLightsailDomainTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccLightsailDomainTagsOutputReference
 ```

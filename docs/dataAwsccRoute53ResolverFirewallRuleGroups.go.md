@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverFirewallRuleGroups.DataAwsccRoute53ResolverFirewallRuleGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverfirewallrulegroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverfirewallrulegroups"
 
 dataawsccroute53resolverfirewallrulegroups.NewDataAwsccRoute53ResolverFirewallRuleGroups(scope Construct, id *string, config DataAwsccRoute53ResolverFirewallRuleGroupsConfig) DataAwsccRoute53ResolverFirewallRuleGroups
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverFirewallRuleGroups.DataAwsccRoute53ResolverFirewallRuleGroups.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverfirewallrulegroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverfirewallrulegroups"
 
 dataawsccroute53resolverfirewallrulegroups.DataAwsccRoute53ResolverFirewallRuleGroups_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverFirewallRuleGroups.DataAwsccRoute53ResolverFirewallRuleGroups.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverfirewallrulegroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverfirewallrulegroups"
 
 dataawsccroute53resolverfirewallrulegroups.DataAwsccRoute53ResolverFirewallRuleGroups_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53resolverfirewallrulegroups.DataAwsccRoute53ResolverFirewallRuleG
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverFirewallRuleGroups.DataAwsccRoute53ResolverFirewallRuleGroups.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverfirewallrulegroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverfirewallrulegroups"
 
 dataawsccroute53resolverfirewallrulegroups.DataAwsccRoute53ResolverFirewallRuleGroups_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53resolverfirewallrulegroups.DataAwsccRoute53ResolverFirewallRuleG
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverFirewallRuleGroups.DataAwsccRoute53ResolverFirewallRuleGroups.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverfirewallrulegroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverfirewallrulegroups"
 
 dataawsccroute53resolverfirewallrulegroups.DataAwsccRoute53ResolverFirewallRuleGroups_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverFirewallRuleGroups.DataAwsccRoute53ResolverFirewallRuleGroupsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverfirewallrulegroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverfirewallrulegroups"
 
 &dataawsccroute53resolverfirewallrulegroups.DataAwsccRoute53ResolverFirewallRuleGroupsConfig {
 	Connection: interface{},

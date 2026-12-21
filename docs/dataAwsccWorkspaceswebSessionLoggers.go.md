@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebSessionLoggers.DataAwsccWorkspaceswebSessionLoggers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebsessionloggers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebsessionloggers"
 
 dataawsccworkspaceswebsessionloggers.NewDataAwsccWorkspaceswebSessionLoggers(scope Construct, id *string, config DataAwsccWorkspaceswebSessionLoggersConfig) DataAwsccWorkspaceswebSessionLoggers
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebSessionLoggers.DataAwsccWorkspaceswebSessionLoggers.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebsessionloggers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebsessionloggers"
 
 dataawsccworkspaceswebsessionloggers.DataAwsccWorkspaceswebSessionLoggers_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebSessionLoggers.DataAwsccWorkspaceswebSessionLoggers.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebsessionloggers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebsessionloggers"
 
 dataawsccworkspaceswebsessionloggers.DataAwsccWorkspaceswebSessionLoggers_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccworkspaceswebsessionloggers.DataAwsccWorkspaceswebSessionLoggers_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebSessionLoggers.DataAwsccWorkspaceswebSessionLoggers.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebsessionloggers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebsessionloggers"
 
 dataawsccworkspaceswebsessionloggers.DataAwsccWorkspaceswebSessionLoggers_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccworkspaceswebsessionloggers.DataAwsccWorkspaceswebSessionLoggers_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebSessionLoggers.DataAwsccWorkspaceswebSessionLoggers.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebsessionloggers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebsessionloggers"
 
 dataawsccworkspaceswebsessionloggers.DataAwsccWorkspaceswebSessionLoggers_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebSessionLoggers.DataAwsccWorkspaceswebSessionLoggersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebsessionloggers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebsessionloggers"
 
 &dataawsccworkspaceswebsessionloggers.DataAwsccWorkspaceswebSessionLoggersConfig {
 	Connection: interface{},

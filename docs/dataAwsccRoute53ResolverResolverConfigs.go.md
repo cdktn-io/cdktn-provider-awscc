@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverConfigs.DataAwsccRoute53ResolverResolverConfigs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverconfigs"
 
 dataawsccroute53resolverresolverconfigs.NewDataAwsccRoute53ResolverResolverConfigs(scope Construct, id *string, config DataAwsccRoute53ResolverResolverConfigsConfig) DataAwsccRoute53ResolverResolverConfigs
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverConfigs.DataAwsccRoute53ResolverResolverConfigs.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverconfigs"
 
 dataawsccroute53resolverresolverconfigs.DataAwsccRoute53ResolverResolverConfigs_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverConfigs.DataAwsccRoute53ResolverResolverConfigs.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverconfigs"
 
 dataawsccroute53resolverresolverconfigs.DataAwsccRoute53ResolverResolverConfigs_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53resolverresolverconfigs.DataAwsccRoute53ResolverResolverConfigs_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverConfigs.DataAwsccRoute53ResolverResolverConfigs.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverconfigs"
 
 dataawsccroute53resolverresolverconfigs.DataAwsccRoute53ResolverResolverConfigs_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53resolverresolverconfigs.DataAwsccRoute53ResolverResolverConfigs_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverConfigs.DataAwsccRoute53ResolverResolverConfigs.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverconfigs"
 
 dataawsccroute53resolverresolverconfigs.DataAwsccRoute53ResolverResolverConfigs_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverConfigs.DataAwsccRoute53ResolverResolverConfigsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverconfigs"
 
 &dataawsccroute53resolverresolverconfigs.DataAwsccRoute53ResolverResolverConfigsConfig {
 	Connection: interface{},

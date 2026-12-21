@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitor.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkflowmonitormonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/networkflowmonitormonitor"
 
 networkflowmonitormonitor.NewNetworkflowmonitorMonitor(scope Construct, id *string, config NetworkflowmonitorMonitorConfig) NetworkflowmonitorMonitor
 ```
@@ -495,7 +495,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitor.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkflowmonitormonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/networkflowmonitormonitor"
 
 networkflowmonitormonitor.NetworkflowmonitorMonitor_IsConstruct(x interface{}) *bool
 ```
@@ -527,7 +527,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitor.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkflowmonitormonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/networkflowmonitormonitor"
 
 networkflowmonitormonitor.NetworkflowmonitorMonitor_IsTerraformElement(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ networkflowmonitormonitor.NetworkflowmonitorMonitor_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitor.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkflowmonitormonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/networkflowmonitormonitor"
 
 networkflowmonitormonitor.NetworkflowmonitorMonitor_IsTerraformResource(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ networkflowmonitormonitor.NetworkflowmonitorMonitor_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitor.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkflowmonitormonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/networkflowmonitormonitor"
 
 networkflowmonitormonitor.NetworkflowmonitorMonitor_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -949,7 +949,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkflowmonitormonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/networkflowmonitormonitor"
 
 &networkflowmonitormonitor.NetworkflowmonitorMonitorConfig {
 	Connection: interface{},
@@ -1131,7 +1131,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorLocalResources.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkflowmonitormonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/networkflowmonitormonitor"
 
 &networkflowmonitormonitor.NetworkflowmonitorMonitorLocalResources {
 	Identifier: *string,
@@ -1181,7 +1181,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorRemoteResources.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkflowmonitormonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/networkflowmonitormonitor"
 
 &networkflowmonitormonitor.NetworkflowmonitorMonitorRemoteResources {
 	Identifier: *string,
@@ -1231,7 +1231,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkflowmonitormonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/networkflowmonitormonitor"
 
 &networkflowmonitormonitor.NetworkflowmonitorMonitorTags {
 	Key: *string,
@@ -1279,7 +1279,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorLocalResourcesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkflowmonitormonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/networkflowmonitormonitor"
 
 networkflowmonitormonitor.NewNetworkflowmonitorMonitorLocalResourcesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworkflowmonitorMonitorLocalResourcesList
 ```
@@ -1439,7 +1439,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorLocalResourcesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkflowmonitormonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/networkflowmonitormonitor"
 
 networkflowmonitormonitor.NewNetworkflowmonitorMonitorLocalResourcesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworkflowmonitorMonitorLocalResourcesOutputReference
 ```
@@ -1750,7 +1750,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorRemoteResourcesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkflowmonitormonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/networkflowmonitormonitor"
 
 networkflowmonitormonitor.NewNetworkflowmonitorMonitorRemoteResourcesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworkflowmonitorMonitorRemoteResourcesList
 ```
@@ -1910,7 +1910,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorRemoteResourcesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkflowmonitormonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/networkflowmonitormonitor"
 
 networkflowmonitormonitor.NewNetworkflowmonitorMonitorRemoteResourcesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworkflowmonitorMonitorRemoteResourcesOutputReference
 ```
@@ -2235,7 +2235,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkflowmonitormonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/networkflowmonitormonitor"
 
 networkflowmonitormonitor.NewNetworkflowmonitorMonitorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworkflowmonitorMonitorTagsList
 ```
@@ -2395,7 +2395,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkflowmonitormonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/networkflowmonitormonitor"
 
 networkflowmonitormonitor.NewNetworkflowmonitorMonitorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworkflowmonitorMonitorTagsOutputReference
 ```

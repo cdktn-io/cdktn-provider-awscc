@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftSnapshotSchedule.DataAwsccRedshiftSnapshotSchedule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftsnapshotschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftsnapshotschedule"
 
 dataawsccredshiftsnapshotschedule.NewDataAwsccRedshiftSnapshotSchedule(scope Construct, id *string, config DataAwsccRedshiftSnapshotScheduleConfig) DataAwsccRedshiftSnapshotSchedule
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRedshiftSnapshotSchedule.DataAwsccRedshiftSnapshotSchedule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftsnapshotschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftsnapshotschedule"
 
 dataawsccredshiftsnapshotschedule.DataAwsccRedshiftSnapshotSchedule_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRedshiftSnapshotSchedule.DataAwsccRedshiftSnapshotSchedule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftsnapshotschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftsnapshotschedule"
 
 dataawsccredshiftsnapshotschedule.DataAwsccRedshiftSnapshotSchedule_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccredshiftsnapshotschedule.DataAwsccRedshiftSnapshotSchedule_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRedshiftSnapshotSchedule.DataAwsccRedshiftSnapshotSchedule.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftsnapshotschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftsnapshotschedule"
 
 dataawsccredshiftsnapshotschedule.DataAwsccRedshiftSnapshotSchedule_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccredshiftsnapshotschedule.DataAwsccRedshiftSnapshotSchedule_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRedshiftSnapshotSchedule.DataAwsccRedshiftSnapshotSchedule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftsnapshotschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftsnapshotschedule"
 
 dataawsccredshiftsnapshotschedule.DataAwsccRedshiftSnapshotSchedule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRedshiftSnapshotSchedule.DataAwsccRedshiftSnapshotScheduleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftsnapshotschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftsnapshotschedule"
 
 &dataawsccredshiftsnapshotschedule.DataAwsccRedshiftSnapshotScheduleConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRedshiftSnapshotSchedule.DataAwsccRedshiftSnapshotScheduleTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftsnapshotschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftsnapshotschedule"
 
 &dataawsccredshiftsnapshotschedule.DataAwsccRedshiftSnapshotScheduleTags {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftsn
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftSnapshotSchedule.DataAwsccRedshiftSnapshotScheduleTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftsnapshotschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftsnapshotschedule"
 
 dataawsccredshiftsnapshotschedule.NewDataAwsccRedshiftSnapshotScheduleTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRedshiftSnapshotScheduleTagsList
 ```
@@ -973,7 +973,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftSnapshotSchedule.DataAwsccRedshiftSnapshotScheduleTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftsnapshotschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftsnapshotschedule"
 
 dataawsccredshiftsnapshotschedule.NewDataAwsccRedshiftSnapshotScheduleTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRedshiftSnapshotScheduleTagsOutputReference
 ```

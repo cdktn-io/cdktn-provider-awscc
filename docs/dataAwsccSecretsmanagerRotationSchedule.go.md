@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerRotationSchedule.DataAwsccSecretsmanagerRotationSchedule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagerrotationschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagerrotationschedule"
 
 dataawsccsecretsmanagerrotationschedule.NewDataAwsccSecretsmanagerRotationSchedule(scope Construct, id *string, config DataAwsccSecretsmanagerRotationScheduleConfig) DataAwsccSecretsmanagerRotationSchedule
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerRotationSchedule.DataAwsccSecretsmanagerRotationSchedule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagerrotationschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagerrotationschedule"
 
 dataawsccsecretsmanagerrotationschedule.DataAwsccSecretsmanagerRotationSchedule_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerRotationSchedule.DataAwsccSecretsmanagerRotationSchedule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagerrotationschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagerrotationschedule"
 
 dataawsccsecretsmanagerrotationschedule.DataAwsccSecretsmanagerRotationSchedule_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsecretsmanagerrotationschedule.DataAwsccSecretsmanagerRotationSchedule_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerRotationSchedule.DataAwsccSecretsmanagerRotationSchedule.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagerrotationschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagerrotationschedule"
 
 dataawsccsecretsmanagerrotationschedule.DataAwsccSecretsmanagerRotationSchedule_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsecretsmanagerrotationschedule.DataAwsccSecretsmanagerRotationSchedule_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerRotationSchedule.DataAwsccSecretsmanagerRotationSchedule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagerrotationschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagerrotationschedule"
 
 dataawsccsecretsmanagerrotationschedule.DataAwsccSecretsmanagerRotationSchedule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerRotationSchedule.DataAwsccSecretsmanagerRotationScheduleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagerrotationschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagerrotationschedule"
 
 &dataawsccsecretsmanagerrotationschedule.DataAwsccSecretsmanagerRotationScheduleConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerRotationSchedule.DataAwsccSecretsmanagerRotationScheduleExternalSecretRotationMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagerrotationschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagerrotationschedule"
 
 &dataawsccsecretsmanagerrotationschedule.DataAwsccSecretsmanagerRotationScheduleExternalSecretRotationMetadata {
 
@@ -844,7 +844,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsman
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerRotationSchedule.DataAwsccSecretsmanagerRotationScheduleHostedRotationLambda.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagerrotationschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagerrotationschedule"
 
 &dataawsccsecretsmanagerrotationschedule.DataAwsccSecretsmanagerRotationScheduleHostedRotationLambda {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsman
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerRotationSchedule.DataAwsccSecretsmanagerRotationScheduleRotationRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagerrotationschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagerrotationschedule"
 
 &dataawsccsecretsmanagerrotationschedule.DataAwsccSecretsmanagerRotationScheduleRotationRules {
 
@@ -872,7 +872,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsman
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerRotationSchedule.DataAwsccSecretsmanagerRotationScheduleExternalSecretRotationMetadataList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagerrotationschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagerrotationschedule"
 
 dataawsccsecretsmanagerrotationschedule.NewDataAwsccSecretsmanagerRotationScheduleExternalSecretRotationMetadataList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSecretsmanagerRotationScheduleExternalSecretRotationMetadataList
 ```
@@ -1021,7 +1021,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerRotationSchedule.DataAwsccSecretsmanagerRotationScheduleExternalSecretRotationMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagerrotationschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagerrotationschedule"
 
 dataawsccsecretsmanagerrotationschedule.NewDataAwsccSecretsmanagerRotationScheduleExternalSecretRotationMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSecretsmanagerRotationScheduleExternalSecretRotationMetadataOutputReference
 ```
@@ -1310,7 +1310,7 @@ func InternalValue() DataAwsccSecretsmanagerRotationScheduleExternalSecretRotati
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerRotationSchedule.DataAwsccSecretsmanagerRotationScheduleHostedRotationLambdaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagerrotationschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagerrotationschedule"
 
 dataawsccsecretsmanagerrotationschedule.NewDataAwsccSecretsmanagerRotationScheduleHostedRotationLambdaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSecretsmanagerRotationScheduleHostedRotationLambdaOutputReference
 ```
@@ -1680,7 +1680,7 @@ func InternalValue() DataAwsccSecretsmanagerRotationScheduleHostedRotationLambda
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerRotationSchedule.DataAwsccSecretsmanagerRotationScheduleRotationRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagerrotationschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagerrotationschedule"
 
 dataawsccsecretsmanagerrotationschedule.NewDataAwsccSecretsmanagerRotationScheduleRotationRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSecretsmanagerRotationScheduleRotationRulesOutputReference
 ```

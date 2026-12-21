@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFmsNotificationChannel.DataAwsccFmsNotificationChannel.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsnotificationchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsnotificationchannel"
 
 dataawsccfmsnotificationchannel.NewDataAwsccFmsNotificationChannel(scope Construct, id *string, config DataAwsccFmsNotificationChannelConfig) DataAwsccFmsNotificationChannel
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccFmsNotificationChannel.DataAwsccFmsNotificationChannel.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsnotificationchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsnotificationchannel"
 
 dataawsccfmsnotificationchannel.DataAwsccFmsNotificationChannel_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccFmsNotificationChannel.DataAwsccFmsNotificationChannel.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsnotificationchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsnotificationchannel"
 
 dataawsccfmsnotificationchannel.DataAwsccFmsNotificationChannel_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccfmsnotificationchannel.DataAwsccFmsNotificationChannel_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccFmsNotificationChannel.DataAwsccFmsNotificationChannel.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsnotificationchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsnotificationchannel"
 
 dataawsccfmsnotificationchannel.DataAwsccFmsNotificationChannel_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccfmsnotificationchannel.DataAwsccFmsNotificationChannel_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccFmsNotificationChannel.DataAwsccFmsNotificationChannel.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsnotificationchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsnotificationchannel"
 
 dataawsccfmsnotificationchannel.DataAwsccFmsNotificationChannel_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -644,7 +644,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccFmsNotificationChannel.DataAwsccFmsNotificationChannelConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsnotificationchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsnotificationchannel"
 
 &dataawsccfmsnotificationchannel.DataAwsccFmsNotificationChannelConfig {
 	Connection: interface{},

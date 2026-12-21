@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbUser.MemorydbUser.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbuser"
 
 memorydbuser.NewMemorydbUser(scope Construct, id *string, config MemorydbUserConfig) MemorydbUser
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.memorydbUser.MemorydbUser.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbuser"
 
 memorydbuser.MemorydbUser_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.memorydbUser.MemorydbUser.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbuser"
 
 memorydbuser.MemorydbUser_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ memorydbuser.MemorydbUser_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.memorydbUser.MemorydbUser.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbuser"
 
 memorydbuser.MemorydbUser_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ memorydbuser.MemorydbUser_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.memorydbUser.MemorydbUser.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbuser"
 
 memorydbuser.MemorydbUser_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -892,7 +892,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.memorydbUser.MemorydbUserAuthenticationMode.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbuser"
 
 &memorydbuser.MemorydbUserAuthenticationMode {
 	Passwords: *[]*string,
@@ -942,7 +942,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.memorydbUser.MemorydbUserConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbuser"
 
 &memorydbuser.MemorydbUserConfig {
 	Connection: interface{},
@@ -954,7 +954,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbuser"
 	Provisioners: *[]interface{},
 	UserName: *string,
 	AccessString: *string,
-	AuthenticationMode: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.memorydbUser.MemorydbUserAuthenticationMode,
+	AuthenticationMode: github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3.memorydbUser.MemorydbUserAuthenticationMode,
 	Tags: interface{},
 }
 ```
@@ -1106,7 +1106,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.memorydbUser.MemorydbUserTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbuser"
 
 &memorydbuser.MemorydbUserTags {
 	Key: *string,
@@ -1162,7 +1162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbUser.MemorydbUserAuthenticationModeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbuser"
 
 memorydbuser.NewMemorydbUserAuthenticationModeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MemorydbUserAuthenticationModeOutputReference
 ```
@@ -1469,7 +1469,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbUser.MemorydbUserTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbuser"
 
 memorydbuser.NewMemorydbUserTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MemorydbUserTagsList
 ```
@@ -1629,7 +1629,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbUser.MemorydbUserTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbuser"
 
 memorydbuser.NewMemorydbUserTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MemorydbUserTagsOutputReference
 ```

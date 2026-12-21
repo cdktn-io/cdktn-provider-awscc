@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerScheduleGroups.DataAwsccSchedulerScheduleGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccschedulerschedulegroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scheduler/v3/dataawsccschedulerschedulegroups"
 
 dataawsccschedulerschedulegroups.NewDataAwsccSchedulerScheduleGroups(scope Construct, id *string, config DataAwsccSchedulerScheduleGroupsConfig) DataAwsccSchedulerScheduleGroups
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSchedulerScheduleGroups.DataAwsccSchedulerScheduleGroups.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccschedulerschedulegroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scheduler/v3/dataawsccschedulerschedulegroups"
 
 dataawsccschedulerschedulegroups.DataAwsccSchedulerScheduleGroups_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSchedulerScheduleGroups.DataAwsccSchedulerScheduleGroups.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccschedulerschedulegroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scheduler/v3/dataawsccschedulerschedulegroups"
 
 dataawsccschedulerschedulegroups.DataAwsccSchedulerScheduleGroups_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccschedulerschedulegroups.DataAwsccSchedulerScheduleGroups_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSchedulerScheduleGroups.DataAwsccSchedulerScheduleGroups.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccschedulerschedulegroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scheduler/v3/dataawsccschedulerschedulegroups"
 
 dataawsccschedulerschedulegroups.DataAwsccSchedulerScheduleGroups_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccschedulerschedulegroups.DataAwsccSchedulerScheduleGroups_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSchedulerScheduleGroups.DataAwsccSchedulerScheduleGroups.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccschedulerschedulegroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scheduler/v3/dataawsccschedulerschedulegroups"
 
 dataawsccschedulerschedulegroups.DataAwsccSchedulerScheduleGroups_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSchedulerScheduleGroups.DataAwsccSchedulerScheduleGroupsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccschedulerschedulegroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scheduler/v3/dataawsccschedulerschedulegroups"
 
 &dataawsccschedulerschedulegroups.DataAwsccSchedulerScheduleGroupsConfig {
 	Connection: interface{},

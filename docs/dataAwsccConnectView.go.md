@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectView.DataAwsccConnectView.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectview"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectview"
 
 dataawsccconnectview.NewDataAwsccConnectView(scope Construct, id *string, config DataAwsccConnectViewConfig) DataAwsccConnectView
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConnectView.DataAwsccConnectView.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectview"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectview"
 
 dataawsccconnectview.DataAwsccConnectView_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConnectView.DataAwsccConnectView.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectview"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectview"
 
 dataawsccconnectview.DataAwsccConnectView_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconnectview.DataAwsccConnectView_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConnectView.DataAwsccConnectView.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectview"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectview"
 
 dataawsccconnectview.DataAwsccConnectView_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconnectview.DataAwsccConnectView_IsTerraformDataSource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConnectView.DataAwsccConnectView.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectview"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectview"
 
 dataawsccconnectview.DataAwsccConnectView_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectView.DataAwsccConnectViewConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectview"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectview"
 
 &dataawsccconnectview.DataAwsccConnectViewConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectView.DataAwsccConnectViewTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectview"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectview"
 
 &dataawsccconnectview.DataAwsccConnectViewTags {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectvie
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectView.DataAwsccConnectViewTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectview"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectview"
 
 dataawsccconnectview.NewDataAwsccConnectViewTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccConnectViewTagsList
 ```
@@ -1006,7 +1006,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectView.DataAwsccConnectViewTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectview"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectview"
 
 dataawsccconnectview.NewDataAwsccConnectViewTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccConnectViewTagsOutputReference
 ```

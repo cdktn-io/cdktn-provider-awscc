@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceConfigurationSet.SmsvoiceConfigurationSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceconfigurationset"
 
 smsvoiceconfigurationset.NewSmsvoiceConfigurationSet(scope Construct, id *string, config SmsvoiceConfigurationSetConfig) SmsvoiceConfigurationSet
 ```
@@ -503,7 +503,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.smsvoiceConfigurationSet.SmsvoiceConfigurationSet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceconfigurationset"
 
 smsvoiceconfigurationset.SmsvoiceConfigurationSet_IsConstruct(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.smsvoiceConfigurationSet.SmsvoiceConfigurationSet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceconfigurationset"
 
 smsvoiceconfigurationset.SmsvoiceConfigurationSet_IsTerraformElement(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ smsvoiceconfigurationset.SmsvoiceConfigurationSet_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.smsvoiceConfigurationSet.SmsvoiceConfigurationSet.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceconfigurationset"
 
 smsvoiceconfigurationset.SmsvoiceConfigurationSet_IsTerraformResource(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ smsvoiceconfigurationset.SmsvoiceConfigurationSet_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.smsvoiceConfigurationSet.SmsvoiceConfigurationSet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceconfigurationset"
 
 smsvoiceconfigurationset.SmsvoiceConfigurationSet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -946,7 +946,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.smsvoiceConfigurationSet.SmsvoiceConfigurationSetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceconfigurationset"
 
 &smsvoiceconfigurationset.SmsvoiceConfigurationSetConfig {
 	Connection: interface{},
@@ -1144,15 +1144,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.smsvoiceConfigurationSet.SmsvoiceConfigurationSetEventDestinations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceconfigurationset"
 
 &smsvoiceconfigurationset.SmsvoiceConfigurationSetEventDestinations {
-	CloudwatchLogsDestination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.smsvoiceConfigurationSet.SmsvoiceConfigurationSetEventDestinationsCloudwatchLogsDestination,
+	CloudwatchLogsDestination: github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3.smsvoiceConfigurationSet.SmsvoiceConfigurationSetEventDestinationsCloudwatchLogsDestination,
 	Enabled: interface{},
 	EventDestinationName: *string,
-	KinesisFirehoseDestination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.smsvoiceConfigurationSet.SmsvoiceConfigurationSetEventDestinationsKinesisFirehoseDestination,
+	KinesisFirehoseDestination: github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3.smsvoiceConfigurationSet.SmsvoiceConfigurationSetEventDestinationsKinesisFirehoseDestination,
 	MatchingEventTypes: *[]*string,
-	SnsDestination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.smsvoiceConfigurationSet.SmsvoiceConfigurationSetEventDestinationsSnsDestination,
+	SnsDestination: github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3.smsvoiceConfigurationSet.SmsvoiceConfigurationSetEventDestinationsSnsDestination,
 }
 ```
 
@@ -1260,7 +1260,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.smsvoiceConfigurationSet.SmsvoiceConfigurationSetEventDestinationsCloudwatchLogsDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceconfigurationset"
 
 &smsvoiceconfigurationset.SmsvoiceConfigurationSetEventDestinationsCloudwatchLogsDestination {
 	IamRoleArn: *string,
@@ -1310,7 +1310,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.smsvoiceConfigurationSet.SmsvoiceConfigurationSetEventDestinationsKinesisFirehoseDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceconfigurationset"
 
 &smsvoiceconfigurationset.SmsvoiceConfigurationSetEventDestinationsKinesisFirehoseDestination {
 	DeliveryStreamArn: *string,
@@ -1360,7 +1360,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.smsvoiceConfigurationSet.SmsvoiceConfigurationSetEventDestinationsSnsDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceconfigurationset"
 
 &smsvoiceconfigurationset.SmsvoiceConfigurationSetEventDestinationsSnsDestination {
 	TopicArn: *string,
@@ -1394,7 +1394,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.smsvoiceConfigurationSet.SmsvoiceConfigurationSetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceconfigurationset"
 
 &smsvoiceconfigurationset.SmsvoiceConfigurationSetTags {
 	Key: *string,
@@ -1450,7 +1450,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceConfigurationSet.SmsvoiceConfigurationSetEventDestinationsCloudwatchLogsDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceconfigurationset"
 
 smsvoiceconfigurationset.NewSmsvoiceConfigurationSetEventDestinationsCloudwatchLogsDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SmsvoiceConfigurationSetEventDestinationsCloudwatchLogsDestinationOutputReference
 ```
@@ -1757,7 +1757,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceConfigurationSet.SmsvoiceConfigurationSetEventDestinationsKinesisFirehoseDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceconfigurationset"
 
 smsvoiceconfigurationset.NewSmsvoiceConfigurationSetEventDestinationsKinesisFirehoseDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SmsvoiceConfigurationSetEventDestinationsKinesisFirehoseDestinationOutputReference
 ```
@@ -2064,7 +2064,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceConfigurationSet.SmsvoiceConfigurationSetEventDestinationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceconfigurationset"
 
 smsvoiceconfigurationset.NewSmsvoiceConfigurationSetEventDestinationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SmsvoiceConfigurationSetEventDestinationsList
 ```
@@ -2224,7 +2224,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceConfigurationSet.SmsvoiceConfigurationSetEventDestinationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceconfigurationset"
 
 smsvoiceconfigurationset.NewSmsvoiceConfigurationSetEventDestinationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SmsvoiceConfigurationSetEventDestinationsOutputReference
 ```
@@ -2704,7 +2704,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceConfigurationSet.SmsvoiceConfigurationSetEventDestinationsSnsDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceconfigurationset"
 
 smsvoiceconfigurationset.NewSmsvoiceConfigurationSetEventDestinationsSnsDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SmsvoiceConfigurationSetEventDestinationsSnsDestinationOutputReference
 ```
@@ -2982,7 +2982,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceConfigurationSet.SmsvoiceConfigurationSetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceconfigurationset"
 
 smsvoiceconfigurationset.NewSmsvoiceConfigurationSetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SmsvoiceConfigurationSetTagsList
 ```
@@ -3142,7 +3142,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceConfigurationSet.SmsvoiceConfigurationSetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceconfigurationset"
 
 smsvoiceconfigurationset.NewSmsvoiceConfigurationSetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SmsvoiceConfigurationSetTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftEndpointAuthorizations.DataAwsccRedshiftEndpointAuthorizations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftendpointauthorizations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftendpointauthorizations"
 
 dataawsccredshiftendpointauthorizations.NewDataAwsccRedshiftEndpointAuthorizations(scope Construct, id *string, config DataAwsccRedshiftEndpointAuthorizationsConfig) DataAwsccRedshiftEndpointAuthorizations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRedshiftEndpointAuthorizations.DataAwsccRedshiftEndpointAuthorizations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftendpointauthorizations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftendpointauthorizations"
 
 dataawsccredshiftendpointauthorizations.DataAwsccRedshiftEndpointAuthorizations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRedshiftEndpointAuthorizations.DataAwsccRedshiftEndpointAuthorizations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftendpointauthorizations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftendpointauthorizations"
 
 dataawsccredshiftendpointauthorizations.DataAwsccRedshiftEndpointAuthorizations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccredshiftendpointauthorizations.DataAwsccRedshiftEndpointAuthorizations_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRedshiftEndpointAuthorizations.DataAwsccRedshiftEndpointAuthorizations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftendpointauthorizations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftendpointauthorizations"
 
 dataawsccredshiftendpointauthorizations.DataAwsccRedshiftEndpointAuthorizations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccredshiftendpointauthorizations.DataAwsccRedshiftEndpointAuthorizations_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRedshiftEndpointAuthorizations.DataAwsccRedshiftEndpointAuthorizations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftendpointauthorizations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftendpointauthorizations"
 
 dataawsccredshiftendpointauthorizations.DataAwsccRedshiftEndpointAuthorizations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRedshiftEndpointAuthorizations.DataAwsccRedshiftEndpointAuthorizationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftendpointauthorizations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftendpointauthorizations"
 
 &dataawsccredshiftendpointauthorizations.DataAwsccRedshiftEndpointAuthorizationsConfig {
 	Connection: interface{},

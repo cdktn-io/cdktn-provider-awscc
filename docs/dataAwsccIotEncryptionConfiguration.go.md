@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotEncryptionConfiguration.DataAwsccIotEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotencryptionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotencryptionconfiguration"
 
 dataawscciotencryptionconfiguration.NewDataAwsccIotEncryptionConfiguration(scope Construct, id *string, config DataAwsccIotEncryptionConfigurationConfig) DataAwsccIotEncryptionConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotEncryptionConfiguration.DataAwsccIotEncryptionConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotencryptionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotencryptionconfiguration"
 
 dataawscciotencryptionconfiguration.DataAwsccIotEncryptionConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotEncryptionConfiguration.DataAwsccIotEncryptionConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotencryptionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotencryptionconfiguration"
 
 dataawscciotencryptionconfiguration.DataAwsccIotEncryptionConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotencryptionconfiguration.DataAwsccIotEncryptionConfiguration_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotEncryptionConfiguration.DataAwsccIotEncryptionConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotencryptionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotencryptionconfiguration"
 
 dataawscciotencryptionconfiguration.DataAwsccIotEncryptionConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotencryptionconfiguration.DataAwsccIotEncryptionConfiguration_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotEncryptionConfiguration.DataAwsccIotEncryptionConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotencryptionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotencryptionconfiguration"
 
 dataawscciotencryptionconfiguration.DataAwsccIotEncryptionConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotEncryptionConfiguration.DataAwsccIotEncryptionConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotencryptionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotencryptionconfiguration"
 
 &dataawscciotencryptionconfiguration.DataAwsccIotEncryptionConfigurationConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotEncryptionConfiguration.DataAwsccIotEncryptionConfigurationConfigurationDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotencryptionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotencryptionconfiguration"
 
 &dataawscciotencryptionconfiguration.DataAwsccIotEncryptionConfigurationConfigurationDetails {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotencrypt
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotEncryptionConfiguration.DataAwsccIotEncryptionConfigurationConfigurationDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotencryptionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotencryptionconfiguration"
 
 dataawscciotencryptionconfiguration.NewDataAwsccIotEncryptionConfigurationConfigurationDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotEncryptionConfigurationConfigurationDetailsOutputReference
 ```

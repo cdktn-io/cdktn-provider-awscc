@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIoteventsAlarmModels.DataAwsccIoteventsAlarmModels.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsalarmmodels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotevents/v3/dataawsccioteventsalarmmodels"
 
 dataawsccioteventsalarmmodels.NewDataAwsccIoteventsAlarmModels(scope Construct, id *string, config DataAwsccIoteventsAlarmModelsConfig) DataAwsccIoteventsAlarmModels
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIoteventsAlarmModels.DataAwsccIoteventsAlarmModels.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsalarmmodels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotevents/v3/dataawsccioteventsalarmmodels"
 
 dataawsccioteventsalarmmodels.DataAwsccIoteventsAlarmModels_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIoteventsAlarmModels.DataAwsccIoteventsAlarmModels.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsalarmmodels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotevents/v3/dataawsccioteventsalarmmodels"
 
 dataawsccioteventsalarmmodels.DataAwsccIoteventsAlarmModels_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccioteventsalarmmodels.DataAwsccIoteventsAlarmModels_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIoteventsAlarmModels.DataAwsccIoteventsAlarmModels.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsalarmmodels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotevents/v3/dataawsccioteventsalarmmodels"
 
 dataawsccioteventsalarmmodels.DataAwsccIoteventsAlarmModels_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccioteventsalarmmodels.DataAwsccIoteventsAlarmModels_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIoteventsAlarmModels.DataAwsccIoteventsAlarmModels.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsalarmmodels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotevents/v3/dataawsccioteventsalarmmodels"
 
 dataawsccioteventsalarmmodels.DataAwsccIoteventsAlarmModels_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIoteventsAlarmModels.DataAwsccIoteventsAlarmModelsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsalarmmodels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotevents/v3/dataawsccioteventsalarmmodels"
 
 &dataawsccioteventsalarmmodels.DataAwsccIoteventsAlarmModelsConfig {
 	Connection: interface{},

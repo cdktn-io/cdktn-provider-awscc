@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IpamPrefixListResolverTarget.DataAwsccEc2IpamPrefixListResolverTarget.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamprefixlistresolvertarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamprefixlistresolvertarget"
 
 dataawsccec2ipamprefixlistresolvertarget.NewDataAwsccEc2IpamPrefixListResolverTarget(scope Construct, id *string, config DataAwsccEc2IpamPrefixListResolverTargetConfig) DataAwsccEc2IpamPrefixListResolverTarget
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2IpamPrefixListResolverTarget.DataAwsccEc2IpamPrefixListResolverTarget.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamprefixlistresolvertarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamprefixlistresolvertarget"
 
 dataawsccec2ipamprefixlistresolvertarget.DataAwsccEc2IpamPrefixListResolverTarget_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2IpamPrefixListResolverTarget.DataAwsccEc2IpamPrefixListResolverTarget.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamprefixlistresolvertarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamprefixlistresolvertarget"
 
 dataawsccec2ipamprefixlistresolvertarget.DataAwsccEc2IpamPrefixListResolverTarget_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2ipamprefixlistresolvertarget.DataAwsccEc2IpamPrefixListResolverTarge
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2IpamPrefixListResolverTarget.DataAwsccEc2IpamPrefixListResolverTarget.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamprefixlistresolvertarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamprefixlistresolvertarget"
 
 dataawsccec2ipamprefixlistresolvertarget.DataAwsccEc2IpamPrefixListResolverTarget_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2ipamprefixlistresolvertarget.DataAwsccEc2IpamPrefixListResolverTarge
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2IpamPrefixListResolverTarget.DataAwsccEc2IpamPrefixListResolverTarget.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamprefixlistresolvertarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamprefixlistresolvertarget"
 
 dataawsccec2ipamprefixlistresolvertarget.DataAwsccEc2IpamPrefixListResolverTarget_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2IpamPrefixListResolverTarget.DataAwsccEc2IpamPrefixListResolverTargetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamprefixlistresolvertarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamprefixlistresolvertarget"
 
 &dataawsccec2ipamprefixlistresolvertarget.DataAwsccEc2IpamPrefixListResolverTargetConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2IpamPrefixListResolverTarget.DataAwsccEc2IpamPrefixListResolverTargetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamprefixlistresolvertarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamprefixlistresolvertarget"
 
 &dataawsccec2ipamprefixlistresolvertarget.DataAwsccEc2IpamPrefixListResolverTargetTags {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipampre
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IpamPrefixListResolverTarget.DataAwsccEc2IpamPrefixListResolverTargetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamprefixlistresolvertarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamprefixlistresolvertarget"
 
 dataawsccec2ipamprefixlistresolvertarget.NewDataAwsccEc2IpamPrefixListResolverTargetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2IpamPrefixListResolverTargetTagsList
 ```
@@ -995,7 +995,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IpamPrefixListResolverTarget.DataAwsccEc2IpamPrefixListResolverTargetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamprefixlistresolvertarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamprefixlistresolvertarget"
 
 dataawsccec2ipamprefixlistresolvertarget.NewDataAwsccEc2IpamPrefixListResolverTargetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2IpamPrefixListResolverTargetTagsOutputReference
 ```

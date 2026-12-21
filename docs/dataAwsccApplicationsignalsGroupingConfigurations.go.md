@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsGroupingConfigurations.DataAwsccApplicationsignalsGroupingConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsgroupingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsgroupingconfigurations"
 
 dataawsccapplicationsignalsgroupingconfigurations.NewDataAwsccApplicationsignalsGroupingConfigurations(scope Construct, id *string, config DataAwsccApplicationsignalsGroupingConfigurationsConfig) DataAwsccApplicationsignalsGroupingConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsGroupingConfigurations.DataAwsccApplicationsignalsGroupingConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsgroupingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsgroupingconfigurations"
 
 dataawsccapplicationsignalsgroupingconfigurations.DataAwsccApplicationsignalsGroupingConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsGroupingConfigurations.DataAwsccApplicationsignalsGroupingConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsgroupingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsgroupingconfigurations"
 
 dataawsccapplicationsignalsgroupingconfigurations.DataAwsccApplicationsignalsGroupingConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapplicationsignalsgroupingconfigurations.DataAwsccApplicationsignalsGro
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsGroupingConfigurations.DataAwsccApplicationsignalsGroupingConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsgroupingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsgroupingconfigurations"
 
 dataawsccapplicationsignalsgroupingconfigurations.DataAwsccApplicationsignalsGroupingConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapplicationsignalsgroupingconfigurations.DataAwsccApplicationsignalsGro
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsGroupingConfigurations.DataAwsccApplicationsignalsGroupingConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsgroupingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsgroupingconfigurations"
 
 dataawsccapplicationsignalsgroupingconfigurations.DataAwsccApplicationsignalsGroupingConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsGroupingConfigurations.DataAwsccApplicationsignalsGroupingConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsgroupingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsgroupingconfigurations"
 
 &dataawsccapplicationsignalsgroupingconfigurations.DataAwsccApplicationsignalsGroupingConfigurationsConfig {
 	Connection: interface{},

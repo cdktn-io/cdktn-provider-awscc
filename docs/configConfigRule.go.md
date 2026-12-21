@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConfigRule.ConfigConfigRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconfigrule"
 
 configconfigrule.NewConfigConfigRule(scope Construct, id *string, config ConfigConfigRuleConfig) ConfigConfigRule
 ```
@@ -536,7 +536,7 @@ func ResetScope()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.configConfigRule.ConfigConfigRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconfigrule"
 
 configconfigrule.ConfigConfigRule_IsConstruct(x interface{}) *bool
 ```
@@ -568,7 +568,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.configConfigRule.ConfigConfigRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconfigrule"
 
 configconfigrule.ConfigConfigRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -582,7 +582,7 @@ configconfigrule.ConfigConfigRule_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.configConfigRule.ConfigConfigRule.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconfigrule"
 
 configconfigrule.ConfigConfigRule_IsTerraformResource(x interface{}) *bool
 ```
@@ -596,7 +596,7 @@ configconfigrule.ConfigConfigRule_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.configConfigRule.ConfigConfigRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconfigrule"
 
 configconfigrule.ConfigConfigRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1034,7 +1034,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configConfigRule.ConfigConfigRuleCompliance.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconfigrule"
 
 &configconfigrule.ConfigConfigRuleCompliance {
 
@@ -1047,7 +1047,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configConfigRule.ConfigConfigRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconfigrule"
 
 &configconfigrule.ConfigConfigRuleConfig {
 	Connection: interface{},
@@ -1057,14 +1057,14 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Source: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.configConfigRule.ConfigConfigRuleSource,
-	Compliance: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.configConfigRule.ConfigConfigRuleCompliance,
+	Source: github.com/cdktn-io/cdktn-provider-awscc-go/config/v3.configConfigRule.ConfigConfigRuleSource,
+	Compliance: github.com/cdktn-io/cdktn-provider-awscc-go/config/v3.configConfigRule.ConfigConfigRuleCompliance,
 	ConfigRuleName: *string,
 	Description: *string,
 	EvaluationModes: interface{},
 	InputParameters: *string,
 	MaximumExecutionFrequency: *string,
-	Scope: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.configConfigRule.ConfigConfigRuleScope,
+	Scope: github.com/cdktn-io/cdktn-provider-awscc-go/config/v3.configConfigRule.ConfigConfigRuleScope,
 }
 ```
 
@@ -1290,7 +1290,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configConfigRule.ConfigConfigRuleEvaluationModes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconfigrule"
 
 &configconfigrule.ConfigConfigRuleEvaluationModes {
 	Mode: *string,
@@ -1324,7 +1324,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configConfigRule.ConfigConfigRuleScope.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconfigrule"
 
 &configconfigrule.ConfigConfigRuleScope {
 	ComplianceResourceId: *string,
@@ -1412,11 +1412,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configConfigRule.ConfigConfigRuleSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconfigrule"
 
 &configconfigrule.ConfigConfigRuleSource {
 	Owner: *string,
-	CustomPolicyDetails: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.configConfigRule.ConfigConfigRuleSourceCustomPolicyDetails,
+	CustomPolicyDetails: github.com/cdktn-io/cdktn-provider-awscc-go/config/v3.configConfigRule.ConfigConfigRuleSourceCustomPolicyDetails,
 	SourceDetails: interface{},
 	SourceIdentifier: *string,
 }
@@ -1504,7 +1504,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configConfigRule.ConfigConfigRuleSourceCustomPolicyDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconfigrule"
 
 &configconfigrule.ConfigConfigRuleSourceCustomPolicyDetails {
 	EnableDebugLogDelivery: interface{},
@@ -1572,7 +1572,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configConfigRule.ConfigConfigRuleSourceSourceDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconfigrule"
 
 &configconfigrule.ConfigConfigRuleSourceSourceDetails {
 	EventSource: *string,
@@ -1653,7 +1653,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConfigRule.ConfigConfigRuleComplianceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconfigrule"
 
 configconfigrule.NewConfigConfigRuleComplianceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConfigConfigRuleComplianceOutputReference
 ```
@@ -1913,7 +1913,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConfigRule.ConfigConfigRuleEvaluationModesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconfigrule"
 
 configconfigrule.NewConfigConfigRuleEvaluationModesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ConfigConfigRuleEvaluationModesList
 ```
@@ -2073,7 +2073,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConfigRule.ConfigConfigRuleEvaluationModesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconfigrule"
 
 configconfigrule.NewConfigConfigRuleEvaluationModesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ConfigConfigRuleEvaluationModesOutputReference
 ```
@@ -2369,7 +2369,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConfigRule.ConfigConfigRuleScopeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconfigrule"
 
 configconfigrule.NewConfigConfigRuleScopeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConfigConfigRuleScopeOutputReference
 ```
@@ -2734,7 +2734,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConfigRule.ConfigConfigRuleSourceCustomPolicyDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconfigrule"
 
 configconfigrule.NewConfigConfigRuleSourceCustomPolicyDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConfigConfigRuleSourceCustomPolicyDetailsOutputReference
 ```
@@ -3070,7 +3070,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConfigRule.ConfigConfigRuleSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconfigrule"
 
 configconfigrule.NewConfigConfigRuleSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConfigConfigRuleSourceOutputReference
 ```
@@ -3454,7 +3454,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConfigRule.ConfigConfigRuleSourceSourceDetailsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconfigrule"
 
 configconfigrule.NewConfigConfigRuleSourceSourceDetailsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ConfigConfigRuleSourceSourceDetailsList
 ```
@@ -3614,7 +3614,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConfigRule.ConfigConfigRuleSourceSourceDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconfigrule"
 
 configconfigrule.NewConfigConfigRuleSourceSourceDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ConfigConfigRuleSourceSourceDetailsOutputReference
 ```

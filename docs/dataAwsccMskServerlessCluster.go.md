@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMskServerlessCluster.DataAwsccMskServerlessCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlesscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlesscluster"
 
 dataawsccmskserverlesscluster.NewDataAwsccMskServerlessCluster(scope Construct, id *string, config DataAwsccMskServerlessClusterConfig) DataAwsccMskServerlessCluster
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMskServerlessCluster.DataAwsccMskServerlessCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlesscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlesscluster"
 
 dataawsccmskserverlesscluster.DataAwsccMskServerlessCluster_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMskServerlessCluster.DataAwsccMskServerlessCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlesscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlesscluster"
 
 dataawsccmskserverlesscluster.DataAwsccMskServerlessCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmskserverlesscluster.DataAwsccMskServerlessCluster_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMskServerlessCluster.DataAwsccMskServerlessCluster.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlesscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlesscluster"
 
 dataawsccmskserverlesscluster.DataAwsccMskServerlessCluster_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmskserverlesscluster.DataAwsccMskServerlessCluster_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMskServerlessCluster.DataAwsccMskServerlessCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlesscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlesscluster"
 
 dataawsccmskserverlesscluster.DataAwsccMskServerlessCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMskServerlessCluster.DataAwsccMskServerlessClusterClientAuthentication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlesscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlesscluster"
 
 &dataawsccmskserverlesscluster.DataAwsccMskServerlessClusterClientAuthentication {
 
@@ -690,7 +690,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverl
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMskServerlessCluster.DataAwsccMskServerlessClusterClientAuthenticationSasl.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlesscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlesscluster"
 
 &dataawsccmskserverlesscluster.DataAwsccMskServerlessClusterClientAuthenticationSasl {
 
@@ -703,7 +703,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverl
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMskServerlessCluster.DataAwsccMskServerlessClusterClientAuthenticationSaslIam.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlesscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlesscluster"
 
 &dataawsccmskserverlesscluster.DataAwsccMskServerlessClusterClientAuthenticationSaslIam {
 
@@ -716,7 +716,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverl
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMskServerlessCluster.DataAwsccMskServerlessClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlesscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlesscluster"
 
 &dataawsccmskserverlesscluster.DataAwsccMskServerlessClusterConfig {
 	Connection: interface{},
@@ -837,7 +837,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMskServerlessCluster.DataAwsccMskServerlessClusterVpcConfigs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlesscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlesscluster"
 
 &dataawsccmskserverlesscluster.DataAwsccMskServerlessClusterVpcConfigs {
 
@@ -852,7 +852,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverl
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMskServerlessCluster.DataAwsccMskServerlessClusterClientAuthenticationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlesscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlesscluster"
 
 dataawsccmskserverlesscluster.NewDataAwsccMskServerlessClusterClientAuthenticationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccMskServerlessClusterClientAuthenticationOutputReference
 ```
@@ -1112,7 +1112,7 @@ func InternalValue() DataAwsccMskServerlessClusterClientAuthentication
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMskServerlessCluster.DataAwsccMskServerlessClusterClientAuthenticationSaslIamOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlesscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlesscluster"
 
 dataawsccmskserverlesscluster.NewDataAwsccMskServerlessClusterClientAuthenticationSaslIamOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccMskServerlessClusterClientAuthenticationSaslIamOutputReference
 ```
@@ -1372,7 +1372,7 @@ func InternalValue() DataAwsccMskServerlessClusterClientAuthenticationSaslIam
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMskServerlessCluster.DataAwsccMskServerlessClusterClientAuthenticationSaslOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlesscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlesscluster"
 
 dataawsccmskserverlesscluster.NewDataAwsccMskServerlessClusterClientAuthenticationSaslOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccMskServerlessClusterClientAuthenticationSaslOutputReference
 ```
@@ -1632,7 +1632,7 @@ func InternalValue() DataAwsccMskServerlessClusterClientAuthenticationSasl
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMskServerlessCluster.DataAwsccMskServerlessClusterVpcConfigsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlesscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlesscluster"
 
 dataawsccmskserverlesscluster.NewDataAwsccMskServerlessClusterVpcConfigsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccMskServerlessClusterVpcConfigsList
 ```
@@ -1781,7 +1781,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMskServerlessCluster.DataAwsccMskServerlessClusterVpcConfigsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlesscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlesscluster"
 
 dataawsccmskserverlesscluster.NewDataAwsccMskServerlessClusterVpcConfigsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccMskServerlessClusterVpcConfigsOutputReference
 ```

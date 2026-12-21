@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebNetworkSettings.DataAwsccWorkspaceswebNetworkSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebnetworksettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebnetworksettings"
 
 dataawsccworkspaceswebnetworksettings.NewDataAwsccWorkspaceswebNetworkSettings(scope Construct, id *string, config DataAwsccWorkspaceswebNetworkSettingsConfig) DataAwsccWorkspaceswebNetworkSettings
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebNetworkSettings.DataAwsccWorkspaceswebNetworkSettings.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebnetworksettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebnetworksettings"
 
 dataawsccworkspaceswebnetworksettings.DataAwsccWorkspaceswebNetworkSettings_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebNetworkSettings.DataAwsccWorkspaceswebNetworkSettings.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebnetworksettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebnetworksettings"
 
 dataawsccworkspaceswebnetworksettings.DataAwsccWorkspaceswebNetworkSettings_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccworkspaceswebnetworksettings.DataAwsccWorkspaceswebNetworkSettings_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebNetworkSettings.DataAwsccWorkspaceswebNetworkSettings.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebnetworksettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebnetworksettings"
 
 dataawsccworkspaceswebnetworksettings.DataAwsccWorkspaceswebNetworkSettings_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccworkspaceswebnetworksettings.DataAwsccWorkspaceswebNetworkSettings_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebNetworkSettings.DataAwsccWorkspaceswebNetworkSettings.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebnetworksettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebnetworksettings"
 
 dataawsccworkspaceswebnetworksettings.DataAwsccWorkspaceswebNetworkSettings_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebNetworkSettings.DataAwsccWorkspaceswebNetworkSettingsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebnetworksettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebnetworksettings"
 
 &dataawsccworkspaceswebnetworksettings.DataAwsccWorkspaceswebNetworkSettingsConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebNetworkSettings.DataAwsccWorkspaceswebNetworkSettingsTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebnetworksettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebnetworksettings"
 
 &dataawsccworkspaceswebnetworksettings.DataAwsccWorkspaceswebNetworkSettingsTags {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaces
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebNetworkSettings.DataAwsccWorkspaceswebNetworkSettingsTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebnetworksettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebnetworksettings"
 
 dataawsccworkspaceswebnetworksettings.NewDataAwsccWorkspaceswebNetworkSettingsTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccWorkspaceswebNetworkSettingsTagsList
 ```
@@ -973,7 +973,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebNetworkSettings.DataAwsccWorkspaceswebNetworkSettingsTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebnetworksettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebnetworksettings"
 
 dataawsccworkspaceswebnetworksettings.NewDataAwsccWorkspaceswebNetworkSettingsTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccWorkspaceswebNetworkSettingsTagsOutputReference
 ```

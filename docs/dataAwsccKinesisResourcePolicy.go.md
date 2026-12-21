@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKinesisResourcePolicy.DataAwsccKinesisResourcePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/dataawscckinesisresourcepolicy"
 
 dataawscckinesisresourcepolicy.NewDataAwsccKinesisResourcePolicy(scope Construct, id *string, config DataAwsccKinesisResourcePolicyConfig) DataAwsccKinesisResourcePolicy
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccKinesisResourcePolicy.DataAwsccKinesisResourcePolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/dataawscckinesisresourcepolicy"
 
 dataawscckinesisresourcepolicy.DataAwsccKinesisResourcePolicy_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccKinesisResourcePolicy.DataAwsccKinesisResourcePolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/dataawscckinesisresourcepolicy"
 
 dataawscckinesisresourcepolicy.DataAwsccKinesisResourcePolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscckinesisresourcepolicy.DataAwsccKinesisResourcePolicy_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccKinesisResourcePolicy.DataAwsccKinesisResourcePolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/dataawscckinesisresourcepolicy"
 
 dataawscckinesisresourcepolicy.DataAwsccKinesisResourcePolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscckinesisresourcepolicy.DataAwsccKinesisResourcePolicy_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccKinesisResourcePolicy.DataAwsccKinesisResourcePolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/dataawscckinesisresourcepolicy"
 
 dataawscckinesisresourcepolicy.DataAwsccKinesisResourcePolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -644,7 +644,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKinesisResourcePolicy.DataAwsccKinesisResourcePolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/dataawscckinesisresourcepolicy"
 
 &dataawscckinesisresourcepolicy.DataAwsccKinesisResourcePolicyConfig {
 	Connection: interface{},

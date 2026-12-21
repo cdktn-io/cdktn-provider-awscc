@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotfleetwiseStateTemplate.DataAwsccIotfleetwiseStateTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetwisestatetemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/dataawscciotfleetwisestatetemplate"
 
 dataawscciotfleetwisestatetemplate.NewDataAwsccIotfleetwiseStateTemplate(scope Construct, id *string, config DataAwsccIotfleetwiseStateTemplateConfig) DataAwsccIotfleetwiseStateTemplate
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotfleetwiseStateTemplate.DataAwsccIotfleetwiseStateTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetwisestatetemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/dataawscciotfleetwisestatetemplate"
 
 dataawscciotfleetwisestatetemplate.DataAwsccIotfleetwiseStateTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotfleetwiseStateTemplate.DataAwsccIotfleetwiseStateTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetwisestatetemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/dataawscciotfleetwisestatetemplate"
 
 dataawscciotfleetwisestatetemplate.DataAwsccIotfleetwiseStateTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotfleetwisestatetemplate.DataAwsccIotfleetwiseStateTemplate_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotfleetwiseStateTemplate.DataAwsccIotfleetwiseStateTemplate.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetwisestatetemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/dataawscciotfleetwisestatetemplate"
 
 dataawscciotfleetwisestatetemplate.DataAwsccIotfleetwiseStateTemplate_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotfleetwisestatetemplate.DataAwsccIotfleetwiseStateTemplate_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotfleetwiseStateTemplate.DataAwsccIotfleetwiseStateTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetwisestatetemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/dataawscciotfleetwisestatetemplate"
 
 dataawscciotfleetwisestatetemplate.DataAwsccIotfleetwiseStateTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotfleetwiseStateTemplate.DataAwsccIotfleetwiseStateTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetwisestatetemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/dataawscciotfleetwisestatetemplate"
 
 &dataawscciotfleetwisestatetemplate.DataAwsccIotfleetwiseStateTemplateConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotfleetwiseStateTemplate.DataAwsccIotfleetwiseStateTemplateTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetwisestatetemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/dataawscciotfleetwisestatetemplate"
 
 &dataawscciotfleetwisestatetemplate.DataAwsccIotfleetwiseStateTemplateTags {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetwi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotfleetwiseStateTemplate.DataAwsccIotfleetwiseStateTemplateTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetwisestatetemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/dataawscciotfleetwisestatetemplate"
 
 dataawscciotfleetwisestatetemplate.NewDataAwsccIotfleetwiseStateTemplateTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotfleetwiseStateTemplateTagsList
 ```
@@ -1028,7 +1028,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotfleetwiseStateTemplate.DataAwsccIotfleetwiseStateTemplateTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetwisestatetemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/dataawscciotfleetwisestatetemplate"
 
 dataawscciotfleetwisestatetemplate.NewDataAwsccIotfleetwiseStateTemplateTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotfleetwiseStateTemplateTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccVpclatticeAccessLogSubscription.DataAwsccVpclatticeAccessLogSubscription.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeaccesslogsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeaccesslogsubscription"
 
 dataawsccvpclatticeaccesslogsubscription.NewDataAwsccVpclatticeAccessLogSubscription(scope Construct, id *string, config DataAwsccVpclatticeAccessLogSubscriptionConfig) DataAwsccVpclatticeAccessLogSubscription
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccVpclatticeAccessLogSubscription.DataAwsccVpclatticeAccessLogSubscription.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeaccesslogsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeaccesslogsubscription"
 
 dataawsccvpclatticeaccesslogsubscription.DataAwsccVpclatticeAccessLogSubscription_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccVpclatticeAccessLogSubscription.DataAwsccVpclatticeAccessLogSubscription.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeaccesslogsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeaccesslogsubscription"
 
 dataawsccvpclatticeaccesslogsubscription.DataAwsccVpclatticeAccessLogSubscription_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccvpclatticeaccesslogsubscription.DataAwsccVpclatticeAccessLogSubscriptio
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccVpclatticeAccessLogSubscription.DataAwsccVpclatticeAccessLogSubscription.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeaccesslogsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeaccesslogsubscription"
 
 dataawsccvpclatticeaccesslogsubscription.DataAwsccVpclatticeAccessLogSubscription_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccvpclatticeaccesslogsubscription.DataAwsccVpclatticeAccessLogSubscriptio
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccVpclatticeAccessLogSubscription.DataAwsccVpclatticeAccessLogSubscription.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeaccesslogsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeaccesslogsubscription"
 
 dataawsccvpclatticeaccesslogsubscription.DataAwsccVpclatticeAccessLogSubscription_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccVpclatticeAccessLogSubscription.DataAwsccVpclatticeAccessLogSubscriptionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeaccesslogsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeaccesslogsubscription"
 
 &dataawsccvpclatticeaccesslogsubscription.DataAwsccVpclatticeAccessLogSubscriptionConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccVpclatticeAccessLogSubscription.DataAwsccVpclatticeAccessLogSubscriptionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeaccesslogsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeaccesslogsubscription"
 
 &dataawsccvpclatticeaccesslogsubscription.DataAwsccVpclatticeAccessLogSubscriptionTags {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclattice
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccVpclatticeAccessLogSubscription.DataAwsccVpclatticeAccessLogSubscriptionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeaccesslogsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeaccesslogsubscription"
 
 dataawsccvpclatticeaccesslogsubscription.NewDataAwsccVpclatticeAccessLogSubscriptionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccVpclatticeAccessLogSubscriptionTagsList
 ```
@@ -995,7 +995,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccVpclatticeAccessLogSubscription.DataAwsccVpclatticeAccessLogSubscriptionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeaccesslogsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeaccesslogsubscription"
 
 dataawsccvpclatticeaccesslogsubscription.NewDataAwsccVpclatticeAccessLogSubscriptionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccVpclatticeAccessLogSubscriptionTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstance.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessinstance"
 
 ec2verifiedaccessinstance.NewEc2VerifiedAccessInstance(scope Construct, id *string, config Ec2VerifiedAccessInstanceConfig) Ec2VerifiedAccessInstance
 ```
@@ -523,7 +523,7 @@ func ResetVerifiedAccessTrustProviders()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstance.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessinstance"
 
 ec2verifiedaccessinstance.Ec2VerifiedAccessInstance_IsConstruct(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstance.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessinstance"
 
 ec2verifiedaccessinstance.Ec2VerifiedAccessInstance_IsTerraformElement(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ ec2verifiedaccessinstance.Ec2VerifiedAccessInstance_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstance.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessinstance"
 
 ec2verifiedaccessinstance.Ec2VerifiedAccessInstance_IsTerraformResource(x interface{}) *bool
 ```
@@ -583,7 +583,7 @@ ec2verifiedaccessinstance.Ec2VerifiedAccessInstance_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstance.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessinstance"
 
 ec2verifiedaccessinstance.Ec2VerifiedAccessInstance_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1021,7 +1021,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessinstance"
 
 &ec2verifiedaccessinstance.Ec2VerifiedAccessInstanceConfig {
 	Connection: interface{},
@@ -1034,7 +1034,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessin
 	CidrEndpointsCustomSubDomain: *string,
 	Description: *string,
 	FipsEnabled: interface{},
-	LoggingConfigurations: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceLoggingConfigurations,
+	LoggingConfigurations: github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceLoggingConfigurations,
 	Tags: interface{},
 	VerifiedAccessTrustProviderIds: *[]*string,
 	VerifiedAccessTrustProviders: interface{},
@@ -1235,14 +1235,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceLoggingConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessinstance"
 
 &ec2verifiedaccessinstance.Ec2VerifiedAccessInstanceLoggingConfigurations {
-	CloudwatchLogs: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceLoggingConfigurationsCloudwatchLogs,
+	CloudwatchLogs: github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceLoggingConfigurationsCloudwatchLogs,
 	IncludeTrustContext: interface{},
-	KinesisDataFirehose: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceLoggingConfigurationsKinesisDataFirehose,
+	KinesisDataFirehose: github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceLoggingConfigurationsKinesisDataFirehose,
 	LogVersion: *string,
-	S3: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceLoggingConfigurationsS3,
+	S3: github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceLoggingConfigurationsS3,
 }
 ```
 
@@ -1333,7 +1333,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceLoggingConfigurationsCloudwatchLogs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessinstance"
 
 &ec2verifiedaccessinstance.Ec2VerifiedAccessInstanceLoggingConfigurationsCloudwatchLogs {
 	Enabled: interface{},
@@ -1383,7 +1383,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceLoggingConfigurationsKinesisDataFirehose.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessinstance"
 
 &ec2verifiedaccessinstance.Ec2VerifiedAccessInstanceLoggingConfigurationsKinesisDataFirehose {
 	DeliveryStream: *string,
@@ -1433,7 +1433,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceLoggingConfigurationsS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessinstance"
 
 &ec2verifiedaccessinstance.Ec2VerifiedAccessInstanceLoggingConfigurationsS3 {
 	BucketName: *string,
@@ -1515,7 +1515,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessinstance"
 
 &ec2verifiedaccessinstance.Ec2VerifiedAccessInstanceTags {
 	Key: *string,
@@ -1569,7 +1569,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceVerifiedAccessTrustProviders.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessinstance"
 
 &ec2verifiedaccessinstance.Ec2VerifiedAccessInstanceVerifiedAccessTrustProviders {
 	Description: *string,
@@ -1669,7 +1669,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceLoggingConfigurationsCloudwatchLogsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessinstance"
 
 ec2verifiedaccessinstance.NewEc2VerifiedAccessInstanceLoggingConfigurationsCloudwatchLogsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2VerifiedAccessInstanceLoggingConfigurationsCloudwatchLogsOutputReference
 ```
@@ -1976,7 +1976,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceLoggingConfigurationsKinesisDataFirehoseOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessinstance"
 
 ec2verifiedaccessinstance.NewEc2VerifiedAccessInstanceLoggingConfigurationsKinesisDataFirehoseOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2VerifiedAccessInstanceLoggingConfigurationsKinesisDataFirehoseOutputReference
 ```
@@ -2283,7 +2283,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceLoggingConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessinstance"
 
 ec2verifiedaccessinstance.NewEc2VerifiedAccessInstanceLoggingConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2VerifiedAccessInstanceLoggingConfigurationsOutputReference
 ```
@@ -2716,7 +2716,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceLoggingConfigurationsS3OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessinstance"
 
 ec2verifiedaccessinstance.NewEc2VerifiedAccessInstanceLoggingConfigurationsS3OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2VerifiedAccessInstanceLoggingConfigurationsS3OutputReference
 ```
@@ -3081,7 +3081,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessinstance"
 
 ec2verifiedaccessinstance.NewEc2VerifiedAccessInstanceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2VerifiedAccessInstanceTagsList
 ```
@@ -3241,7 +3241,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessinstance"
 
 ec2verifiedaccessinstance.NewEc2VerifiedAccessInstanceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2VerifiedAccessInstanceTagsOutputReference
 ```
@@ -3566,7 +3566,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceVerifiedAccessTrustProvidersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessinstance"
 
 ec2verifiedaccessinstance.NewEc2VerifiedAccessInstanceVerifiedAccessTrustProvidersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2VerifiedAccessInstanceVerifiedAccessTrustProvidersList
 ```
@@ -3726,7 +3726,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessInstance.Ec2VerifiedAccessInstanceVerifiedAccessTrustProvidersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessinstance"
 
 ec2verifiedaccessinstance.NewEc2VerifiedAccessInstanceVerifiedAccessTrustProvidersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2VerifiedAccessInstanceVerifiedAccessTrustProvidersOutputReference
 ```

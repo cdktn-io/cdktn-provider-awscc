@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 sagemakeraiworkloadconfig.NewSagemakerAiWorkloadConfig(scope Construct, id *string, config SagemakerAiWorkloadConfigConfig) SagemakerAiWorkloadConfig
 ```
@@ -495,7 +495,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfig.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 sagemakeraiworkloadconfig.SagemakerAiWorkloadConfig_IsConstruct(x interface{}) *bool
 ```
@@ -527,7 +527,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfig.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 sagemakeraiworkloadconfig.SagemakerAiWorkloadConfig_IsTerraformElement(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ sagemakeraiworkloadconfig.SagemakerAiWorkloadConfig_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfig.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 sagemakeraiworkloadconfig.SagemakerAiWorkloadConfig_IsTerraformResource(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ sagemakeraiworkloadconfig.SagemakerAiWorkloadConfig_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfig.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 sagemakeraiworkloadconfig.SagemakerAiWorkloadConfig_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -905,10 +905,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigAiWorkloadConfigs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 &sagemakeraiworkloadconfig.SagemakerAiWorkloadConfigAiWorkloadConfigs {
-	WorkloadSpec: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigAiWorkloadConfigsWorkloadSpec,
+	WorkloadSpec: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigAiWorkloadConfigsWorkloadSpec,
 }
 ```
 
@@ -939,7 +939,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigAiWorkloadConfigsWorkloadSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 &sagemakeraiworkloadconfig.SagemakerAiWorkloadConfigAiWorkloadConfigsWorkloadSpec {
 	Inline: *string,
@@ -975,7 +975,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 &sagemakeraiworkloadconfig.SagemakerAiWorkloadConfigConfig {
 	Connection: interface{},
@@ -986,8 +986,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkload
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	AiWorkloadConfigName: *string,
-	AiWorkloadConfigs: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigAiWorkloadConfigs,
-	DatasetConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigDatasetConfig,
+	AiWorkloadConfigs: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigAiWorkloadConfigs,
+	DatasetConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigDatasetConfig,
 	Tags: interface{},
 }
 ```
@@ -1143,7 +1143,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigDatasetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 &sagemakeraiworkloadconfig.SagemakerAiWorkloadConfigDatasetConfig {
 	InputDataConfig: interface{},
@@ -1177,11 +1177,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigDatasetConfigInputDataConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 &sagemakeraiworkloadconfig.SagemakerAiWorkloadConfigDatasetConfigInputDataConfig {
 	ChannelName: *string,
-	DataSource: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigDatasetConfigInputDataConfigDataSource,
+	DataSource: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigDatasetConfigInputDataConfigDataSource,
 }
 ```
 
@@ -1227,10 +1227,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigDatasetConfigInputDataConfigDataSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 &sagemakeraiworkloadconfig.SagemakerAiWorkloadConfigDatasetConfigInputDataConfigDataSource {
-	S3DataSource: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigDatasetConfigInputDataConfigDataSourceS3DataSource,
+	S3DataSource: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigDatasetConfigInputDataConfigDataSourceS3DataSource,
 }
 ```
 
@@ -1261,7 +1261,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigDatasetConfigInputDataConfigDataSourceS3DataSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 &sagemakeraiworkloadconfig.SagemakerAiWorkloadConfigDatasetConfigInputDataConfigDataSourceS3DataSource {
 	S3Uri: *string,
@@ -1295,7 +1295,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 &sagemakeraiworkloadconfig.SagemakerAiWorkloadConfigTags {
 	Key: *string,
@@ -1347,7 +1347,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigAiWorkloadConfigsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 sagemakeraiworkloadconfig.NewSagemakerAiWorkloadConfigAiWorkloadConfigsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerAiWorkloadConfigAiWorkloadConfigsOutputReference
 ```
@@ -1638,7 +1638,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigAiWorkloadConfigsWorkloadSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 sagemakeraiworkloadconfig.NewSagemakerAiWorkloadConfigAiWorkloadConfigsWorkloadSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerAiWorkloadConfigAiWorkloadConfigsWorkloadSpecOutputReference
 ```
@@ -1916,7 +1916,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigDatasetConfigInputDataConfigDataSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 sagemakeraiworkloadconfig.NewSagemakerAiWorkloadConfigDatasetConfigInputDataConfigDataSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerAiWorkloadConfigDatasetConfigInputDataConfigDataSourceOutputReference
 ```
@@ -2207,7 +2207,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigDatasetConfigInputDataConfigDataSourceS3DataSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 sagemakeraiworkloadconfig.NewSagemakerAiWorkloadConfigDatasetConfigInputDataConfigDataSourceS3DataSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerAiWorkloadConfigDatasetConfigInputDataConfigDataSourceS3DataSourceOutputReference
 ```
@@ -2485,7 +2485,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigDatasetConfigInputDataConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 sagemakeraiworkloadconfig.NewSagemakerAiWorkloadConfigDatasetConfigInputDataConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerAiWorkloadConfigDatasetConfigInputDataConfigList
 ```
@@ -2645,7 +2645,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigDatasetConfigInputDataConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 sagemakeraiworkloadconfig.NewSagemakerAiWorkloadConfigDatasetConfigInputDataConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerAiWorkloadConfigDatasetConfigInputDataConfigOutputReference
 ```
@@ -2983,7 +2983,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigDatasetConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 sagemakeraiworkloadconfig.NewSagemakerAiWorkloadConfigDatasetConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerAiWorkloadConfigDatasetConfigOutputReference
 ```
@@ -3274,7 +3274,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 sagemakeraiworkloadconfig.NewSagemakerAiWorkloadConfigTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerAiWorkloadConfigTagsList
 ```
@@ -3434,7 +3434,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerAiWorkloadConfig.SagemakerAiWorkloadConfigTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraiworkloadconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraiworkloadconfig"
 
 sagemakeraiworkloadconfig.NewSagemakerAiWorkloadConfigTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerAiWorkloadConfigTagsOutputReference
 ```

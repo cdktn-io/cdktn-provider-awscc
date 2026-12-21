@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.databrewRuleset.DatabrewRuleset.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewruleset"
 
 databrewruleset.NewDatabrewRuleset(scope Construct, id *string, config DatabrewRulesetConfig) DatabrewRuleset
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.databrewRuleset.DatabrewRuleset.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewruleset"
 
 databrewruleset.DatabrewRuleset_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.databrewRuleset.DatabrewRuleset.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewruleset"
 
 databrewruleset.DatabrewRuleset_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ databrewruleset.DatabrewRuleset_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.databrewRuleset.DatabrewRuleset.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewruleset"
 
 databrewruleset.DatabrewRuleset_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ databrewruleset.DatabrewRuleset_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.databrewRuleset.DatabrewRuleset.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewruleset"
 
 databrewruleset.DatabrewRuleset_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -885,7 +885,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.databrewRuleset.DatabrewRulesetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewruleset"
 
 &databrewruleset.DatabrewRulesetConfig {
 	Connection: interface{},
@@ -1065,7 +1065,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.databrewRuleset.DatabrewRulesetRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewruleset"
 
 &databrewruleset.DatabrewRulesetRules {
 	CheckExpression: *string,
@@ -1073,7 +1073,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
 	ColumnSelectors: interface{},
 	Disabled: interface{},
 	SubstitutionMap: interface{},
-	Threshold: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.databrewRuleset.DatabrewRulesetRulesThreshold,
+	Threshold: github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3.databrewRuleset.DatabrewRulesetRulesThreshold,
 }
 ```
 
@@ -1173,7 +1173,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.databrewRuleset.DatabrewRulesetRulesColumnSelectors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewruleset"
 
 &databrewruleset.DatabrewRulesetRulesColumnSelectors {
 	Name: *string,
@@ -1223,7 +1223,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.databrewRuleset.DatabrewRulesetRulesSubstitutionMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewruleset"
 
 &databrewruleset.DatabrewRulesetRulesSubstitutionMap {
 	Value: *string,
@@ -1273,7 +1273,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.databrewRuleset.DatabrewRulesetRulesThreshold.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewruleset"
 
 &databrewruleset.DatabrewRulesetRulesThreshold {
 	Type: *string,
@@ -1339,7 +1339,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.databrewRuleset.DatabrewRulesetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewruleset"
 
 &databrewruleset.DatabrewRulesetTags {
 	Key: *string,
@@ -1387,7 +1387,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.databrewRuleset.DatabrewRulesetRulesColumnSelectorsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewruleset"
 
 databrewruleset.NewDatabrewRulesetRulesColumnSelectorsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatabrewRulesetRulesColumnSelectorsList
 ```
@@ -1547,7 +1547,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.databrewRuleset.DatabrewRulesetRulesColumnSelectorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewruleset"
 
 databrewruleset.NewDatabrewRulesetRulesColumnSelectorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatabrewRulesetRulesColumnSelectorsOutputReference
 ```
@@ -1872,7 +1872,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.databrewRuleset.DatabrewRulesetRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewruleset"
 
 databrewruleset.NewDatabrewRulesetRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatabrewRulesetRulesList
 ```
@@ -2032,7 +2032,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.databrewRuleset.DatabrewRulesetRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewruleset"
 
 databrewruleset.NewDatabrewRulesetRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatabrewRulesetRulesOutputReference
 ```
@@ -2498,7 +2498,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.databrewRuleset.DatabrewRulesetRulesSubstitutionMapList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewruleset"
 
 databrewruleset.NewDatabrewRulesetRulesSubstitutionMapList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatabrewRulesetRulesSubstitutionMapList
 ```
@@ -2658,7 +2658,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.databrewRuleset.DatabrewRulesetRulesSubstitutionMapOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewruleset"
 
 databrewruleset.NewDatabrewRulesetRulesSubstitutionMapOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatabrewRulesetRulesSubstitutionMapOutputReference
 ```
@@ -2983,7 +2983,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.databrewRuleset.DatabrewRulesetRulesThresholdOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewruleset"
 
 databrewruleset.NewDatabrewRulesetRulesThresholdOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatabrewRulesetRulesThresholdOutputReference
 ```
@@ -3319,7 +3319,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.databrewRuleset.DatabrewRulesetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewruleset"
 
 databrewruleset.NewDatabrewRulesetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatabrewRulesetTagsList
 ```
@@ -3479,7 +3479,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.databrewRuleset.DatabrewRulesetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewruleset"
 
 databrewruleset.NewDatabrewRulesetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatabrewRulesetTagsOutputReference
 ```

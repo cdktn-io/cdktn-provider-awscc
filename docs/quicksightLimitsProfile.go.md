@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightLimitsProfile.QuicksightLimitsProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightlimitsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightlimitsprofile"
 
 quicksightlimitsprofile.NewQuicksightLimitsProfile(scope Construct, id *string, config QuicksightLimitsProfileConfig) QuicksightLimitsProfile
 ```
@@ -455,7 +455,7 @@ func ResetDescription()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.quicksightLimitsProfile.QuicksightLimitsProfile.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightlimitsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightlimitsprofile"
 
 quicksightlimitsprofile.QuicksightLimitsProfile_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.quicksightLimitsProfile.QuicksightLimitsProfile.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightlimitsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightlimitsprofile"
 
 quicksightlimitsprofile.QuicksightLimitsProfile_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ quicksightlimitsprofile.QuicksightLimitsProfile_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.quicksightLimitsProfile.QuicksightLimitsProfile.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightlimitsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightlimitsprofile"
 
 quicksightlimitsprofile.QuicksightLimitsProfile_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ quicksightlimitsprofile.QuicksightLimitsProfile_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.quicksightLimitsProfile.QuicksightLimitsProfile.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightlimitsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightlimitsprofile"
 
 quicksightlimitsprofile.QuicksightLimitsProfile_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -887,7 +887,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightLimitsProfile.QuicksightLimitsProfileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightlimitsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightlimitsprofile"
 
 &quicksightlimitsprofile.QuicksightLimitsProfileConfig {
 	Connection: interface{},
@@ -1045,7 +1045,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightLimitsProfile.QuicksightLimitsProfileResourceLimits.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightlimitsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightlimitsprofile"
 
 &quicksightlimitsprofile.QuicksightLimitsProfileResourceLimits {
 	MaxValue: *f64,
@@ -1093,7 +1093,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightLimitsProfile.QuicksightLimitsProfileResourceLimitsMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightlimitsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightlimitsprofile"
 
 quicksightlimitsprofile.NewQuicksightLimitsProfileResourceLimitsMap(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightLimitsProfileResourceLimitsMap
 ```
@@ -1240,7 +1240,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightLimitsProfile.QuicksightLimitsProfileResourceLimitsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightlimitsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightlimitsprofile"
 
 quicksightlimitsprofile.NewQuicksightLimitsProfileResourceLimitsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectKey *string) QuicksightLimitsProfileResourceLimitsOutputReference
 ```

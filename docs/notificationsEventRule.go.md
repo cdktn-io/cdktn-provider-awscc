@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.notificationsEventRule.NotificationsEventRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationseventrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationseventrule"
 
 notificationseventrule.NewNotificationsEventRule(scope Construct, id *string, config NotificationsEventRuleConfig) NotificationsEventRule
 ```
@@ -442,7 +442,7 @@ func ResetEventPattern()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.notificationsEventRule.NotificationsEventRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationseventrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationseventrule"
 
 notificationseventrule.NotificationsEventRule_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.notificationsEventRule.NotificationsEventRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationseventrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationseventrule"
 
 notificationseventrule.NotificationsEventRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ notificationseventrule.NotificationsEventRule_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.notificationsEventRule.NotificationsEventRule.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationseventrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationseventrule"
 
 notificationseventrule.NotificationsEventRule_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ notificationseventrule.NotificationsEventRule_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.notificationsEventRule.NotificationsEventRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationseventrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationseventrule"
 
 notificationseventrule.NotificationsEventRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -896,7 +896,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.notificationsEventRule.NotificationsEventRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationseventrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationseventrule"
 
 &notificationseventrule.NotificationsEventRuleConfig {
 	Connection: interface{},
@@ -1068,7 +1068,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.notificationsEventRule.NotificationsEventRuleStatusSummaryByRegion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationseventrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationseventrule"
 
 &notificationseventrule.NotificationsEventRuleStatusSummaryByRegion {
 
@@ -1083,7 +1083,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationseventr
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.notificationsEventRule.NotificationsEventRuleStatusSummaryByRegionMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationseventrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationseventrule"
 
 notificationseventrule.NewNotificationsEventRuleStatusSummaryByRegionMap(terraformResource IInterpolatingParent, terraformAttribute *string) NotificationsEventRuleStatusSummaryByRegionMap
 ```
@@ -1219,7 +1219,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.notificationsEventRule.NotificationsEventRuleStatusSummaryByRegionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationseventrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationseventrule"
 
 notificationseventrule.NewNotificationsEventRuleStatusSummaryByRegionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectKey *string) NotificationsEventRuleStatusSummaryByRegionOutputReference
 ```

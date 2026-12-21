@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.guarddutyCustomDetectionRuleAssociation.GuarddutyCustomDetectionRuleAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutycustomdetectionruleassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutycustomdetectionruleassociation"
 
 guarddutycustomdetectionruleassociation.NewGuarddutyCustomDetectionRuleAssociation(scope Construct, id *string, config GuarddutyCustomDetectionRuleAssociationConfig) GuarddutyCustomDetectionRuleAssociation
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.guarddutyCustomDetectionRuleAssociation.GuarddutyCustomDetectionRuleAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutycustomdetectionruleassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutycustomdetectionruleassociation"
 
 guarddutycustomdetectionruleassociation.GuarddutyCustomDetectionRuleAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.guarddutyCustomDetectionRuleAssociation.GuarddutyCustomDetectionRuleAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutycustomdetectionruleassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutycustomdetectionruleassociation"
 
 guarddutycustomdetectionruleassociation.GuarddutyCustomDetectionRuleAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ guarddutycustomdetectionruleassociation.GuarddutyCustomDetectionRuleAssociation_
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.guarddutyCustomDetectionRuleAssociation.GuarddutyCustomDetectionRuleAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutycustomdetectionruleassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutycustomdetectionruleassociation"
 
 guarddutycustomdetectionruleassociation.GuarddutyCustomDetectionRuleAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ guarddutycustomdetectionruleassociation.GuarddutyCustomDetectionRuleAssociation_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.guarddutyCustomDetectionRuleAssociation.GuarddutyCustomDetectionRuleAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutycustomdetectionruleassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutycustomdetectionruleassociation"
 
 guarddutycustomdetectionruleassociation.GuarddutyCustomDetectionRuleAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -876,7 +876,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.guarddutyCustomDetectionRuleAssociation.GuarddutyCustomDetectionRuleAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutycustomdetectionruleassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutycustomdetectionruleassociation"
 
 &guarddutycustomdetectionruleassociation.GuarddutyCustomDetectionRuleAssociationConfig {
 	Connection: interface{},
@@ -1026,7 +1026,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.guarddutyCustomDetectionRuleAssociation.GuarddutyCustomDetectionRuleAssociationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutycustomdetectionruleassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutycustomdetectionruleassociation"
 
 &guarddutycustomdetectionruleassociation.GuarddutyCustomDetectionRuleAssociationTags {
 	Key: *string,
@@ -1074,7 +1074,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.guarddutyCustomDetectionRuleAssociation.GuarddutyCustomDetectionRuleAssociationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutycustomdetectionruleassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutycustomdetectionruleassociation"
 
 guarddutycustomdetectionruleassociation.NewGuarddutyCustomDetectionRuleAssociationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GuarddutyCustomDetectionRuleAssociationTagsList
 ```
@@ -1234,7 +1234,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.guarddutyCustomDetectionRuleAssociation.GuarddutyCustomDetectionRuleAssociationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutycustomdetectionruleassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutycustomdetectionruleassociation"
 
 guarddutycustomdetectionruleassociation.NewGuarddutyCustomDetectionRuleAssociationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GuarddutyCustomDetectionRuleAssociationTagsOutputReference
 ```

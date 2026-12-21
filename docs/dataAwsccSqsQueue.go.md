@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSqsQueue.DataAwsccSqsQueue.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsqsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sqs/v3/dataawsccsqsqueue"
 
 dataawsccsqsqueue.NewDataAwsccSqsQueue(scope Construct, id *string, config DataAwsccSqsQueueConfig) DataAwsccSqsQueue
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSqsQueue.DataAwsccSqsQueue.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsqsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sqs/v3/dataawsccsqsqueue"
 
 dataawsccsqsqueue.DataAwsccSqsQueue_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSqsQueue.DataAwsccSqsQueue.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsqsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sqs/v3/dataawsccsqsqueue"
 
 dataawsccsqsqueue.DataAwsccSqsQueue_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsqsqueue.DataAwsccSqsQueue_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSqsQueue.DataAwsccSqsQueue.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsqsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sqs/v3/dataawsccsqsqueue"
 
 dataawsccsqsqueue.DataAwsccSqsQueue_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsqsqueue.DataAwsccSqsQueue_IsTerraformDataSource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSqsQueue.DataAwsccSqsQueue.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsqsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sqs/v3/dataawsccsqsqueue"
 
 dataawsccsqsqueue.DataAwsccSqsQueue_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -820,7 +820,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSqsQueue.DataAwsccSqsQueueConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsqsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sqs/v3/dataawsccsqsqueue"
 
 &dataawsccsqsqueue.DataAwsccSqsQueueConfig {
 	Connection: interface{},
@@ -941,7 +941,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSqsQueue.DataAwsccSqsQueueTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsqsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sqs/v3/dataawsccsqsqueue"
 
 &dataawsccsqsqueue.DataAwsccSqsQueueTags {
 
@@ -956,7 +956,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsqsqueue"
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSqsQueue.DataAwsccSqsQueueTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsqsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sqs/v3/dataawsccsqsqueue"
 
 dataawsccsqsqueue.NewDataAwsccSqsQueueTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSqsQueueTagsList
 ```
@@ -1105,7 +1105,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSqsQueue.DataAwsccSqsQueueTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsqsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sqs/v3/dataawsccsqsqueue"
 
 dataawsccsqsqueue.NewDataAwsccSqsQueueTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSqsQueueTagsOutputReference
 ```

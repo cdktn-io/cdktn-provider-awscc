@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCertificatemanagerAcmeExternalAccountBindings.DataAwsccCertificatemanagerAcmeExternalAccountBindings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccertificatemanageracmeexternalaccountbindings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/dataawscccertificatemanageracmeexternalaccountbindings"
 
 dataawscccertificatemanageracmeexternalaccountbindings.NewDataAwsccCertificatemanagerAcmeExternalAccountBindings(scope Construct, id *string, config DataAwsccCertificatemanagerAcmeExternalAccountBindingsConfig) DataAwsccCertificatemanagerAcmeExternalAccountBindings
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCertificatemanagerAcmeExternalAccountBindings.DataAwsccCertificatemanagerAcmeExternalAccountBindings.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccertificatemanageracmeexternalaccountbindings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/dataawscccertificatemanageracmeexternalaccountbindings"
 
 dataawscccertificatemanageracmeexternalaccountbindings.DataAwsccCertificatemanagerAcmeExternalAccountBindings_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCertificatemanagerAcmeExternalAccountBindings.DataAwsccCertificatemanagerAcmeExternalAccountBindings.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccertificatemanageracmeexternalaccountbindings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/dataawscccertificatemanageracmeexternalaccountbindings"
 
 dataawscccertificatemanageracmeexternalaccountbindings.DataAwsccCertificatemanagerAcmeExternalAccountBindings_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccertificatemanageracmeexternalaccountbindings.DataAwsccCertificatemanag
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCertificatemanagerAcmeExternalAccountBindings.DataAwsccCertificatemanagerAcmeExternalAccountBindings.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccertificatemanageracmeexternalaccountbindings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/dataawscccertificatemanageracmeexternalaccountbindings"
 
 dataawscccertificatemanageracmeexternalaccountbindings.DataAwsccCertificatemanagerAcmeExternalAccountBindings_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccertificatemanageracmeexternalaccountbindings.DataAwsccCertificatemanag
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCertificatemanagerAcmeExternalAccountBindings.DataAwsccCertificatemanagerAcmeExternalAccountBindings.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccertificatemanageracmeexternalaccountbindings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/dataawscccertificatemanageracmeexternalaccountbindings"
 
 dataawscccertificatemanageracmeexternalaccountbindings.DataAwsccCertificatemanagerAcmeExternalAccountBindings_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCertificatemanagerAcmeExternalAccountBindings.DataAwsccCertificatemanagerAcmeExternalAccountBindingsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccertificatemanageracmeexternalaccountbindings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/dataawscccertificatemanageracmeexternalaccountbindings"
 
 &dataawscccertificatemanageracmeexternalaccountbindings.DataAwsccCertificatemanagerAcmeExternalAccountBindingsConfig {
 	Connection: interface{},

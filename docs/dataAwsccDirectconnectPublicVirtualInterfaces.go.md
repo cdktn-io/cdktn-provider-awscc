@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDirectconnectPublicVirtualInterfaces.DataAwsccDirectconnectPublicVirtualInterfaces.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectpublicvirtualinterfaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectpublicvirtualinterfaces"
 
 dataawsccdirectconnectpublicvirtualinterfaces.NewDataAwsccDirectconnectPublicVirtualInterfaces(scope Construct, id *string, config DataAwsccDirectconnectPublicVirtualInterfacesConfig) DataAwsccDirectconnectPublicVirtualInterfaces
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDirectconnectPublicVirtualInterfaces.DataAwsccDirectconnectPublicVirtualInterfaces.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectpublicvirtualinterfaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectpublicvirtualinterfaces"
 
 dataawsccdirectconnectpublicvirtualinterfaces.DataAwsccDirectconnectPublicVirtualInterfaces_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDirectconnectPublicVirtualInterfaces.DataAwsccDirectconnectPublicVirtualInterfaces.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectpublicvirtualinterfaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectpublicvirtualinterfaces"
 
 dataawsccdirectconnectpublicvirtualinterfaces.DataAwsccDirectconnectPublicVirtualInterfaces_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdirectconnectpublicvirtualinterfaces.DataAwsccDirectconnectPublicVirtua
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDirectconnectPublicVirtualInterfaces.DataAwsccDirectconnectPublicVirtualInterfaces.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectpublicvirtualinterfaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectpublicvirtualinterfaces"
 
 dataawsccdirectconnectpublicvirtualinterfaces.DataAwsccDirectconnectPublicVirtualInterfaces_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdirectconnectpublicvirtualinterfaces.DataAwsccDirectconnectPublicVirtua
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDirectconnectPublicVirtualInterfaces.DataAwsccDirectconnectPublicVirtualInterfaces.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectpublicvirtualinterfaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectpublicvirtualinterfaces"
 
 dataawsccdirectconnectpublicvirtualinterfaces.DataAwsccDirectconnectPublicVirtualInterfaces_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDirectconnectPublicVirtualInterfaces.DataAwsccDirectconnectPublicVirtualInterfacesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectpublicvirtualinterfaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectpublicvirtualinterfaces"
 
 &dataawsccdirectconnectpublicvirtualinterfaces.DataAwsccDirectconnectPublicVirtualInterfacesConfig {
 	Connection: interface{},

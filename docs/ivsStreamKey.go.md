@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsStreamKey.IvsStreamKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstreamkey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstreamkey"
 
 ivsstreamkey.NewIvsStreamKey(scope Construct, id *string, config IvsStreamKeyConfig) IvsStreamKey
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ivsStreamKey.IvsStreamKey.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstreamkey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstreamkey"
 
 ivsstreamkey.IvsStreamKey_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ivsStreamKey.IvsStreamKey.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstreamkey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstreamkey"
 
 ivsstreamkey.IvsStreamKey_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ ivsstreamkey.IvsStreamKey_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ivsStreamKey.IvsStreamKey.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstreamkey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstreamkey"
 
 ivsstreamkey.IvsStreamKey_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ ivsstreamkey.IvsStreamKey_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ivsStreamKey.IvsStreamKey.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstreamkey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstreamkey"
 
 ivsstreamkey.IvsStreamKey_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -821,7 +821,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsStreamKey.IvsStreamKeyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstreamkey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstreamkey"
 
 &ivsstreamkey.IvsStreamKeyConfig {
 	Connection: interface{},
@@ -955,7 +955,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsStreamKey.IvsStreamKeyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstreamkey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstreamkey"
 
 &ivsstreamkey.IvsStreamKeyTags {
 	Key: *string,
@@ -1011,7 +1011,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsStreamKey.IvsStreamKeyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstreamkey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstreamkey"
 
 ivsstreamkey.NewIvsStreamKeyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IvsStreamKeyTagsList
 ```
@@ -1171,7 +1171,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsStreamKey.IvsStreamKeyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstreamkey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstreamkey"
 
 ivsstreamkey.NewIvsStreamKeyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IvsStreamKeyTagsOutputReference
 ```

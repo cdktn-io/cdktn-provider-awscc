@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.daxCluster.DaxCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/daxcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/daxcluster"
 
 daxcluster.NewDaxCluster(scope Construct, id *string, config DaxClusterConfig) DaxCluster
 ```
@@ -532,7 +532,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.daxCluster.DaxCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/daxcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/daxcluster"
 
 daxcluster.DaxCluster_IsConstruct(x interface{}) *bool
 ```
@@ -564,7 +564,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.daxCluster.DaxCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/daxcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/daxcluster"
 
 daxcluster.DaxCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -578,7 +578,7 @@ daxcluster.DaxCluster_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.daxCluster.DaxCluster.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/daxcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/daxcluster"
 
 daxcluster.DaxCluster_IsTerraformResource(x interface{}) *bool
 ```
@@ -592,7 +592,7 @@ daxcluster.DaxCluster_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.daxCluster.DaxCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/daxcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/daxcluster"
 
 daxcluster.DaxCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1195,7 +1195,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.daxCluster.DaxClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/daxcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/daxcluster"
 
 &daxcluster.DaxClusterConfig {
 	Connection: interface{},
@@ -1217,7 +1217,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/daxcluster"
 	ParameterGroupName: *string,
 	PreferredMaintenanceWindow: *string,
 	SecurityGroupIds: *[]*string,
-	SseSpecification: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.daxCluster.DaxClusterSseSpecification,
+	SseSpecification: github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3.daxCluster.DaxClusterSseSpecification,
 	SubnetGroupName: *string,
 	Tags: *string,
 }
@@ -1507,7 +1507,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.daxCluster.DaxClusterSseSpecification.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/daxcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/daxcluster"
 
 &daxcluster.DaxClusterSseSpecification {
 	SseEnabled: interface{},
@@ -1541,7 +1541,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.daxCluster.DaxClusterSseSpecificationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/daxcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/daxcluster"
 
 daxcluster.NewDaxClusterSseSpecificationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DaxClusterSseSpecificationOutputReference
 ```

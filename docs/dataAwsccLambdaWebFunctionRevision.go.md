@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunctionRevision.DataAwsccLambdaWebFunctionRevision.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunctionrevision"
 
 dataawscclambdawebfunctionrevision.NewDataAwsccLambdaWebFunctionRevision(scope Construct, id *string, config DataAwsccLambdaWebFunctionRevisionConfig) DataAwsccLambdaWebFunctionRevision
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunctionRevision.DataAwsccLambdaWebFunctionRevision.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunctionrevision"
 
 dataawscclambdawebfunctionrevision.DataAwsccLambdaWebFunctionRevision_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunctionRevision.DataAwsccLambdaWebFunctionRevision.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunctionrevision"
 
 dataawscclambdawebfunctionrevision.DataAwsccLambdaWebFunctionRevision_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclambdawebfunctionrevision.DataAwsccLambdaWebFunctionRevision_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunctionRevision.DataAwsccLambdaWebFunctionRevision.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunctionrevision"
 
 dataawscclambdawebfunctionrevision.DataAwsccLambdaWebFunctionRevision_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclambdawebfunctionrevision.DataAwsccLambdaWebFunctionRevision_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunctionRevision.DataAwsccLambdaWebFunctionRevision.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunctionrevision"
 
 dataawscclambdawebfunctionrevision.DataAwsccLambdaWebFunctionRevision_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunctionRevision.DataAwsccLambdaWebFunctionRevisionBuildConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunctionrevision"
 
 &dataawscclambdawebfunctionrevision.DataAwsccLambdaWebFunctionRevisionBuildConfig {
 
@@ -756,7 +756,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunctionRevision.DataAwsccLambdaWebFunctionRevisionBuildConfigCodeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunctionrevision"
 
 &dataawscclambdawebfunctionrevision.DataAwsccLambdaWebFunctionRevisionBuildConfigCodeConfig {
 
@@ -769,7 +769,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunctionRevision.DataAwsccLambdaWebFunctionRevisionBuildConfigCodeConfigS3Object.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunctionrevision"
 
 &dataawscclambdawebfunctionrevision.DataAwsccLambdaWebFunctionRevisionBuildConfigCodeConfigS3Object {
 
@@ -782,7 +782,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunctionRevision.DataAwsccLambdaWebFunctionRevisionBuildConfigRuntimeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunctionrevision"
 
 &dataawscclambdawebfunctionrevision.DataAwsccLambdaWebFunctionRevisionBuildConfigRuntimeConfig {
 
@@ -795,7 +795,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunctionRevision.DataAwsccLambdaWebFunctionRevisionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunctionrevision"
 
 &dataawscclambdawebfunctionrevision.DataAwsccLambdaWebFunctionRevisionConfig {
 	Connection: interface{},
@@ -916,7 +916,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunctionRevision.DataAwsccLambdaWebFunctionRevisionServiceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunctionrevision"
 
 &dataawscclambdawebfunctionrevision.DataAwsccLambdaWebFunctionRevisionServiceConfig {
 
@@ -929,7 +929,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunctionRevision.DataAwsccLambdaWebFunctionRevisionServiceConfigTelemetryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunctionrevision"
 
 &dataawscclambdawebfunctionrevision.DataAwsccLambdaWebFunctionRevisionServiceConfigTelemetryConfig {
 
@@ -942,7 +942,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunctionRevision.DataAwsccLambdaWebFunctionRevisionServiceConfigTelemetryConfigLoggingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunctionrevision"
 
 &dataawscclambdawebfunctionrevision.DataAwsccLambdaWebFunctionRevisionServiceConfigTelemetryConfigLoggingConfig {
 
@@ -957,7 +957,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebf
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunctionRevision.DataAwsccLambdaWebFunctionRevisionBuildConfigCodeConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunctionrevision"
 
 dataawscclambdawebfunctionrevision.NewDataAwsccLambdaWebFunctionRevisionBuildConfigCodeConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccLambdaWebFunctionRevisionBuildConfigCodeConfigOutputReference
 ```
@@ -1217,7 +1217,7 @@ func InternalValue() DataAwsccLambdaWebFunctionRevisionBuildConfigCodeConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunctionRevision.DataAwsccLambdaWebFunctionRevisionBuildConfigCodeConfigS3ObjectOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunctionrevision"
 
 dataawscclambdawebfunctionrevision.NewDataAwsccLambdaWebFunctionRevisionBuildConfigCodeConfigS3ObjectOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccLambdaWebFunctionRevisionBuildConfigCodeConfigS3ObjectOutputReference
 ```
@@ -1499,7 +1499,7 @@ func InternalValue() DataAwsccLambdaWebFunctionRevisionBuildConfigCodeConfigS3Ob
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunctionRevision.DataAwsccLambdaWebFunctionRevisionBuildConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunctionrevision"
 
 dataawscclambdawebfunctionrevision.NewDataAwsccLambdaWebFunctionRevisionBuildConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccLambdaWebFunctionRevisionBuildConfigOutputReference
 ```
@@ -1770,7 +1770,7 @@ func InternalValue() DataAwsccLambdaWebFunctionRevisionBuildConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunctionRevision.DataAwsccLambdaWebFunctionRevisionBuildConfigRuntimeConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunctionrevision"
 
 dataawscclambdawebfunctionrevision.NewDataAwsccLambdaWebFunctionRevisionBuildConfigRuntimeConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccLambdaWebFunctionRevisionBuildConfigRuntimeConfigOutputReference
 ```
@@ -2030,7 +2030,7 @@ func InternalValue() DataAwsccLambdaWebFunctionRevisionBuildConfigRuntimeConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunctionRevision.DataAwsccLambdaWebFunctionRevisionServiceConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunctionrevision"
 
 dataawscclambdawebfunctionrevision.NewDataAwsccLambdaWebFunctionRevisionServiceConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccLambdaWebFunctionRevisionServiceConfigOutputReference
 ```
@@ -2345,7 +2345,7 @@ func InternalValue() DataAwsccLambdaWebFunctionRevisionServiceConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunctionRevision.DataAwsccLambdaWebFunctionRevisionServiceConfigTelemetryConfigLoggingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunctionrevision"
 
 dataawscclambdawebfunctionrevision.NewDataAwsccLambdaWebFunctionRevisionServiceConfigTelemetryConfigLoggingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccLambdaWebFunctionRevisionServiceConfigTelemetryConfigLoggingConfigOutputReference
 ```
@@ -2627,7 +2627,7 @@ func InternalValue() DataAwsccLambdaWebFunctionRevisionServiceConfigTelemetryCon
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunctionRevision.DataAwsccLambdaWebFunctionRevisionServiceConfigTelemetryConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdawebfunctionrevision"
 
 dataawscclambdawebfunctionrevision.NewDataAwsccLambdaWebFunctionRevisionServiceConfigTelemetryConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccLambdaWebFunctionRevisionServiceConfigTelemetryConfigOutputReference
 ```

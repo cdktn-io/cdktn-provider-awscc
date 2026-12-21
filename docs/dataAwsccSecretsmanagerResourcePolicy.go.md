@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerResourcePolicy.DataAwsccSecretsmanagerResourcePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagerresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagerresourcepolicy"
 
 dataawsccsecretsmanagerresourcepolicy.NewDataAwsccSecretsmanagerResourcePolicy(scope Construct, id *string, config DataAwsccSecretsmanagerResourcePolicyConfig) DataAwsccSecretsmanagerResourcePolicy
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerResourcePolicy.DataAwsccSecretsmanagerResourcePolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagerresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagerresourcepolicy"
 
 dataawsccsecretsmanagerresourcepolicy.DataAwsccSecretsmanagerResourcePolicy_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerResourcePolicy.DataAwsccSecretsmanagerResourcePolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagerresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagerresourcepolicy"
 
 dataawsccsecretsmanagerresourcepolicy.DataAwsccSecretsmanagerResourcePolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsecretsmanagerresourcepolicy.DataAwsccSecretsmanagerResourcePolicy_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerResourcePolicy.DataAwsccSecretsmanagerResourcePolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagerresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagerresourcepolicy"
 
 dataawsccsecretsmanagerresourcepolicy.DataAwsccSecretsmanagerResourcePolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsecretsmanagerresourcepolicy.DataAwsccSecretsmanagerResourcePolicy_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerResourcePolicy.DataAwsccSecretsmanagerResourcePolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagerresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagerresourcepolicy"
 
 dataawsccsecretsmanagerresourcepolicy.DataAwsccSecretsmanagerResourcePolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerResourcePolicy.DataAwsccSecretsmanagerResourcePolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagerresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagerresourcepolicy"
 
 &dataawsccsecretsmanagerresourcepolicy.DataAwsccSecretsmanagerResourcePolicyConfig {
 	Connection: interface{},

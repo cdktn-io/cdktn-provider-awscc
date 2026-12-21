@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 invoicingprocurementportalpreference.NewInvoicingProcurementPortalPreference(scope Construct, id *string, config InvoicingProcurementPortalPreferenceConfig) InvoicingProcurementPortalPreference
 ```
@@ -542,7 +542,7 @@ func ResetTestEnvPreference()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreference.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 invoicingprocurementportalpreference.InvoicingProcurementPortalPreference_IsConstruct(x interface{}) *bool
 ```
@@ -574,7 +574,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreference.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 invoicingprocurementportalpreference.InvoicingProcurementPortalPreference_IsTerraformElement(x interface{}) *bool
 ```
@@ -588,7 +588,7 @@ invoicingprocurementportalpreference.InvoicingProcurementPortalPreference_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreference.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 invoicingprocurementportalpreference.InvoicingProcurementPortalPreference_IsTerraformResource(x interface{}) *bool
 ```
@@ -602,7 +602,7 @@ invoicingprocurementportalpreference.InvoicingProcurementPortalPreference_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreference.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 invoicingprocurementportalpreference.InvoicingProcurementPortalPreference_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1238,7 +1238,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 &invoicingprocurementportalpreference.InvoicingProcurementPortalPreferenceConfig {
 	Connection: interface{},
@@ -1256,12 +1256,12 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocuremen
 	PurchaseOrderRetrievalEnabled: interface{},
 	SupplierDomain: *string,
 	SupplierIdentifier: *string,
-	EinvoiceDeliveryPreference: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceEinvoiceDeliveryPreference,
+	EinvoiceDeliveryPreference: github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceEinvoiceDeliveryPreference,
 	ProcurementPortalInstanceEndpoint: *string,
 	ProcurementPortalSharedSecret: *string,
-	Selector: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceSelector,
+	Selector: github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceSelector,
 	Tags: interface{},
-	TestEnvPreference: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceTestEnvPreference,
+	TestEnvPreference: github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceTestEnvPreference,
 }
 ```
 
@@ -1564,7 +1564,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceContacts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 &invoicingprocurementportalpreference.InvoicingProcurementPortalPreferenceContacts {
 	Email: *string,
@@ -1614,7 +1614,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceEinvoiceDeliveryPreference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 &invoicingprocurementportalpreference.InvoicingProcurementPortalPreferenceEinvoiceDeliveryPreference {
 	ConnectionTestingMethod: *string,
@@ -1728,7 +1728,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceEinvoiceDeliveryPreferencePurchaseOrderDataSources.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 &invoicingprocurementportalpreference.InvoicingProcurementPortalPreferenceEinvoiceDeliveryPreferencePurchaseOrderDataSources {
 	EinvoiceDeliveryDocumentType: *string,
@@ -1778,7 +1778,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceSelector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 &invoicingprocurementportalpreference.InvoicingProcurementPortalPreferenceSelector {
 	InvoiceUnitArns: *[]*string,
@@ -1812,7 +1812,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 &invoicingprocurementportalpreference.InvoicingProcurementPortalPreferenceTags {
 	Key: *string,
@@ -1862,7 +1862,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceTestEnvPreference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 &invoicingprocurementportalpreference.InvoicingProcurementPortalPreferenceTestEnvPreference {
 	BuyerDomain: *string,
@@ -1978,7 +1978,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceContactsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 invoicingprocurementportalpreference.NewInvoicingProcurementPortalPreferenceContactsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) InvoicingProcurementPortalPreferenceContactsList
 ```
@@ -2138,7 +2138,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceContactsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 invoicingprocurementportalpreference.NewInvoicingProcurementPortalPreferenceContactsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) InvoicingProcurementPortalPreferenceContactsOutputReference
 ```
@@ -2463,7 +2463,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceEinvoiceDeliveryPreferenceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 invoicingprocurementportalpreference.NewInvoicingProcurementPortalPreferenceEinvoiceDeliveryPreferenceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) InvoicingProcurementPortalPreferenceEinvoiceDeliveryPreferenceOutputReference
 ```
@@ -2899,7 +2899,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceEinvoiceDeliveryPreferencePurchaseOrderDataSourcesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 invoicingprocurementportalpreference.NewInvoicingProcurementPortalPreferenceEinvoiceDeliveryPreferencePurchaseOrderDataSourcesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) InvoicingProcurementPortalPreferenceEinvoiceDeliveryPreferencePurchaseOrderDataSourcesList
 ```
@@ -3059,7 +3059,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceEinvoiceDeliveryPreferencePurchaseOrderDataSourcesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 invoicingprocurementportalpreference.NewInvoicingProcurementPortalPreferenceEinvoiceDeliveryPreferencePurchaseOrderDataSourcesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) InvoicingProcurementPortalPreferenceEinvoiceDeliveryPreferencePurchaseOrderDataSourcesOutputReference
 ```
@@ -3384,7 +3384,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceSelectorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 invoicingprocurementportalpreference.NewInvoicingProcurementPortalPreferenceSelectorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) InvoicingProcurementPortalPreferenceSelectorOutputReference
 ```
@@ -3662,7 +3662,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 invoicingprocurementportalpreference.NewInvoicingProcurementPortalPreferenceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) InvoicingProcurementPortalPreferenceTagsList
 ```
@@ -3822,7 +3822,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 invoicingprocurementportalpreference.NewInvoicingProcurementPortalPreferenceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) InvoicingProcurementPortalPreferenceTagsOutputReference
 ```
@@ -4147,7 +4147,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.invoicingProcurementPortalPreference.InvoicingProcurementPortalPreferenceTestEnvPreferenceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicingprocurementportalpreference"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicingprocurementportalpreference"
 
 invoicingprocurementportalpreference.NewInvoicingProcurementPortalPreferenceTestEnvPreferenceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) InvoicingProcurementPortalPreferenceTestEnvPreferenceOutputReference
 ```

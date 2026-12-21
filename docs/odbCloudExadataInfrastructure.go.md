@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbCloudExadataInfrastructure.OdbCloudExadataInfrastructure.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudexadatainfrastructure"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudexadatainfrastructure"
 
 odbcloudexadatainfrastructure.NewOdbCloudExadataInfrastructure(scope Construct, id *string, config OdbCloudExadataInfrastructureConfig) OdbCloudExadataInfrastructure
 ```
@@ -551,7 +551,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.odbCloudExadataInfrastructure.OdbCloudExadataInfrastructure.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudexadatainfrastructure"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudexadatainfrastructure"
 
 odbcloudexadatainfrastructure.OdbCloudExadataInfrastructure_IsConstruct(x interface{}) *bool
 ```
@@ -583,7 +583,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.odbCloudExadataInfrastructure.OdbCloudExadataInfrastructure.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudexadatainfrastructure"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudexadatainfrastructure"
 
 odbcloudexadatainfrastructure.OdbCloudExadataInfrastructure_IsTerraformElement(x interface{}) *bool
 ```
@@ -597,7 +597,7 @@ odbcloudexadatainfrastructure.OdbCloudExadataInfrastructure_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.odbCloudExadataInfrastructure.OdbCloudExadataInfrastructure.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudexadatainfrastructure"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudexadatainfrastructure"
 
 odbcloudexadatainfrastructure.OdbCloudExadataInfrastructure_IsTerraformResource(x interface{}) *bool
 ```
@@ -611,7 +611,7 @@ odbcloudexadatainfrastructure.OdbCloudExadataInfrastructure_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.odbCloudExadataInfrastructure.OdbCloudExadataInfrastructure.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudexadatainfrastructure"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudexadatainfrastructure"
 
 odbcloudexadatainfrastructure.OdbCloudExadataInfrastructure_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1324,7 +1324,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.odbCloudExadataInfrastructure.OdbCloudExadataInfrastructureConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudexadatainfrastructure"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudexadatainfrastructure"
 
 &odbcloudexadatainfrastructure.OdbCloudExadataInfrastructureConfig {
 	Connection: interface{},
@@ -1340,7 +1340,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudexadatainfr
 	CustomerContactsToSendToOci: interface{},
 	DatabaseServerType: *string,
 	DisplayName: *string,
-	MaintenanceWindow: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.odbCloudExadataInfrastructure.OdbCloudExadataInfrastructureMaintenanceWindow,
+	MaintenanceWindow: github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3.odbCloudExadataInfrastructure.OdbCloudExadataInfrastructureMaintenanceWindow,
 	Shape: *string,
 	StorageCount: *f64,
 	StorageServerType: *string,
@@ -1606,7 +1606,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.odbCloudExadataInfrastructure.OdbCloudExadataInfrastructureCustomerContactsToSendToOci.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudexadatainfrastructure"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudexadatainfrastructure"
 
 &odbcloudexadatainfrastructure.OdbCloudExadataInfrastructureCustomerContactsToSendToOci {
 	Email: *string,
@@ -1640,7 +1640,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.odbCloudExadataInfrastructure.OdbCloudExadataInfrastructureMaintenanceWindow.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudexadatainfrastructure"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudexadatainfrastructure"
 
 &odbcloudexadatainfrastructure.OdbCloudExadataInfrastructureMaintenanceWindow {
 	CustomActionTimeoutInMins: *f64,
@@ -1802,7 +1802,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.odbCloudExadataInfrastructure.OdbCloudExadataInfrastructureTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudexadatainfrastructure"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudexadatainfrastructure"
 
 &odbcloudexadatainfrastructure.OdbCloudExadataInfrastructureTags {
 	Key: *string,
@@ -1856,7 +1856,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbCloudExadataInfrastructure.OdbCloudExadataInfrastructureCustomerContactsToSendToOciList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudexadatainfrastructure"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudexadatainfrastructure"
 
 odbcloudexadatainfrastructure.NewOdbCloudExadataInfrastructureCustomerContactsToSendToOciList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) OdbCloudExadataInfrastructureCustomerContactsToSendToOciList
 ```
@@ -2016,7 +2016,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbCloudExadataInfrastructure.OdbCloudExadataInfrastructureCustomerContactsToSendToOciOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudexadatainfrastructure"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudexadatainfrastructure"
 
 odbcloudexadatainfrastructure.NewOdbCloudExadataInfrastructureCustomerContactsToSendToOciOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) OdbCloudExadataInfrastructureCustomerContactsToSendToOciOutputReference
 ```
@@ -2312,7 +2312,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbCloudExadataInfrastructure.OdbCloudExadataInfrastructureMaintenanceWindowOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudexadatainfrastructure"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudexadatainfrastructure"
 
 odbcloudexadatainfrastructure.NewOdbCloudExadataInfrastructureMaintenanceWindowOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OdbCloudExadataInfrastructureMaintenanceWindowOutputReference
 ```
@@ -2822,7 +2822,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbCloudExadataInfrastructure.OdbCloudExadataInfrastructureTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudexadatainfrastructure"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudexadatainfrastructure"
 
 odbcloudexadatainfrastructure.NewOdbCloudExadataInfrastructureTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) OdbCloudExadataInfrastructureTagsList
 ```
@@ -2982,7 +2982,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbCloudExadataInfrastructure.OdbCloudExadataInfrastructureTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbcloudexadatainfrastructure"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudexadatainfrastructure"
 
 odbcloudexadatainfrastructure.NewOdbCloudExadataInfrastructureTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) OdbCloudExadataInfrastructureTagsOutputReference
 ```

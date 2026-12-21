@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 datasynclocationobjectstorage.NewDatasyncLocationObjectStorage(scope Construct, id *string, config DatasyncLocationObjectStorageConfig) DatasyncLocationObjectStorage
 ```
@@ -578,7 +578,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorage.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 datasynclocationobjectstorage.DatasyncLocationObjectStorage_IsConstruct(x interface{}) *bool
 ```
@@ -610,7 +610,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorage.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 datasynclocationobjectstorage.DatasyncLocationObjectStorage_IsTerraformElement(x interface{}) *bool
 ```
@@ -624,7 +624,7 @@ datasynclocationobjectstorage.DatasyncLocationObjectStorage_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorage.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 datasynclocationobjectstorage.DatasyncLocationObjectStorage_IsTerraformResource(x interface{}) *bool
 ```
@@ -638,7 +638,7 @@ datasynclocationobjectstorage.DatasyncLocationObjectStorage_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorage.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 datasynclocationobjectstorage.DatasyncLocationObjectStorage_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1197,7 +1197,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorageCmkSecretConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 &datasynclocationobjectstorage.DatasyncLocationObjectStorageCmkSecretConfig {
 	KmsKeyArn: *string,
@@ -1233,7 +1233,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorageConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 &datasynclocationobjectstorage.DatasyncLocationObjectStorageConfig {
 	Connection: interface{},
@@ -1246,9 +1246,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobj
 	AccessKey: *string,
 	AgentArns: *[]*string,
 	BucketName: *string,
-	CmkSecretConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datasyncLocationObjectStorage.DatasyncLocationObjectStorageCmkSecretConfig,
-	CustomSecretConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datasyncLocationObjectStorage.DatasyncLocationObjectStorageCustomSecretConfig,
-	FederatedIdentity: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datasyncLocationObjectStorage.DatasyncLocationObjectStorageFederatedIdentity,
+	CmkSecretConfig: github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3.datasyncLocationObjectStorage.DatasyncLocationObjectStorageCmkSecretConfig,
+	CustomSecretConfig: github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3.datasyncLocationObjectStorage.DatasyncLocationObjectStorageCustomSecretConfig,
+	FederatedIdentity: github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3.datasyncLocationObjectStorage.DatasyncLocationObjectStorageFederatedIdentity,
 	SecretKey: *string,
 	ServerCertificate: *string,
 	ServerHostname: *string,
@@ -1547,7 +1547,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorageCustomSecretConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 &datasynclocationobjectstorage.DatasyncLocationObjectStorageCustomSecretConfig {
 	SecretAccessRoleArn: *string,
@@ -1597,11 +1597,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorageFederatedIdentity.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 &datasynclocationobjectstorage.DatasyncLocationObjectStorageFederatedIdentity {
 	AwsIamRole: *string,
-	ExternalIdentity: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datasyncLocationObjectStorage.DatasyncLocationObjectStorageFederatedIdentityExternalIdentity,
+	ExternalIdentity: github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3.datasyncLocationObjectStorage.DatasyncLocationObjectStorageFederatedIdentityExternalIdentity,
 }
 ```
 
@@ -1647,10 +1647,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorageFederatedIdentityExternalIdentity.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 &datasynclocationobjectstorage.DatasyncLocationObjectStorageFederatedIdentityExternalIdentity {
-	GoogleOidc: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datasyncLocationObjectStorage.DatasyncLocationObjectStorageFederatedIdentityExternalIdentityGoogleOidc,
+	GoogleOidc: github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3.datasyncLocationObjectStorage.DatasyncLocationObjectStorageFederatedIdentityExternalIdentityGoogleOidc,
 }
 ```
 
@@ -1681,7 +1681,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorageFederatedIdentityExternalIdentityGoogleOidc.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 &datasynclocationobjectstorage.DatasyncLocationObjectStorageFederatedIdentityExternalIdentityGoogleOidc {
 	IdentityPoolName: *string,
@@ -1763,7 +1763,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorageManagedSecretConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 &datasynclocationobjectstorage.DatasyncLocationObjectStorageManagedSecretConfig {
 
@@ -1776,7 +1776,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobj
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorageTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 &datasynclocationobjectstorage.DatasyncLocationObjectStorageTags {
 	Key: *string,
@@ -1828,7 +1828,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorageCmkSecretConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 datasynclocationobjectstorage.NewDatasyncLocationObjectStorageCmkSecretConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatasyncLocationObjectStorageCmkSecretConfigOutputReference
 ```
@@ -2117,7 +2117,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorageCustomSecretConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 datasynclocationobjectstorage.NewDatasyncLocationObjectStorageCustomSecretConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatasyncLocationObjectStorageCustomSecretConfigOutputReference
 ```
@@ -2424,7 +2424,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorageFederatedIdentityExternalIdentityGoogleOidcOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 datasynclocationobjectstorage.NewDatasyncLocationObjectStorageFederatedIdentityExternalIdentityGoogleOidcOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatasyncLocationObjectStorageFederatedIdentityExternalIdentityGoogleOidcOutputReference
 ```
@@ -2789,7 +2789,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorageFederatedIdentityExternalIdentityOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 datasynclocationobjectstorage.NewDatasyncLocationObjectStorageFederatedIdentityExternalIdentityOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatasyncLocationObjectStorageFederatedIdentityExternalIdentityOutputReference
 ```
@@ -3080,7 +3080,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorageFederatedIdentityOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 datasynclocationobjectstorage.NewDatasyncLocationObjectStorageFederatedIdentityOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatasyncLocationObjectStorageFederatedIdentityOutputReference
 ```
@@ -3400,7 +3400,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorageManagedSecretConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 datasynclocationobjectstorage.NewDatasyncLocationObjectStorageManagedSecretConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatasyncLocationObjectStorageManagedSecretConfigOutputReference
 ```
@@ -3660,7 +3660,7 @@ func InternalValue() DatasyncLocationObjectStorageManagedSecretConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorageTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 datasynclocationobjectstorage.NewDatasyncLocationObjectStorageTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatasyncLocationObjectStorageTagsList
 ```
@@ -3820,7 +3820,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationObjectStorage.DatasyncLocationObjectStorageTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationobjectstorage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationobjectstorage"
 
 datasynclocationobjectstorage.NewDatasyncLocationObjectStorageTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatasyncLocationObjectStorageTagsOutputReference
 ```

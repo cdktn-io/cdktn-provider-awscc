@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsEncoderConfiguration.IvsEncoderConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsencoderconfiguration"
 
 ivsencoderconfiguration.NewIvsEncoderConfiguration(scope Construct, id *string, config IvsEncoderConfigurationConfig) IvsEncoderConfiguration
 ```
@@ -482,7 +482,7 @@ func ResetVideo()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ivsEncoderConfiguration.IvsEncoderConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsencoderconfiguration"
 
 ivsencoderconfiguration.IvsEncoderConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ivsEncoderConfiguration.IvsEncoderConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsencoderconfiguration"
 
 ivsencoderconfiguration.IvsEncoderConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ ivsencoderconfiguration.IvsEncoderConfiguration_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ivsEncoderConfiguration.IvsEncoderConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsencoderconfiguration"
 
 ivsencoderconfiguration.IvsEncoderConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ ivsencoderconfiguration.IvsEncoderConfiguration_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ivsEncoderConfiguration.IvsEncoderConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsencoderconfiguration"
 
 ivsencoderconfiguration.IvsEncoderConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -859,7 +859,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsEncoderConfiguration.IvsEncoderConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsencoderconfiguration"
 
 &ivsencoderconfiguration.IvsEncoderConfigurationConfig {
 	Connection: interface{},
@@ -871,7 +871,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsencoderconfigura
 	Provisioners: *[]interface{},
 	Name: *string,
 	Tags: interface{},
-	Video: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ivsEncoderConfiguration.IvsEncoderConfigurationVideo,
+	Video: github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3.ivsEncoderConfiguration.IvsEncoderConfigurationVideo,
 }
 ```
 
@@ -1009,7 +1009,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsEncoderConfiguration.IvsEncoderConfigurationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsencoderconfiguration"
 
 &ivsencoderconfiguration.IvsEncoderConfigurationTags {
 	Key: *string,
@@ -1063,7 +1063,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsEncoderConfiguration.IvsEncoderConfigurationVideo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsencoderconfiguration"
 
 &ivsencoderconfiguration.IvsEncoderConfigurationVideo {
 	Bitrate: *f64,
@@ -1151,7 +1151,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsEncoderConfiguration.IvsEncoderConfigurationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsencoderconfiguration"
 
 ivsencoderconfiguration.NewIvsEncoderConfigurationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IvsEncoderConfigurationTagsList
 ```
@@ -1311,7 +1311,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsEncoderConfiguration.IvsEncoderConfigurationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsencoderconfiguration"
 
 ivsencoderconfiguration.NewIvsEncoderConfigurationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IvsEncoderConfigurationTagsOutputReference
 ```
@@ -1636,7 +1636,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsEncoderConfiguration.IvsEncoderConfigurationVideoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsencoderconfiguration"
 
 ivsencoderconfiguration.NewIvsEncoderConfigurationVideoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IvsEncoderConfigurationVideoOutputReference
 ```

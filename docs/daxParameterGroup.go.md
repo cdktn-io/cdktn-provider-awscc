@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.daxParameterGroup.DaxParameterGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/daxparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/daxparametergroup"
 
 daxparametergroup.NewDaxParameterGroup(scope Construct, id *string, config DaxParameterGroupConfig) DaxParameterGroup
 ```
@@ -456,7 +456,7 @@ func ResetParameterNameValues()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.daxParameterGroup.DaxParameterGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/daxparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/daxparametergroup"
 
 daxparametergroup.DaxParameterGroup_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.daxParameterGroup.DaxParameterGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/daxparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/daxparametergroup"
 
 daxparametergroup.DaxParameterGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ daxparametergroup.DaxParameterGroup_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.daxParameterGroup.DaxParameterGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/daxparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/daxparametergroup"
 
 daxparametergroup.DaxParameterGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ daxparametergroup.DaxParameterGroup_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.daxParameterGroup.DaxParameterGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/daxparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/daxparametergroup"
 
 daxparametergroup.DaxParameterGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -822,7 +822,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.daxParameterGroup.DaxParameterGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/daxparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/daxparametergroup"
 
 &daxparametergroup.DaxParameterGroupConfig {
 	Connection: interface{},

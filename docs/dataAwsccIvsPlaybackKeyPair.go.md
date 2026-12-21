@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsPlaybackKeyPair.DataAwsccIvsPlaybackKeyPair.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsplaybackkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsplaybackkeypair"
 
 dataawsccivsplaybackkeypair.NewDataAwsccIvsPlaybackKeyPair(scope Construct, id *string, config DataAwsccIvsPlaybackKeyPairConfig) DataAwsccIvsPlaybackKeyPair
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIvsPlaybackKeyPair.DataAwsccIvsPlaybackKeyPair.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsplaybackkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsplaybackkeypair"
 
 dataawsccivsplaybackkeypair.DataAwsccIvsPlaybackKeyPair_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIvsPlaybackKeyPair.DataAwsccIvsPlaybackKeyPair.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsplaybackkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsplaybackkeypair"
 
 dataawsccivsplaybackkeypair.DataAwsccIvsPlaybackKeyPair_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccivsplaybackkeypair.DataAwsccIvsPlaybackKeyPair_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIvsPlaybackKeyPair.DataAwsccIvsPlaybackKeyPair.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsplaybackkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsplaybackkeypair"
 
 dataawsccivsplaybackkeypair.DataAwsccIvsPlaybackKeyPair_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccivsplaybackkeypair.DataAwsccIvsPlaybackKeyPair_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIvsPlaybackKeyPair.DataAwsccIvsPlaybackKeyPair.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsplaybackkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsplaybackkeypair"
 
 dataawsccivsplaybackkeypair.DataAwsccIvsPlaybackKeyPair_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvsPlaybackKeyPair.DataAwsccIvsPlaybackKeyPairConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsplaybackkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsplaybackkeypair"
 
 &dataawsccivsplaybackkeypair.DataAwsccIvsPlaybackKeyPairConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvsPlaybackKeyPair.DataAwsccIvsPlaybackKeyPairTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsplaybackkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsplaybackkeypair"
 
 &dataawsccivsplaybackkeypair.DataAwsccIvsPlaybackKeyPairTags {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsplaybac
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsPlaybackKeyPair.DataAwsccIvsPlaybackKeyPairTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsplaybackkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsplaybackkeypair"
 
 dataawsccivsplaybackkeypair.NewDataAwsccIvsPlaybackKeyPairTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIvsPlaybackKeyPairTagsList
 ```
@@ -962,7 +962,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsPlaybackKeyPair.DataAwsccIvsPlaybackKeyPairTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsplaybackkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsplaybackkeypair"
 
 dataawsccivsplaybackkeypair.NewDataAwsccIvsPlaybackKeyPairTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIvsPlaybackKeyPairTagsOutputReference
 ```

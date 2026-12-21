@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaVersion.LambdaVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaversion"
 
 lambdaversion.NewLambdaVersion(scope Construct, id *string, config LambdaVersionConfig) LambdaVersion
 ```
@@ -509,7 +509,7 @@ func ResetRuntimePolicy()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lambdaVersion.LambdaVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaversion"
 
 lambdaversion.LambdaVersion_IsConstruct(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lambdaVersion.LambdaVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaversion"
 
 lambdaversion.LambdaVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ lambdaversion.LambdaVersion_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lambdaVersion.LambdaVersion.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaversion"
 
 lambdaversion.LambdaVersion_IsTerraformResource(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ lambdaversion.LambdaVersion_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lambdaVersion.LambdaVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaversion"
 
 lambdaversion.LambdaVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -963,7 +963,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaVersion.LambdaVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaversion"
 
 &lambdaversion.LambdaVersionConfig {
 	Connection: interface{},
@@ -976,9 +976,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaversion"
 	FunctionName: *string,
 	CodeSha256: *string,
 	Description: *string,
-	FunctionScalingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaVersion.LambdaVersionFunctionScalingConfig,
-	ProvisionedConcurrencyConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaVersion.LambdaVersionProvisionedConcurrencyConfig,
-	RuntimePolicy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaVersion.LambdaVersionRuntimePolicy,
+	FunctionScalingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaVersion.LambdaVersionFunctionScalingConfig,
+	ProvisionedConcurrencyConfig: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaVersion.LambdaVersionProvisionedConcurrencyConfig,
+	RuntimePolicy: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaVersion.LambdaVersionRuntimePolicy,
 }
 ```
 
@@ -1165,7 +1165,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaVersion.LambdaVersionFunctionScalingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaversion"
 
 &lambdaversion.LambdaVersionFunctionScalingConfig {
 	MaxExecutionEnvironments: *f64,
@@ -1215,7 +1215,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaVersion.LambdaVersionProvisionedConcurrencyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaversion"
 
 &lambdaversion.LambdaVersionProvisionedConcurrencyConfig {
 	ProvisionedConcurrentExecutions: *f64,
@@ -1249,7 +1249,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaVersion.LambdaVersionRuntimePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaversion"
 
 &lambdaversion.LambdaVersionRuntimePolicy {
 	RuntimeVersionArn: *string,
@@ -1303,7 +1303,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaVersion.LambdaVersionFunctionScalingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaversion"
 
 lambdaversion.NewLambdaVersionFunctionScalingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaVersionFunctionScalingConfigOutputReference
 ```
@@ -1610,7 +1610,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaVersion.LambdaVersionProvisionedConcurrencyConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaversion"
 
 lambdaversion.NewLambdaVersionProvisionedConcurrencyConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaVersionProvisionedConcurrencyConfigOutputReference
 ```
@@ -1888,7 +1888,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaVersion.LambdaVersionRuntimePolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaversion"
 
 lambdaversion.NewLambdaVersionRuntimePolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaVersionRuntimePolicyOutputReference
 ```

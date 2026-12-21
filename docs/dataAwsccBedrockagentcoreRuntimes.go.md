@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreRuntimes.DataAwsccBedrockagentcoreRuntimes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcoreruntimes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcoreruntimes"
 
 dataawsccbedrockagentcoreruntimes.NewDataAwsccBedrockagentcoreRuntimes(scope Construct, id *string, config DataAwsccBedrockagentcoreRuntimesConfig) DataAwsccBedrockagentcoreRuntimes
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreRuntimes.DataAwsccBedrockagentcoreRuntimes.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcoreruntimes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcoreruntimes"
 
 dataawsccbedrockagentcoreruntimes.DataAwsccBedrockagentcoreRuntimes_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreRuntimes.DataAwsccBedrockagentcoreRuntimes.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcoreruntimes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcoreruntimes"
 
 dataawsccbedrockagentcoreruntimes.DataAwsccBedrockagentcoreRuntimes_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbedrockagentcoreruntimes.DataAwsccBedrockagentcoreRuntimes_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreRuntimes.DataAwsccBedrockagentcoreRuntimes.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcoreruntimes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcoreruntimes"
 
 dataawsccbedrockagentcoreruntimes.DataAwsccBedrockagentcoreRuntimes_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbedrockagentcoreruntimes.DataAwsccBedrockagentcoreRuntimes_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreRuntimes.DataAwsccBedrockagentcoreRuntimes.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcoreruntimes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcoreruntimes"
 
 dataawsccbedrockagentcoreruntimes.DataAwsccBedrockagentcoreRuntimes_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreRuntimes.DataAwsccBedrockagentcoreRuntimesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcoreruntimes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcoreruntimes"
 
 &dataawsccbedrockagentcoreruntimes.DataAwsccBedrockagentcoreRuntimesConfig {
 	Connection: interface{},

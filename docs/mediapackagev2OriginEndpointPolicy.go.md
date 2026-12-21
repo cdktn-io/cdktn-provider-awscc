@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediapackagev2OriginEndpointPolicy.Mediapackagev2OriginEndpointPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2originendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2originendpointpolicy"
 
 mediapackagev2originendpointpolicy.NewMediapackagev2OriginEndpointPolicy(scope Construct, id *string, config Mediapackagev2OriginEndpointPolicyConfig) Mediapackagev2OriginEndpointPolicy
 ```
@@ -455,7 +455,7 @@ func ResetCdnAuthConfiguration()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mediapackagev2OriginEndpointPolicy.Mediapackagev2OriginEndpointPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2originendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2originendpointpolicy"
 
 mediapackagev2originendpointpolicy.Mediapackagev2OriginEndpointPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mediapackagev2OriginEndpointPolicy.Mediapackagev2OriginEndpointPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2originendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2originendpointpolicy"
 
 mediapackagev2originendpointpolicy.Mediapackagev2OriginEndpointPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ mediapackagev2originendpointpolicy.Mediapackagev2OriginEndpointPolicy_IsTerrafor
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mediapackagev2OriginEndpointPolicy.Mediapackagev2OriginEndpointPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2originendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2originendpointpolicy"
 
 mediapackagev2originendpointpolicy.Mediapackagev2OriginEndpointPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ mediapackagev2originendpointpolicy.Mediapackagev2OriginEndpointPolicy_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mediapackagev2OriginEndpointPolicy.Mediapackagev2OriginEndpointPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2originendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2originendpointpolicy"
 
 mediapackagev2originendpointpolicy.Mediapackagev2OriginEndpointPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -865,7 +865,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediapackagev2OriginEndpointPolicy.Mediapackagev2OriginEndpointPolicyCdnAuthConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2originendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2originendpointpolicy"
 
 &mediapackagev2originendpointpolicy.Mediapackagev2OriginEndpointPolicyCdnAuthConfiguration {
 	CdnIdentifierSecretArns: *[]*string,
@@ -915,7 +915,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediapackagev2OriginEndpointPolicy.Mediapackagev2OriginEndpointPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2originendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2originendpointpolicy"
 
 &mediapackagev2originendpointpolicy.Mediapackagev2OriginEndpointPolicyConfig {
 	Connection: interface{},
@@ -929,7 +929,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2origi
 	ChannelName: *string,
 	OriginEndpointName: *string,
 	Policy: *string,
-	CdnAuthConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediapackagev2OriginEndpointPolicy.Mediapackagev2OriginEndpointPolicyCdnAuthConfiguration,
+	CdnAuthConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3.mediapackagev2OriginEndpointPolicy.Mediapackagev2OriginEndpointPolicyCdnAuthConfiguration,
 }
 ```
 
@@ -1091,7 +1091,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediapackagev2OriginEndpointPolicy.Mediapackagev2OriginEndpointPolicyCdnAuthConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2originendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2originendpointpolicy"
 
 mediapackagev2originendpointpolicy.NewMediapackagev2OriginEndpointPolicyCdnAuthConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Mediapackagev2OriginEndpointPolicyCdnAuthConfigurationOutputReference
 ```

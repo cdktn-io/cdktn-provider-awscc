@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthlakedatatransformationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3/healthlakedatatransformationprofile"
 
 healthlakedatatransformationprofile.NewHealthlakeDataTransformationProfile(scope Construct, id *string, config HealthlakeDataTransformationProfileConfig) HealthlakeDataTransformationProfile
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfile.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthlakedatatransformationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3/healthlakedatatransformationprofile"
 
 healthlakedatatransformationprofile.HealthlakeDataTransformationProfile_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfile.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthlakedatatransformationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3/healthlakedatatransformationprofile"
 
 healthlakedatatransformationprofile.HealthlakeDataTransformationProfile_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ healthlakedatatransformationprofile.HealthlakeDataTransformationProfile_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfile.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthlakedatatransformationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3/healthlakedatatransformationprofile"
 
 healthlakedatatransformationprofile.HealthlakeDataTransformationProfile_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ healthlakedatatransformationprofile.HealthlakeDataTransformationProfile_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfile.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthlakedatatransformationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3/healthlakedatatransformationprofile"
 
 healthlakedatatransformationprofile.HealthlakeDataTransformationProfile_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -954,7 +954,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthlakedatatransformationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3/healthlakedatatransformationprofile"
 
 &healthlakedatatransformationprofile.HealthlakeDataTransformationProfileConfig {
 	Connection: interface{},
@@ -968,7 +968,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthlakedatatrans
 	SourceFormat: *string,
 	KmsKeyId: *string,
 	ProfileDescription: *string,
-	Source: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfileSource,
+	Source: github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfileSource,
 	Tags: interface{},
 }
 ```
@@ -1156,12 +1156,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfileSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthlakedatatransformationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3/healthlakedatatransformationprofile"
 
 &healthlakedatatransformationprofile.HealthlakeDataTransformationProfileSource {
-	ExistingVersionedProfileId: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfileSourceExistingVersionedProfileId,
-	ProfileMapping: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfileSourceProfileMapping,
-	StarterProfile: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfileSourceStarterProfile,
+	ExistingVersionedProfileId: github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfileSourceExistingVersionedProfileId,
+	ProfileMapping: github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfileSourceProfileMapping,
+	StarterProfile: github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfileSourceStarterProfile,
 }
 ```
 
@@ -1222,7 +1222,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfileSourceExistingVersionedProfileId.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthlakedatatransformationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3/healthlakedatatransformationprofile"
 
 &healthlakedatatransformationprofile.HealthlakeDataTransformationProfileSourceExistingVersionedProfileId {
 	ProfileId: *string,
@@ -1272,7 +1272,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfileSourceProfileMapping.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthlakedatatransformationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3/healthlakedatatransformationprofile"
 
 &healthlakedatatransformationprofile.HealthlakeDataTransformationProfileSourceProfileMapping {
 	ProfileMapping: *map[string]*string,
@@ -1306,7 +1306,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfileSourceStarterProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthlakedatatransformationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3/healthlakedatatransformationprofile"
 
 &healthlakedatatransformationprofile.HealthlakeDataTransformationProfileSourceStarterProfile {
 	StarterProfileName: *string,
@@ -1340,7 +1340,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfileTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthlakedatatransformationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3/healthlakedatatransformationprofile"
 
 &healthlakedatatransformationprofile.HealthlakeDataTransformationProfileTags {
 	Key: *string,
@@ -1392,7 +1392,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfileSourceExistingVersionedProfileIdOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthlakedatatransformationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3/healthlakedatatransformationprofile"
 
 healthlakedatatransformationprofile.NewHealthlakeDataTransformationProfileSourceExistingVersionedProfileIdOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) HealthlakeDataTransformationProfileSourceExistingVersionedProfileIdOutputReference
 ```
@@ -1699,7 +1699,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfileSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthlakedatatransformationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3/healthlakedatatransformationprofile"
 
 healthlakedatatransformationprofile.NewHealthlakeDataTransformationProfileSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) HealthlakeDataTransformationProfileSourceOutputReference
 ```
@@ -2074,7 +2074,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfileSourceProfileMappingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthlakedatatransformationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3/healthlakedatatransformationprofile"
 
 healthlakedatatransformationprofile.NewHealthlakeDataTransformationProfileSourceProfileMappingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) HealthlakeDataTransformationProfileSourceProfileMappingOutputReference
 ```
@@ -2352,7 +2352,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfileSourceStarterProfileOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthlakedatatransformationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3/healthlakedatatransformationprofile"
 
 healthlakedatatransformationprofile.NewHealthlakeDataTransformationProfileSourceStarterProfileOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) HealthlakeDataTransformationProfileSourceStarterProfileOutputReference
 ```
@@ -2630,7 +2630,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfileTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthlakedatatransformationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3/healthlakedatatransformationprofile"
 
 healthlakedatatransformationprofile.NewHealthlakeDataTransformationProfileTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) HealthlakeDataTransformationProfileTagsList
 ```
@@ -2790,7 +2790,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.healthlakeDataTransformationProfile.HealthlakeDataTransformationProfileTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthlakedatatransformationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthlake/v3/healthlakedatatransformationprofile"
 
 healthlakedatatransformationprofile.NewHealthlakeDataTransformationProfileTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) HealthlakeDataTransformationProfileTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScope.DataAwsccNetworkflowmonitorScope.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscope"
 
 dataawsccnetworkflowmonitorscope.NewDataAwsccNetworkflowmonitorScope(scope Construct, id *string, config DataAwsccNetworkflowmonitorScopeConfig) DataAwsccNetworkflowmonitorScope
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScope.DataAwsccNetworkflowmonitorScope.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscope"
 
 dataawsccnetworkflowmonitorscope.DataAwsccNetworkflowmonitorScope_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScope.DataAwsccNetworkflowmonitorScope.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscope"
 
 dataawsccnetworkflowmonitorscope.DataAwsccNetworkflowmonitorScope_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccnetworkflowmonitorscope.DataAwsccNetworkflowmonitorScope_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScope.DataAwsccNetworkflowmonitorScope.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscope"
 
 dataawsccnetworkflowmonitorscope.DataAwsccNetworkflowmonitorScope_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccnetworkflowmonitorscope.DataAwsccNetworkflowmonitorScope_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScope.DataAwsccNetworkflowmonitorScope.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscope"
 
 dataawsccnetworkflowmonitorscope.DataAwsccNetworkflowmonitorScope_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScope.DataAwsccNetworkflowmonitorScopeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscope"
 
 &dataawsccnetworkflowmonitorscope.DataAwsccNetworkflowmonitorScopeConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScope.DataAwsccNetworkflowmonitorScopeTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscope"
 
 &dataawsccnetworkflowmonitorscope.DataAwsccNetworkflowmonitorScopeTags {
 
@@ -811,7 +811,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflo
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScope.DataAwsccNetworkflowmonitorScopeTargets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscope"
 
 &dataawsccnetworkflowmonitorscope.DataAwsccNetworkflowmonitorScopeTargets {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflo
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScope.DataAwsccNetworkflowmonitorScopeTargetsTargetIdentifier.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscope"
 
 &dataawsccnetworkflowmonitorscope.DataAwsccNetworkflowmonitorScopeTargetsTargetIdentifier {
 
@@ -837,7 +837,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflo
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScope.DataAwsccNetworkflowmonitorScopeTargetsTargetIdentifierTargetId.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscope"
 
 &dataawsccnetworkflowmonitorscope.DataAwsccNetworkflowmonitorScopeTargetsTargetIdentifierTargetId {
 
@@ -852,7 +852,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflo
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScope.DataAwsccNetworkflowmonitorScopeTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscope"
 
 dataawsccnetworkflowmonitorscope.NewDataAwsccNetworkflowmonitorScopeTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccNetworkflowmonitorScopeTagsList
 ```
@@ -1001,7 +1001,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScope.DataAwsccNetworkflowmonitorScopeTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscope"
 
 dataawsccnetworkflowmonitorscope.NewDataAwsccNetworkflowmonitorScopeTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccNetworkflowmonitorScopeTagsOutputReference
 ```
@@ -1290,7 +1290,7 @@ func InternalValue() DataAwsccNetworkflowmonitorScopeTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScope.DataAwsccNetworkflowmonitorScopeTargetsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscope"
 
 dataawsccnetworkflowmonitorscope.NewDataAwsccNetworkflowmonitorScopeTargetsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccNetworkflowmonitorScopeTargetsList
 ```
@@ -1439,7 +1439,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScope.DataAwsccNetworkflowmonitorScopeTargetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscope"
 
 dataawsccnetworkflowmonitorscope.NewDataAwsccNetworkflowmonitorScopeTargetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccNetworkflowmonitorScopeTargetsOutputReference
 ```
@@ -1728,7 +1728,7 @@ func InternalValue() DataAwsccNetworkflowmonitorScopeTargets
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScope.DataAwsccNetworkflowmonitorScopeTargetsTargetIdentifierOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscope"
 
 dataawsccnetworkflowmonitorscope.NewDataAwsccNetworkflowmonitorScopeTargetsTargetIdentifierOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccNetworkflowmonitorScopeTargetsTargetIdentifierOutputReference
 ```
@@ -1999,7 +1999,7 @@ func InternalValue() DataAwsccNetworkflowmonitorScopeTargetsTargetIdentifier
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScope.DataAwsccNetworkflowmonitorScopeTargetsTargetIdentifierTargetIdOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscope"
 
 dataawsccnetworkflowmonitorscope.NewDataAwsccNetworkflowmonitorScopeTargetsTargetIdentifierTargetIdOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccNetworkflowmonitorScopeTargetsTargetIdentifierTargetIdOutputReference
 ```

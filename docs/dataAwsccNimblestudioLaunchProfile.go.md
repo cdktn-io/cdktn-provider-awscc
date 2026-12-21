@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNimblestudioLaunchProfile.DataAwsccNimblestudioLaunchProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiolaunchprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiolaunchprofile"
 
 dataawsccnimblestudiolaunchprofile.NewDataAwsccNimblestudioLaunchProfile(scope Construct, id *string, config DataAwsccNimblestudioLaunchProfileConfig) DataAwsccNimblestudioLaunchProfile
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNimblestudioLaunchProfile.DataAwsccNimblestudioLaunchProfile.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiolaunchprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiolaunchprofile"
 
 dataawsccnimblestudiolaunchprofile.DataAwsccNimblestudioLaunchProfile_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNimblestudioLaunchProfile.DataAwsccNimblestudioLaunchProfile.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiolaunchprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiolaunchprofile"
 
 dataawsccnimblestudiolaunchprofile.DataAwsccNimblestudioLaunchProfile_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccnimblestudiolaunchprofile.DataAwsccNimblestudioLaunchProfile_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNimblestudioLaunchProfile.DataAwsccNimblestudioLaunchProfile.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiolaunchprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiolaunchprofile"
 
 dataawsccnimblestudiolaunchprofile.DataAwsccNimblestudioLaunchProfile_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccnimblestudiolaunchprofile.DataAwsccNimblestudioLaunchProfile_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNimblestudioLaunchProfile.DataAwsccNimblestudioLaunchProfile.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiolaunchprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiolaunchprofile"
 
 dataawsccnimblestudiolaunchprofile.DataAwsccNimblestudioLaunchProfile_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNimblestudioLaunchProfile.DataAwsccNimblestudioLaunchProfileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiolaunchprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiolaunchprofile"
 
 &dataawsccnimblestudiolaunchprofile.DataAwsccNimblestudioLaunchProfileConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNimblestudioLaunchProfile.DataAwsccNimblestudioLaunchProfileStreamConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiolaunchprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiolaunchprofile"
 
 &dataawsccnimblestudiolaunchprofile.DataAwsccNimblestudioLaunchProfileStreamConfiguration {
 
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestud
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNimblestudioLaunchProfile.DataAwsccNimblestudioLaunchProfileStreamConfigurationSessionBackup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiolaunchprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiolaunchprofile"
 
 &dataawsccnimblestudiolaunchprofile.DataAwsccNimblestudioLaunchProfileStreamConfigurationSessionBackup {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestud
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNimblestudioLaunchProfile.DataAwsccNimblestudioLaunchProfileStreamConfigurationSessionStorage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiolaunchprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiolaunchprofile"
 
 &dataawsccnimblestudiolaunchprofile.DataAwsccNimblestudioLaunchProfileStreamConfigurationSessionStorage {
 
@@ -881,7 +881,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestud
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNimblestudioLaunchProfile.DataAwsccNimblestudioLaunchProfileStreamConfigurationSessionStorageRoot.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiolaunchprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiolaunchprofile"
 
 &dataawsccnimblestudiolaunchprofile.DataAwsccNimblestudioLaunchProfileStreamConfigurationSessionStorageRoot {
 
@@ -894,7 +894,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestud
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNimblestudioLaunchProfile.DataAwsccNimblestudioLaunchProfileStreamConfigurationVolumeConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiolaunchprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiolaunchprofile"
 
 &dataawsccnimblestudiolaunchprofile.DataAwsccNimblestudioLaunchProfileStreamConfigurationVolumeConfiguration {
 
@@ -909,7 +909,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestud
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNimblestudioLaunchProfile.DataAwsccNimblestudioLaunchProfileStreamConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiolaunchprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiolaunchprofile"
 
 dataawsccnimblestudiolaunchprofile.NewDataAwsccNimblestudioLaunchProfileStreamConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccNimblestudioLaunchProfileStreamConfigurationOutputReference
 ```
@@ -1268,7 +1268,7 @@ func InternalValue() DataAwsccNimblestudioLaunchProfileStreamConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNimblestudioLaunchProfile.DataAwsccNimblestudioLaunchProfileStreamConfigurationSessionBackupOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiolaunchprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiolaunchprofile"
 
 dataawsccnimblestudiolaunchprofile.NewDataAwsccNimblestudioLaunchProfileStreamConfigurationSessionBackupOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccNimblestudioLaunchProfileStreamConfigurationSessionBackupOutputReference
 ```
@@ -1539,7 +1539,7 @@ func InternalValue() DataAwsccNimblestudioLaunchProfileStreamConfigurationSessio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNimblestudioLaunchProfile.DataAwsccNimblestudioLaunchProfileStreamConfigurationSessionStorageOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiolaunchprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiolaunchprofile"
 
 dataawsccnimblestudiolaunchprofile.NewDataAwsccNimblestudioLaunchProfileStreamConfigurationSessionStorageOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccNimblestudioLaunchProfileStreamConfigurationSessionStorageOutputReference
 ```
@@ -1810,7 +1810,7 @@ func InternalValue() DataAwsccNimblestudioLaunchProfileStreamConfigurationSessio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNimblestudioLaunchProfile.DataAwsccNimblestudioLaunchProfileStreamConfigurationSessionStorageRootOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiolaunchprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiolaunchprofile"
 
 dataawsccnimblestudiolaunchprofile.NewDataAwsccNimblestudioLaunchProfileStreamConfigurationSessionStorageRootOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccNimblestudioLaunchProfileStreamConfigurationSessionStorageRootOutputReference
 ```
@@ -2081,7 +2081,7 @@ func InternalValue() DataAwsccNimblestudioLaunchProfileStreamConfigurationSessio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNimblestudioLaunchProfile.DataAwsccNimblestudioLaunchProfileStreamConfigurationVolumeConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiolaunchprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiolaunchprofile"
 
 dataawsccnimblestudiolaunchprofile.NewDataAwsccNimblestudioLaunchProfileStreamConfigurationVolumeConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccNimblestudioLaunchProfileStreamConfigurationVolumeConfigurationOutputReference
 ```

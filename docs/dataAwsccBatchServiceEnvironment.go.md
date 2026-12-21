@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchServiceEnvironment.DataAwsccBatchServiceEnvironment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchserviceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchserviceenvironment"
 
 dataawsccbatchserviceenvironment.NewDataAwsccBatchServiceEnvironment(scope Construct, id *string, config DataAwsccBatchServiceEnvironmentConfig) DataAwsccBatchServiceEnvironment
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBatchServiceEnvironment.DataAwsccBatchServiceEnvironment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchserviceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchserviceenvironment"
 
 dataawsccbatchserviceenvironment.DataAwsccBatchServiceEnvironment_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBatchServiceEnvironment.DataAwsccBatchServiceEnvironment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchserviceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchserviceenvironment"
 
 dataawsccbatchserviceenvironment.DataAwsccBatchServiceEnvironment_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbatchserviceenvironment.DataAwsccBatchServiceEnvironment_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBatchServiceEnvironment.DataAwsccBatchServiceEnvironment.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchserviceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchserviceenvironment"
 
 dataawsccbatchserviceenvironment.DataAwsccBatchServiceEnvironment_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbatchserviceenvironment.DataAwsccBatchServiceEnvironment_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBatchServiceEnvironment.DataAwsccBatchServiceEnvironment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchserviceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchserviceenvironment"
 
 dataawsccbatchserviceenvironment.DataAwsccBatchServiceEnvironment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBatchServiceEnvironment.DataAwsccBatchServiceEnvironmentCapacityLimits.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchserviceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchserviceenvironment"
 
 &dataawsccbatchserviceenvironment.DataAwsccBatchServiceEnvironmentCapacityLimits {
 
@@ -701,7 +701,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchservi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBatchServiceEnvironment.DataAwsccBatchServiceEnvironmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchserviceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchserviceenvironment"
 
 &dataawsccbatchserviceenvironment.DataAwsccBatchServiceEnvironmentConfig {
 	Connection: interface{},
@@ -824,7 +824,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchServiceEnvironment.DataAwsccBatchServiceEnvironmentCapacityLimitsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchserviceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchserviceenvironment"
 
 dataawsccbatchserviceenvironment.NewDataAwsccBatchServiceEnvironmentCapacityLimitsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccBatchServiceEnvironmentCapacityLimitsList
 ```
@@ -973,7 +973,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchServiceEnvironment.DataAwsccBatchServiceEnvironmentCapacityLimitsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchserviceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchserviceenvironment"
 
 dataawsccbatchserviceenvironment.NewDataAwsccBatchServiceEnvironmentCapacityLimitsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccBatchServiceEnvironmentCapacityLimitsOutputReference
 ```

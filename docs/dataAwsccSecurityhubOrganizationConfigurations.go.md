@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubOrganizationConfigurations.DataAwsccSecurityhubOrganizationConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityhuborganizationconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/dataawsccsecurityhuborganizationconfigurations"
 
 dataawsccsecurityhuborganizationconfigurations.NewDataAwsccSecurityhubOrganizationConfigurations(scope Construct, id *string, config DataAwsccSecurityhubOrganizationConfigurationsConfig) DataAwsccSecurityhubOrganizationConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSecurityhubOrganizationConfigurations.DataAwsccSecurityhubOrganizationConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityhuborganizationconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/dataawsccsecurityhuborganizationconfigurations"
 
 dataawsccsecurityhuborganizationconfigurations.DataAwsccSecurityhubOrganizationConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSecurityhubOrganizationConfigurations.DataAwsccSecurityhubOrganizationConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityhuborganizationconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/dataawsccsecurityhuborganizationconfigurations"
 
 dataawsccsecurityhuborganizationconfigurations.DataAwsccSecurityhubOrganizationConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsecurityhuborganizationconfigurations.DataAwsccSecurityhubOrganizationC
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSecurityhubOrganizationConfigurations.DataAwsccSecurityhubOrganizationConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityhuborganizationconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/dataawsccsecurityhuborganizationconfigurations"
 
 dataawsccsecurityhuborganizationconfigurations.DataAwsccSecurityhubOrganizationConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsecurityhuborganizationconfigurations.DataAwsccSecurityhubOrganizationC
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSecurityhubOrganizationConfigurations.DataAwsccSecurityhubOrganizationConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityhuborganizationconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/dataawsccsecurityhuborganizationconfigurations"
 
 dataawsccsecurityhuborganizationconfigurations.DataAwsccSecurityhubOrganizationConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecurityhubOrganizationConfigurations.DataAwsccSecurityhubOrganizationConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityhuborganizationconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/dataawsccsecurityhuborganizationconfigurations"
 
 &dataawsccsecurityhuborganizationconfigurations.DataAwsccSecurityhubOrganizationConfigurationsConfig {
 	Connection: interface{},

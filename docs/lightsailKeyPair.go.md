@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailKeyPair.LightsailKeyPair.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailkeypair"
 
 lightsailkeypair.NewLightsailKeyPair(scope Construct, id *string, config LightsailKeyPairConfig) LightsailKeyPair
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lightsailKeyPair.LightsailKeyPair.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailkeypair"
 
 lightsailkeypair.LightsailKeyPair_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lightsailKeyPair.LightsailKeyPair.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailkeypair"
 
 lightsailkeypair.LightsailKeyPair_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ lightsailkeypair.LightsailKeyPair_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lightsailKeyPair.LightsailKeyPair.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailkeypair"
 
 lightsailkeypair.LightsailKeyPair_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ lightsailkeypair.LightsailKeyPair_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lightsailKeyPair.LightsailKeyPair.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailkeypair"
 
 lightsailkeypair.LightsailKeyPair_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -865,7 +865,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailKeyPair.LightsailKeyPairConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailkeypair"
 
 &lightsailkeypair.LightsailKeyPairConfig {
 	Connection: interface{},
@@ -999,7 +999,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailKeyPair.LightsailKeyPairLocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailkeypair"
 
 &lightsailkeypair.LightsailKeyPairLocation {
 
@@ -1012,7 +1012,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailkeypair"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailKeyPair.LightsailKeyPairTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailkeypair"
 
 &lightsailkeypair.LightsailKeyPairTags {
 	Key: *string,
@@ -1064,7 +1064,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailKeyPair.LightsailKeyPairLocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailkeypair"
 
 lightsailkeypair.NewLightsailKeyPairLocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LightsailKeyPairLocationOutputReference
 ```
@@ -1335,7 +1335,7 @@ func InternalValue() LightsailKeyPairLocation
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailKeyPair.LightsailKeyPairTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailkeypair"
 
 lightsailkeypair.NewLightsailKeyPairTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LightsailKeyPairTagsList
 ```
@@ -1495,7 +1495,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailKeyPair.LightsailKeyPairTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailkeypair"
 
 lightsailkeypair.NewLightsailKeyPairTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LightsailKeyPairTagsOutputReference
 ```

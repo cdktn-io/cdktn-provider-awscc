@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftSnapshotCopyGrant.DataAwsccRedshiftSnapshotCopyGrant.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftsnapshotcopygrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftsnapshotcopygrant"
 
 dataawsccredshiftsnapshotcopygrant.NewDataAwsccRedshiftSnapshotCopyGrant(scope Construct, id *string, config DataAwsccRedshiftSnapshotCopyGrantConfig) DataAwsccRedshiftSnapshotCopyGrant
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRedshiftSnapshotCopyGrant.DataAwsccRedshiftSnapshotCopyGrant.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftsnapshotcopygrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftsnapshotcopygrant"
 
 dataawsccredshiftsnapshotcopygrant.DataAwsccRedshiftSnapshotCopyGrant_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRedshiftSnapshotCopyGrant.DataAwsccRedshiftSnapshotCopyGrant.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftsnapshotcopygrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftsnapshotcopygrant"
 
 dataawsccredshiftsnapshotcopygrant.DataAwsccRedshiftSnapshotCopyGrant_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccredshiftsnapshotcopygrant.DataAwsccRedshiftSnapshotCopyGrant_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRedshiftSnapshotCopyGrant.DataAwsccRedshiftSnapshotCopyGrant.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftsnapshotcopygrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftsnapshotcopygrant"
 
 dataawsccredshiftsnapshotcopygrant.DataAwsccRedshiftSnapshotCopyGrant_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccredshiftsnapshotcopygrant.DataAwsccRedshiftSnapshotCopyGrant_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRedshiftSnapshotCopyGrant.DataAwsccRedshiftSnapshotCopyGrant.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftsnapshotcopygrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftsnapshotcopygrant"
 
 dataawsccredshiftsnapshotcopygrant.DataAwsccRedshiftSnapshotCopyGrant_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRedshiftSnapshotCopyGrant.DataAwsccRedshiftSnapshotCopyGrantConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftsnapshotcopygrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftsnapshotcopygrant"
 
 &dataawsccredshiftsnapshotcopygrant.DataAwsccRedshiftSnapshotCopyGrantConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRedshiftSnapshotCopyGrant.DataAwsccRedshiftSnapshotCopyGrantTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftsnapshotcopygrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftsnapshotcopygrant"
 
 &dataawsccredshiftsnapshotcopygrant.DataAwsccRedshiftSnapshotCopyGrantTags {
 
@@ -802,7 +802,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftsn
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftSnapshotCopyGrant.DataAwsccRedshiftSnapshotCopyGrantTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftsnapshotcopygrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftsnapshotcopygrant"
 
 dataawsccredshiftsnapshotcopygrant.NewDataAwsccRedshiftSnapshotCopyGrantTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRedshiftSnapshotCopyGrantTagsList
 ```
@@ -951,7 +951,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftSnapshotCopyGrant.DataAwsccRedshiftSnapshotCopyGrantTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftsnapshotcopygrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftsnapshotcopygrant"
 
 dataawsccredshiftsnapshotcopygrant.NewDataAwsccRedshiftSnapshotCopyGrantTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRedshiftSnapshotCopyGrantTagsOutputReference
 ```

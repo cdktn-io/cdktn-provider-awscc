@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotfleetwiseModelManifests.DataAwsccIotfleetwiseModelManifests.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetwisemodelmanifests"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/dataawscciotfleetwisemodelmanifests"
 
 dataawscciotfleetwisemodelmanifests.NewDataAwsccIotfleetwiseModelManifests(scope Construct, id *string, config DataAwsccIotfleetwiseModelManifestsConfig) DataAwsccIotfleetwiseModelManifests
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotfleetwiseModelManifests.DataAwsccIotfleetwiseModelManifests.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetwisemodelmanifests"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/dataawscciotfleetwisemodelmanifests"
 
 dataawscciotfleetwisemodelmanifests.DataAwsccIotfleetwiseModelManifests_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotfleetwiseModelManifests.DataAwsccIotfleetwiseModelManifests.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetwisemodelmanifests"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/dataawscciotfleetwisemodelmanifests"
 
 dataawscciotfleetwisemodelmanifests.DataAwsccIotfleetwiseModelManifests_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotfleetwisemodelmanifests.DataAwsccIotfleetwiseModelManifests_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotfleetwiseModelManifests.DataAwsccIotfleetwiseModelManifests.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetwisemodelmanifests"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/dataawscciotfleetwisemodelmanifests"
 
 dataawscciotfleetwisemodelmanifests.DataAwsccIotfleetwiseModelManifests_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotfleetwisemodelmanifests.DataAwsccIotfleetwiseModelManifests_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotfleetwiseModelManifests.DataAwsccIotfleetwiseModelManifests.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetwisemodelmanifests"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/dataawscciotfleetwisemodelmanifests"
 
 dataawscciotfleetwisemodelmanifests.DataAwsccIotfleetwiseModelManifests_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotfleetwiseModelManifests.DataAwsccIotfleetwiseModelManifestsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetwisemodelmanifests"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/dataawscciotfleetwisemodelmanifests"
 
 &dataawscciotfleetwisemodelmanifests.DataAwsccIotfleetwiseModelManifestsConfig {
 	Connection: interface{},

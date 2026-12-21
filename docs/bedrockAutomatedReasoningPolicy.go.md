@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 bedrockautomatedreasoningpolicy.NewBedrockAutomatedReasoningPolicy(scope Construct, id *string, config BedrockAutomatedReasoningPolicyConfig) BedrockAutomatedReasoningPolicy
 ```
@@ -496,7 +496,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 bedrockautomatedreasoningpolicy.BedrockAutomatedReasoningPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 bedrockautomatedreasoningpolicy.BedrockAutomatedReasoningPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ bedrockautomatedreasoningpolicy.BedrockAutomatedReasoningPolicy_IsTerraformEleme
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 bedrockautomatedreasoningpolicy.BedrockAutomatedReasoningPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ bedrockautomatedreasoningpolicy.BedrockAutomatedReasoningPolicy_IsTerraformResou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 bedrockautomatedreasoningpolicy.BedrockAutomatedReasoningPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1005,7 +1005,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 &bedrockautomatedreasoningpolicy.BedrockAutomatedReasoningPolicyConfig {
 	Connection: interface{},
@@ -1019,7 +1019,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedrea
 	Description: *string,
 	ForceDelete: interface{},
 	KmsKeyId: *string,
-	PolicyDefinition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicyPolicyDefinition,
+	PolicyDefinition: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicyPolicyDefinition,
 	Tags: interface{},
 }
 ```
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicyPolicyDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 &bedrockautomatedreasoningpolicy.BedrockAutomatedReasoningPolicyPolicyDefinition {
 	Rules: interface{},
@@ -1279,7 +1279,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicyPolicyDefinitionRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 &bedrockautomatedreasoningpolicy.BedrockAutomatedReasoningPolicyPolicyDefinitionRules {
 	AlternateExpression: *string,
@@ -1348,7 +1348,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicyPolicyDefinitionTypes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 &bedrockautomatedreasoningpolicy.BedrockAutomatedReasoningPolicyPolicyDefinitionTypes {
 	Description: *string,
@@ -1414,7 +1414,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicyPolicyDefinitionTypesValues.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 &bedrockautomatedreasoningpolicy.BedrockAutomatedReasoningPolicyPolicyDefinitionTypesValues {
 	Description: *string,
@@ -1464,7 +1464,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicyPolicyDefinitionVariables.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 &bedrockautomatedreasoningpolicy.BedrockAutomatedReasoningPolicyPolicyDefinitionVariables {
 	Description: *string,
@@ -1530,7 +1530,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 &bedrockautomatedreasoningpolicy.BedrockAutomatedReasoningPolicyTags {
 	Key: *string,
@@ -1582,7 +1582,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicyPolicyDefinitionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 bedrockautomatedreasoningpolicy.NewBedrockAutomatedReasoningPolicyPolicyDefinitionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockAutomatedReasoningPolicyPolicyDefinitionOutputReference
 ```
@@ -1986,7 +1986,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicyPolicyDefinitionRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 bedrockautomatedreasoningpolicy.NewBedrockAutomatedReasoningPolicyPolicyDefinitionRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockAutomatedReasoningPolicyPolicyDefinitionRulesList
 ```
@@ -2146,7 +2146,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicyPolicyDefinitionRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 bedrockautomatedreasoningpolicy.NewBedrockAutomatedReasoningPolicyPolicyDefinitionRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockAutomatedReasoningPolicyPolicyDefinitionRulesOutputReference
 ```
@@ -2500,7 +2500,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicyPolicyDefinitionTypesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 bedrockautomatedreasoningpolicy.NewBedrockAutomatedReasoningPolicyPolicyDefinitionTypesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockAutomatedReasoningPolicyPolicyDefinitionTypesList
 ```
@@ -2660,7 +2660,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicyPolicyDefinitionTypesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 bedrockautomatedreasoningpolicy.NewBedrockAutomatedReasoningPolicyPolicyDefinitionTypesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockAutomatedReasoningPolicyPolicyDefinitionTypesOutputReference
 ```
@@ -3027,7 +3027,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicyPolicyDefinitionTypesValuesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 bedrockautomatedreasoningpolicy.NewBedrockAutomatedReasoningPolicyPolicyDefinitionTypesValuesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockAutomatedReasoningPolicyPolicyDefinitionTypesValuesList
 ```
@@ -3187,7 +3187,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicyPolicyDefinitionTypesValuesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 bedrockautomatedreasoningpolicy.NewBedrockAutomatedReasoningPolicyPolicyDefinitionTypesValuesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockAutomatedReasoningPolicyPolicyDefinitionTypesValuesOutputReference
 ```
@@ -3512,7 +3512,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicyPolicyDefinitionVariablesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 bedrockautomatedreasoningpolicy.NewBedrockAutomatedReasoningPolicyPolicyDefinitionVariablesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockAutomatedReasoningPolicyPolicyDefinitionVariablesList
 ```
@@ -3672,7 +3672,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicyPolicyDefinitionVariablesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 bedrockautomatedreasoningpolicy.NewBedrockAutomatedReasoningPolicyPolicyDefinitionVariablesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockAutomatedReasoningPolicyPolicyDefinitionVariablesOutputReference
 ```
@@ -4026,7 +4026,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 bedrockautomatedreasoningpolicy.NewBedrockAutomatedReasoningPolicyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockAutomatedReasoningPolicyTagsList
 ```
@@ -4186,7 +4186,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAutomatedReasoningPolicy.BedrockAutomatedReasoningPolicyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockautomatedreasoningpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockautomatedreasoningpolicy"
 
 bedrockautomatedreasoningpolicy.NewBedrockAutomatedReasoningPolicyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockAutomatedReasoningPolicyTagsOutputReference
 ```

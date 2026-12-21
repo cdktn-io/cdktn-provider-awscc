@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resourceexplorer2Index.Resourceexplorer2Index.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourceexplorer2index"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/resourceexplorer2index"
 
 resourceexplorer2index.NewResourceexplorer2Index(scope Construct, id *string, config Resourceexplorer2IndexConfig) Resourceexplorer2Index
 ```
@@ -442,7 +442,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.resourceexplorer2Index.Resourceexplorer2Index.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourceexplorer2index"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/resourceexplorer2index"
 
 resourceexplorer2index.Resourceexplorer2Index_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.resourceexplorer2Index.Resourceexplorer2Index.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourceexplorer2index"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/resourceexplorer2index"
 
 resourceexplorer2index.Resourceexplorer2Index_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ resourceexplorer2index.Resourceexplorer2Index_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.resourceexplorer2Index.Resourceexplorer2Index.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourceexplorer2index"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/resourceexplorer2index"
 
 resourceexplorer2index.Resourceexplorer2Index_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ resourceexplorer2index.Resourceexplorer2Index_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.resourceexplorer2Index.Resourceexplorer2Index.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourceexplorer2index"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/resourceexplorer2index"
 
 resourceexplorer2index.Resourceexplorer2Index_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -808,7 +808,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.resourceexplorer2Index.Resourceexplorer2IndexConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourceexplorer2index"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/resourceexplorer2index"
 
 &resourceexplorer2index.Resourceexplorer2IndexConfig {
 	Connection: interface{},

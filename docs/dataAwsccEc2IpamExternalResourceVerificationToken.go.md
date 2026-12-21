@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IpamExternalResourceVerificationToken.DataAwsccEc2IpamExternalResourceVerificationToken.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamexternalresourceverificationtoken"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamexternalresourceverificationtoken"
 
 dataawsccec2ipamexternalresourceverificationtoken.NewDataAwsccEc2IpamExternalResourceVerificationToken(scope Construct, id *string, config DataAwsccEc2IpamExternalResourceVerificationTokenConfig) DataAwsccEc2IpamExternalResourceVerificationToken
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2IpamExternalResourceVerificationToken.DataAwsccEc2IpamExternalResourceVerificationToken.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamexternalresourceverificationtoken"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamexternalresourceverificationtoken"
 
 dataawsccec2ipamexternalresourceverificationtoken.DataAwsccEc2IpamExternalResourceVerificationToken_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2IpamExternalResourceVerificationToken.DataAwsccEc2IpamExternalResourceVerificationToken.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamexternalresourceverificationtoken"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamexternalresourceverificationtoken"
 
 dataawsccec2ipamexternalresourceverificationtoken.DataAwsccEc2IpamExternalResourceVerificationToken_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2ipamexternalresourceverificationtoken.DataAwsccEc2IpamExternalResour
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2IpamExternalResourceVerificationToken.DataAwsccEc2IpamExternalResourceVerificationToken.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamexternalresourceverificationtoken"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamexternalresourceverificationtoken"
 
 dataawsccec2ipamexternalresourceverificationtoken.DataAwsccEc2IpamExternalResourceVerificationToken_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2ipamexternalresourceverificationtoken.DataAwsccEc2IpamExternalResour
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2IpamExternalResourceVerificationToken.DataAwsccEc2IpamExternalResourceVerificationToken.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamexternalresourceverificationtoken"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamexternalresourceverificationtoken"
 
 dataawsccec2ipamexternalresourceverificationtoken.DataAwsccEc2IpamExternalResourceVerificationToken_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2IpamExternalResourceVerificationToken.DataAwsccEc2IpamExternalResourceVerificationTokenConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamexternalresourceverificationtoken"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamexternalresourceverificationtoken"
 
 &dataawsccec2ipamexternalresourceverificationtoken.DataAwsccEc2IpamExternalResourceVerificationTokenConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2IpamExternalResourceVerificationToken.DataAwsccEc2IpamExternalResourceVerificationTokenTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamexternalresourceverificationtoken"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamexternalresourceverificationtoken"
 
 &dataawsccec2ipamexternalresourceverificationtoken.DataAwsccEc2IpamExternalResourceVerificationTokenTags {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamext
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IpamExternalResourceVerificationToken.DataAwsccEc2IpamExternalResourceVerificationTokenTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamexternalresourceverificationtoken"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamexternalresourceverificationtoken"
 
 dataawsccec2ipamexternalresourceverificationtoken.NewDataAwsccEc2IpamExternalResourceVerificationTokenTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2IpamExternalResourceVerificationTokenTagsList
 ```
@@ -1028,7 +1028,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IpamExternalResourceVerificationToken.DataAwsccEc2IpamExternalResourceVerificationTokenTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamexternalresourceverificationtoken"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamexternalresourceverificationtoken"
 
 dataawsccec2ipamexternalresourceverificationtoken.NewDataAwsccEc2IpamExternalResourceVerificationTokenTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2IpamExternalResourceVerificationTokenTagsOutputReference
 ```

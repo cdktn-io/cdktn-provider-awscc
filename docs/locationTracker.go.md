@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.locationTracker.LocationTracker.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationtracker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationtracker"
 
 locationtracker.NewLocationTracker(scope Construct, id *string, config LocationTrackerConfig) LocationTracker
 ```
@@ -504,7 +504,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.locationTracker.LocationTracker.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationtracker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationtracker"
 
 locationtracker.LocationTracker_IsConstruct(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.locationTracker.LocationTracker.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationtracker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationtracker"
 
 locationtracker.LocationTracker_IsTerraformElement(x interface{}) *bool
 ```
@@ -550,7 +550,7 @@ locationtracker.LocationTracker_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.locationTracker.LocationTracker.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationtracker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationtracker"
 
 locationtracker.LocationTracker_IsTerraformResource(x interface{}) *bool
 ```
@@ -564,7 +564,7 @@ locationtracker.LocationTracker_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.locationTracker.LocationTracker.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationtracker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationtracker"
 
 locationtracker.LocationTracker_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1046,7 +1046,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.locationTracker.LocationTrackerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationtracker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationtracker"
 
 &locationtracker.LocationTrackerConfig {
 	Connection: interface{},
@@ -1278,7 +1278,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.locationTracker.LocationTrackerTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationtracker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationtracker"
 
 &locationtracker.LocationTrackerTags {
 	Key: *string,
@@ -1334,7 +1334,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.locationTracker.LocationTrackerTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationtracker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationtracker"
 
 locationtracker.NewLocationTrackerTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LocationTrackerTagsList
 ```
@@ -1494,7 +1494,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.locationTracker.LocationTrackerTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationtracker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationtracker"
 
 locationtracker.NewLocationTrackerTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LocationTrackerTagsOutputReference
 ```

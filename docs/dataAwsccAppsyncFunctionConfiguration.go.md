@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppsyncFunctionConfiguration.DataAwsccAppsyncFunctionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/dataawsccappsyncfunctionconfiguration"
 
 dataawsccappsyncfunctionconfiguration.NewDataAwsccAppsyncFunctionConfiguration(scope Construct, id *string, config DataAwsccAppsyncFunctionConfigurationConfig) DataAwsccAppsyncFunctionConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAppsyncFunctionConfiguration.DataAwsccAppsyncFunctionConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/dataawsccappsyncfunctionconfiguration"
 
 dataawsccappsyncfunctionconfiguration.DataAwsccAppsyncFunctionConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAppsyncFunctionConfiguration.DataAwsccAppsyncFunctionConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/dataawsccappsyncfunctionconfiguration"
 
 dataawsccappsyncfunctionconfiguration.DataAwsccAppsyncFunctionConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccappsyncfunctionconfiguration.DataAwsccAppsyncFunctionConfiguration_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAppsyncFunctionConfiguration.DataAwsccAppsyncFunctionConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/dataawsccappsyncfunctionconfiguration"
 
 dataawsccappsyncfunctionconfiguration.DataAwsccAppsyncFunctionConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccappsyncfunctionconfiguration.DataAwsccAppsyncFunctionConfiguration_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAppsyncFunctionConfiguration.DataAwsccAppsyncFunctionConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/dataawsccappsyncfunctionconfiguration"
 
 dataawsccappsyncfunctionconfiguration.DataAwsccAppsyncFunctionConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -798,7 +798,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppsyncFunctionConfiguration.DataAwsccAppsyncFunctionConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/dataawsccappsyncfunctionconfiguration"
 
 &dataawsccappsyncfunctionconfiguration.DataAwsccAppsyncFunctionConfigurationConfig {
 	Connection: interface{},
@@ -919,7 +919,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppsyncFunctionConfiguration.DataAwsccAppsyncFunctionConfigurationRuntime.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/dataawsccappsyncfunctionconfiguration"
 
 &dataawsccappsyncfunctionconfiguration.DataAwsccAppsyncFunctionConfigurationRuntime {
 
@@ -932,7 +932,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncfun
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppsyncFunctionConfiguration.DataAwsccAppsyncFunctionConfigurationSyncConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/dataawsccappsyncfunctionconfiguration"
 
 &dataawsccappsyncfunctionconfiguration.DataAwsccAppsyncFunctionConfigurationSyncConfig {
 
@@ -945,7 +945,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncfun
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppsyncFunctionConfiguration.DataAwsccAppsyncFunctionConfigurationSyncConfigLambdaConflictHandlerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/dataawsccappsyncfunctionconfiguration"
 
 &dataawsccappsyncfunctionconfiguration.DataAwsccAppsyncFunctionConfigurationSyncConfigLambdaConflictHandlerConfig {
 
@@ -960,7 +960,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncfun
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppsyncFunctionConfiguration.DataAwsccAppsyncFunctionConfigurationRuntimeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/dataawsccappsyncfunctionconfiguration"
 
 dataawsccappsyncfunctionconfiguration.NewDataAwsccAppsyncFunctionConfigurationRuntimeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAppsyncFunctionConfigurationRuntimeOutputReference
 ```
@@ -1231,7 +1231,7 @@ func InternalValue() DataAwsccAppsyncFunctionConfigurationRuntime
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppsyncFunctionConfiguration.DataAwsccAppsyncFunctionConfigurationSyncConfigLambdaConflictHandlerConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/dataawsccappsyncfunctionconfiguration"
 
 dataawsccappsyncfunctionconfiguration.NewDataAwsccAppsyncFunctionConfigurationSyncConfigLambdaConflictHandlerConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAppsyncFunctionConfigurationSyncConfigLambdaConflictHandlerConfigOutputReference
 ```
@@ -1491,7 +1491,7 @@ func InternalValue() DataAwsccAppsyncFunctionConfigurationSyncConfigLambdaConfli
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppsyncFunctionConfiguration.DataAwsccAppsyncFunctionConfigurationSyncConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/dataawsccappsyncfunctionconfiguration"
 
 dataawsccappsyncfunctionconfiguration.NewDataAwsccAppsyncFunctionConfigurationSyncConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAppsyncFunctionConfigurationSyncConfigOutputReference
 ```

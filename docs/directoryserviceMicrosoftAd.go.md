@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directoryserviceMicrosoftAd.DirectoryserviceMicrosoftAd.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicemicrosoftad"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/directoryservicemicrosoftad"
 
 directoryservicemicrosoftad.NewDirectoryserviceMicrosoftAd(scope Construct, id *string, config DirectoryserviceMicrosoftAdConfig) DirectoryserviceMicrosoftAd
 ```
@@ -483,7 +483,7 @@ func ResetShortName()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.directoryserviceMicrosoftAd.DirectoryserviceMicrosoftAd.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicemicrosoftad"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/directoryservicemicrosoftad"
 
 directoryservicemicrosoftad.DirectoryserviceMicrosoftAd_IsConstruct(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.directoryserviceMicrosoftAd.DirectoryserviceMicrosoftAd.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicemicrosoftad"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/directoryservicemicrosoftad"
 
 directoryservicemicrosoftad.DirectoryserviceMicrosoftAd_IsTerraformElement(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ directoryservicemicrosoftad.DirectoryserviceMicrosoftAd_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.directoryserviceMicrosoftAd.DirectoryserviceMicrosoftAd.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicemicrosoftad"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/directoryservicemicrosoftad"
 
 directoryservicemicrosoftad.DirectoryserviceMicrosoftAd_IsTerraformResource(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ directoryservicemicrosoftad.DirectoryserviceMicrosoftAd_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.directoryserviceMicrosoftAd.DirectoryserviceMicrosoftAd.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicemicrosoftad"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/directoryservicemicrosoftad"
 
 directoryservicemicrosoftad.DirectoryserviceMicrosoftAd_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -970,7 +970,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.directoryserviceMicrosoftAd.DirectoryserviceMicrosoftAdConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicemicrosoftad"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/directoryservicemicrosoftad"
 
 &directoryservicemicrosoftad.DirectoryserviceMicrosoftAdConfig {
 	Connection: interface{},
@@ -981,7 +981,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicemic
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Name: *string,
-	VpcSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.directoryserviceMicrosoftAd.DirectoryserviceMicrosoftAdVpcSettings,
+	VpcSettings: github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3.directoryserviceMicrosoftAd.DirectoryserviceMicrosoftAdVpcSettings,
 	CreateAlias: interface{},
 	Edition: *string,
 	EnableSso: interface{},
@@ -1192,7 +1192,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.directoryserviceMicrosoftAd.DirectoryserviceMicrosoftAdVpcSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicemicrosoftad"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/directoryservicemicrosoftad"
 
 &directoryservicemicrosoftad.DirectoryserviceMicrosoftAdVpcSettings {
 	SubnetIds: *[]*string,
@@ -1246,7 +1246,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directoryserviceMicrosoftAd.DirectoryserviceMicrosoftAdVpcSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicemicrosoftad"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/directoryservicemicrosoftad"
 
 directoryservicemicrosoftad.NewDirectoryserviceMicrosoftAdVpcSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DirectoryserviceMicrosoftAdVpcSettingsOutputReference
 ```

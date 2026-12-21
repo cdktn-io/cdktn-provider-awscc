@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediatailorChannels.DataAwsccMediatailorChannels.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediatailorchannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/dataawsccmediatailorchannels"
 
 dataawsccmediatailorchannels.NewDataAwsccMediatailorChannels(scope Construct, id *string, config DataAwsccMediatailorChannelsConfig) DataAwsccMediatailorChannels
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMediatailorChannels.DataAwsccMediatailorChannels.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediatailorchannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/dataawsccmediatailorchannels"
 
 dataawsccmediatailorchannels.DataAwsccMediatailorChannels_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMediatailorChannels.DataAwsccMediatailorChannels.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediatailorchannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/dataawsccmediatailorchannels"
 
 dataawsccmediatailorchannels.DataAwsccMediatailorChannels_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmediatailorchannels.DataAwsccMediatailorChannels_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMediatailorChannels.DataAwsccMediatailorChannels.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediatailorchannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/dataawsccmediatailorchannels"
 
 dataawsccmediatailorchannels.DataAwsccMediatailorChannels_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmediatailorchannels.DataAwsccMediatailorChannels_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMediatailorChannels.DataAwsccMediatailorChannels.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediatailorchannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/dataawsccmediatailorchannels"
 
 dataawsccmediatailorchannels.DataAwsccMediatailorChannels_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediatailorChannels.DataAwsccMediatailorChannelsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediatailorchannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/dataawsccmediatailorchannels"
 
 &dataawsccmediatailorchannels.DataAwsccMediatailorChannelsConfig {
 	Connection: interface{},

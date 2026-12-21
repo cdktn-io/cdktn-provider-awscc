@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommender.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 customerprofilesrecommender.NewCustomerprofilesRecommender(scope Construct, id *string, config CustomerprofilesRecommenderConfig) CustomerprofilesRecommender
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommender.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 customerprofilesrecommender.CustomerprofilesRecommender_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommender.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 customerprofilesrecommender.CustomerprofilesRecommender_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ customerprofilesrecommender.CustomerprofilesRecommender_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommender.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 customerprofilesrecommender.CustomerprofilesRecommender_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ customerprofilesrecommender.CustomerprofilesRecommender_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommender.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 customerprofilesrecommender.CustomerprofilesRecommender_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -991,7 +991,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 &customerprofilesrecommender.CustomerprofilesRecommenderConfig {
 	Connection: interface{},
@@ -1005,7 +1005,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrec
 	RecommenderName: *string,
 	RecommenderRecipeName: *string,
 	Description: *string,
-	RecommenderConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.customerprofilesRecommender.CustomerprofilesRecommenderRecommenderConfig,
+	RecommenderConfig: github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3.customerprofilesRecommender.CustomerprofilesRecommenderRecommenderConfig,
 	Tags: interface{},
 }
 ```
@@ -1189,7 +1189,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderLatestRecommenderUpdate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 &customerprofilesrecommender.CustomerprofilesRecommenderLatestRecommenderUpdate {
 
@@ -1202,7 +1202,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrec
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderLatestRecommenderUpdateRecommenderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 &customerprofilesrecommender.CustomerprofilesRecommenderLatestRecommenderUpdateRecommenderConfig {
 
@@ -1215,7 +1215,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrec
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderLatestRecommenderUpdateRecommenderConfigEventsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 &customerprofilesrecommender.CustomerprofilesRecommenderLatestRecommenderUpdateRecommenderConfigEventsConfig {
 
@@ -1228,7 +1228,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrec
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderLatestRecommenderUpdateRecommenderConfigEventsConfigEventParametersListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 &customerprofilesrecommender.CustomerprofilesRecommenderLatestRecommenderUpdateRecommenderConfigEventsConfigEventParametersListStruct {
 
@@ -1241,10 +1241,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrec
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderRecommenderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 &customerprofilesrecommender.CustomerprofilesRecommenderRecommenderConfig {
-	EventsConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.customerprofilesRecommender.CustomerprofilesRecommenderRecommenderConfigEventsConfig,
+	EventsConfig: github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3.customerprofilesRecommender.CustomerprofilesRecommenderRecommenderConfigEventsConfig,
 }
 ```
 
@@ -1275,7 +1275,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderRecommenderConfigEventsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 &customerprofilesrecommender.CustomerprofilesRecommenderRecommenderConfigEventsConfig {
 	EventParametersList: interface{},
@@ -1309,7 +1309,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderRecommenderConfigEventsConfigEventParametersListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 &customerprofilesrecommender.CustomerprofilesRecommenderRecommenderConfigEventsConfigEventParametersListStruct {
 	EventType: *string,
@@ -1361,7 +1361,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 &customerprofilesrecommender.CustomerprofilesRecommenderTags {
 	Key: *string,
@@ -1407,7 +1407,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderTrainingMetrics.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 &customerprofilesrecommender.CustomerprofilesRecommenderTrainingMetrics {
 
@@ -1420,7 +1420,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrec
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderTrainingMetricsMetrics.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 &customerprofilesrecommender.CustomerprofilesRecommenderTrainingMetricsMetrics {
 
@@ -1435,7 +1435,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrec
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderLatestRecommenderUpdateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 customerprofilesrecommender.NewCustomerprofilesRecommenderLatestRecommenderUpdateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CustomerprofilesRecommenderLatestRecommenderUpdateOutputReference
 ```
@@ -1739,7 +1739,7 @@ func InternalValue() CustomerprofilesRecommenderLatestRecommenderUpdate
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderLatestRecommenderUpdateRecommenderConfigEventsConfigEventParametersListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 customerprofilesrecommender.NewCustomerprofilesRecommenderLatestRecommenderUpdateRecommenderConfigEventsConfigEventParametersListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CustomerprofilesRecommenderLatestRecommenderUpdateRecommenderConfigEventsConfigEventParametersListStructList
 ```
@@ -1888,7 +1888,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderLatestRecommenderUpdateRecommenderConfigEventsConfigEventParametersListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 customerprofilesrecommender.NewCustomerprofilesRecommenderLatestRecommenderUpdateRecommenderConfigEventsConfigEventParametersListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CustomerprofilesRecommenderLatestRecommenderUpdateRecommenderConfigEventsConfigEventParametersListStructOutputReference
 ```
@@ -2177,7 +2177,7 @@ func InternalValue() CustomerprofilesRecommenderLatestRecommenderUpdateRecommend
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderLatestRecommenderUpdateRecommenderConfigEventsConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 customerprofilesrecommender.NewCustomerprofilesRecommenderLatestRecommenderUpdateRecommenderConfigEventsConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CustomerprofilesRecommenderLatestRecommenderUpdateRecommenderConfigEventsConfigOutputReference
 ```
@@ -2437,7 +2437,7 @@ func InternalValue() CustomerprofilesRecommenderLatestRecommenderUpdateRecommend
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderLatestRecommenderUpdateRecommenderConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 customerprofilesrecommender.NewCustomerprofilesRecommenderLatestRecommenderUpdateRecommenderConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CustomerprofilesRecommenderLatestRecommenderUpdateRecommenderConfigOutputReference
 ```
@@ -2697,7 +2697,7 @@ func InternalValue() CustomerprofilesRecommenderLatestRecommenderUpdateRecommend
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderRecommenderConfigEventsConfigEventParametersListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 customerprofilesrecommender.NewCustomerprofilesRecommenderRecommenderConfigEventsConfigEventParametersListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CustomerprofilesRecommenderRecommenderConfigEventsConfigEventParametersListStructList
 ```
@@ -2857,7 +2857,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderRecommenderConfigEventsConfigEventParametersListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 customerprofilesrecommender.NewCustomerprofilesRecommenderRecommenderConfigEventsConfigEventParametersListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CustomerprofilesRecommenderRecommenderConfigEventsConfigEventParametersListStructOutputReference
 ```
@@ -3182,7 +3182,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderRecommenderConfigEventsConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 customerprofilesrecommender.NewCustomerprofilesRecommenderRecommenderConfigEventsConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CustomerprofilesRecommenderRecommenderConfigEventsConfigOutputReference
 ```
@@ -3473,7 +3473,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderRecommenderConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 customerprofilesrecommender.NewCustomerprofilesRecommenderRecommenderConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CustomerprofilesRecommenderRecommenderConfigOutputReference
 ```
@@ -3764,7 +3764,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 customerprofilesrecommender.NewCustomerprofilesRecommenderTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CustomerprofilesRecommenderTagsList
 ```
@@ -3924,7 +3924,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 customerprofilesrecommender.NewCustomerprofilesRecommenderTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CustomerprofilesRecommenderTagsOutputReference
 ```
@@ -4249,7 +4249,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderTrainingMetricsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 customerprofilesrecommender.NewCustomerprofilesRecommenderTrainingMetricsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CustomerprofilesRecommenderTrainingMetricsList
 ```
@@ -4398,7 +4398,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderTrainingMetricsMetricsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 customerprofilesrecommender.NewCustomerprofilesRecommenderTrainingMetricsMetricsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CustomerprofilesRecommenderTrainingMetricsMetricsOutputReference
 ```
@@ -4713,7 +4713,7 @@ func InternalValue() CustomerprofilesRecommenderTrainingMetricsMetrics
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesRecommender.CustomerprofilesRecommenderTrainingMetricsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommender"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommender"
 
 customerprofilesrecommender.NewCustomerprofilesRecommenderTrainingMetricsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CustomerprofilesRecommenderTrainingMetricsOutputReference
 ```

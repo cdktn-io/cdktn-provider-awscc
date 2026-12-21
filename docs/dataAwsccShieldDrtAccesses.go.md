@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccShieldDrtAccesses.DataAwsccShieldDrtAccesses.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshielddrtaccesses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshielddrtaccesses"
 
 dataawsccshielddrtaccesses.NewDataAwsccShieldDrtAccesses(scope Construct, id *string, config DataAwsccShieldDrtAccessesConfig) DataAwsccShieldDrtAccesses
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccShieldDrtAccesses.DataAwsccShieldDrtAccesses.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshielddrtaccesses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshielddrtaccesses"
 
 dataawsccshielddrtaccesses.DataAwsccShieldDrtAccesses_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccShieldDrtAccesses.DataAwsccShieldDrtAccesses.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshielddrtaccesses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshielddrtaccesses"
 
 dataawsccshielddrtaccesses.DataAwsccShieldDrtAccesses_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccshielddrtaccesses.DataAwsccShieldDrtAccesses_IsTerraformElement(x inter
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccShieldDrtAccesses.DataAwsccShieldDrtAccesses.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshielddrtaccesses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshielddrtaccesses"
 
 dataawsccshielddrtaccesses.DataAwsccShieldDrtAccesses_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccshielddrtaccesses.DataAwsccShieldDrtAccesses_IsTerraformDataSource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccShieldDrtAccesses.DataAwsccShieldDrtAccesses.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshielddrtaccesses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshielddrtaccesses"
 
 dataawsccshielddrtaccesses.DataAwsccShieldDrtAccesses_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccShieldDrtAccesses.DataAwsccShieldDrtAccessesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshielddrtaccesses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshielddrtaccesses"
 
 &dataawsccshielddrtaccesses.DataAwsccShieldDrtAccessesConfig {
 	Connection: interface{},

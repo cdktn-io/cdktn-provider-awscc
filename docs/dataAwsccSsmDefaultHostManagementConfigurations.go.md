@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmDefaultHostManagementConfigurations.DataAwsccSsmDefaultHostManagementConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmdefaulthostmanagementconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmdefaulthostmanagementconfigurations"
 
 dataawsccssmdefaulthostmanagementconfigurations.NewDataAwsccSsmDefaultHostManagementConfigurations(scope Construct, id *string, config DataAwsccSsmDefaultHostManagementConfigurationsConfig) DataAwsccSsmDefaultHostManagementConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSsmDefaultHostManagementConfigurations.DataAwsccSsmDefaultHostManagementConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmdefaulthostmanagementconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmdefaulthostmanagementconfigurations"
 
 dataawsccssmdefaulthostmanagementconfigurations.DataAwsccSsmDefaultHostManagementConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSsmDefaultHostManagementConfigurations.DataAwsccSsmDefaultHostManagementConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmdefaulthostmanagementconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmdefaulthostmanagementconfigurations"
 
 dataawsccssmdefaulthostmanagementconfigurations.DataAwsccSsmDefaultHostManagementConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccssmdefaulthostmanagementconfigurations.DataAwsccSsmDefaultHostManagemen
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSsmDefaultHostManagementConfigurations.DataAwsccSsmDefaultHostManagementConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmdefaulthostmanagementconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmdefaulthostmanagementconfigurations"
 
 dataawsccssmdefaulthostmanagementconfigurations.DataAwsccSsmDefaultHostManagementConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccssmdefaulthostmanagementconfigurations.DataAwsccSsmDefaultHostManagemen
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSsmDefaultHostManagementConfigurations.DataAwsccSsmDefaultHostManagementConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmdefaulthostmanagementconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmdefaulthostmanagementconfigurations"
 
 dataawsccssmdefaulthostmanagementconfigurations.DataAwsccSsmDefaultHostManagementConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmDefaultHostManagementConfigurations.DataAwsccSsmDefaultHostManagementConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmdefaulthostmanagementconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmdefaulthostmanagementconfigurations"
 
 &dataawsccssmdefaulthostmanagementconfigurations.DataAwsccSsmDefaultHostManagementConfigurationsConfig {
 	Connection: interface{},

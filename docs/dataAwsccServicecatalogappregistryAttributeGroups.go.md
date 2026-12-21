@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicecatalogappregistryAttributeGroups.DataAwsccServicecatalogappregistryAttributeGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogappregistryattributegroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/dataawsccservicecatalogappregistryattributegroups"
 
 dataawsccservicecatalogappregistryattributegroups.NewDataAwsccServicecatalogappregistryAttributeGroups(scope Construct, id *string, config DataAwsccServicecatalogappregistryAttributeGroupsConfig) DataAwsccServicecatalogappregistryAttributeGroups
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccServicecatalogappregistryAttributeGroups.DataAwsccServicecatalogappregistryAttributeGroups.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogappregistryattributegroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/dataawsccservicecatalogappregistryattributegroups"
 
 dataawsccservicecatalogappregistryattributegroups.DataAwsccServicecatalogappregistryAttributeGroups_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccServicecatalogappregistryAttributeGroups.DataAwsccServicecatalogappregistryAttributeGroups.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogappregistryattributegroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/dataawsccservicecatalogappregistryattributegroups"
 
 dataawsccservicecatalogappregistryattributegroups.DataAwsccServicecatalogappregistryAttributeGroups_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccservicecatalogappregistryattributegroups.DataAwsccServicecatalogappregi
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccServicecatalogappregistryAttributeGroups.DataAwsccServicecatalogappregistryAttributeGroups.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogappregistryattributegroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/dataawsccservicecatalogappregistryattributegroups"
 
 dataawsccservicecatalogappregistryattributegroups.DataAwsccServicecatalogappregistryAttributeGroups_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccservicecatalogappregistryattributegroups.DataAwsccServicecatalogappregi
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccServicecatalogappregistryAttributeGroups.DataAwsccServicecatalogappregistryAttributeGroups.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogappregistryattributegroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/dataawsccservicecatalogappregistryattributegroups"
 
 dataawsccservicecatalogappregistryattributegroups.DataAwsccServicecatalogappregistryAttributeGroups_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicecatalogappregistryAttributeGroups.DataAwsccServicecatalogappregistryAttributeGroupsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogappregistryattributegroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/dataawsccservicecatalogappregistryattributegroups"
 
 &dataawsccservicecatalogappregistryattributegroups.DataAwsccServicecatalogappregistryAttributeGroupsConfig {
 	Connection: interface{},

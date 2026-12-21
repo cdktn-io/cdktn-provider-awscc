@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaWebFunction.LambdaWebFunction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunction"
 
 lambdawebfunction.NewLambdaWebFunction(scope Construct, id *string, config LambdaWebFunctionConfig) LambdaWebFunction
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lambdaWebFunction.LambdaWebFunction.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunction"
 
 lambdawebfunction.LambdaWebFunction_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lambdaWebFunction.LambdaWebFunction.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunction"
 
 lambdawebfunction.LambdaWebFunction_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ lambdawebfunction.LambdaWebFunction_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lambdaWebFunction.LambdaWebFunction.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunction"
 
 lambdawebfunction.LambdaWebFunction_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ lambdawebfunction.LambdaWebFunction_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lambdaWebFunction.LambdaWebFunction.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunction"
 
 lambdawebfunction.LambdaWebFunction_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -854,7 +854,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaWebFunction.LambdaWebFunctionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunction"
 
 &lambdawebfunction.LambdaWebFunctionConfig {
 	Connection: interface{},
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaWebFunction.LambdaWebFunctionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunction"
 
 &lambdawebfunction.LambdaWebFunctionTags {
 	Key: *string,
@@ -1042,7 +1042,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaWebFunction.LambdaWebFunctionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunction"
 
 lambdawebfunction.NewLambdaWebFunctionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdaWebFunctionTagsList
 ```
@@ -1202,7 +1202,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaWebFunction.LambdaWebFunctionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunction"
 
 lambdawebfunction.NewLambdaWebFunctionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdaWebFunctionTagsOutputReference
 ```

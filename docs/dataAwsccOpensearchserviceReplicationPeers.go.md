@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpensearchserviceReplicationPeers.DataAwsccOpensearchserviceReplicationPeers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchservicereplicationpeers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchservice/v3/dataawsccopensearchservicereplicationpeers"
 
 dataawsccopensearchservicereplicationpeers.NewDataAwsccOpensearchserviceReplicationPeers(scope Construct, id *string, config DataAwsccOpensearchserviceReplicationPeersConfig) DataAwsccOpensearchserviceReplicationPeers
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccOpensearchserviceReplicationPeers.DataAwsccOpensearchserviceReplicationPeers.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchservicereplicationpeers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchservice/v3/dataawsccopensearchservicereplicationpeers"
 
 dataawsccopensearchservicereplicationpeers.DataAwsccOpensearchserviceReplicationPeers_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccOpensearchserviceReplicationPeers.DataAwsccOpensearchserviceReplicationPeers.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchservicereplicationpeers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchservice/v3/dataawsccopensearchservicereplicationpeers"
 
 dataawsccopensearchservicereplicationpeers.DataAwsccOpensearchserviceReplicationPeers_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccopensearchservicereplicationpeers.DataAwsccOpensearchserviceReplication
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccOpensearchserviceReplicationPeers.DataAwsccOpensearchserviceReplicationPeers.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchservicereplicationpeers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchservice/v3/dataawsccopensearchservicereplicationpeers"
 
 dataawsccopensearchservicereplicationpeers.DataAwsccOpensearchserviceReplicationPeers_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccopensearchservicereplicationpeers.DataAwsccOpensearchserviceReplication
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccOpensearchserviceReplicationPeers.DataAwsccOpensearchserviceReplicationPeers.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchservicereplicationpeers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchservice/v3/dataawsccopensearchservicereplicationpeers"
 
 dataawsccopensearchservicereplicationpeers.DataAwsccOpensearchserviceReplicationPeers_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOpensearchserviceReplicationPeers.DataAwsccOpensearchserviceReplicationPeersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchservicereplicationpeers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchservice/v3/dataawsccopensearchservicereplicationpeers"
 
 &dataawsccopensearchservicereplicationpeers.DataAwsccOpensearchserviceReplicationPeersConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsChannels.DataAwsccIotanalyticsChannels.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticschannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticschannels"
 
 dataawscciotanalyticschannels.NewDataAwsccIotanalyticsChannels(scope Construct, id *string, config DataAwsccIotanalyticsChannelsConfig) DataAwsccIotanalyticsChannels
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotanalyticsChannels.DataAwsccIotanalyticsChannels.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticschannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticschannels"
 
 dataawscciotanalyticschannels.DataAwsccIotanalyticsChannels_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotanalyticsChannels.DataAwsccIotanalyticsChannels.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticschannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticschannels"
 
 dataawscciotanalyticschannels.DataAwsccIotanalyticsChannels_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotanalyticschannels.DataAwsccIotanalyticsChannels_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotanalyticsChannels.DataAwsccIotanalyticsChannels.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticschannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticschannels"
 
 dataawscciotanalyticschannels.DataAwsccIotanalyticsChannels_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotanalyticschannels.DataAwsccIotanalyticsChannels_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotanalyticsChannels.DataAwsccIotanalyticsChannels.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticschannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticschannels"
 
 dataawscciotanalyticschannels.DataAwsccIotanalyticsChannels_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsChannels.DataAwsccIotanalyticsChannelsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticschannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticschannels"
 
 &dataawscciotanalyticschannels.DataAwsccIotanalyticsChannelsConfig {
 	Connection: interface{},

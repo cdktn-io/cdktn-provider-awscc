@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fsxSnapshot.FsxSnapshot.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxsnapshot"
 
 fsxsnapshot.NewFsxSnapshot(scope Construct, id *string, config FsxSnapshotConfig) FsxSnapshot
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.fsxSnapshot.FsxSnapshot.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxsnapshot"
 
 fsxsnapshot.FsxSnapshot_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.fsxSnapshot.FsxSnapshot.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxsnapshot"
 
 fsxsnapshot.FsxSnapshot_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ fsxsnapshot.FsxSnapshot_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.fsxSnapshot.FsxSnapshot.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxsnapshot"
 
 fsxsnapshot.FsxSnapshot_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ fsxsnapshot.FsxSnapshot_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.fsxSnapshot.FsxSnapshot.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxsnapshot"
 
 fsxsnapshot.FsxSnapshot_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -843,7 +843,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.fsxSnapshot.FsxSnapshotConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxsnapshot"
 
 &fsxsnapshot.FsxSnapshotConfig {
 	Connection: interface{},
@@ -993,7 +993,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.fsxSnapshot.FsxSnapshotTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxsnapshot"
 
 &fsxsnapshot.FsxSnapshotTags {
 	Key: *string,
@@ -1049,7 +1049,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fsxSnapshot.FsxSnapshotTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxsnapshot"
 
 fsxsnapshot.NewFsxSnapshotTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) FsxSnapshotTagsList
 ```
@@ -1209,7 +1209,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fsxSnapshot.FsxSnapshotTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxsnapshot"
 
 fsxsnapshot.NewFsxSnapshotTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) FsxSnapshotTagsOutputReference
 ```

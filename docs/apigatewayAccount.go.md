@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayAccount.ApigatewayAccount.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayaccount"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayaccount"
 
 apigatewayaccount.NewApigatewayAccount(scope Construct, id *string, config ApigatewayAccountConfig) ApigatewayAccount
 ```
@@ -442,7 +442,7 @@ func ResetCloudwatchRoleArn()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apigatewayAccount.ApigatewayAccount.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayaccount"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayaccount"
 
 apigatewayaccount.ApigatewayAccount_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apigatewayAccount.ApigatewayAccount.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayaccount"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayaccount"
 
 apigatewayaccount.ApigatewayAccount_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ apigatewayaccount.ApigatewayAccount_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apigatewayAccount.ApigatewayAccount.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayaccount"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayaccount"
 
 apigatewayaccount.ApigatewayAccount_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ apigatewayaccount.ApigatewayAccount_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apigatewayAccount.ApigatewayAccount.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayaccount"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayaccount"
 
 apigatewayaccount.ApigatewayAccount_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -775,7 +775,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayAccount.ApigatewayAccountConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayaccount"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayaccount"
 
 &apigatewayaccount.ApigatewayAccountConfig {
 	Connection: interface{},

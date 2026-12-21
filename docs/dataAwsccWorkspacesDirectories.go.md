@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspacesDirectories.DataAwsccWorkspacesDirectories.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesdirectories"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesdirectories"
 
 dataawsccworkspacesdirectories.NewDataAwsccWorkspacesDirectories(scope Construct, id *string, config DataAwsccWorkspacesDirectoriesConfig) DataAwsccWorkspacesDirectories
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWorkspacesDirectories.DataAwsccWorkspacesDirectories.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesdirectories"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesdirectories"
 
 dataawsccworkspacesdirectories.DataAwsccWorkspacesDirectories_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWorkspacesDirectories.DataAwsccWorkspacesDirectories.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesdirectories"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesdirectories"
 
 dataawsccworkspacesdirectories.DataAwsccWorkspacesDirectories_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccworkspacesdirectories.DataAwsccWorkspacesDirectories_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWorkspacesDirectories.DataAwsccWorkspacesDirectories.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesdirectories"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesdirectories"
 
 dataawsccworkspacesdirectories.DataAwsccWorkspacesDirectories_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccworkspacesdirectories.DataAwsccWorkspacesDirectories_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWorkspacesDirectories.DataAwsccWorkspacesDirectories.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesdirectories"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesdirectories"
 
 dataawsccworkspacesdirectories.DataAwsccWorkspacesDirectories_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspacesDirectories.DataAwsccWorkspacesDirectoriesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesdirectories"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesdirectories"
 
 &dataawsccworkspacesdirectories.DataAwsccWorkspacesDirectoriesConfig {
 	Connection: interface{},

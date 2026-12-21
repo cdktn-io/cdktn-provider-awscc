@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMgnReplicationConfigurationTemplate.DataAwsccMgnReplicationConfigurationTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnreplicationconfigurationtemplate"
 
 dataawsccmgnreplicationconfigurationtemplate.NewDataAwsccMgnReplicationConfigurationTemplate(scope Construct, id *string, config DataAwsccMgnReplicationConfigurationTemplateConfig) DataAwsccMgnReplicationConfigurationTemplate
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMgnReplicationConfigurationTemplate.DataAwsccMgnReplicationConfigurationTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnreplicationconfigurationtemplate"
 
 dataawsccmgnreplicationconfigurationtemplate.DataAwsccMgnReplicationConfigurationTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMgnReplicationConfigurationTemplate.DataAwsccMgnReplicationConfigurationTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnreplicationconfigurationtemplate"
 
 dataawsccmgnreplicationconfigurationtemplate.DataAwsccMgnReplicationConfigurationTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmgnreplicationconfigurationtemplate.DataAwsccMgnReplicationConfiguratio
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMgnReplicationConfigurationTemplate.DataAwsccMgnReplicationConfigurationTemplate.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnreplicationconfigurationtemplate"
 
 dataawsccmgnreplicationconfigurationtemplate.DataAwsccMgnReplicationConfigurationTemplate_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmgnreplicationconfigurationtemplate.DataAwsccMgnReplicationConfiguratio
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMgnReplicationConfigurationTemplate.DataAwsccMgnReplicationConfigurationTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnreplicationconfigurationtemplate"
 
 dataawsccmgnreplicationconfigurationtemplate.DataAwsccMgnReplicationConfigurationTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -820,7 +820,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMgnReplicationConfigurationTemplate.DataAwsccMgnReplicationConfigurationTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnreplicationconfigurationtemplate"
 
 &dataawsccmgnreplicationconfigurationtemplate.DataAwsccMgnReplicationConfigurationTemplateConfig {
 	Connection: interface{},
@@ -941,7 +941,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMgnReplicationConfigurationTemplate.DataAwsccMgnReplicationConfigurationTemplateTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnreplicationconfigurationtemplate"
 
 &dataawsccmgnreplicationconfigurationtemplate.DataAwsccMgnReplicationConfigurationTemplateTags {
 
@@ -956,7 +956,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnreplica
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMgnReplicationConfigurationTemplate.DataAwsccMgnReplicationConfigurationTemplateTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnreplicationconfigurationtemplate"
 
 dataawsccmgnreplicationconfigurationtemplate.NewDataAwsccMgnReplicationConfigurationTemplateTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccMgnReplicationConfigurationTemplateTagsList
 ```
@@ -1105,7 +1105,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMgnReplicationConfigurationTemplate.DataAwsccMgnReplicationConfigurationTemplateTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnreplicationconfigurationtemplate"
 
 dataawsccmgnreplicationconfigurationtemplate.NewDataAwsccMgnReplicationConfigurationTemplateTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccMgnReplicationConfigurationTemplateTagsOutputReference
 ```

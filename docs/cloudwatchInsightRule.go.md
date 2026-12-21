@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchInsightRule.CloudwatchInsightRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchinsightrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchinsightrule"
 
 cloudwatchinsightrule.NewCloudwatchInsightRule(scope Construct, id *string, config CloudwatchInsightRuleConfig) CloudwatchInsightRule
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cloudwatchInsightRule.CloudwatchInsightRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchinsightrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchinsightrule"
 
 cloudwatchinsightrule.CloudwatchInsightRule_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cloudwatchInsightRule.CloudwatchInsightRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchinsightrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchinsightrule"
 
 cloudwatchinsightrule.CloudwatchInsightRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ cloudwatchinsightrule.CloudwatchInsightRule_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cloudwatchInsightRule.CloudwatchInsightRule.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchinsightrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchinsightrule"
 
 cloudwatchinsightrule.CloudwatchInsightRule_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ cloudwatchinsightrule.CloudwatchInsightRule_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cloudwatchInsightRule.CloudwatchInsightRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchinsightrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchinsightrule"
 
 cloudwatchinsightrule.CloudwatchInsightRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -883,7 +883,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchInsightRule.CloudwatchInsightRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchinsightrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchinsightrule"
 
 &cloudwatchinsightrule.CloudwatchInsightRuleConfig {
 	Connection: interface{},
@@ -1055,7 +1055,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchInsightRule.CloudwatchInsightRuleTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchinsightrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchinsightrule"
 
 &cloudwatchinsightrule.CloudwatchInsightRuleTags {
 	Key: *string,
@@ -1103,7 +1103,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchInsightRule.CloudwatchInsightRuleTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchinsightrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchinsightrule"
 
 cloudwatchinsightrule.NewCloudwatchInsightRuleTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CloudwatchInsightRuleTagsList
 ```
@@ -1263,7 +1263,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchInsightRule.CloudwatchInsightRuleTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchinsightrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchinsightrule"
 
 cloudwatchinsightrule.NewCloudwatchInsightRuleTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CloudwatchInsightRuleTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53HealthCheckSources.DataAwsccRoute53HealthCheckSources.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53healthchecksources"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53healthchecksources"
 
 dataawsccroute53healthchecksources.NewDataAwsccRoute53HealthCheckSources(scope Construct, id *string, config DataAwsccRoute53HealthCheckSourcesConfig) DataAwsccRoute53HealthCheckSources
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53HealthCheckSources.DataAwsccRoute53HealthCheckSources.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53healthchecksources"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53healthchecksources"
 
 dataawsccroute53healthchecksources.DataAwsccRoute53HealthCheckSources_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53HealthCheckSources.DataAwsccRoute53HealthCheckSources.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53healthchecksources"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53healthchecksources"
 
 dataawsccroute53healthchecksources.DataAwsccRoute53HealthCheckSources_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53healthchecksources.DataAwsccRoute53HealthCheckSources_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53HealthCheckSources.DataAwsccRoute53HealthCheckSources.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53healthchecksources"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53healthchecksources"
 
 dataawsccroute53healthchecksources.DataAwsccRoute53HealthCheckSources_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53healthchecksources.DataAwsccRoute53HealthCheckSources_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53HealthCheckSources.DataAwsccRoute53HealthCheckSources.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53healthchecksources"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53healthchecksources"
 
 dataawsccroute53healthchecksources.DataAwsccRoute53HealthCheckSources_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53HealthCheckSources.DataAwsccRoute53HealthCheckSourcesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53healthchecksources"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53healthchecksources"
 
 &dataawsccroute53healthchecksources.DataAwsccRoute53HealthCheckSourcesConfig {
 	Connection: interface{},

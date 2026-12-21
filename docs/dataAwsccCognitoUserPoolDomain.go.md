@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolDomain.DataAwsccCognitoUserPoolDomain.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpooldomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpooldomain"
 
 dataawscccognitouserpooldomain.NewDataAwsccCognitoUserPoolDomain(scope Construct, id *string, config DataAwsccCognitoUserPoolDomainConfig) DataAwsccCognitoUserPoolDomain
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolDomain.DataAwsccCognitoUserPoolDomain.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpooldomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpooldomain"
 
 dataawscccognitouserpooldomain.DataAwsccCognitoUserPoolDomain_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolDomain.DataAwsccCognitoUserPoolDomain.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpooldomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpooldomain"
 
 dataawscccognitouserpooldomain.DataAwsccCognitoUserPoolDomain_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccognitouserpooldomain.DataAwsccCognitoUserPoolDomain_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolDomain.DataAwsccCognitoUserPoolDomain.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpooldomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpooldomain"
 
 dataawscccognitouserpooldomain.DataAwsccCognitoUserPoolDomain_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccognitouserpooldomain.DataAwsccCognitoUserPoolDomain_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolDomain.DataAwsccCognitoUserPoolDomain.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpooldomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpooldomain"
 
 dataawscccognitouserpooldomain.DataAwsccCognitoUserPoolDomain_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolDomain.DataAwsccCognitoUserPoolDomainConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpooldomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpooldomain"
 
 &dataawscccognitouserpooldomain.DataAwsccCognitoUserPoolDomainConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolDomain.DataAwsccCognitoUserPoolDomainCustomDomainConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpooldomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpooldomain"
 
 &dataawscccognitouserpooldomain.DataAwsccCognitoUserPoolDomainCustomDomainConfig {
 
@@ -822,7 +822,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolDomain.DataAwsccCognitoUserPoolDomainRouting.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpooldomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpooldomain"
 
 &dataawscccognitouserpooldomain.DataAwsccCognitoUserPoolDomainRouting {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolDomain.DataAwsccCognitoUserPoolDomainRoutingFailover.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpooldomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpooldomain"
 
 &dataawscccognitouserpooldomain.DataAwsccCognitoUserPoolDomainRoutingFailover {
 
@@ -850,7 +850,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouse
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolDomain.DataAwsccCognitoUserPoolDomainCustomDomainConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpooldomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpooldomain"
 
 dataawscccognitouserpooldomain.NewDataAwsccCognitoUserPoolDomainCustomDomainConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCognitoUserPoolDomainCustomDomainConfigOutputReference
 ```
@@ -1121,7 +1121,7 @@ func InternalValue() DataAwsccCognitoUserPoolDomainCustomDomainConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolDomain.DataAwsccCognitoUserPoolDomainRoutingFailoverOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpooldomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpooldomain"
 
 dataawscccognitouserpooldomain.NewDataAwsccCognitoUserPoolDomainRoutingFailoverOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCognitoUserPoolDomainRoutingFailoverOutputReference
 ```
@@ -1392,7 +1392,7 @@ func InternalValue() DataAwsccCognitoUserPoolDomainRoutingFailover
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolDomain.DataAwsccCognitoUserPoolDomainRoutingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpooldomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpooldomain"
 
 dataawscccognitouserpooldomain.NewDataAwsccCognitoUserPoolDomainRoutingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCognitoUserPoolDomainRoutingOutputReference
 ```

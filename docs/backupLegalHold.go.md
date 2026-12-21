@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHold.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backuplegalhold"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backuplegalhold"
 
 backuplegalhold.NewBackupLegalHold(scope Construct, id *string, config BackupLegalHoldConfig) BackupLegalHold
 ```
@@ -468,7 +468,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHold.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backuplegalhold"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backuplegalhold"
 
 backuplegalhold.BackupLegalHold_IsConstruct(x interface{}) *bool
 ```
@@ -500,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHold.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backuplegalhold"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backuplegalhold"
 
 backuplegalhold.BackupLegalHold_IsTerraformElement(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ backuplegalhold.BackupLegalHold_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHold.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backuplegalhold"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backuplegalhold"
 
 backuplegalhold.BackupLegalHold_IsTerraformResource(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ backuplegalhold.BackupLegalHold_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHold.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backuplegalhold"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backuplegalhold"
 
 backuplegalhold.BackupLegalHold_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -900,7 +900,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHoldConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backuplegalhold"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backuplegalhold"
 
 &backuplegalhold.BackupLegalHoldConfig {
 	Connection: interface{},
@@ -911,7 +911,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backuplegalhold"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Description: *string,
-	RecoveryPointSelection: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.backupLegalHold.BackupLegalHoldRecoveryPointSelection,
+	RecoveryPointSelection: github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3.backupLegalHold.BackupLegalHoldRecoveryPointSelection,
 	Title: *string,
 	Tags: interface{},
 }
@@ -1066,10 +1066,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHoldRecoveryPointSelection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backuplegalhold"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backuplegalhold"
 
 &backuplegalhold.BackupLegalHoldRecoveryPointSelection {
-	DateRange: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.backupLegalHold.BackupLegalHoldRecoveryPointSelectionDateRange,
+	DateRange: github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3.backupLegalHold.BackupLegalHoldRecoveryPointSelectionDateRange,
 	ResourceIdentifiers: *[]*string,
 	VaultNames: *[]*string,
 }
@@ -1132,7 +1132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHoldRecoveryPointSelectionDateRange.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backuplegalhold"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backuplegalhold"
 
 &backuplegalhold.BackupLegalHoldRecoveryPointSelectionDateRange {
 	FromDate: *string,
@@ -1182,7 +1182,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHoldTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backuplegalhold"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backuplegalhold"
 
 &backuplegalhold.BackupLegalHoldTags {
 	Key: *string,
@@ -1234,7 +1234,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHoldRecoveryPointSelectionDateRangeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backuplegalhold"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backuplegalhold"
 
 backuplegalhold.NewBackupLegalHoldRecoveryPointSelectionDateRangeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BackupLegalHoldRecoveryPointSelectionDateRangeOutputReference
 ```
@@ -1541,7 +1541,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHoldRecoveryPointSelectionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backuplegalhold"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backuplegalhold"
 
 backuplegalhold.NewBackupLegalHoldRecoveryPointSelectionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BackupLegalHoldRecoveryPointSelectionOutputReference
 ```
@@ -1890,7 +1890,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHoldTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backuplegalhold"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backuplegalhold"
 
 backuplegalhold.NewBackupLegalHoldTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BackupLegalHoldTagsList
 ```
@@ -2050,7 +2050,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHoldTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backuplegalhold"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backuplegalhold"
 
 backuplegalhold.NewBackupLegalHoldTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BackupLegalHoldTagsOutputReference
 ```

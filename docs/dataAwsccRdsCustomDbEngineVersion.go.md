@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsCustomDbEngineVersion.DataAwsccRdsCustomDbEngineVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdscustomdbengineversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdscustomdbengineversion"
 
 dataawsccrdscustomdbengineversion.NewDataAwsccRdsCustomDbEngineVersion(scope Construct, id *string, config DataAwsccRdsCustomDbEngineVersionConfig) DataAwsccRdsCustomDbEngineVersion
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRdsCustomDbEngineVersion.DataAwsccRdsCustomDbEngineVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdscustomdbengineversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdscustomdbengineversion"
 
 dataawsccrdscustomdbengineversion.DataAwsccRdsCustomDbEngineVersion_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRdsCustomDbEngineVersion.DataAwsccRdsCustomDbEngineVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdscustomdbengineversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdscustomdbengineversion"
 
 dataawsccrdscustomdbengineversion.DataAwsccRdsCustomDbEngineVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccrdscustomdbengineversion.DataAwsccRdsCustomDbEngineVersion_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRdsCustomDbEngineVersion.DataAwsccRdsCustomDbEngineVersion.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdscustomdbengineversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdscustomdbengineversion"
 
 dataawsccrdscustomdbengineversion.DataAwsccRdsCustomDbEngineVersion_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccrdscustomdbengineversion.DataAwsccRdsCustomDbEngineVersion_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRdsCustomDbEngineVersion.DataAwsccRdsCustomDbEngineVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdscustomdbengineversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdscustomdbengineversion"
 
 dataawsccrdscustomdbengineversion.DataAwsccRdsCustomDbEngineVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -776,7 +776,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRdsCustomDbEngineVersion.DataAwsccRdsCustomDbEngineVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdscustomdbengineversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdscustomdbengineversion"
 
 &dataawsccrdscustomdbengineversion.DataAwsccRdsCustomDbEngineVersionConfig {
 	Connection: interface{},
@@ -897,7 +897,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRdsCustomDbEngineVersion.DataAwsccRdsCustomDbEngineVersionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdscustomdbengineversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdscustomdbengineversion"
 
 &dataawsccrdscustomdbengineversion.DataAwsccRdsCustomDbEngineVersionTags {
 
@@ -912,7 +912,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdscustomd
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsCustomDbEngineVersion.DataAwsccRdsCustomDbEngineVersionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdscustomdbengineversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdscustomdbengineversion"
 
 dataawsccrdscustomdbengineversion.NewDataAwsccRdsCustomDbEngineVersionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRdsCustomDbEngineVersionTagsList
 ```
@@ -1061,7 +1061,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsCustomDbEngineVersion.DataAwsccRdsCustomDbEngineVersionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdscustomdbengineversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdscustomdbengineversion"
 
 dataawsccrdscustomdbengineversion.NewDataAwsccRdsCustomDbEngineVersionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRdsCustomDbEngineVersionTagsOutputReference
 ```

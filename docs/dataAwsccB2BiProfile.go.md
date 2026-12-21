@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccB2BiProfile.DataAwsccB2BiProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2biprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2biprofile"
 
 dataawsccb2biprofile.NewDataAwsccB2BiProfile(scope Construct, id *string, config DataAwsccB2BiProfileConfig) DataAwsccB2BiProfile
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccB2BiProfile.DataAwsccB2BiProfile.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2biprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2biprofile"
 
 dataawsccb2biprofile.DataAwsccB2BiProfile_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccB2BiProfile.DataAwsccB2BiProfile.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2biprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2biprofile"
 
 dataawsccb2biprofile.DataAwsccB2BiProfile_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccb2biprofile.DataAwsccB2BiProfile_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccB2BiProfile.DataAwsccB2BiProfile.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2biprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2biprofile"
 
 dataawsccb2biprofile.DataAwsccB2BiProfile_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccb2biprofile.DataAwsccB2BiProfile_IsTerraformDataSource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccB2BiProfile.DataAwsccB2BiProfile.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2biprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2biprofile"
 
 dataawsccb2biprofile.DataAwsccB2BiProfile_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccB2BiProfile.DataAwsccB2BiProfileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2biprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2biprofile"
 
 &dataawsccb2biprofile.DataAwsccB2BiProfileConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccB2BiProfile.DataAwsccB2BiProfileTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2biprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2biprofile"
 
 &dataawsccb2biprofile.DataAwsccB2BiProfileTags {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2biprofil
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccB2BiProfile.DataAwsccB2BiProfileTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2biprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2biprofile"
 
 dataawsccb2biprofile.NewDataAwsccB2BiProfileTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccB2BiProfileTagsList
 ```
@@ -1028,7 +1028,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccB2BiProfile.DataAwsccB2BiProfileTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2biprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2biprofile"
 
 dataawsccb2biprofile.NewDataAwsccB2BiProfileTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccB2BiProfileTagsOutputReference
 ```

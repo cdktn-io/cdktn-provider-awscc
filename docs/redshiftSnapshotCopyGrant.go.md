@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftSnapshotCopyGrant.RedshiftSnapshotCopyGrant.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftsnapshotcopygrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftsnapshotcopygrant"
 
 redshiftsnapshotcopygrant.NewRedshiftSnapshotCopyGrant(scope Construct, id *string, config RedshiftSnapshotCopyGrantConfig) RedshiftSnapshotCopyGrant
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.redshiftSnapshotCopyGrant.RedshiftSnapshotCopyGrant.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftsnapshotcopygrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftsnapshotcopygrant"
 
 redshiftsnapshotcopygrant.RedshiftSnapshotCopyGrant_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.redshiftSnapshotCopyGrant.RedshiftSnapshotCopyGrant.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftsnapshotcopygrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftsnapshotcopygrant"
 
 redshiftsnapshotcopygrant.RedshiftSnapshotCopyGrant_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ redshiftsnapshotcopygrant.RedshiftSnapshotCopyGrant_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.redshiftSnapshotCopyGrant.RedshiftSnapshotCopyGrant.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftsnapshotcopygrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftsnapshotcopygrant"
 
 redshiftsnapshotcopygrant.RedshiftSnapshotCopyGrant_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ redshiftsnapshotcopygrant.RedshiftSnapshotCopyGrant_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.redshiftSnapshotCopyGrant.RedshiftSnapshotCopyGrant.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftsnapshotcopygrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftsnapshotcopygrant"
 
 redshiftsnapshotcopygrant.RedshiftSnapshotCopyGrant_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -839,7 +839,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftSnapshotCopyGrant.RedshiftSnapshotCopyGrantConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftsnapshotcopygrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftsnapshotcopygrant"
 
 &redshiftsnapshotcopygrant.RedshiftSnapshotCopyGrantConfig {
 	Connection: interface{},
@@ -991,7 +991,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftSnapshotCopyGrant.RedshiftSnapshotCopyGrantTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftsnapshotcopygrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftsnapshotcopygrant"
 
 &redshiftsnapshotcopygrant.RedshiftSnapshotCopyGrantTags {
 	Key: *string,
@@ -1043,7 +1043,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftSnapshotCopyGrant.RedshiftSnapshotCopyGrantTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftsnapshotcopygrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftsnapshotcopygrant"
 
 redshiftsnapshotcopygrant.NewRedshiftSnapshotCopyGrantTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RedshiftSnapshotCopyGrantTagsList
 ```
@@ -1203,7 +1203,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftSnapshotCopyGrant.RedshiftSnapshotCopyGrantTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftsnapshotcopygrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftsnapshotcopygrant"
 
 redshiftsnapshotcopygrant.NewRedshiftSnapshotCopyGrantTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RedshiftSnapshotCopyGrantTagsOutputReference
 ```

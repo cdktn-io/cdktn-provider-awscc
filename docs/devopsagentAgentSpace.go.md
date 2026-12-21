@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentAgentSpace.DevopsagentAgentSpace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentagentspace"
 
 devopsagentagentspace.NewDevopsagentAgentSpace(scope Construct, id *string, config DevopsagentAgentSpaceConfig) DevopsagentAgentSpace
 ```
@@ -516,7 +516,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.devopsagentAgentSpace.DevopsagentAgentSpace.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentagentspace"
 
 devopsagentagentspace.DevopsagentAgentSpace_IsConstruct(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.devopsagentAgentSpace.DevopsagentAgentSpace.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentagentspace"
 
 devopsagentagentspace.DevopsagentAgentSpace_IsTerraformElement(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ devopsagentagentspace.DevopsagentAgentSpace_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.devopsagentAgentSpace.DevopsagentAgentSpace.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentagentspace"
 
 devopsagentagentspace.DevopsagentAgentSpace_IsTerraformResource(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ devopsagentagentspace.DevopsagentAgentSpace_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.devopsagentAgentSpace.DevopsagentAgentSpace.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentagentspace"
 
 devopsagentagentspace.DevopsagentAgentSpace_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1014,7 +1014,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.devopsagentAgentSpace.DevopsagentAgentSpaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentagentspace"
 
 &devopsagentagentspace.DevopsagentAgentSpaceConfig {
 	Connection: interface{},
@@ -1028,8 +1028,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentagentspa
 	Description: *string,
 	KmsKeyArn: *string,
 	Locale: *string,
-	OperatorApp: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.devopsagentAgentSpace.DevopsagentAgentSpaceOperatorApp,
-	Preferences: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.devopsagentAgentSpace.DevopsagentAgentSpacePreferences,
+	OperatorApp: github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3.devopsagentAgentSpace.DevopsagentAgentSpaceOperatorApp,
+	Preferences: github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3.devopsagentAgentSpace.DevopsagentAgentSpacePreferences,
 	Tags: interface{},
 }
 ```
@@ -1228,12 +1228,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.devopsagentAgentSpace.DevopsagentAgentSpaceOperatorApp.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentagentspace"
 
 &devopsagentagentspace.DevopsagentAgentSpaceOperatorApp {
-	Iam: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.devopsagentAgentSpace.DevopsagentAgentSpaceOperatorAppIam,
-	Idc: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.devopsagentAgentSpace.DevopsagentAgentSpaceOperatorAppIdc,
-	Idp: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.devopsagentAgentSpace.DevopsagentAgentSpaceOperatorAppIdp,
+	Iam: github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3.devopsagentAgentSpace.DevopsagentAgentSpaceOperatorAppIam,
+	Idc: github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3.devopsagentAgentSpace.DevopsagentAgentSpaceOperatorAppIdc,
+	Idp: github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3.devopsagentAgentSpace.DevopsagentAgentSpaceOperatorAppIdp,
 }
 ```
 
@@ -1290,7 +1290,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.devopsagentAgentSpace.DevopsagentAgentSpaceOperatorAppIam.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentagentspace"
 
 &devopsagentagentspace.DevopsagentAgentSpaceOperatorAppIam {
 	OperatorAppRoleArn: *string,
@@ -1322,7 +1322,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.devopsagentAgentSpace.DevopsagentAgentSpaceOperatorAppIdc.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentagentspace"
 
 &devopsagentagentspace.DevopsagentAgentSpaceOperatorAppIdc {
 	IdcInstanceArn: *string,
@@ -1368,7 +1368,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.devopsagentAgentSpace.DevopsagentAgentSpaceOperatorAppIdp.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentagentspace"
 
 &devopsagentagentspace.DevopsagentAgentSpaceOperatorAppIdp {
 	ClientId: *string,
@@ -1468,7 +1468,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.devopsagentAgentSpace.DevopsagentAgentSpacePreferences.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentagentspace"
 
 &devopsagentagentspace.DevopsagentAgentSpacePreferences {
 	ElevatedActionsEnabled: interface{},
@@ -1502,7 +1502,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.devopsagentAgentSpace.DevopsagentAgentSpaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentagentspace"
 
 &devopsagentagentspace.DevopsagentAgentSpaceTags {
 	Key: *string,
@@ -1554,7 +1554,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentAgentSpace.DevopsagentAgentSpaceOperatorAppIamOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentagentspace"
 
 devopsagentagentspace.NewDevopsagentAgentSpaceOperatorAppIamOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DevopsagentAgentSpaceOperatorAppIamOutputReference
 ```
@@ -1854,7 +1854,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentAgentSpace.DevopsagentAgentSpaceOperatorAppIdcOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentagentspace"
 
 devopsagentagentspace.NewDevopsagentAgentSpaceOperatorAppIdcOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DevopsagentAgentSpaceOperatorAppIdcOutputReference
 ```
@@ -2194,7 +2194,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentAgentSpace.DevopsagentAgentSpaceOperatorAppIdpOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentagentspace"
 
 devopsagentagentspace.NewDevopsagentAgentSpaceOperatorAppIdpOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DevopsagentAgentSpaceOperatorAppIdpOutputReference
 ```
@@ -2621,7 +2621,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentAgentSpace.DevopsagentAgentSpaceOperatorAppOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentagentspace"
 
 devopsagentagentspace.NewDevopsagentAgentSpaceOperatorAppOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DevopsagentAgentSpaceOperatorAppOutputReference
 ```
@@ -2996,7 +2996,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentAgentSpace.DevopsagentAgentSpacePreferencesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentagentspace"
 
 devopsagentagentspace.NewDevopsagentAgentSpacePreferencesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DevopsagentAgentSpacePreferencesOutputReference
 ```
@@ -3274,7 +3274,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentAgentSpace.DevopsagentAgentSpaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentagentspace"
 
 devopsagentagentspace.NewDevopsagentAgentSpaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DevopsagentAgentSpaceTagsList
 ```
@@ -3434,7 +3434,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentAgentSpace.DevopsagentAgentSpaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentagentspace"
 
 devopsagentagentspace.NewDevopsagentAgentSpaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DevopsagentAgentSpaceTagsOutputReference
 ```

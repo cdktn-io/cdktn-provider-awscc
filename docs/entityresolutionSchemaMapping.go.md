@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionSchemaMapping.EntityresolutionSchemaMapping.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionschemamapping"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionschemamapping"
 
 entityresolutionschemamapping.NewEntityresolutionSchemaMapping(scope Construct, id *string, config EntityresolutionSchemaMappingConfig) EntityresolutionSchemaMapping
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.entityresolutionSchemaMapping.EntityresolutionSchemaMapping.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionschemamapping"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionschemamapping"
 
 entityresolutionschemamapping.EntityresolutionSchemaMapping_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.entityresolutionSchemaMapping.EntityresolutionSchemaMapping.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionschemamapping"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionschemamapping"
 
 entityresolutionschemamapping.EntityresolutionSchemaMapping_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ entityresolutionschemamapping.EntityresolutionSchemaMapping_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.entityresolutionSchemaMapping.EntityresolutionSchemaMapping.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionschemamapping"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionschemamapping"
 
 entityresolutionschemamapping.EntityresolutionSchemaMapping_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ entityresolutionschemamapping.EntityresolutionSchemaMapping_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.entityresolutionSchemaMapping.EntityresolutionSchemaMapping.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionschemamapping"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionschemamapping"
 
 entityresolutionschemamapping.EntityresolutionSchemaMapping_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -907,7 +907,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.entityresolutionSchemaMapping.EntityresolutionSchemaMappingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionschemamapping"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionschemamapping"
 
 &entityresolutionschemamapping.EntityresolutionSchemaMappingConfig {
 	Connection: interface{},
@@ -1071,7 +1071,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.entityresolutionSchemaMapping.EntityresolutionSchemaMappingMappedInputFields.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionschemamapping"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionschemamapping"
 
 &entityresolutionschemamapping.EntityresolutionSchemaMappingMappedInputFields {
 	FieldName: *string,
@@ -1175,7 +1175,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.entityresolutionSchemaMapping.EntityresolutionSchemaMappingTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionschemamapping"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionschemamapping"
 
 &entityresolutionschemamapping.EntityresolutionSchemaMappingTags {
 	Key: *string,
@@ -1231,7 +1231,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionSchemaMapping.EntityresolutionSchemaMappingMappedInputFieldsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionschemamapping"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionschemamapping"
 
 entityresolutionschemamapping.NewEntityresolutionSchemaMappingMappedInputFieldsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EntityresolutionSchemaMappingMappedInputFieldsList
 ```
@@ -1391,7 +1391,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionSchemaMapping.EntityresolutionSchemaMappingMappedInputFieldsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionschemamapping"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionschemamapping"
 
 entityresolutionschemamapping.NewEntityresolutionSchemaMappingMappedInputFieldsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EntityresolutionSchemaMappingMappedInputFieldsOutputReference
 ```
@@ -1818,7 +1818,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionSchemaMapping.EntityresolutionSchemaMappingTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionschemamapping"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionschemamapping"
 
 entityresolutionschemamapping.NewEntityresolutionSchemaMappingTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EntityresolutionSchemaMappingTagsList
 ```
@@ -1978,7 +1978,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionSchemaMapping.EntityresolutionSchemaMappingTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionschemamapping"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionschemamapping"
 
 entityresolutionschemamapping.NewEntityresolutionSchemaMappingTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EntityresolutionSchemaMappingTagsOutputReference
 ```

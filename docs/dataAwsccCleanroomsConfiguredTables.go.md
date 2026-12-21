@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCleanroomsConfiguredTables.DataAwsccCleanroomsConfiguredTables.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccleanroomsconfiguredtables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/dataawscccleanroomsconfiguredtables"
 
 dataawscccleanroomsconfiguredtables.NewDataAwsccCleanroomsConfiguredTables(scope Construct, id *string, config DataAwsccCleanroomsConfiguredTablesConfig) DataAwsccCleanroomsConfiguredTables
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCleanroomsConfiguredTables.DataAwsccCleanroomsConfiguredTables.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccleanroomsconfiguredtables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/dataawscccleanroomsconfiguredtables"
 
 dataawscccleanroomsconfiguredtables.DataAwsccCleanroomsConfiguredTables_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCleanroomsConfiguredTables.DataAwsccCleanroomsConfiguredTables.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccleanroomsconfiguredtables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/dataawscccleanroomsconfiguredtables"
 
 dataawscccleanroomsconfiguredtables.DataAwsccCleanroomsConfiguredTables_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccleanroomsconfiguredtables.DataAwsccCleanroomsConfiguredTables_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCleanroomsConfiguredTables.DataAwsccCleanroomsConfiguredTables.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccleanroomsconfiguredtables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/dataawscccleanroomsconfiguredtables"
 
 dataawscccleanroomsconfiguredtables.DataAwsccCleanroomsConfiguredTables_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccleanroomsconfiguredtables.DataAwsccCleanroomsConfiguredTables_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCleanroomsConfiguredTables.DataAwsccCleanroomsConfiguredTables.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccleanroomsconfiguredtables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/dataawscccleanroomsconfiguredtables"
 
 dataawscccleanroomsconfiguredtables.DataAwsccCleanroomsConfiguredTables_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCleanroomsConfiguredTables.DataAwsccCleanroomsConfiguredTablesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccleanroomsconfiguredtables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/dataawscccleanroomsconfiguredtables"
 
 &dataawscccleanroomsconfiguredtables.DataAwsccCleanroomsConfiguredTablesConfig {
 	Connection: interface{},

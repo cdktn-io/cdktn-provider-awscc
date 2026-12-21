@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolResourceServer.DataAwsccCognitoUserPoolResourceServer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpoolresourceserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpoolresourceserver"
 
 dataawscccognitouserpoolresourceserver.NewDataAwsccCognitoUserPoolResourceServer(scope Construct, id *string, config DataAwsccCognitoUserPoolResourceServerConfig) DataAwsccCognitoUserPoolResourceServer
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolResourceServer.DataAwsccCognitoUserPoolResourceServer.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpoolresourceserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpoolresourceserver"
 
 dataawscccognitouserpoolresourceserver.DataAwsccCognitoUserPoolResourceServer_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolResourceServer.DataAwsccCognitoUserPoolResourceServer.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpoolresourceserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpoolresourceserver"
 
 dataawscccognitouserpoolresourceserver.DataAwsccCognitoUserPoolResourceServer_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccognitouserpoolresourceserver.DataAwsccCognitoUserPoolResourceServer_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolResourceServer.DataAwsccCognitoUserPoolResourceServer.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpoolresourceserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpoolresourceserver"
 
 dataawscccognitouserpoolresourceserver.DataAwsccCognitoUserPoolResourceServer_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccognitouserpoolresourceserver.DataAwsccCognitoUserPoolResourceServer_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolResourceServer.DataAwsccCognitoUserPoolResourceServer.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpoolresourceserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpoolresourceserver"
 
 dataawscccognitouserpoolresourceserver.DataAwsccCognitoUserPoolResourceServer_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolResourceServer.DataAwsccCognitoUserPoolResourceServerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpoolresourceserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpoolresourceserver"
 
 &dataawscccognitouserpoolresourceserver.DataAwsccCognitoUserPoolResourceServerConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolResourceServer.DataAwsccCognitoUserPoolResourceServerScopes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpoolresourceserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpoolresourceserver"
 
 &dataawscccognitouserpoolresourceserver.DataAwsccCognitoUserPoolResourceServerScopes {
 
@@ -802,7 +802,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouse
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolResourceServer.DataAwsccCognitoUserPoolResourceServerScopesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpoolresourceserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpoolresourceserver"
 
 dataawscccognitouserpoolresourceserver.NewDataAwsccCognitoUserPoolResourceServerScopesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCognitoUserPoolResourceServerScopesList
 ```
@@ -951,7 +951,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolResourceServer.DataAwsccCognitoUserPoolResourceServerScopesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpoolresourceserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpoolresourceserver"
 
 dataawscccognitouserpoolresourceserver.NewDataAwsccCognitoUserPoolResourceServerScopesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCognitoUserPoolResourceServerScopesOutputReference
 ```

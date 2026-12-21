@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmplifygen3NetworkConnectors.DataAwsccAmplifygen3NetworkConnectors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifygen3networkconnectors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/dataawsccamplifygen3networkconnectors"
 
 dataawsccamplifygen3networkconnectors.NewDataAwsccAmplifygen3NetworkConnectors(scope Construct, id *string, config DataAwsccAmplifygen3NetworkConnectorsConfig) DataAwsccAmplifygen3NetworkConnectors
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAmplifygen3NetworkConnectors.DataAwsccAmplifygen3NetworkConnectors.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifygen3networkconnectors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/dataawsccamplifygen3networkconnectors"
 
 dataawsccamplifygen3networkconnectors.DataAwsccAmplifygen3NetworkConnectors_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAmplifygen3NetworkConnectors.DataAwsccAmplifygen3NetworkConnectors.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifygen3networkconnectors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/dataawsccamplifygen3networkconnectors"
 
 dataawsccamplifygen3networkconnectors.DataAwsccAmplifygen3NetworkConnectors_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccamplifygen3networkconnectors.DataAwsccAmplifygen3NetworkConnectors_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAmplifygen3NetworkConnectors.DataAwsccAmplifygen3NetworkConnectors.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifygen3networkconnectors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/dataawsccamplifygen3networkconnectors"
 
 dataawsccamplifygen3networkconnectors.DataAwsccAmplifygen3NetworkConnectors_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccamplifygen3networkconnectors.DataAwsccAmplifygen3NetworkConnectors_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAmplifygen3NetworkConnectors.DataAwsccAmplifygen3NetworkConnectors.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifygen3networkconnectors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/dataawsccamplifygen3networkconnectors"
 
 dataawsccamplifygen3networkconnectors.DataAwsccAmplifygen3NetworkConnectors_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAmplifygen3NetworkConnectors.DataAwsccAmplifygen3NetworkConnectorsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifygen3networkconnectors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/dataawsccamplifygen3networkconnectors"
 
 &dataawsccamplifygen3networkconnectors.DataAwsccAmplifygen3NetworkConnectorsConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftIntegration.RedshiftIntegration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftintegration"
 
 redshiftintegration.NewRedshiftIntegration(scope Construct, id *string, config RedshiftIntegrationConfig) RedshiftIntegration
 ```
@@ -476,7 +476,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.redshiftIntegration.RedshiftIntegration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftintegration"
 
 redshiftintegration.RedshiftIntegration_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.redshiftIntegration.RedshiftIntegration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftintegration"
 
 redshiftintegration.RedshiftIntegration_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ redshiftintegration.RedshiftIntegration_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.redshiftIntegration.RedshiftIntegration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftintegration"
 
 redshiftintegration.RedshiftIntegration_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ redshiftintegration.RedshiftIntegration_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.redshiftIntegration.RedshiftIntegration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftintegration"
 
 redshiftintegration.RedshiftIntegration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftIntegration.RedshiftIntegrationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftintegration"
 
 &redshiftintegration.RedshiftIntegrationConfig {
 	Connection: interface{},
@@ -1130,7 +1130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftIntegration.RedshiftIntegrationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftintegration"
 
 &redshiftintegration.RedshiftIntegrationTags {
 	Key: *string,
@@ -1186,7 +1186,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftIntegration.RedshiftIntegrationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftintegration"
 
 redshiftintegration.NewRedshiftIntegrationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RedshiftIntegrationTagsList
 ```
@@ -1346,7 +1346,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftIntegration.RedshiftIntegrationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftintegration"
 
 redshiftintegration.NewRedshiftIntegrationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RedshiftIntegrationTagsOutputReference
 ```

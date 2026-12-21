@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchMetricDataQueryDefinitions.DataAwsccCloudwatchMetricDataQueryDefinitions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchmetricdataquerydefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchmetricdataquerydefinitions"
 
 dataawscccloudwatchmetricdataquerydefinitions.NewDataAwsccCloudwatchMetricDataQueryDefinitions(scope Construct, id *string, config DataAwsccCloudwatchMetricDataQueryDefinitionsConfig) DataAwsccCloudwatchMetricDataQueryDefinitions
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloudwatchMetricDataQueryDefinitions.DataAwsccCloudwatchMetricDataQueryDefinitions.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchmetricdataquerydefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchmetricdataquerydefinitions"
 
 dataawscccloudwatchmetricdataquerydefinitions.DataAwsccCloudwatchMetricDataQueryDefinitions_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloudwatchMetricDataQueryDefinitions.DataAwsccCloudwatchMetricDataQueryDefinitions.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchmetricdataquerydefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchmetricdataquerydefinitions"
 
 dataawscccloudwatchmetricdataquerydefinitions.DataAwsccCloudwatchMetricDataQueryDefinitions_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloudwatchmetricdataquerydefinitions.DataAwsccCloudwatchMetricDataQuery
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloudwatchMetricDataQueryDefinitions.DataAwsccCloudwatchMetricDataQueryDefinitions.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchmetricdataquerydefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchmetricdataquerydefinitions"
 
 dataawscccloudwatchmetricdataquerydefinitions.DataAwsccCloudwatchMetricDataQueryDefinitions_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloudwatchmetricdataquerydefinitions.DataAwsccCloudwatchMetricDataQuery
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloudwatchMetricDataQueryDefinitions.DataAwsccCloudwatchMetricDataQueryDefinitions.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchmetricdataquerydefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchmetricdataquerydefinitions"
 
 dataawscccloudwatchmetricdataquerydefinitions.DataAwsccCloudwatchMetricDataQueryDefinitions_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudwatchMetricDataQueryDefinitions.DataAwsccCloudwatchMetricDataQueryDefinitionsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchmetricdataquerydefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchmetricdataquerydefinitions"
 
 &dataawscccloudwatchmetricdataquerydefinitions.DataAwsccCloudwatchMetricDataQueryDefinitionsConfig {
 	Connection: interface{},

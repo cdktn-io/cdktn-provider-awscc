@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWafv2IpSet.DataAwsccWafv2IpSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwafv2ipset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/dataawsccwafv2ipset"
 
 dataawsccwafv2ipset.NewDataAwsccWafv2IpSet(scope Construct, id *string, config DataAwsccWafv2IpSetConfig) DataAwsccWafv2IpSet
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWafv2IpSet.DataAwsccWafv2IpSet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwafv2ipset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/dataawsccwafv2ipset"
 
 dataawsccwafv2ipset.DataAwsccWafv2IpSet_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWafv2IpSet.DataAwsccWafv2IpSet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwafv2ipset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/dataawsccwafv2ipset"
 
 dataawsccwafv2ipset.DataAwsccWafv2IpSet_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccwafv2ipset.DataAwsccWafv2IpSet_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWafv2IpSet.DataAwsccWafv2IpSet.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwafv2ipset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/dataawsccwafv2ipset"
 
 dataawsccwafv2ipset.DataAwsccWafv2IpSet_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccwafv2ipset.DataAwsccWafv2IpSet_IsTerraformDataSource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWafv2IpSet.DataAwsccWafv2IpSet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwafv2ipset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/dataawsccwafv2ipset"
 
 dataawsccwafv2ipset.DataAwsccWafv2IpSet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWafv2IpSet.DataAwsccWafv2IpSetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwafv2ipset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/dataawsccwafv2ipset"
 
 &dataawsccwafv2ipset.DataAwsccWafv2IpSetConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWafv2IpSet.DataAwsccWafv2IpSetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwafv2ipset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/dataawsccwafv2ipset"
 
 &dataawsccwafv2ipset.DataAwsccWafv2IpSetTags {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwafv2ipset
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWafv2IpSet.DataAwsccWafv2IpSetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwafv2ipset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/dataawsccwafv2ipset"
 
 dataawsccwafv2ipset.NewDataAwsccWafv2IpSetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccWafv2IpSetTagsList
 ```
@@ -995,7 +995,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWafv2IpSet.DataAwsccWafv2IpSetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwafv2ipset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/dataawsccwafv2ipset"
 
 dataawsccwafv2ipset.NewDataAwsccWafv2IpSetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccWafv2IpSetTagsOutputReference
 ```

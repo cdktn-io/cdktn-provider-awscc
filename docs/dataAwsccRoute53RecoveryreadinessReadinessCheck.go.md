@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessReadinessCheck.DataAwsccRoute53RecoveryreadinessReadinessCheck.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessreadinesscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessreadinesscheck"
 
 dataawsccroute53recoveryreadinessreadinesscheck.NewDataAwsccRoute53RecoveryreadinessReadinessCheck(scope Construct, id *string, config DataAwsccRoute53RecoveryreadinessReadinessCheckConfig) DataAwsccRoute53RecoveryreadinessReadinessCheck
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessReadinessCheck.DataAwsccRoute53RecoveryreadinessReadinessCheck.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessreadinesscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessreadinesscheck"
 
 dataawsccroute53recoveryreadinessreadinesscheck.DataAwsccRoute53RecoveryreadinessReadinessCheck_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessReadinessCheck.DataAwsccRoute53RecoveryreadinessReadinessCheck.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessreadinesscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessreadinesscheck"
 
 dataawsccroute53recoveryreadinessreadinesscheck.DataAwsccRoute53RecoveryreadinessReadinessCheck_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53recoveryreadinessreadinesscheck.DataAwsccRoute53Recoveryreadines
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessReadinessCheck.DataAwsccRoute53RecoveryreadinessReadinessCheck.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessreadinesscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessreadinesscheck"
 
 dataawsccroute53recoveryreadinessreadinesscheck.DataAwsccRoute53RecoveryreadinessReadinessCheck_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53recoveryreadinessreadinesscheck.DataAwsccRoute53Recoveryreadines
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessReadinessCheck.DataAwsccRoute53RecoveryreadinessReadinessCheck.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessreadinesscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessreadinesscheck"
 
 dataawsccroute53recoveryreadinessreadinesscheck.DataAwsccRoute53RecoveryreadinessReadinessCheck_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessReadinessCheck.DataAwsccRoute53RecoveryreadinessReadinessCheckConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessreadinesscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessreadinesscheck"
 
 &dataawsccroute53recoveryreadinessreadinesscheck.DataAwsccRoute53RecoveryreadinessReadinessCheckConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessReadinessCheck.DataAwsccRoute53RecoveryreadinessReadinessCheckTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessreadinesscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessreadinesscheck"
 
 &dataawsccroute53recoveryreadinessreadinesscheck.DataAwsccRoute53RecoveryreadinessReadinessCheckTags {
 
@@ -802,7 +802,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53rec
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessReadinessCheck.DataAwsccRoute53RecoveryreadinessReadinessCheckTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessreadinesscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessreadinesscheck"
 
 dataawsccroute53recoveryreadinessreadinesscheck.NewDataAwsccRoute53RecoveryreadinessReadinessCheckTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRoute53RecoveryreadinessReadinessCheckTagsList
 ```
@@ -951,7 +951,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessReadinessCheck.DataAwsccRoute53RecoveryreadinessReadinessCheckTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessreadinesscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessreadinesscheck"
 
 dataawsccroute53recoveryreadinessreadinesscheck.NewDataAwsccRoute53RecoveryreadinessReadinessCheckTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRoute53RecoveryreadinessReadinessCheckTagsOutputReference
 ```

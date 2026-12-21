@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayRoutes.DataAwsccEc2LocalGatewayRoutes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayroutes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayroutes"
 
 dataawsccec2localgatewayroutes.NewDataAwsccEc2LocalGatewayRoutes(scope Construct, id *string, config DataAwsccEc2LocalGatewayRoutesConfig) DataAwsccEc2LocalGatewayRoutes
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayRoutes.DataAwsccEc2LocalGatewayRoutes.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayroutes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayroutes"
 
 dataawsccec2localgatewayroutes.DataAwsccEc2LocalGatewayRoutes_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayRoutes.DataAwsccEc2LocalGatewayRoutes.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayroutes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayroutes"
 
 dataawsccec2localgatewayroutes.DataAwsccEc2LocalGatewayRoutes_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2localgatewayroutes.DataAwsccEc2LocalGatewayRoutes_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayRoutes.DataAwsccEc2LocalGatewayRoutes.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayroutes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayroutes"
 
 dataawsccec2localgatewayroutes.DataAwsccEc2LocalGatewayRoutes_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2localgatewayroutes.DataAwsccEc2LocalGatewayRoutes_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayRoutes.DataAwsccEc2LocalGatewayRoutes.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayroutes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayroutes"
 
 dataawsccec2localgatewayroutes.DataAwsccEc2LocalGatewayRoutes_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayRoutes.DataAwsccEc2LocalGatewayRoutesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayroutes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayroutes"
 
 &dataawsccec2localgatewayroutes.DataAwsccEc2LocalGatewayRoutesConfig {
 	Connection: interface{},

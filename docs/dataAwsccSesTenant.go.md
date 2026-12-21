@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesTenant.DataAwsccSesTenant.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestenant"
 
 dataawsccsestenant.NewDataAwsccSesTenant(scope Construct, id *string, config DataAwsccSesTenantConfig) DataAwsccSesTenant
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSesTenant.DataAwsccSesTenant.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestenant"
 
 dataawsccsestenant.DataAwsccSesTenant_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSesTenant.DataAwsccSesTenant.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestenant"
 
 dataawsccsestenant.DataAwsccSesTenant_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsestenant.DataAwsccSesTenant_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSesTenant.DataAwsccSesTenant.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestenant"
 
 dataawsccsestenant.DataAwsccSesTenant_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsestenant.DataAwsccSesTenant_IsTerraformDataSource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSesTenant.DataAwsccSesTenant.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestenant"
 
 dataawsccsestenant.DataAwsccSesTenant_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesTenant.DataAwsccSesTenantConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestenant"
 
 &dataawsccsestenant.DataAwsccSesTenantConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesTenant.DataAwsccSesTenantReputationEntity.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestenant"
 
 &dataawsccsestenant.DataAwsccSesTenantReputationEntity {
 
@@ -822,7 +822,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesTenant.DataAwsccSesTenantReputationEntityPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestenant"
 
 &dataawsccsestenant.DataAwsccSesTenantReputationEntityPolicy {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesTenant.DataAwsccSesTenantResourceAssociations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestenant"
 
 &dataawsccsestenant.DataAwsccSesTenantResourceAssociations {
 
@@ -848,7 +848,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesTenant.DataAwsccSesTenantSuppressionAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestenant"
 
 &dataawsccsestenant.DataAwsccSesTenantSuppressionAttributes {
 
@@ -861,7 +861,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesTenant.DataAwsccSesTenantTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestenant"
 
 &dataawsccsestenant.DataAwsccSesTenantTags {
 
@@ -876,7 +876,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesTenant.DataAwsccSesTenantReputationEntityOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestenant"
 
 dataawsccsestenant.NewDataAwsccSesTenantReputationEntityOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesTenantReputationEntityOutputReference
 ```
@@ -1136,7 +1136,7 @@ func InternalValue() DataAwsccSesTenantReputationEntity
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesTenant.DataAwsccSesTenantReputationEntityPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestenant"
 
 dataawsccsestenant.NewDataAwsccSesTenantReputationEntityPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesTenantReputationEntityPolicyOutputReference
 ```
@@ -1396,7 +1396,7 @@ func InternalValue() DataAwsccSesTenantReputationEntityPolicy
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesTenant.DataAwsccSesTenantResourceAssociationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestenant"
 
 dataawsccsestenant.NewDataAwsccSesTenantResourceAssociationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSesTenantResourceAssociationsList
 ```
@@ -1545,7 +1545,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesTenant.DataAwsccSesTenantResourceAssociationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestenant"
 
 dataawsccsestenant.NewDataAwsccSesTenantResourceAssociationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSesTenantResourceAssociationsOutputReference
 ```
@@ -1823,7 +1823,7 @@ func InternalValue() DataAwsccSesTenantResourceAssociations
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesTenant.DataAwsccSesTenantSuppressionAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestenant"
 
 dataawsccsestenant.NewDataAwsccSesTenantSuppressionAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesTenantSuppressionAttributesOutputReference
 ```
@@ -2094,7 +2094,7 @@ func InternalValue() DataAwsccSesTenantSuppressionAttributes
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesTenant.DataAwsccSesTenantTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestenant"
 
 dataawsccsestenant.NewDataAwsccSesTenantTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSesTenantTagsList
 ```
@@ -2243,7 +2243,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesTenant.DataAwsccSesTenantTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestenant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestenant"
 
 dataawsccsestenant.NewDataAwsccSesTenantTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSesTenantTagsOutputReference
 ```

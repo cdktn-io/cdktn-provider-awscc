@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicecatalogStackSetConstraint.ServicecatalogStackSetConstraint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogstacksetconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogstacksetconstraint"
 
 servicecatalogstacksetconstraint.NewServicecatalogStackSetConstraint(scope Construct, id *string, config ServicecatalogStackSetConstraintConfig) ServicecatalogStackSetConstraint
 ```
@@ -442,7 +442,7 @@ func ResetAcceptLanguage()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.servicecatalogStackSetConstraint.ServicecatalogStackSetConstraint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogstacksetconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogstacksetconstraint"
 
 servicecatalogstacksetconstraint.ServicecatalogStackSetConstraint_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.servicecatalogStackSetConstraint.ServicecatalogStackSetConstraint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogstacksetconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogstacksetconstraint"
 
 servicecatalogstacksetconstraint.ServicecatalogStackSetConstraint_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ servicecatalogstacksetconstraint.ServicecatalogStackSetConstraint_IsTerraformEle
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.servicecatalogStackSetConstraint.ServicecatalogStackSetConstraint.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogstacksetconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogstacksetconstraint"
 
 servicecatalogstacksetconstraint.ServicecatalogStackSetConstraint_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ servicecatalogstacksetconstraint.ServicecatalogStackSetConstraint_IsTerraformRes
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.servicecatalogStackSetConstraint.ServicecatalogStackSetConstraint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogstacksetconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogstacksetconstraint"
 
 servicecatalogstacksetconstraint.ServicecatalogStackSetConstraint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -951,7 +951,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicecatalogStackSetConstraint.ServicecatalogStackSetConstraintConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogstacksetconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogstacksetconstraint"
 
 &servicecatalogstacksetconstraint.ServicecatalogStackSetConstraintConfig {
 	Connection: interface{},

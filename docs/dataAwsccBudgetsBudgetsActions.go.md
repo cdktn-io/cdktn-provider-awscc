@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBudgetsBudgetsActions.DataAwsccBudgetsBudgetsActions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbudgetsbudgetsactions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/budgets/v3/dataawsccbudgetsbudgetsactions"
 
 dataawsccbudgetsbudgetsactions.NewDataAwsccBudgetsBudgetsActions(scope Construct, id *string, config DataAwsccBudgetsBudgetsActionsConfig) DataAwsccBudgetsBudgetsActions
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBudgetsBudgetsActions.DataAwsccBudgetsBudgetsActions.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbudgetsbudgetsactions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/budgets/v3/dataawsccbudgetsbudgetsactions"
 
 dataawsccbudgetsbudgetsactions.DataAwsccBudgetsBudgetsActions_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBudgetsBudgetsActions.DataAwsccBudgetsBudgetsActions.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbudgetsbudgetsactions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/budgets/v3/dataawsccbudgetsbudgetsactions"
 
 dataawsccbudgetsbudgetsactions.DataAwsccBudgetsBudgetsActions_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbudgetsbudgetsactions.DataAwsccBudgetsBudgetsActions_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBudgetsBudgetsActions.DataAwsccBudgetsBudgetsActions.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbudgetsbudgetsactions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/budgets/v3/dataawsccbudgetsbudgetsactions"
 
 dataawsccbudgetsbudgetsactions.DataAwsccBudgetsBudgetsActions_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbudgetsbudgetsactions.DataAwsccBudgetsBudgetsActions_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBudgetsBudgetsActions.DataAwsccBudgetsBudgetsActions.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbudgetsbudgetsactions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/budgets/v3/dataawsccbudgetsbudgetsactions"
 
 dataawsccbudgetsbudgetsactions.DataAwsccBudgetsBudgetsActions_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBudgetsBudgetsActions.DataAwsccBudgetsBudgetsActionsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbudgetsbudgetsactions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/budgets/v3/dataawsccbudgetsbudgetsactions"
 
 &dataawsccbudgetsbudgetsactions.DataAwsccBudgetsBudgetsActionsConfig {
 	Connection: interface{},

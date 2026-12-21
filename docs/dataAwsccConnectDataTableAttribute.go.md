@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectDataTableAttribute.DataAwsccConnectDataTableAttribute.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatableattribute"
 
 dataawsccconnectdatatableattribute.NewDataAwsccConnectDataTableAttribute(scope Construct, id *string, config DataAwsccConnectDataTableAttributeConfig) DataAwsccConnectDataTableAttribute
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConnectDataTableAttribute.DataAwsccConnectDataTableAttribute.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatableattribute"
 
 dataawsccconnectdatatableattribute.DataAwsccConnectDataTableAttribute_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConnectDataTableAttribute.DataAwsccConnectDataTableAttribute.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatableattribute"
 
 dataawsccconnectdatatableattribute.DataAwsccConnectDataTableAttribute_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconnectdatatableattribute.DataAwsccConnectDataTableAttribute_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConnectDataTableAttribute.DataAwsccConnectDataTableAttribute.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatableattribute"
 
 dataawsccconnectdatatableattribute.DataAwsccConnectDataTableAttribute_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconnectdatatableattribute.DataAwsccConnectDataTableAttribute_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConnectDataTableAttribute.DataAwsccConnectDataTableAttribute.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatableattribute"
 
 dataawsccconnectdatatableattribute.DataAwsccConnectDataTableAttribute_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectDataTableAttribute.DataAwsccConnectDataTableAttributeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatableattribute"
 
 &dataawsccconnectdatatableattribute.DataAwsccConnectDataTableAttributeConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectDataTableAttribute.DataAwsccConnectDataTableAttributeLockVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatableattribute"
 
 &dataawsccconnectdatatableattribute.DataAwsccConnectDataTableAttributeLockVersion {
 
@@ -877,7 +877,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdat
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectDataTableAttribute.DataAwsccConnectDataTableAttributeValidation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatableattribute"
 
 &dataawsccconnectdatatableattribute.DataAwsccConnectDataTableAttributeValidation {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdat
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectDataTableAttribute.DataAwsccConnectDataTableAttributeValidationEnum.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatableattribute"
 
 &dataawsccconnectdatatableattribute.DataAwsccConnectDataTableAttributeValidationEnum {
 
@@ -905,7 +905,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdat
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectDataTableAttribute.DataAwsccConnectDataTableAttributeLockVersionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatableattribute"
 
 dataawsccconnectdatatableattribute.NewDataAwsccConnectDataTableAttributeLockVersionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConnectDataTableAttributeLockVersionOutputReference
 ```
@@ -1176,7 +1176,7 @@ func InternalValue() DataAwsccConnectDataTableAttributeLockVersion
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectDataTableAttribute.DataAwsccConnectDataTableAttributeValidationEnumOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatableattribute"
 
 dataawsccconnectdatatableattribute.NewDataAwsccConnectDataTableAttributeValidationEnumOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConnectDataTableAttributeValidationEnumOutputReference
 ```
@@ -1447,7 +1447,7 @@ func InternalValue() DataAwsccConnectDataTableAttributeValidationEnum
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectDataTableAttribute.DataAwsccConnectDataTableAttributeValidationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatableattribute"
 
 dataawsccconnectdatatableattribute.NewDataAwsccConnectDataTableAttributeValidationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConnectDataTableAttributeValidationOutputReference
 ```

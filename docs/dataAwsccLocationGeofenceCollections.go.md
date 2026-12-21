@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLocationGeofenceCollections.DataAwsccLocationGeofenceCollections.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationgeofencecollections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationgeofencecollections"
 
 dataawscclocationgeofencecollections.NewDataAwsccLocationGeofenceCollections(scope Construct, id *string, config DataAwsccLocationGeofenceCollectionsConfig) DataAwsccLocationGeofenceCollections
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLocationGeofenceCollections.DataAwsccLocationGeofenceCollections.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationgeofencecollections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationgeofencecollections"
 
 dataawscclocationgeofencecollections.DataAwsccLocationGeofenceCollections_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLocationGeofenceCollections.DataAwsccLocationGeofenceCollections.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationgeofencecollections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationgeofencecollections"
 
 dataawscclocationgeofencecollections.DataAwsccLocationGeofenceCollections_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclocationgeofencecollections.DataAwsccLocationGeofenceCollections_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLocationGeofenceCollections.DataAwsccLocationGeofenceCollections.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationgeofencecollections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationgeofencecollections"
 
 dataawscclocationgeofencecollections.DataAwsccLocationGeofenceCollections_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclocationgeofencecollections.DataAwsccLocationGeofenceCollections_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLocationGeofenceCollections.DataAwsccLocationGeofenceCollections.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationgeofencecollections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationgeofencecollections"
 
 dataawscclocationgeofencecollections.DataAwsccLocationGeofenceCollections_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLocationGeofenceCollections.DataAwsccLocationGeofenceCollectionsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationgeofencecollections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationgeofencecollections"
 
 &dataawscclocationgeofencecollections.DataAwsccLocationGeofenceCollectionsConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayPeeringAttachment.Ec2TransitGatewayPeeringAttachment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypeeringattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypeeringattachment"
 
 ec2transitgatewaypeeringattachment.NewEc2TransitGatewayPeeringAttachment(scope Construct, id *string, config Ec2TransitGatewayPeeringAttachmentConfig) Ec2TransitGatewayPeeringAttachment
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2TransitGatewayPeeringAttachment.Ec2TransitGatewayPeeringAttachment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypeeringattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypeeringattachment"
 
 ec2transitgatewaypeeringattachment.Ec2TransitGatewayPeeringAttachment_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2TransitGatewayPeeringAttachment.Ec2TransitGatewayPeeringAttachment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypeeringattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypeeringattachment"
 
 ec2transitgatewaypeeringattachment.Ec2TransitGatewayPeeringAttachment_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ ec2transitgatewaypeeringattachment.Ec2TransitGatewayPeeringAttachment_IsTerrafor
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2TransitGatewayPeeringAttachment.Ec2TransitGatewayPeeringAttachment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypeeringattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypeeringattachment"
 
 ec2transitgatewaypeeringattachment.Ec2TransitGatewayPeeringAttachment_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ ec2transitgatewaypeeringattachment.Ec2TransitGatewayPeeringAttachment_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2TransitGatewayPeeringAttachment.Ec2TransitGatewayPeeringAttachment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypeeringattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypeeringattachment"
 
 ec2transitgatewaypeeringattachment.Ec2TransitGatewayPeeringAttachment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -995,7 +995,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2TransitGatewayPeeringAttachment.Ec2TransitGatewayPeeringAttachmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypeeringattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypeeringattachment"
 
 &ec2transitgatewaypeeringattachment.Ec2TransitGatewayPeeringAttachmentConfig {
 	Connection: interface{},
@@ -1009,7 +1009,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaype
 	PeerRegion: *string,
 	PeerTransitGatewayId: *string,
 	TransitGatewayId: *string,
-	Options: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ec2TransitGatewayPeeringAttachment.Ec2TransitGatewayPeeringAttachmentOptions,
+	Options: github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3.ec2TransitGatewayPeeringAttachment.Ec2TransitGatewayPeeringAttachmentOptions,
 	Tags: interface{},
 }
 ```
@@ -1193,7 +1193,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2TransitGatewayPeeringAttachment.Ec2TransitGatewayPeeringAttachmentOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypeeringattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypeeringattachment"
 
 &ec2transitgatewaypeeringattachment.Ec2TransitGatewayPeeringAttachmentOptions {
 	AllowMultipathResilience: interface{},
@@ -1243,7 +1243,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2TransitGatewayPeeringAttachment.Ec2TransitGatewayPeeringAttachmentStatus.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypeeringattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypeeringattachment"
 
 &ec2transitgatewaypeeringattachment.Ec2TransitGatewayPeeringAttachmentStatus {
 
@@ -1256,7 +1256,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaype
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2TransitGatewayPeeringAttachment.Ec2TransitGatewayPeeringAttachmentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypeeringattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypeeringattachment"
 
 &ec2transitgatewaypeeringattachment.Ec2TransitGatewayPeeringAttachmentTags {
 	Key: *string,
@@ -1310,7 +1310,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayPeeringAttachment.Ec2TransitGatewayPeeringAttachmentOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypeeringattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypeeringattachment"
 
 ec2transitgatewaypeeringattachment.NewEc2TransitGatewayPeeringAttachmentOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2TransitGatewayPeeringAttachmentOptionsOutputReference
 ```
@@ -1617,7 +1617,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayPeeringAttachment.Ec2TransitGatewayPeeringAttachmentStatusOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypeeringattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypeeringattachment"
 
 ec2transitgatewaypeeringattachment.NewEc2TransitGatewayPeeringAttachmentStatusOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2TransitGatewayPeeringAttachmentStatusOutputReference
 ```
@@ -1888,7 +1888,7 @@ func InternalValue() Ec2TransitGatewayPeeringAttachmentStatus
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayPeeringAttachment.Ec2TransitGatewayPeeringAttachmentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypeeringattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypeeringattachment"
 
 ec2transitgatewaypeeringattachment.NewEc2TransitGatewayPeeringAttachmentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2TransitGatewayPeeringAttachmentTagsList
 ```
@@ -2048,7 +2048,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayPeeringAttachment.Ec2TransitGatewayPeeringAttachmentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypeeringattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypeeringattachment"
 
 ec2transitgatewaypeeringattachment.NewEc2TransitGatewayPeeringAttachmentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2TransitGatewayPeeringAttachmentTagsOutputReference
 ```

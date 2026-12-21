@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueJobs.DataAwsccGlueJobs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejobs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluejobs"
 
 dataawsccgluejobs.NewDataAwsccGlueJobs(scope Construct, id *string, config DataAwsccGlueJobsConfig) DataAwsccGlueJobs
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGlueJobs.DataAwsccGlueJobs.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejobs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluejobs"
 
 dataawsccgluejobs.DataAwsccGlueJobs_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGlueJobs.DataAwsccGlueJobs.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejobs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluejobs"
 
 dataawsccgluejobs.DataAwsccGlueJobs_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccgluejobs.DataAwsccGlueJobs_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGlueJobs.DataAwsccGlueJobs.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejobs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluejobs"
 
 dataawsccgluejobs.DataAwsccGlueJobs_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccgluejobs.DataAwsccGlueJobs_IsTerraformDataSource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGlueJobs.DataAwsccGlueJobs.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejobs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluejobs"
 
 dataawsccgluejobs.DataAwsccGlueJobs_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueJobs.DataAwsccGlueJobsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejobs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluejobs"
 
 &dataawsccgluejobs.DataAwsccGlueJobsConfig {
 	Connection: interface{},

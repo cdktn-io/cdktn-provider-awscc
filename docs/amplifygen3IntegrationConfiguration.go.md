@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 amplifygen3integrationconfiguration.NewAmplifygen3IntegrationConfiguration(scope Construct, id *string, config Amplifygen3IntegrationConfigurationConfig) Amplifygen3IntegrationConfiguration
 ```
@@ -495,7 +495,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 amplifygen3integrationconfiguration.Amplifygen3IntegrationConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -527,7 +527,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 amplifygen3integrationconfiguration.Amplifygen3IntegrationConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ amplifygen3integrationconfiguration.Amplifygen3IntegrationConfiguration_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 amplifygen3integrationconfiguration.Amplifygen3IntegrationConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ amplifygen3integrationconfiguration.Amplifygen3IntegrationConfiguration_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 amplifygen3integrationconfiguration.Amplifygen3IntegrationConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -927,7 +927,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 &amplifygen3integrationconfiguration.Amplifygen3IntegrationConfigurationConfig {
 	Connection: interface{},
@@ -940,7 +940,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrat
 	IntegrationName: *string,
 	IntegrationTypeId: *string,
 	EnvironmentVariables: interface{},
-	ResourceConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationResourceConfiguration,
+	ResourceConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationResourceConfiguration,
 	Tags: interface{},
 }
 ```
@@ -1111,7 +1111,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationEnvironmentVariables.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 &amplifygen3integrationconfiguration.Amplifygen3IntegrationConfigurationEnvironmentVariables {
 	Key: *string,
@@ -1199,13 +1199,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationResourceConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 &amplifygen3integrationconfiguration.Amplifygen3IntegrationConfigurationResourceConfiguration {
-	Bedrock: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationBedrock,
-	Custom: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationCustom,
-	Dsql: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationDsql,
-	S3: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationS3,
+	Bedrock: github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationBedrock,
+	Custom: github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationCustom,
+	Dsql: github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationDsql,
+	S3: github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationS3,
 }
 ```
 
@@ -1281,7 +1281,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationBedrock.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 &amplifygen3integrationconfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationBedrock {
 	ModelId: *string,
@@ -1331,7 +1331,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationCustom.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 &amplifygen3integrationconfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationCustom {
 	ResourceArn: *string,
@@ -1365,7 +1365,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationDsql.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 &amplifygen3integrationconfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationDsql {
 	ClusterArn: *string,
@@ -1415,7 +1415,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 &amplifygen3integrationconfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationS3 {
 	BucketArn: *string,
@@ -1449,7 +1449,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 &amplifygen3integrationconfiguration.Amplifygen3IntegrationConfigurationTags {
 	Key: *string,
@@ -1501,7 +1501,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationEnvironmentVariablesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 amplifygen3integrationconfiguration.NewAmplifygen3IntegrationConfigurationEnvironmentVariablesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Amplifygen3IntegrationConfigurationEnvironmentVariablesList
 ```
@@ -1661,7 +1661,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationEnvironmentVariablesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 amplifygen3integrationconfiguration.NewAmplifygen3IntegrationConfigurationEnvironmentVariablesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Amplifygen3IntegrationConfigurationEnvironmentVariablesOutputReference
 ```
@@ -2044,7 +2044,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationBedrockOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 amplifygen3integrationconfiguration.NewAmplifygen3IntegrationConfigurationResourceConfigurationBedrockOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Amplifygen3IntegrationConfigurationResourceConfigurationBedrockOutputReference
 ```
@@ -2351,7 +2351,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationCustomOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 amplifygen3integrationconfiguration.NewAmplifygen3IntegrationConfigurationResourceConfigurationCustomOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Amplifygen3IntegrationConfigurationResourceConfigurationCustomOutputReference
 ```
@@ -2629,7 +2629,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationDsqlOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 amplifygen3integrationconfiguration.NewAmplifygen3IntegrationConfigurationResourceConfigurationDsqlOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Amplifygen3IntegrationConfigurationResourceConfigurationDsqlOutputReference
 ```
@@ -2936,7 +2936,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 amplifygen3integrationconfiguration.NewAmplifygen3IntegrationConfigurationResourceConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Amplifygen3IntegrationConfigurationResourceConfigurationOutputReference
 ```
@@ -3353,7 +3353,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationResourceConfigurationS3OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 amplifygen3integrationconfiguration.NewAmplifygen3IntegrationConfigurationResourceConfigurationS3OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Amplifygen3IntegrationConfigurationResourceConfigurationS3OutputReference
 ```
@@ -3631,7 +3631,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 amplifygen3integrationconfiguration.NewAmplifygen3IntegrationConfigurationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Amplifygen3IntegrationConfigurationTagsList
 ```
@@ -3791,7 +3791,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3IntegrationConfiguration.Amplifygen3IntegrationConfigurationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3integrationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3integrationconfiguration"
 
 amplifygen3integrationconfiguration.NewAmplifygen3IntegrationConfigurationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Amplifygen3IntegrationConfigurationTagsOutputReference
 ```

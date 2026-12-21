@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectNotification.DataAwsccConnectNotification.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectnotification"
 
 dataawsccconnectnotification.NewDataAwsccConnectNotification(scope Construct, id *string, config DataAwsccConnectNotificationConfig) DataAwsccConnectNotification
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConnectNotification.DataAwsccConnectNotification.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectnotification"
 
 dataawsccconnectnotification.DataAwsccConnectNotification_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConnectNotification.DataAwsccConnectNotification.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectnotification"
 
 dataawsccconnectnotification.DataAwsccConnectNotification_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconnectnotification.DataAwsccConnectNotification_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConnectNotification.DataAwsccConnectNotification.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectnotification"
 
 dataawsccconnectnotification.DataAwsccConnectNotification_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconnectnotification.DataAwsccConnectNotification_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConnectNotification.DataAwsccConnectNotification.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectnotification"
 
 dataawsccconnectnotification.DataAwsccConnectNotification_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectNotification.DataAwsccConnectNotificationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectnotification"
 
 &dataawsccconnectnotification.DataAwsccConnectNotificationConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectNotification.DataAwsccConnectNotificationContent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectnotification"
 
 &dataawsccconnectnotification.DataAwsccConnectNotificationContent {
 
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectnot
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectNotification.DataAwsccConnectNotificationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectnotification"
 
 &dataawsccconnectnotification.DataAwsccConnectNotificationTags {
 
@@ -870,7 +870,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectnot
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectNotification.DataAwsccConnectNotificationContentOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectnotification"
 
 dataawsccconnectnotification.NewDataAwsccConnectNotificationContentOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConnectNotificationContentOutputReference
 ```
@@ -1240,7 +1240,7 @@ func InternalValue() DataAwsccConnectNotificationContent
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectNotification.DataAwsccConnectNotificationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectnotification"
 
 dataawsccconnectnotification.NewDataAwsccConnectNotificationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccConnectNotificationTagsList
 ```
@@ -1389,7 +1389,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectNotification.DataAwsccConnectNotificationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectnotification"
 
 dataawsccconnectnotification.NewDataAwsccConnectNotificationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccConnectNotificationTagsOutputReference
 ```

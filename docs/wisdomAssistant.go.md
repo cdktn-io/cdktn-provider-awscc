@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAssistant.WisdomAssistant.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomassistant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomassistant"
 
 wisdomassistant.NewWisdomAssistant(scope Construct, id *string, config WisdomAssistantConfig) WisdomAssistant
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.wisdomAssistant.WisdomAssistant.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomassistant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomassistant"
 
 wisdomassistant.WisdomAssistant_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.wisdomAssistant.WisdomAssistant.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomassistant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomassistant"
 
 wisdomassistant.WisdomAssistant_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ wisdomassistant.WisdomAssistant_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.wisdomAssistant.WisdomAssistant.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomassistant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomassistant"
 
 wisdomassistant.WisdomAssistant_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ wisdomassistant.WisdomAssistant_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.wisdomAssistant.WisdomAssistant.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomassistant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomassistant"
 
 wisdomassistant.WisdomAssistant_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -914,7 +914,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAssistant.WisdomAssistantConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomassistant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomassistant"
 
 &wisdomassistant.WisdomAssistantConfig {
 	Connection: interface{},
@@ -927,7 +927,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomassistant"
 	Name: *string,
 	Type: *string,
 	Description: *string,
-	ServerSideEncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomAssistant.WisdomAssistantServerSideEncryptionConfiguration,
+	ServerSideEncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomAssistant.WisdomAssistantServerSideEncryptionConfiguration,
 	Tags: interface{},
 }
 ```
@@ -1086,7 +1086,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAssistant.WisdomAssistantServerSideEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomassistant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomassistant"
 
 &wisdomassistant.WisdomAssistantServerSideEncryptionConfiguration {
 	KmsKeyId: *string,
@@ -1118,7 +1118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAssistant.WisdomAssistantTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomassistant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomassistant"
 
 &wisdomassistant.WisdomAssistantTags {
 	Key: *string,
@@ -1166,7 +1166,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAssistant.WisdomAssistantServerSideEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomassistant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomassistant"
 
 wisdomassistant.NewWisdomAssistantServerSideEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomAssistantServerSideEncryptionConfigurationOutputReference
 ```
@@ -1444,7 +1444,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAssistant.WisdomAssistantTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomassistant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomassistant"
 
 wisdomassistant.NewWisdomAssistantTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WisdomAssistantTagsList
 ```
@@ -1604,7 +1604,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAssistant.WisdomAssistantTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomassistant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomassistant"
 
 wisdomassistant.NewWisdomAssistantTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WisdomAssistantTagsOutputReference
 ```

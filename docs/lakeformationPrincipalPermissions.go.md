@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 lakeformationprincipalpermissions.NewLakeformationPrincipalPermissions(scope Construct, id *string, config LakeformationPrincipalPermissionsConfig) LakeformationPrincipalPermissions
 ```
@@ -468,7 +468,7 @@ func ResetCatalog()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissions.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 lakeformationprincipalpermissions.LakeformationPrincipalPermissions_IsConstruct(x interface{}) *bool
 ```
@@ -500,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissions.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 lakeformationprincipalpermissions.LakeformationPrincipalPermissions_IsTerraformElement(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ lakeformationprincipalpermissions.LakeformationPrincipalPermissions_IsTerraformE
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissions.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 lakeformationprincipalpermissions.LakeformationPrincipalPermissions_IsTerraformResource(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ lakeformationprincipalpermissions.LakeformationPrincipalPermissions_IsTerraformR
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissions.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 lakeformationprincipalpermissions.LakeformationPrincipalPermissions_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -900,7 +900,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 &lakeformationprincipalpermissions.LakeformationPrincipalPermissionsConfig {
 	Connection: interface{},
@@ -912,8 +912,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprinci
 	Provisioners: *[]interface{},
 	Permissions: *[]*string,
 	PermissionsWithGrantOption: *[]*string,
-	Principal: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsPrincipal,
-	Resource: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResource,
+	Principal: github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsPrincipal,
+	Resource: github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResource,
 	Catalog: *string,
 }
 ```
@@ -1084,7 +1084,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsPrincipal.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 &lakeformationprincipalpermissions.LakeformationPrincipalPermissionsPrincipal {
 	DataLakePrincipalIdentifier: *string,
@@ -1118,17 +1118,17 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 &lakeformationprincipalpermissions.LakeformationPrincipalPermissionsResource {
-	Catalog: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceCatalog,
-	Database: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceDatabase,
-	DataCellsFilter: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceDataCellsFilter,
-	DataLocation: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceDataLocation,
-	LfTag: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceLfTag,
-	LfTagPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceLfTagPolicy,
-	Table: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceTable,
-	TableWithColumns: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceTableWithColumns,
+	Catalog: github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceCatalog,
+	Database: github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceDatabase,
+	DataCellsFilter: github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceDataCellsFilter,
+	DataLocation: github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceDataLocation,
+	LfTag: github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceLfTag,
+	LfTagPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceLfTagPolicy,
+	Table: github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceTable,
+	TableWithColumns: github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceTableWithColumns,
 }
 ```
 
@@ -1272,7 +1272,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceCatalog.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 &lakeformationprincipalpermissions.LakeformationPrincipalPermissionsResourceCatalog {
 	Id: *string,
@@ -1309,7 +1309,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceDatabase.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 &lakeformationprincipalpermissions.LakeformationPrincipalPermissionsResourceDatabase {
 	CatalogId: *string,
@@ -1359,7 +1359,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceDataCellsFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 &lakeformationprincipalpermissions.LakeformationPrincipalPermissionsResourceDataCellsFilter {
 	DatabaseName: *string,
@@ -1441,7 +1441,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceDataLocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 &lakeformationprincipalpermissions.LakeformationPrincipalPermissionsResourceDataLocation {
 	CatalogId: *string,
@@ -1491,7 +1491,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceLfTag.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 &lakeformationprincipalpermissions.LakeformationPrincipalPermissionsResourceLfTag {
 	CatalogId: *string,
@@ -1557,7 +1557,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceLfTagPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 &lakeformationprincipalpermissions.LakeformationPrincipalPermissionsResourceLfTagPolicy {
 	CatalogId: *string,
@@ -1625,7 +1625,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceLfTagPolicyExpression.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 &lakeformationprincipalpermissions.LakeformationPrincipalPermissionsResourceLfTagPolicyExpression {
 	TagKey: *string,
@@ -1675,7 +1675,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceTable.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 &lakeformationprincipalpermissions.LakeformationPrincipalPermissionsResourceTable {
 	CatalogId: *string,
@@ -1759,12 +1759,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceTableWithColumns.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 &lakeformationprincipalpermissions.LakeformationPrincipalPermissionsResourceTableWithColumns {
 	CatalogId: *string,
 	ColumnNames: *[]*string,
-	ColumnWildcard: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceTableWithColumnsColumnWildcard,
+	ColumnWildcard: github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceTableWithColumnsColumnWildcard,
 	DatabaseName: *string,
 	Name: *string,
 }
@@ -1861,7 +1861,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceTableWithColumnsColumnWildcard.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 &lakeformationprincipalpermissions.LakeformationPrincipalPermissionsResourceTableWithColumnsColumnWildcard {
 	ExcludedColumnNames: *[]*string,
@@ -1897,7 +1897,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsPrincipalOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 lakeformationprincipalpermissions.NewLakeformationPrincipalPermissionsPrincipalOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LakeformationPrincipalPermissionsPrincipalOutputReference
 ```
@@ -2175,7 +2175,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceCatalogOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 lakeformationprincipalpermissions.NewLakeformationPrincipalPermissionsResourceCatalogOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LakeformationPrincipalPermissionsResourceCatalogOutputReference
 ```
@@ -2453,7 +2453,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceDatabaseOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 lakeformationprincipalpermissions.NewLakeformationPrincipalPermissionsResourceDatabaseOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LakeformationPrincipalPermissionsResourceDatabaseOutputReference
 ```
@@ -2760,7 +2760,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceDataCellsFilterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 lakeformationprincipalpermissions.NewLakeformationPrincipalPermissionsResourceDataCellsFilterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LakeformationPrincipalPermissionsResourceDataCellsFilterOutputReference
 ```
@@ -3125,7 +3125,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceDataLocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 lakeformationprincipalpermissions.NewLakeformationPrincipalPermissionsResourceDataLocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LakeformationPrincipalPermissionsResourceDataLocationOutputReference
 ```
@@ -3432,7 +3432,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceLfTagOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 lakeformationprincipalpermissions.NewLakeformationPrincipalPermissionsResourceLfTagOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LakeformationPrincipalPermissionsResourceLfTagOutputReference
 ```
@@ -3768,7 +3768,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceLfTagPolicyExpressionList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 lakeformationprincipalpermissions.NewLakeformationPrincipalPermissionsResourceLfTagPolicyExpressionList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LakeformationPrincipalPermissionsResourceLfTagPolicyExpressionList
 ```
@@ -3928,7 +3928,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceLfTagPolicyExpressionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 lakeformationprincipalpermissions.NewLakeformationPrincipalPermissionsResourceLfTagPolicyExpressionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LakeformationPrincipalPermissionsResourceLfTagPolicyExpressionOutputReference
 ```
@@ -4253,7 +4253,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceLfTagPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 lakeformationprincipalpermissions.NewLakeformationPrincipalPermissionsResourceLfTagPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LakeformationPrincipalPermissionsResourceLfTagPolicyOutputReference
 ```
@@ -4602,7 +4602,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 lakeformationprincipalpermissions.NewLakeformationPrincipalPermissionsResourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LakeformationPrincipalPermissionsResourceOutputReference
 ```
@@ -5187,7 +5187,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceTableOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 lakeformationprincipalpermissions.NewLakeformationPrincipalPermissionsResourceTableOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LakeformationPrincipalPermissionsResourceTableOutputReference
 ```
@@ -5552,7 +5552,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceTableWithColumnsColumnWildcardOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 lakeformationprincipalpermissions.NewLakeformationPrincipalPermissionsResourceTableWithColumnsColumnWildcardOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LakeformationPrincipalPermissionsResourceTableWithColumnsColumnWildcardOutputReference
 ```
@@ -5830,7 +5830,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lakeformationPrincipalPermissions.LakeformationPrincipalPermissionsResourceTableWithColumnsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationprincipalpermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationprincipalpermissions"
 
 lakeformationprincipalpermissions.NewLakeformationPrincipalPermissionsResourceTableWithColumnsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LakeformationPrincipalPermissionsResourceTableWithColumnsOutputReference
 ```

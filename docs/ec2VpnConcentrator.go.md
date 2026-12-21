@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VpnConcentrator.Ec2VpnConcentrator.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpnconcentrator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpnconcentrator"
 
 ec2vpnconcentrator.NewEc2VpnConcentrator(scope Construct, id *string, config Ec2VpnConcentratorConfig) Ec2VpnConcentrator
 ```
@@ -462,7 +462,7 @@ func ResetTransitGatewayId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2VpnConcentrator.Ec2VpnConcentrator.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpnconcentrator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpnconcentrator"
 
 ec2vpnconcentrator.Ec2VpnConcentrator_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2VpnConcentrator.Ec2VpnConcentrator.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpnconcentrator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpnconcentrator"
 
 ec2vpnconcentrator.Ec2VpnConcentrator_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ ec2vpnconcentrator.Ec2VpnConcentrator_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2VpnConcentrator.Ec2VpnConcentrator.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpnconcentrator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpnconcentrator"
 
 ec2vpnconcentrator.Ec2VpnConcentrator_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ ec2vpnconcentrator.Ec2VpnConcentrator_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2VpnConcentrator.Ec2VpnConcentrator.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpnconcentrator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpnconcentrator"
 
 ec2vpnconcentrator.Ec2VpnConcentrator_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -850,7 +850,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VpnConcentrator.Ec2VpnConcentratorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpnconcentrator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpnconcentrator"
 
 &ec2vpnconcentrator.Ec2VpnConcentratorConfig {
 	Connection: interface{},
@@ -1000,7 +1000,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VpnConcentrator.Ec2VpnConcentratorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpnconcentrator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpnconcentrator"
 
 &ec2vpnconcentrator.Ec2VpnConcentratorTags {
 	Key: *string,
@@ -1054,7 +1054,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VpnConcentrator.Ec2VpnConcentratorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpnconcentrator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpnconcentrator"
 
 ec2vpnconcentrator.NewEc2VpnConcentratorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2VpnConcentratorTagsList
 ```
@@ -1214,7 +1214,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VpnConcentrator.Ec2VpnConcentratorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpnconcentrator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpnconcentrator"
 
 ec2vpnconcentrator.NewEc2VpnConcentratorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2VpnConcentratorTagsOutputReference
 ```

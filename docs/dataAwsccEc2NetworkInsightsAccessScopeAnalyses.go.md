@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2NetworkInsightsAccessScopeAnalyses.DataAwsccEc2NetworkInsightsAccessScopeAnalyses.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkinsightsaccessscopeanalyses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkinsightsaccessscopeanalyses"
 
 dataawsccec2networkinsightsaccessscopeanalyses.NewDataAwsccEc2NetworkInsightsAccessScopeAnalyses(scope Construct, id *string, config DataAwsccEc2NetworkInsightsAccessScopeAnalysesConfig) DataAwsccEc2NetworkInsightsAccessScopeAnalyses
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2NetworkInsightsAccessScopeAnalyses.DataAwsccEc2NetworkInsightsAccessScopeAnalyses.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkinsightsaccessscopeanalyses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkinsightsaccessscopeanalyses"
 
 dataawsccec2networkinsightsaccessscopeanalyses.DataAwsccEc2NetworkInsightsAccessScopeAnalyses_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2NetworkInsightsAccessScopeAnalyses.DataAwsccEc2NetworkInsightsAccessScopeAnalyses.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkinsightsaccessscopeanalyses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkinsightsaccessscopeanalyses"
 
 dataawsccec2networkinsightsaccessscopeanalyses.DataAwsccEc2NetworkInsightsAccessScopeAnalyses_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2networkinsightsaccessscopeanalyses.DataAwsccEc2NetworkInsightsAccess
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2NetworkInsightsAccessScopeAnalyses.DataAwsccEc2NetworkInsightsAccessScopeAnalyses.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkinsightsaccessscopeanalyses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkinsightsaccessscopeanalyses"
 
 dataawsccec2networkinsightsaccessscopeanalyses.DataAwsccEc2NetworkInsightsAccessScopeAnalyses_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2networkinsightsaccessscopeanalyses.DataAwsccEc2NetworkInsightsAccess
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2NetworkInsightsAccessScopeAnalyses.DataAwsccEc2NetworkInsightsAccessScopeAnalyses.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkinsightsaccessscopeanalyses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkinsightsaccessscopeanalyses"
 
 dataawsccec2networkinsightsaccessscopeanalyses.DataAwsccEc2NetworkInsightsAccessScopeAnalyses_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2NetworkInsightsAccessScopeAnalyses.DataAwsccEc2NetworkInsightsAccessScopeAnalysesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkinsightsaccessscopeanalyses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkinsightsaccessscopeanalyses"
 
 &dataawsccec2networkinsightsaccessscopeanalyses.DataAwsccEc2NetworkInsightsAccessScopeAnalysesConfig {
 	Connection: interface{},

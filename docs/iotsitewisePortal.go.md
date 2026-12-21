@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsitewisePortal.IotsitewisePortal.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewiseportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewiseportal"
 
 iotsitewiseportal.NewIotsitewisePortal(scope Construct, id *string, config IotsitewisePortalConfig) IotsitewisePortal
 ```
@@ -523,7 +523,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotsitewisePortal.IotsitewisePortal.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewiseportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewiseportal"
 
 iotsitewiseportal.IotsitewisePortal_IsConstruct(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotsitewisePortal.IotsitewisePortal.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewiseportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewiseportal"
 
 iotsitewiseportal.IotsitewisePortal_IsTerraformElement(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ iotsitewiseportal.IotsitewisePortal_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotsitewisePortal.IotsitewisePortal.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewiseportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewiseportal"
 
 iotsitewiseportal.IotsitewisePortal_IsTerraformResource(x interface{}) *bool
 ```
@@ -583,7 +583,7 @@ iotsitewiseportal.IotsitewisePortal_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotsitewisePortal.IotsitewisePortal.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewiseportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewiseportal"
 
 iotsitewiseportal.IotsitewisePortal_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1087,7 +1087,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotsitewisePortal.IotsitewisePortalAlarms.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewiseportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewiseportal"
 
 &iotsitewiseportal.IotsitewisePortalAlarms {
 	AlarmRoleArn: *string,
@@ -1139,7 +1139,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotsitewisePortal.IotsitewisePortalConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewiseportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewiseportal"
 
 &iotsitewiseportal.IotsitewisePortalConfig {
 	Connection: interface{},
@@ -1152,7 +1152,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewiseportal"
 	PortalContactEmail: *string,
 	PortalName: *string,
 	RoleArn: *string,
-	Alarms: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotsitewisePortal.IotsitewisePortalAlarms,
+	Alarms: github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3.iotsitewisePortal.IotsitewisePortalAlarms,
 	NotificationSenderEmail: *string,
 	PortalAuthMode: *string,
 	PortalDescription: *string,
@@ -1405,7 +1405,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotsitewisePortal.IotsitewisePortalPortalTypeConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewiseportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewiseportal"
 
 &iotsitewiseportal.IotsitewisePortalPortalTypeConfiguration {
 	PortalTools: *[]*string,
@@ -1439,7 +1439,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotsitewisePortal.IotsitewisePortalTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewiseportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewiseportal"
 
 &iotsitewiseportal.IotsitewisePortalTags {
 	Key: *string,
@@ -1487,7 +1487,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsitewisePortal.IotsitewisePortalAlarmsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewiseportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewiseportal"
 
 iotsitewiseportal.NewIotsitewisePortalAlarmsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotsitewisePortalAlarmsOutputReference
 ```
@@ -1794,7 +1794,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsitewisePortal.IotsitewisePortalPortalTypeConfigurationMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewiseportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewiseportal"
 
 iotsitewiseportal.NewIotsitewisePortalPortalTypeConfigurationMap(terraformResource IInterpolatingParent, terraformAttribute *string) IotsitewisePortalPortalTypeConfigurationMap
 ```
@@ -1941,7 +1941,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsitewisePortal.IotsitewisePortalPortalTypeConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewiseportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewiseportal"
 
 iotsitewiseportal.NewIotsitewisePortalPortalTypeConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectKey *string) IotsitewisePortalPortalTypeConfigurationOutputReference
 ```
@@ -2228,7 +2228,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsitewisePortal.IotsitewisePortalTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewiseportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewiseportal"
 
 iotsitewiseportal.NewIotsitewisePortalTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotsitewisePortalTagsList
 ```
@@ -2388,7 +2388,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsitewisePortal.IotsitewisePortalTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewiseportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewiseportal"
 
 iotsitewiseportal.NewIotsitewisePortalTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotsitewisePortalTagsOutputReference
 ```

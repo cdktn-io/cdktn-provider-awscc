@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccResourceexplorer2View.DataAwsccResourceexplorer2View.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/dataawsccresourceexplorer2view"
 
 dataawsccresourceexplorer2view.NewDataAwsccResourceexplorer2View(scope Construct, id *string, config DataAwsccResourceexplorer2ViewConfig) DataAwsccResourceexplorer2View
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccResourceexplorer2View.DataAwsccResourceexplorer2View.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/dataawsccresourceexplorer2view"
 
 dataawsccresourceexplorer2view.DataAwsccResourceexplorer2View_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccResourceexplorer2View.DataAwsccResourceexplorer2View.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/dataawsccresourceexplorer2view"
 
 dataawsccresourceexplorer2view.DataAwsccResourceexplorer2View_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccresourceexplorer2view.DataAwsccResourceexplorer2View_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccResourceexplorer2View.DataAwsccResourceexplorer2View.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/dataawsccresourceexplorer2view"
 
 dataawsccresourceexplorer2view.DataAwsccResourceexplorer2View_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccresourceexplorer2view.DataAwsccResourceexplorer2View_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccResourceexplorer2View.DataAwsccResourceexplorer2View.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/dataawsccresourceexplorer2view"
 
 dataawsccresourceexplorer2view.DataAwsccResourceexplorer2View_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccResourceexplorer2View.DataAwsccResourceexplorer2ViewConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/dataawsccresourceexplorer2view"
 
 &dataawsccresourceexplorer2view.DataAwsccResourceexplorer2ViewConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccResourceexplorer2View.DataAwsccResourceexplorer2ViewFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/dataawsccresourceexplorer2view"
 
 &dataawsccresourceexplorer2view.DataAwsccResourceexplorer2ViewFilters {
 
@@ -822,7 +822,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourceex
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccResourceexplorer2View.DataAwsccResourceexplorer2ViewIncludedProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/dataawsccresourceexplorer2view"
 
 &dataawsccresourceexplorer2view.DataAwsccResourceexplorer2ViewIncludedProperties {
 
@@ -837,7 +837,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourceex
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccResourceexplorer2View.DataAwsccResourceexplorer2ViewFiltersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/dataawsccresourceexplorer2view"
 
 dataawsccresourceexplorer2view.NewDataAwsccResourceexplorer2ViewFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccResourceexplorer2ViewFiltersOutputReference
 ```
@@ -1097,7 +1097,7 @@ func InternalValue() DataAwsccResourceexplorer2ViewFilters
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccResourceexplorer2View.DataAwsccResourceexplorer2ViewIncludedPropertiesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/dataawsccresourceexplorer2view"
 
 dataawsccresourceexplorer2view.NewDataAwsccResourceexplorer2ViewIncludedPropertiesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccResourceexplorer2ViewIncludedPropertiesList
 ```
@@ -1246,7 +1246,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccResourceexplorer2View.DataAwsccResourceexplorer2ViewIncludedPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/dataawsccresourceexplorer2view"
 
 dataawsccresourceexplorer2view.NewDataAwsccResourceexplorer2ViewIncludedPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccResourceexplorer2ViewIncludedPropertiesOutputReference
 ```

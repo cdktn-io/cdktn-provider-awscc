@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigExperimentRun.AppconfigExperimentRun.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigexperimentrun"
 
 appconfigexperimentrun.NewAppconfigExperimentRun(scope Construct, id *string, config AppconfigExperimentRunConfig) AppconfigExperimentRun
 ```
@@ -482,7 +482,7 @@ func ResetTreatmentOverrides()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.appconfigExperimentRun.AppconfigExperimentRun.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigexperimentrun"
 
 appconfigexperimentrun.AppconfigExperimentRun_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.appconfigExperimentRun.AppconfigExperimentRun.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigexperimentrun"
 
 appconfigexperimentrun.AppconfigExperimentRun_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ appconfigexperimentrun.AppconfigExperimentRun_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.appconfigExperimentRun.AppconfigExperimentRun.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigexperimentrun"
 
 appconfigexperimentrun.AppconfigExperimentRun_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ appconfigexperimentrun.AppconfigExperimentRun_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.appconfigExperimentRun.AppconfigExperimentRun.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigexperimentrun"
 
 appconfigexperimentrun.AppconfigExperimentRun_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -980,7 +980,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appconfigExperimentRun.AppconfigExperimentRunConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigexperimentrun"
 
 &appconfigexperimentrun.AppconfigExperimentRunConfig {
 	Connection: interface{},
@@ -995,7 +995,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigexperiment
 	ExposurePercentage: *f64,
 	Description: *string,
 	Tags: interface{},
-	TreatmentOverrides: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appconfigExperimentRun.AppconfigExperimentRunTreatmentOverrides,
+	TreatmentOverrides: github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3.appconfigExperimentRun.AppconfigExperimentRunTreatmentOverrides,
 }
 ```
 
@@ -1178,7 +1178,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appconfigExperimentRun.AppconfigExperimentRunTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigexperimentrun"
 
 &appconfigexperimentrun.AppconfigExperimentRunTags {
 	Key: *string,
@@ -1228,7 +1228,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appconfigExperimentRun.AppconfigExperimentRunTreatmentOverrides.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigexperimentrun"
 
 &appconfigexperimentrun.AppconfigExperimentRunTreatmentOverrides {
 	Inline: *map[string]*string,
@@ -1264,7 +1264,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigExperimentRun.AppconfigExperimentRunTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigexperimentrun"
 
 appconfigexperimentrun.NewAppconfigExperimentRunTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AppconfigExperimentRunTagsList
 ```
@@ -1424,7 +1424,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigExperimentRun.AppconfigExperimentRunTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigexperimentrun"
 
 appconfigexperimentrun.NewAppconfigExperimentRunTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AppconfigExperimentRunTagsOutputReference
 ```
@@ -1749,7 +1749,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigExperimentRun.AppconfigExperimentRunTreatmentOverridesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigexperimentrun"
 
 appconfigexperimentrun.NewAppconfigExperimentRunTreatmentOverridesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppconfigExperimentRunTreatmentOverridesOutputReference
 ```

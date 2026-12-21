@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsDbProxy.DataAwsccRdsDbProxy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxy"
 
 dataawsccrdsdbproxy.NewDataAwsccRdsDbProxy(scope Construct, id *string, config DataAwsccRdsDbProxyConfig) DataAwsccRdsDbProxy
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRdsDbProxy.DataAwsccRdsDbProxy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxy"
 
 dataawsccrdsdbproxy.DataAwsccRdsDbProxy_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRdsDbProxy.DataAwsccRdsDbProxy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxy"
 
 dataawsccrdsdbproxy.DataAwsccRdsDbProxy_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccrdsdbproxy.DataAwsccRdsDbProxy_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRdsDbProxy.DataAwsccRdsDbProxy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxy"
 
 dataawsccrdsdbproxy.DataAwsccRdsDbProxy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccrdsdbproxy.DataAwsccRdsDbProxy_IsTerraformDataSource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRdsDbProxy.DataAwsccRdsDbProxy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxy"
 
 dataawsccrdsdbproxy.DataAwsccRdsDbProxy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -798,7 +798,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRdsDbProxy.DataAwsccRdsDbProxyAuth.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxy"
 
 &dataawsccrdsdbproxy.DataAwsccRdsDbProxyAuth {
 
@@ -811,7 +811,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxy
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRdsDbProxy.DataAwsccRdsDbProxyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxy"
 
 &dataawsccrdsdbproxy.DataAwsccRdsDbProxyConfig {
 	Connection: interface{},
@@ -932,7 +932,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRdsDbProxy.DataAwsccRdsDbProxyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxy"
 
 &dataawsccrdsdbproxy.DataAwsccRdsDbProxyTags {
 
@@ -947,7 +947,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxy
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsDbProxy.DataAwsccRdsDbProxyAuthList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxy"
 
 dataawsccrdsdbproxy.NewDataAwsccRdsDbProxyAuthList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRdsDbProxyAuthList
 ```
@@ -1096,7 +1096,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsDbProxy.DataAwsccRdsDbProxyAuthOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxy"
 
 dataawsccrdsdbproxy.NewDataAwsccRdsDbProxyAuthOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRdsDbProxyAuthOutputReference
 ```
@@ -1418,7 +1418,7 @@ func InternalValue() DataAwsccRdsDbProxyAuth
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsDbProxy.DataAwsccRdsDbProxyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxy"
 
 dataawsccrdsdbproxy.NewDataAwsccRdsDbProxyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRdsDbProxyTagsList
 ```
@@ -1567,7 +1567,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsDbProxy.DataAwsccRdsDbProxyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdbproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdbproxy"
 
 dataawsccrdsdbproxy.NewDataAwsccRdsDbProxyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRdsDbProxyTagsOutputReference
 ```

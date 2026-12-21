@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPlugin.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 qbusinessplugin.NewQbusinessPlugin(scope Construct, id *string, config QbusinessPluginConfig) QbusinessPlugin
 ```
@@ -509,7 +509,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPlugin.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 qbusinessplugin.QbusinessPlugin_IsConstruct(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPlugin.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 qbusinessplugin.QbusinessPlugin_IsTerraformElement(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ qbusinessplugin.QbusinessPlugin_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPlugin.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 qbusinessplugin.QbusinessPlugin_IsTerraformResource(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ qbusinessplugin.QbusinessPlugin_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPlugin.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 qbusinessplugin.QbusinessPlugin_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1040,12 +1040,12 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPluginAuthConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 &qbusinessplugin.QbusinessPluginAuthConfiguration {
-	BasicAuthConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.qbusinessPlugin.QbusinessPluginAuthConfigurationBasicAuthConfiguration,
+	BasicAuthConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3.qbusinessPlugin.QbusinessPluginAuthConfigurationBasicAuthConfiguration,
 	NoAuthConfiguration: *string,
-	OAuth2ClientCredentialConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.qbusinessPlugin.QbusinessPluginAuthConfigurationOAuth2ClientCredentialConfiguration,
+	OAuth2ClientCredentialConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3.qbusinessPlugin.QbusinessPluginAuthConfigurationOAuth2ClientCredentialConfiguration,
 }
 ```
 
@@ -1100,7 +1100,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPluginAuthConfigurationBasicAuthConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 &qbusinessplugin.QbusinessPluginAuthConfigurationBasicAuthConfiguration {
 	RoleArn: *string,
@@ -1146,7 +1146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPluginAuthConfigurationOAuth2ClientCredentialConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 &qbusinessplugin.QbusinessPluginAuthConfigurationOAuth2ClientCredentialConfiguration {
 	AuthorizationUrl: *string,
@@ -1220,7 +1220,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPluginConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 &qbusinessplugin.QbusinessPluginConfig {
 	Connection: interface{},
@@ -1230,11 +1230,11 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	AuthConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.qbusinessPlugin.QbusinessPluginAuthConfiguration,
+	AuthConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3.qbusinessPlugin.QbusinessPluginAuthConfiguration,
 	DisplayName: *string,
 	Type: *string,
 	ApplicationId: *string,
-	CustomPluginConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.qbusinessPlugin.QbusinessPluginCustomPluginConfiguration,
+	CustomPluginConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3.qbusinessPlugin.QbusinessPluginCustomPluginConfiguration,
 	ServerUrl: *string,
 	State: *string,
 	Tags: interface{},
@@ -1434,10 +1434,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPluginCustomPluginConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 &qbusinessplugin.QbusinessPluginCustomPluginConfiguration {
-	ApiSchema: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.qbusinessPlugin.QbusinessPluginCustomPluginConfigurationApiSchema,
+	ApiSchema: github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3.qbusinessPlugin.QbusinessPluginCustomPluginConfigurationApiSchema,
 	ApiSchemaType: *string,
 	Description: *string,
 }
@@ -1494,11 +1494,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPluginCustomPluginConfigurationApiSchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 &qbusinessplugin.QbusinessPluginCustomPluginConfigurationApiSchema {
 	Payload: *string,
-	S3: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.qbusinessPlugin.QbusinessPluginCustomPluginConfigurationApiSchemaS3,
+	S3: github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3.qbusinessPlugin.QbusinessPluginCustomPluginConfigurationApiSchemaS3,
 }
 ```
 
@@ -1540,7 +1540,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPluginCustomPluginConfigurationApiSchemaS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 &qbusinessplugin.QbusinessPluginCustomPluginConfigurationApiSchemaS3 {
 	Bucket: *string,
@@ -1586,7 +1586,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPluginTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 &qbusinessplugin.QbusinessPluginTags {
 	Key: *string,
@@ -1634,7 +1634,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPluginAuthConfigurationBasicAuthConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 qbusinessplugin.NewQbusinessPluginAuthConfigurationBasicAuthConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QbusinessPluginAuthConfigurationBasicAuthConfigurationOutputReference
 ```
@@ -1941,7 +1941,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPluginAuthConfigurationOAuth2ClientCredentialConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 qbusinessplugin.NewQbusinessPluginAuthConfigurationOAuth2ClientCredentialConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QbusinessPluginAuthConfigurationOAuth2ClientCredentialConfigurationOutputReference
 ```
@@ -2306,7 +2306,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPluginAuthConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 qbusinessplugin.NewQbusinessPluginAuthConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QbusinessPluginAuthConfigurationOutputReference
 ```
@@ -2668,7 +2668,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPluginCustomPluginConfigurationApiSchemaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 qbusinessplugin.NewQbusinessPluginCustomPluginConfigurationApiSchemaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QbusinessPluginCustomPluginConfigurationApiSchemaOutputReference
 ```
@@ -2988,7 +2988,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPluginCustomPluginConfigurationApiSchemaS3OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 qbusinessplugin.NewQbusinessPluginCustomPluginConfigurationApiSchemaS3OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QbusinessPluginCustomPluginConfigurationApiSchemaS3OutputReference
 ```
@@ -3295,7 +3295,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPluginCustomPluginConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 qbusinessplugin.NewQbusinessPluginCustomPluginConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QbusinessPluginCustomPluginConfigurationOutputReference
 ```
@@ -3644,7 +3644,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPluginTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 qbusinessplugin.NewQbusinessPluginTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QbusinessPluginTagsList
 ```
@@ -3804,7 +3804,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessPlugin.QbusinessPluginTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessplugin"
 
 qbusinessplugin.NewQbusinessPluginTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QbusinessPluginTagsOutputReference
 ```

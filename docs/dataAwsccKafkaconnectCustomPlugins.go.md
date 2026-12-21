@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectCustomPlugins.DataAwsccKafkaconnectCustomPlugins.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckafkaconnectcustomplugins"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/dataawscckafkaconnectcustomplugins"
 
 dataawscckafkaconnectcustomplugins.NewDataAwsccKafkaconnectCustomPlugins(scope Construct, id *string, config DataAwsccKafkaconnectCustomPluginsConfig) DataAwsccKafkaconnectCustomPlugins
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccKafkaconnectCustomPlugins.DataAwsccKafkaconnectCustomPlugins.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckafkaconnectcustomplugins"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/dataawscckafkaconnectcustomplugins"
 
 dataawscckafkaconnectcustomplugins.DataAwsccKafkaconnectCustomPlugins_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccKafkaconnectCustomPlugins.DataAwsccKafkaconnectCustomPlugins.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckafkaconnectcustomplugins"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/dataawscckafkaconnectcustomplugins"
 
 dataawscckafkaconnectcustomplugins.DataAwsccKafkaconnectCustomPlugins_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscckafkaconnectcustomplugins.DataAwsccKafkaconnectCustomPlugins_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccKafkaconnectCustomPlugins.DataAwsccKafkaconnectCustomPlugins.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckafkaconnectcustomplugins"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/dataawscckafkaconnectcustomplugins"
 
 dataawscckafkaconnectcustomplugins.DataAwsccKafkaconnectCustomPlugins_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscckafkaconnectcustomplugins.DataAwsccKafkaconnectCustomPlugins_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccKafkaconnectCustomPlugins.DataAwsccKafkaconnectCustomPlugins.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckafkaconnectcustomplugins"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/dataawscckafkaconnectcustomplugins"
 
 dataawscckafkaconnectcustomplugins.DataAwsccKafkaconnectCustomPlugins_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKafkaconnectCustomPlugins.DataAwsccKafkaconnectCustomPluginsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckafkaconnectcustomplugins"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/dataawscckafkaconnectcustomplugins"
 
 &dataawscckafkaconnectcustomplugins.DataAwsccKafkaconnectCustomPluginsConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFrauddetectorVariables.DataAwsccFrauddetectorVariables.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfrauddetectorvariables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/frauddetector/v3/dataawsccfrauddetectorvariables"
 
 dataawsccfrauddetectorvariables.NewDataAwsccFrauddetectorVariables(scope Construct, id *string, config DataAwsccFrauddetectorVariablesConfig) DataAwsccFrauddetectorVariables
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccFrauddetectorVariables.DataAwsccFrauddetectorVariables.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfrauddetectorvariables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/frauddetector/v3/dataawsccfrauddetectorvariables"
 
 dataawsccfrauddetectorvariables.DataAwsccFrauddetectorVariables_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccFrauddetectorVariables.DataAwsccFrauddetectorVariables.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfrauddetectorvariables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/frauddetector/v3/dataawsccfrauddetectorvariables"
 
 dataawsccfrauddetectorvariables.DataAwsccFrauddetectorVariables_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccfrauddetectorvariables.DataAwsccFrauddetectorVariables_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccFrauddetectorVariables.DataAwsccFrauddetectorVariables.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfrauddetectorvariables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/frauddetector/v3/dataawsccfrauddetectorvariables"
 
 dataawsccfrauddetectorvariables.DataAwsccFrauddetectorVariables_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccfrauddetectorvariables.DataAwsccFrauddetectorVariables_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccFrauddetectorVariables.DataAwsccFrauddetectorVariables.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfrauddetectorvariables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/frauddetector/v3/dataawsccfrauddetectorvariables"
 
 dataawsccfrauddetectorvariables.DataAwsccFrauddetectorVariables_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccFrauddetectorVariables.DataAwsccFrauddetectorVariablesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfrauddetectorvariables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/frauddetector/v3/dataawsccfrauddetectorvariables"
 
 &dataawsccfrauddetectorvariables.DataAwsccFrauddetectorVariablesConfig {
 	Connection: interface{},

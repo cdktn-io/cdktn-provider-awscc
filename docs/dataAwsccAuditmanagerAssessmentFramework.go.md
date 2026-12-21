@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessmentFramework.DataAwsccAuditmanagerAssessmentFramework.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessmentframework"
 
 dataawsccauditmanagerassessmentframework.NewDataAwsccAuditmanagerAssessmentFramework(scope Construct, id *string, config DataAwsccAuditmanagerAssessmentFrameworkConfig) DataAwsccAuditmanagerAssessmentFramework
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessmentFramework.DataAwsccAuditmanagerAssessmentFramework.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessmentframework"
 
 dataawsccauditmanagerassessmentframework.DataAwsccAuditmanagerAssessmentFramework_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessmentFramework.DataAwsccAuditmanagerAssessmentFramework.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessmentframework"
 
 dataawsccauditmanagerassessmentframework.DataAwsccAuditmanagerAssessmentFramework_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccauditmanagerassessmentframework.DataAwsccAuditmanagerAssessmentFramewor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessmentFramework.DataAwsccAuditmanagerAssessmentFramework.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessmentframework"
 
 dataawsccauditmanagerassessmentframework.DataAwsccAuditmanagerAssessmentFramework_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccauditmanagerassessmentframework.DataAwsccAuditmanagerAssessmentFramewor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessmentFramework.DataAwsccAuditmanagerAssessmentFramework.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessmentframework"
 
 dataawsccauditmanagerassessmentframework.DataAwsccAuditmanagerAssessmentFramework_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessmentFramework.DataAwsccAuditmanagerAssessmentFrameworkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessmentframework"
 
 &dataawsccauditmanagerassessmentframework.DataAwsccAuditmanagerAssessmentFrameworkConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessmentFramework.DataAwsccAuditmanagerAssessmentFrameworkControlSets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessmentframework"
 
 &dataawsccauditmanagerassessmentframework.DataAwsccAuditmanagerAssessmentFrameworkControlSets {
 
@@ -888,7 +888,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanag
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessmentFramework.DataAwsccAuditmanagerAssessmentFrameworkControlSetsControls.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessmentframework"
 
 &dataawsccauditmanagerassessmentframework.DataAwsccAuditmanagerAssessmentFrameworkControlSetsControls {
 
@@ -901,7 +901,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanag
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessmentFramework.DataAwsccAuditmanagerAssessmentFrameworkTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessmentframework"
 
 &dataawsccauditmanagerassessmentframework.DataAwsccAuditmanagerAssessmentFrameworkTags {
 
@@ -916,7 +916,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanag
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessmentFramework.DataAwsccAuditmanagerAssessmentFrameworkControlSetsControlsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessmentframework"
 
 dataawsccauditmanagerassessmentframework.NewDataAwsccAuditmanagerAssessmentFrameworkControlSetsControlsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAuditmanagerAssessmentFrameworkControlSetsControlsList
 ```
@@ -1065,7 +1065,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessmentFramework.DataAwsccAuditmanagerAssessmentFrameworkControlSetsControlsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessmentframework"
 
 dataawsccauditmanagerassessmentframework.NewDataAwsccAuditmanagerAssessmentFrameworkControlSetsControlsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAuditmanagerAssessmentFrameworkControlSetsControlsOutputReference
 ```
@@ -1343,7 +1343,7 @@ func InternalValue() DataAwsccAuditmanagerAssessmentFrameworkControlSetsControls
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessmentFramework.DataAwsccAuditmanagerAssessmentFrameworkControlSetsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessmentframework"
 
 dataawsccauditmanagerassessmentframework.NewDataAwsccAuditmanagerAssessmentFrameworkControlSetsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAuditmanagerAssessmentFrameworkControlSetsList
 ```
@@ -1492,7 +1492,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessmentFramework.DataAwsccAuditmanagerAssessmentFrameworkControlSetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessmentframework"
 
 dataawsccauditmanagerassessmentframework.NewDataAwsccAuditmanagerAssessmentFrameworkControlSetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAuditmanagerAssessmentFrameworkControlSetsOutputReference
 ```
@@ -1781,7 +1781,7 @@ func InternalValue() DataAwsccAuditmanagerAssessmentFrameworkControlSets
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessmentFramework.DataAwsccAuditmanagerAssessmentFrameworkTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessmentframework"
 
 dataawsccauditmanagerassessmentframework.NewDataAwsccAuditmanagerAssessmentFrameworkTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAuditmanagerAssessmentFrameworkTagsList
 ```
@@ -1930,7 +1930,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessmentFramework.DataAwsccAuditmanagerAssessmentFrameworkTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessmentframework"
 
 dataawsccauditmanagerassessmentframework.NewDataAwsccAuditmanagerAssessmentFrameworkTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAuditmanagerAssessmentFrameworkTagsOutputReference
 ```

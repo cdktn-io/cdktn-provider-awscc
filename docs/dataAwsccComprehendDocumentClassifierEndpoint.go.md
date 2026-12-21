@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendDocumentClassifierEndpoint.DataAwsccComprehendDocumentClassifierEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehenddocumentclassifierendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehenddocumentclassifierendpoint"
 
 dataawscccomprehenddocumentclassifierendpoint.NewDataAwsccComprehendDocumentClassifierEndpoint(scope Construct, id *string, config DataAwsccComprehendDocumentClassifierEndpointConfig) DataAwsccComprehendDocumentClassifierEndpoint
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccComprehendDocumentClassifierEndpoint.DataAwsccComprehendDocumentClassifierEndpoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehenddocumentclassifierendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehenddocumentclassifierendpoint"
 
 dataawscccomprehenddocumentclassifierendpoint.DataAwsccComprehendDocumentClassifierEndpoint_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccComprehendDocumentClassifierEndpoint.DataAwsccComprehendDocumentClassifierEndpoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehenddocumentclassifierendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehenddocumentclassifierendpoint"
 
 dataawscccomprehenddocumentclassifierendpoint.DataAwsccComprehendDocumentClassifierEndpoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccomprehenddocumentclassifierendpoint.DataAwsccComprehendDocumentClassif
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccComprehendDocumentClassifierEndpoint.DataAwsccComprehendDocumentClassifierEndpoint.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehenddocumentclassifierendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehenddocumentclassifierendpoint"
 
 dataawscccomprehenddocumentclassifierendpoint.DataAwsccComprehendDocumentClassifierEndpoint_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccomprehenddocumentclassifierendpoint.DataAwsccComprehendDocumentClassif
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccComprehendDocumentClassifierEndpoint.DataAwsccComprehendDocumentClassifierEndpoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehenddocumentclassifierendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehenddocumentclassifierendpoint"
 
 dataawscccomprehenddocumentclassifierendpoint.DataAwsccComprehendDocumentClassifierEndpoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccComprehendDocumentClassifierEndpoint.DataAwsccComprehendDocumentClassifierEndpointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehenddocumentclassifierendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehenddocumentclassifierendpoint"
 
 &dataawscccomprehenddocumentclassifierendpoint.DataAwsccComprehendDocumentClassifierEndpointConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccComprehendDocumentClassifierEndpoint.DataAwsccComprehendDocumentClassifierEndpointTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehenddocumentclassifierendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehenddocumentclassifierendpoint"
 
 &dataawscccomprehenddocumentclassifierendpoint.DataAwsccComprehendDocumentClassifierEndpointTags {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehend
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendDocumentClassifierEndpoint.DataAwsccComprehendDocumentClassifierEndpointTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehenddocumentclassifierendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehenddocumentclassifierendpoint"
 
 dataawscccomprehenddocumentclassifierendpoint.NewDataAwsccComprehendDocumentClassifierEndpointTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccComprehendDocumentClassifierEndpointTagsList
 ```
@@ -995,7 +995,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendDocumentClassifierEndpoint.DataAwsccComprehendDocumentClassifierEndpointTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehenddocumentclassifierendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehenddocumentclassifierendpoint"
 
 dataawscccomprehenddocumentclassifierendpoint.NewDataAwsccComprehendDocumentClassifierEndpointTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccComprehendDocumentClassifierEndpointTagsOutputReference
 ```

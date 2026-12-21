@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicediscoveryHttpNamespace.ServicediscoveryHttpNamespace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoveryhttpnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoveryhttpnamespace"
 
 servicediscoveryhttpnamespace.NewServicediscoveryHttpNamespace(scope Construct, id *string, config ServicediscoveryHttpNamespaceConfig) ServicediscoveryHttpNamespace
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.servicediscoveryHttpNamespace.ServicediscoveryHttpNamespace.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoveryhttpnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoveryhttpnamespace"
 
 servicediscoveryhttpnamespace.ServicediscoveryHttpNamespace_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.servicediscoveryHttpNamespace.ServicediscoveryHttpNamespace.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoveryhttpnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoveryhttpnamespace"
 
 servicediscoveryhttpnamespace.ServicediscoveryHttpNamespace_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ servicediscoveryhttpnamespace.ServicediscoveryHttpNamespace_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.servicediscoveryHttpNamespace.ServicediscoveryHttpNamespace.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoveryhttpnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoveryhttpnamespace"
 
 servicediscoveryhttpnamespace.ServicediscoveryHttpNamespace_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ servicediscoveryhttpnamespace.ServicediscoveryHttpNamespace_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.servicediscoveryHttpNamespace.ServicediscoveryHttpNamespace.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoveryhttpnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoveryhttpnamespace"
 
 servicediscoveryhttpnamespace.ServicediscoveryHttpNamespace_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -850,7 +850,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicediscoveryHttpNamespace.ServicediscoveryHttpNamespaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoveryhttpnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoveryhttpnamespace"
 
 &servicediscoveryhttpnamespace.ServicediscoveryHttpNamespaceConfig {
 	Connection: interface{},
@@ -1002,7 +1002,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicediscoveryHttpNamespace.ServicediscoveryHttpNamespaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoveryhttpnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoveryhttpnamespace"
 
 &servicediscoveryhttpnamespace.ServicediscoveryHttpNamespaceTags {
 	Key: *string,
@@ -1050,7 +1050,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicediscoveryHttpNamespace.ServicediscoveryHttpNamespaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoveryhttpnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoveryhttpnamespace"
 
 servicediscoveryhttpnamespace.NewServicediscoveryHttpNamespaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ServicediscoveryHttpNamespaceTagsList
 ```
@@ -1210,7 +1210,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicediscoveryHttpNamespace.ServicediscoveryHttpNamespaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoveryhttpnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoveryhttpnamespace"
 
 servicediscoveryhttpnamespace.NewServicediscoveryHttpNamespaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ServicediscoveryHttpNamespaceTagsOutputReference
 ```

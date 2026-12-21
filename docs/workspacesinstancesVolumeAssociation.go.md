@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesinstancesVolumeAssociation.WorkspacesinstancesVolumeAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesinstancesvolumeassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesinstances/v3/workspacesinstancesvolumeassociation"
 
 workspacesinstancesvolumeassociation.NewWorkspacesinstancesVolumeAssociation(scope Construct, id *string, config WorkspacesinstancesVolumeAssociationConfig) WorkspacesinstancesVolumeAssociation
 ```
@@ -442,7 +442,7 @@ func ResetDisassociateMode()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.workspacesinstancesVolumeAssociation.WorkspacesinstancesVolumeAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesinstancesvolumeassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesinstances/v3/workspacesinstancesvolumeassociation"
 
 workspacesinstancesvolumeassociation.WorkspacesinstancesVolumeAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.workspacesinstancesVolumeAssociation.WorkspacesinstancesVolumeAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesinstancesvolumeassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesinstances/v3/workspacesinstancesvolumeassociation"
 
 workspacesinstancesvolumeassociation.WorkspacesinstancesVolumeAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ workspacesinstancesvolumeassociation.WorkspacesinstancesVolumeAssociation_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.workspacesinstancesVolumeAssociation.WorkspacesinstancesVolumeAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesinstancesvolumeassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesinstances/v3/workspacesinstancesvolumeassociation"
 
 workspacesinstancesvolumeassociation.WorkspacesinstancesVolumeAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ workspacesinstancesvolumeassociation.WorkspacesinstancesVolumeAssociation_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.workspacesinstancesVolumeAssociation.WorkspacesinstancesVolumeAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesinstancesvolumeassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesinstances/v3/workspacesinstancesvolumeassociation"
 
 workspacesinstancesvolumeassociation.WorkspacesinstancesVolumeAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -830,7 +830,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspacesinstancesVolumeAssociation.WorkspacesinstancesVolumeAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesinstancesvolumeassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesinstances/v3/workspacesinstancesvolumeassociation"
 
 &workspacesinstancesvolumeassociation.WorkspacesinstancesVolumeAssociationConfig {
 	Connection: interface{},

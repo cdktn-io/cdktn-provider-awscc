@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeMediaInsightsPipelineConfigurations.DataAwsccChimeMediaInsightsPipelineConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimemediainsightspipelineconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimemediainsightspipelineconfigurations"
 
 dataawsccchimemediainsightspipelineconfigurations.NewDataAwsccChimeMediaInsightsPipelineConfigurations(scope Construct, id *string, config DataAwsccChimeMediaInsightsPipelineConfigurationsConfig) DataAwsccChimeMediaInsightsPipelineConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccChimeMediaInsightsPipelineConfigurations.DataAwsccChimeMediaInsightsPipelineConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimemediainsightspipelineconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimemediainsightspipelineconfigurations"
 
 dataawsccchimemediainsightspipelineconfigurations.DataAwsccChimeMediaInsightsPipelineConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccChimeMediaInsightsPipelineConfigurations.DataAwsccChimeMediaInsightsPipelineConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimemediainsightspipelineconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimemediainsightspipelineconfigurations"
 
 dataawsccchimemediainsightspipelineconfigurations.DataAwsccChimeMediaInsightsPipelineConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccchimemediainsightspipelineconfigurations.DataAwsccChimeMediaInsightsPip
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccChimeMediaInsightsPipelineConfigurations.DataAwsccChimeMediaInsightsPipelineConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimemediainsightspipelineconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimemediainsightspipelineconfigurations"
 
 dataawsccchimemediainsightspipelineconfigurations.DataAwsccChimeMediaInsightsPipelineConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccchimemediainsightspipelineconfigurations.DataAwsccChimeMediaInsightsPip
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccChimeMediaInsightsPipelineConfigurations.DataAwsccChimeMediaInsightsPipelineConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimemediainsightspipelineconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimemediainsightspipelineconfigurations"
 
 dataawsccchimemediainsightspipelineconfigurations.DataAwsccChimeMediaInsightsPipelineConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccChimeMediaInsightsPipelineConfigurations.DataAwsccChimeMediaInsightsPipelineConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimemediainsightspipelineconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimemediainsightspipelineconfigurations"
 
 &dataawsccchimemediainsightspipelineconfigurations.DataAwsccChimeMediaInsightsPipelineConfigurationsConfig {
 	Connection: interface{},

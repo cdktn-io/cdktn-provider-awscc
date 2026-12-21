@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerGlobalNetworks.DataAwsccNetworkmanagerGlobalNetworks.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagerglobalnetworks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagerglobalnetworks"
 
 dataawsccnetworkmanagerglobalnetworks.NewDataAwsccNetworkmanagerGlobalNetworks(scope Construct, id *string, config DataAwsccNetworkmanagerGlobalNetworksConfig) DataAwsccNetworkmanagerGlobalNetworks
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerGlobalNetworks.DataAwsccNetworkmanagerGlobalNetworks.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagerglobalnetworks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagerglobalnetworks"
 
 dataawsccnetworkmanagerglobalnetworks.DataAwsccNetworkmanagerGlobalNetworks_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerGlobalNetworks.DataAwsccNetworkmanagerGlobalNetworks.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagerglobalnetworks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagerglobalnetworks"
 
 dataawsccnetworkmanagerglobalnetworks.DataAwsccNetworkmanagerGlobalNetworks_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccnetworkmanagerglobalnetworks.DataAwsccNetworkmanagerGlobalNetworks_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerGlobalNetworks.DataAwsccNetworkmanagerGlobalNetworks.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagerglobalnetworks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagerglobalnetworks"
 
 dataawsccnetworkmanagerglobalnetworks.DataAwsccNetworkmanagerGlobalNetworks_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccnetworkmanagerglobalnetworks.DataAwsccNetworkmanagerGlobalNetworks_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerGlobalNetworks.DataAwsccNetworkmanagerGlobalNetworks.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagerglobalnetworks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagerglobalnetworks"
 
 dataawsccnetworkmanagerglobalnetworks.DataAwsccNetworkmanagerGlobalNetworks_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerGlobalNetworks.DataAwsccNetworkmanagerGlobalNetworksConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagerglobalnetworks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagerglobalnetworks"
 
 &dataawsccnetworkmanagerglobalnetworks.DataAwsccNetworkmanagerGlobalNetworksConfig {
 	Connection: interface{},

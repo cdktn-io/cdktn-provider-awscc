@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.logsLogGroup.LogsLogGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsloggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsloggroup"
 
 logsloggroup.NewLogsLogGroup(scope Construct, id *string, config LogsLogGroupConfig) LogsLogGroup
 ```
@@ -490,7 +490,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.logsLogGroup.LogsLogGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsloggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsloggroup"
 
 logsloggroup.LogsLogGroup_IsConstruct(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.logsLogGroup.LogsLogGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsloggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsloggroup"
 
 logsloggroup.LogsLogGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ logsloggroup.LogsLogGroup_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.logsLogGroup.LogsLogGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsloggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsloggroup"
 
 logsloggroup.LogsLogGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -550,7 +550,7 @@ logsloggroup.LogsLogGroup_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.logsLogGroup.LogsLogGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsloggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsloggroup"
 
 logsloggroup.LogsLogGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -933,7 +933,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.logsLogGroup.LogsLogGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsloggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsloggroup"
 
 &logsloggroup.LogsLogGroupConfig {
 	Connection: interface{},
@@ -1150,7 +1150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.logsLogGroup.LogsLogGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsloggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsloggroup"
 
 &logsloggroup.LogsLogGroupTags {
 	Key: *string,
@@ -1198,7 +1198,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.logsLogGroup.LogsLogGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsloggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsloggroup"
 
 logsloggroup.NewLogsLogGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LogsLogGroupTagsList
 ```
@@ -1358,7 +1358,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.logsLogGroup.LogsLogGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsloggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsloggroup"
 
 logsloggroup.NewLogsLogGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LogsLogGroupTagsOutputReference
 ```

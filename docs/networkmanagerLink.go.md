@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerLink.NetworkmanagerLink.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagerlink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagerlink"
 
 networkmanagerlink.NewNetworkmanagerLink(scope Construct, id *string, config NetworkmanagerLinkConfig) NetworkmanagerLink
 ```
@@ -489,7 +489,7 @@ func ResetType()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.networkmanagerLink.NetworkmanagerLink.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagerlink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagerlink"
 
 networkmanagerlink.NetworkmanagerLink_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.networkmanagerLink.NetworkmanagerLink.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagerlink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagerlink"
 
 networkmanagerlink.NetworkmanagerLink_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ networkmanagerlink.NetworkmanagerLink_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.networkmanagerLink.NetworkmanagerLink.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagerlink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagerlink"
 
 networkmanagerlink.NetworkmanagerLink_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ networkmanagerlink.NetworkmanagerLink_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.networkmanagerLink.NetworkmanagerLink.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagerlink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagerlink"
 
 networkmanagerlink.NetworkmanagerLink_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -987,7 +987,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkmanagerLink.NetworkmanagerLinkBandwidth.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagerlink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagerlink"
 
 &networkmanagerlink.NetworkmanagerLinkBandwidth {
 	DownloadSpeed: *f64,
@@ -1037,7 +1037,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkmanagerLink.NetworkmanagerLinkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagerlink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagerlink"
 
 &networkmanagerlink.NetworkmanagerLinkConfig {
 	Connection: interface{},
@@ -1047,7 +1047,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagerlink"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Bandwidth: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.networkmanagerLink.NetworkmanagerLinkBandwidth,
+	Bandwidth: github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3.networkmanagerLink.NetworkmanagerLinkBandwidth,
 	GlobalNetworkId: *string,
 	SiteId: *string,
 	Description: *string,
@@ -1251,7 +1251,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkmanagerLink.NetworkmanagerLinkTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagerlink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagerlink"
 
 &networkmanagerlink.NetworkmanagerLinkTags {
 	Key: *string,
@@ -1307,7 +1307,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerLink.NetworkmanagerLinkBandwidthOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagerlink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagerlink"
 
 networkmanagerlink.NewNetworkmanagerLinkBandwidthOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkmanagerLinkBandwidthOutputReference
 ```
@@ -1614,7 +1614,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerLink.NetworkmanagerLinkTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagerlink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagerlink"
 
 networkmanagerlink.NewNetworkmanagerLinkTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworkmanagerLinkTagsList
 ```
@@ -1774,7 +1774,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerLink.NetworkmanagerLinkTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagerlink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagerlink"
 
 networkmanagerlink.NewNetworkmanagerLinkTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworkmanagerLinkTagsOutputReference
 ```

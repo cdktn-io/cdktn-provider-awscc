@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 lambdamicrovmimage.NewLambdaMicrovmImage(scope Construct, id *string, config LambdaMicrovmImageConfig) LambdaMicrovmImage
 ```
@@ -540,7 +540,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImage.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 lambdamicrovmimage.LambdaMicrovmImage_IsConstruct(x interface{}) *bool
 ```
@@ -572,7 +572,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImage.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 lambdamicrovmimage.LambdaMicrovmImage_IsTerraformElement(x interface{}) *bool
 ```
@@ -586,7 +586,7 @@ lambdamicrovmimage.LambdaMicrovmImage_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImage.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 lambdamicrovmimage.LambdaMicrovmImage_IsTerraformResource(x interface{}) *bool
 ```
@@ -600,7 +600,7 @@ lambdamicrovmimage.LambdaMicrovmImage_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImage.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 lambdamicrovmimage.LambdaMicrovmImage_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1236,7 +1236,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageCodeArtifact.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 &lambdamicrovmimage.LambdaMicrovmImageCodeArtifact {
 	Uri: *string,
@@ -1268,7 +1268,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 &lambdamicrovmimage.LambdaMicrovmImageConfig {
 	Connection: interface{},
@@ -1282,13 +1282,13 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
 	BaseImageArn: *string,
 	BaseImageVersion: *string,
 	BuildRoleArn: *string,
-	CodeArtifact: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaMicrovmImage.LambdaMicrovmImageCodeArtifact,
+	CodeArtifact: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaMicrovmImage.LambdaMicrovmImageCodeArtifact,
 	CpuConfigurations: interface{},
 	Description: *string,
 	EgressNetworkConnectors: *[]*string,
 	EnvironmentVariables: interface{},
-	Hooks: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaMicrovmImage.LambdaMicrovmImageHooks,
-	Logging: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaMicrovmImage.LambdaMicrovmImageLogging,
+	Hooks: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaMicrovmImage.LambdaMicrovmImageHooks,
+	Logging: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaMicrovmImage.LambdaMicrovmImageLogging,
 	Name: *string,
 	Resources: interface{},
 	KmsKeyIdentifier: *string,
@@ -1602,7 +1602,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageCpuConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 &lambdamicrovmimage.LambdaMicrovmImageCpuConfigurations {
 	Architecture: *string,
@@ -1634,7 +1634,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageEnvironmentVariables.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 &lambdamicrovmimage.LambdaMicrovmImageEnvironmentVariables {
 	Key: *string,
@@ -1680,11 +1680,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageHooks.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 &lambdamicrovmimage.LambdaMicrovmImageHooks {
-	MicrovmHooks: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaMicrovmImage.LambdaMicrovmImageHooksMicrovmHooks,
-	MicrovmImageHooks: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaMicrovmImage.LambdaMicrovmImageHooksMicrovmImageHooks,
+	MicrovmHooks: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaMicrovmImage.LambdaMicrovmImageHooksMicrovmHooks,
+	MicrovmImageHooks: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaMicrovmImage.LambdaMicrovmImageHooksMicrovmImageHooks,
 	Port: *f64,
 }
 ```
@@ -1740,7 +1740,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageHooksMicrovmHooks.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 &lambdamicrovmimage.LambdaMicrovmImageHooksMicrovmHooks {
 	Resume: *string,
@@ -1870,7 +1870,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageHooksMicrovmImageHooks.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 &lambdamicrovmimage.LambdaMicrovmImageHooksMicrovmImageHooks {
 	Ready: *string,
@@ -1944,10 +1944,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageLogging.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 &lambdamicrovmimage.LambdaMicrovmImageLogging {
-	Cloudwatch: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaMicrovmImage.LambdaMicrovmImageLoggingCloudwatch,
+	Cloudwatch: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaMicrovmImage.LambdaMicrovmImageLoggingCloudwatch,
 	Disabled: interface{},
 }
 ```
@@ -1990,7 +1990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageLoggingCloudwatch.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 &lambdamicrovmimage.LambdaMicrovmImageLoggingCloudwatch {
 	LogGroup: *string,
@@ -2036,7 +2036,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageResources.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 &lambdamicrovmimage.LambdaMicrovmImageResources {
 	MinimumMemoryInMiB: *f64,
@@ -2068,7 +2068,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 &lambdamicrovmimage.LambdaMicrovmImageTags {
 	Key: *string,
@@ -2120,7 +2120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageCodeArtifactOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 lambdamicrovmimage.NewLambdaMicrovmImageCodeArtifactOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaMicrovmImageCodeArtifactOutputReference
 ```
@@ -2391,7 +2391,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageCpuConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 lambdamicrovmimage.NewLambdaMicrovmImageCpuConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdaMicrovmImageCpuConfigurationsList
 ```
@@ -2551,7 +2551,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageCpuConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 lambdamicrovmimage.NewLambdaMicrovmImageCpuConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdaMicrovmImageCpuConfigurationsOutputReference
 ```
@@ -2840,7 +2840,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageEnvironmentVariablesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 lambdamicrovmimage.NewLambdaMicrovmImageEnvironmentVariablesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdaMicrovmImageEnvironmentVariablesList
 ```
@@ -3000,7 +3000,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageEnvironmentVariablesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 lambdamicrovmimage.NewLambdaMicrovmImageEnvironmentVariablesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdaMicrovmImageEnvironmentVariablesOutputReference
 ```
@@ -3311,7 +3311,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageHooksMicrovmHooksOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 lambdamicrovmimage.NewLambdaMicrovmImageHooksMicrovmHooksOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaMicrovmImageHooksMicrovmHooksOutputReference
 ```
@@ -3792,7 +3792,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageHooksMicrovmImageHooksOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 lambdamicrovmimage.NewLambdaMicrovmImageHooksMicrovmImageHooksOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaMicrovmImageHooksMicrovmImageHooksOutputReference
 ```
@@ -4157,7 +4157,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageHooksOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 lambdamicrovmimage.NewLambdaMicrovmImageHooksOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaMicrovmImageHooksOutputReference
 ```
@@ -4519,7 +4519,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageLoggingCloudwatchOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 lambdamicrovmimage.NewLambdaMicrovmImageLoggingCloudwatchOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaMicrovmImageLoggingCloudwatchOutputReference
 ```
@@ -4826,7 +4826,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageLoggingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 lambdamicrovmimage.NewLambdaMicrovmImageLoggingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaMicrovmImageLoggingOutputReference
 ```
@@ -5146,7 +5146,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageResourcesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 lambdamicrovmimage.NewLambdaMicrovmImageResourcesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdaMicrovmImageResourcesList
 ```
@@ -5306,7 +5306,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageResourcesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 lambdamicrovmimage.NewLambdaMicrovmImageResourcesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdaMicrovmImageResourcesOutputReference
 ```
@@ -5595,7 +5595,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 lambdamicrovmimage.NewLambdaMicrovmImageTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdaMicrovmImageTagsList
 ```
@@ -5755,7 +5755,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaMicrovmImage.LambdaMicrovmImageTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdamicrovmimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdamicrovmimage"
 
 lambdamicrovmimage.NewLambdaMicrovmImageTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdaMicrovmImageTagsOutputReference
 ```

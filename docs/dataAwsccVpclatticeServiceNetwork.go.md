@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetwork.DataAwsccVpclatticeServiceNetwork.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetwork"
 
 dataawsccvpclatticeservicenetwork.NewDataAwsccVpclatticeServiceNetwork(scope Construct, id *string, config DataAwsccVpclatticeServiceNetworkConfig) DataAwsccVpclatticeServiceNetwork
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetwork.DataAwsccVpclatticeServiceNetwork.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetwork"
 
 dataawsccvpclatticeservicenetwork.DataAwsccVpclatticeServiceNetwork_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetwork.DataAwsccVpclatticeServiceNetwork.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetwork"
 
 dataawsccvpclatticeservicenetwork.DataAwsccVpclatticeServiceNetwork_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccvpclatticeservicenetwork.DataAwsccVpclatticeServiceNetwork_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetwork.DataAwsccVpclatticeServiceNetwork.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetwork"
 
 dataawsccvpclatticeservicenetwork.DataAwsccVpclatticeServiceNetwork_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccvpclatticeservicenetwork.DataAwsccVpclatticeServiceNetwork_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetwork.DataAwsccVpclatticeServiceNetwork.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetwork"
 
 dataawsccvpclatticeservicenetwork.DataAwsccVpclatticeServiceNetwork_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetwork.DataAwsccVpclatticeServiceNetworkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetwork"
 
 &dataawsccvpclatticeservicenetwork.DataAwsccVpclatticeServiceNetworkConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetwork.DataAwsccVpclatticeServiceNetworkSharingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetwork"
 
 &dataawsccvpclatticeservicenetwork.DataAwsccVpclatticeServiceNetworkSharingConfig {
 
@@ -844,7 +844,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclattice
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetwork.DataAwsccVpclatticeServiceNetworkTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetwork"
 
 &dataawsccvpclatticeservicenetwork.DataAwsccVpclatticeServiceNetworkTags {
 
@@ -859,7 +859,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclattice
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetwork.DataAwsccVpclatticeServiceNetworkSharingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetwork"
 
 dataawsccvpclatticeservicenetwork.NewDataAwsccVpclatticeServiceNetworkSharingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccVpclatticeServiceNetworkSharingConfigOutputReference
 ```
@@ -1119,7 +1119,7 @@ func InternalValue() DataAwsccVpclatticeServiceNetworkSharingConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetwork.DataAwsccVpclatticeServiceNetworkTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetwork"
 
 dataawsccvpclatticeservicenetwork.NewDataAwsccVpclatticeServiceNetworkTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccVpclatticeServiceNetworkTagsList
 ```
@@ -1268,7 +1268,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetwork.DataAwsccVpclatticeServiceNetworkTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetwork"
 
 dataawsccvpclatticeservicenetwork.NewDataAwsccVpclatticeServiceNetworkTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccVpclatticeServiceNetworkTagsOutputReference
 ```

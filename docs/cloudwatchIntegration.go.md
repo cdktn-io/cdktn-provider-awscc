@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchIntegration.CloudwatchIntegration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchintegration"
 
 cloudwatchintegration.NewCloudwatchIntegration(scope Construct, id *string, config CloudwatchIntegrationConfig) CloudwatchIntegration
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cloudwatchIntegration.CloudwatchIntegration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchintegration"
 
 cloudwatchintegration.CloudwatchIntegration_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cloudwatchIntegration.CloudwatchIntegration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchintegration"
 
 cloudwatchintegration.CloudwatchIntegration_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ cloudwatchintegration.CloudwatchIntegration_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cloudwatchIntegration.CloudwatchIntegration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchintegration"
 
 cloudwatchintegration.CloudwatchIntegration_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ cloudwatchintegration.CloudwatchIntegration_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cloudwatchIntegration.CloudwatchIntegration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchintegration"
 
 cloudwatchintegration.CloudwatchIntegration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -976,7 +976,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchIntegration.CloudwatchIntegrationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchintegration"
 
 &cloudwatchintegration.CloudwatchIntegrationConfig {
 	Connection: interface{},
@@ -988,7 +988,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchintegrati
 	Provisioners: *[]interface{},
 	IntegrationType: *string,
 	Name: *string,
-	Credential: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudwatchIntegration.CloudwatchIntegrationCredential,
+	Credential: github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3.cloudwatchIntegration.CloudwatchIntegrationCredential,
 	IntegrationAttributes: *map[string]*string,
 	RoleArn: *string,
 	Tags: interface{},
@@ -1178,10 +1178,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchIntegration.CloudwatchIntegrationCredential.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchintegration"
 
 &cloudwatchintegration.CloudwatchIntegrationCredential {
-	ApiKeyCredential: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudwatchIntegration.CloudwatchIntegrationCredentialApiKeyCredential,
+	ApiKeyCredential: github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3.cloudwatchIntegration.CloudwatchIntegrationCredentialApiKeyCredential,
 }
 ```
 
@@ -1212,7 +1212,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchIntegration.CloudwatchIntegrationCredentialApiKeyCredential.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchintegration"
 
 &cloudwatchintegration.CloudwatchIntegrationCredentialApiKeyCredential {
 	ApiKeyValue: *string,
@@ -1244,7 +1244,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchIntegration.CloudwatchIntegrationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchintegration"
 
 &cloudwatchintegration.CloudwatchIntegrationTags {
 	Key: *string,
@@ -1292,7 +1292,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchIntegration.CloudwatchIntegrationCredentialApiKeyCredentialOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchintegration"
 
 cloudwatchintegration.NewCloudwatchIntegrationCredentialApiKeyCredentialOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudwatchIntegrationCredentialApiKeyCredentialOutputReference
 ```
@@ -1570,7 +1570,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchIntegration.CloudwatchIntegrationCredentialOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchintegration"
 
 cloudwatchintegration.NewCloudwatchIntegrationCredentialOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudwatchIntegrationCredentialOutputReference
 ```
@@ -1861,7 +1861,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchIntegration.CloudwatchIntegrationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchintegration"
 
 cloudwatchintegration.NewCloudwatchIntegrationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CloudwatchIntegrationTagsList
 ```
@@ -2021,7 +2021,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchIntegration.CloudwatchIntegrationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchintegration"
 
 cloudwatchintegration.NewCloudwatchIntegrationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CloudwatchIntegrationTagsOutputReference
 ```

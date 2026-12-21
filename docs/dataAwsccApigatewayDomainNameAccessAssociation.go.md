@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayDomainNameAccessAssociation.DataAwsccApigatewayDomainNameAccessAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewaydomainnameaccessassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewaydomainnameaccessassociation"
 
 dataawsccapigatewaydomainnameaccessassociation.NewDataAwsccApigatewayDomainNameAccessAssociation(scope Construct, id *string, config DataAwsccApigatewayDomainNameAccessAssociationConfig) DataAwsccApigatewayDomainNameAccessAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApigatewayDomainNameAccessAssociation.DataAwsccApigatewayDomainNameAccessAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewaydomainnameaccessassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewaydomainnameaccessassociation"
 
 dataawsccapigatewaydomainnameaccessassociation.DataAwsccApigatewayDomainNameAccessAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApigatewayDomainNameAccessAssociation.DataAwsccApigatewayDomainNameAccessAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewaydomainnameaccessassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewaydomainnameaccessassociation"
 
 dataawsccapigatewaydomainnameaccessassociation.DataAwsccApigatewayDomainNameAccessAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapigatewaydomainnameaccessassociation.DataAwsccApigatewayDomainNameAcce
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApigatewayDomainNameAccessAssociation.DataAwsccApigatewayDomainNameAccessAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewaydomainnameaccessassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewaydomainnameaccessassociation"
 
 dataawsccapigatewaydomainnameaccessassociation.DataAwsccApigatewayDomainNameAccessAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapigatewaydomainnameaccessassociation.DataAwsccApigatewayDomainNameAcce
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApigatewayDomainNameAccessAssociation.DataAwsccApigatewayDomainNameAccessAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewaydomainnameaccessassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewaydomainnameaccessassociation"
 
 dataawsccapigatewaydomainnameaccessassociation.DataAwsccApigatewayDomainNameAccessAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApigatewayDomainNameAccessAssociation.DataAwsccApigatewayDomainNameAccessAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewaydomainnameaccessassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewaydomainnameaccessassociation"
 
 &dataawsccapigatewaydomainnameaccessassociation.DataAwsccApigatewayDomainNameAccessAssociationConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApigatewayDomainNameAccessAssociation.DataAwsccApigatewayDomainNameAccessAssociationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewaydomainnameaccessassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewaydomainnameaccessassociation"
 
 &dataawsccapigatewaydomainnameaccessassociation.DataAwsccApigatewayDomainNameAccessAssociationTags {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigateway
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayDomainNameAccessAssociation.DataAwsccApigatewayDomainNameAccessAssociationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewaydomainnameaccessassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewaydomainnameaccessassociation"
 
 dataawsccapigatewaydomainnameaccessassociation.NewDataAwsccApigatewayDomainNameAccessAssociationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccApigatewayDomainNameAccessAssociationTagsList
 ```
@@ -962,7 +962,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayDomainNameAccessAssociation.DataAwsccApigatewayDomainNameAccessAssociationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewaydomainnameaccessassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewaydomainnameaccessassociation"
 
 dataawsccapigatewaydomainnameaccessassociation.NewDataAwsccApigatewayDomainNameAccessAssociationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccApigatewayDomainNameAccessAssociationTagsOutputReference
 ```

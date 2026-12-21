@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotwirelessDestinations.DataAwsccIotwirelessDestinations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelessdestinations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelessdestinations"
 
 dataawscciotwirelessdestinations.NewDataAwsccIotwirelessDestinations(scope Construct, id *string, config DataAwsccIotwirelessDestinationsConfig) DataAwsccIotwirelessDestinations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotwirelessDestinations.DataAwsccIotwirelessDestinations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelessdestinations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelessdestinations"
 
 dataawscciotwirelessdestinations.DataAwsccIotwirelessDestinations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotwirelessDestinations.DataAwsccIotwirelessDestinations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelessdestinations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelessdestinations"
 
 dataawscciotwirelessdestinations.DataAwsccIotwirelessDestinations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotwirelessdestinations.DataAwsccIotwirelessDestinations_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotwirelessDestinations.DataAwsccIotwirelessDestinations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelessdestinations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelessdestinations"
 
 dataawscciotwirelessdestinations.DataAwsccIotwirelessDestinations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotwirelessdestinations.DataAwsccIotwirelessDestinations_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotwirelessDestinations.DataAwsccIotwirelessDestinations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelessdestinations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelessdestinations"
 
 dataawscciotwirelessdestinations.DataAwsccIotwirelessDestinations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotwirelessDestinations.DataAwsccIotwirelessDestinationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelessdestinations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelessdestinations"
 
 &dataawscciotwirelessdestinations.DataAwsccIotwirelessDestinationsConfig {
 	Connection: interface{},

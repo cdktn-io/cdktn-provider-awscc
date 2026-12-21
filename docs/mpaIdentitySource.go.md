@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mpaIdentitySource.MpaIdentitySource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mpaidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mpa/v3/mpaidentitysource"
 
 mpaidentitysource.NewMpaIdentitySource(scope Construct, id *string, config MpaIdentitySourceConfig) MpaIdentitySource
 ```
@@ -468,7 +468,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mpaIdentitySource.MpaIdentitySource.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mpaidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mpa/v3/mpaidentitysource"
 
 mpaidentitysource.MpaIdentitySource_IsConstruct(x interface{}) *bool
 ```
@@ -500,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mpaIdentitySource.MpaIdentitySource.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mpaidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mpa/v3/mpaidentitysource"
 
 mpaidentitysource.MpaIdentitySource_IsTerraformElement(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ mpaidentitysource.MpaIdentitySource_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mpaIdentitySource.MpaIdentitySource.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mpaidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mpa/v3/mpaidentitysource"
 
 mpaidentitysource.MpaIdentitySource_IsTerraformResource(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ mpaidentitysource.MpaIdentitySource_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mpaIdentitySource.MpaIdentitySource.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mpaidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mpa/v3/mpaidentitysource"
 
 mpaidentitysource.MpaIdentitySource_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -878,7 +878,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mpaIdentitySource.MpaIdentitySourceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mpaidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mpa/v3/mpaidentitysource"
 
 &mpaidentitysource.MpaIdentitySourceConfig {
 	Connection: interface{},
@@ -888,7 +888,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mpaidentitysource"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	IdentitySourceParameters: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mpaIdentitySource.MpaIdentitySourceIdentitySourceParameters,
+	IdentitySourceParameters: github.com/cdktn-io/cdktn-provider-awscc-go/mpa/v3.mpaIdentitySource.MpaIdentitySourceIdentitySourceParameters,
 	Tags: interface{},
 }
 ```
@@ -1008,10 +1008,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mpaIdentitySource.MpaIdentitySourceIdentitySourceParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mpaidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mpa/v3/mpaidentitysource"
 
 &mpaidentitysource.MpaIdentitySourceIdentitySourceParameters {
-	IamIdentityCenter: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mpaIdentitySource.MpaIdentitySourceIdentitySourceParametersIamIdentityCenter,
+	IamIdentityCenter: github.com/cdktn-io/cdktn-provider-awscc-go/mpa/v3.mpaIdentitySource.MpaIdentitySourceIdentitySourceParametersIamIdentityCenter,
 }
 ```
 
@@ -1040,7 +1040,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mpaIdentitySource.MpaIdentitySourceIdentitySourceParametersIamIdentityCenter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mpaidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mpa/v3/mpaidentitysource"
 
 &mpaidentitysource.MpaIdentitySourceIdentitySourceParametersIamIdentityCenter {
 	InstanceArn: *string,
@@ -1086,7 +1086,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mpaIdentitySource.MpaIdentitySourceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mpaidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mpa/v3/mpaidentitysource"
 
 &mpaidentitysource.MpaIdentitySourceTags {
 	Key: *string,
@@ -1142,7 +1142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mpaIdentitySource.MpaIdentitySourceIdentitySourceParametersIamIdentityCenterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mpaidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mpa/v3/mpaidentitysource"
 
 mpaidentitysource.NewMpaIdentitySourceIdentitySourceParametersIamIdentityCenterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MpaIdentitySourceIdentitySourceParametersIamIdentityCenterOutputReference
 ```
@@ -1446,7 +1446,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mpaIdentitySource.MpaIdentitySourceIdentitySourceParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mpaidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mpa/v3/mpaidentitysource"
 
 mpaidentitysource.NewMpaIdentitySourceIdentitySourceParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MpaIdentitySourceIdentitySourceParametersOutputReference
 ```
@@ -1730,7 +1730,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mpaIdentitySource.MpaIdentitySourceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mpaidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mpa/v3/mpaidentitysource"
 
 mpaidentitysource.NewMpaIdentitySourceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MpaIdentitySourceTagsList
 ```
@@ -1890,7 +1890,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mpaIdentitySource.MpaIdentitySourceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mpaidentitysource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mpa/v3/mpaidentitysource"
 
 mpaidentitysource.NewMpaIdentitySourceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MpaIdentitySourceTagsOutputReference
 ```

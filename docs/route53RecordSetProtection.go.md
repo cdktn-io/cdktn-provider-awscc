@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53RecordSetProtection.Route53RecordSetProtection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordsetprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53recordsetprotection"
 
 route53recordsetprotection.NewRoute53RecordSetProtection(scope Construct, id *string, config Route53RecordSetProtectionConfig) Route53RecordSetProtection
 ```
@@ -442,7 +442,7 @@ func ResetComment()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.route53RecordSetProtection.Route53RecordSetProtection.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordsetprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53recordsetprotection"
 
 route53recordsetprotection.Route53RecordSetProtection_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.route53RecordSetProtection.Route53RecordSetProtection.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordsetprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53recordsetprotection"
 
 route53recordsetprotection.Route53RecordSetProtection_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ route53recordsetprotection.Route53RecordSetProtection_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.route53RecordSetProtection.Route53RecordSetProtection.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordsetprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53recordsetprotection"
 
 route53recordsetprotection.Route53RecordSetProtection_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ route53recordsetprotection.Route53RecordSetProtection_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.route53RecordSetProtection.Route53RecordSetProtection.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordsetprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53recordsetprotection"
 
 route53recordsetprotection.Route53RecordSetProtection_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -830,7 +830,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53RecordSetProtection.Route53RecordSetProtectionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recordsetprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53recordsetprotection"
 
 &route53recordsetprotection.Route53RecordSetProtectionConfig {
 	Connection: interface{},

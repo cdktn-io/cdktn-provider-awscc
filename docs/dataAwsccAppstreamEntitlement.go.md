@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppstreamEntitlement.DataAwsccAppstreamEntitlement.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamentitlement"
 
 dataawsccappstreamentitlement.NewDataAwsccAppstreamEntitlement(scope Construct, id *string, config DataAwsccAppstreamEntitlementConfig) DataAwsccAppstreamEntitlement
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAppstreamEntitlement.DataAwsccAppstreamEntitlement.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamentitlement"
 
 dataawsccappstreamentitlement.DataAwsccAppstreamEntitlement_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAppstreamEntitlement.DataAwsccAppstreamEntitlement.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamentitlement"
 
 dataawsccappstreamentitlement.DataAwsccAppstreamEntitlement_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccappstreamentitlement.DataAwsccAppstreamEntitlement_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAppstreamEntitlement.DataAwsccAppstreamEntitlement.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamentitlement"
 
 dataawsccappstreamentitlement.DataAwsccAppstreamEntitlement_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccappstreamentitlement.DataAwsccAppstreamEntitlement_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAppstreamEntitlement.DataAwsccAppstreamEntitlement.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamentitlement"
 
 dataawsccappstreamentitlement.DataAwsccAppstreamEntitlement_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppstreamEntitlement.DataAwsccAppstreamEntitlementAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamentitlement"
 
 &dataawsccappstreamentitlement.DataAwsccAppstreamEntitlementAttributes {
 
@@ -712,7 +712,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreame
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppstreamEntitlement.DataAwsccAppstreamEntitlementConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamentitlement"
 
 &dataawsccappstreamentitlement.DataAwsccAppstreamEntitlementConfig {
 	Connection: interface{},
@@ -835,7 +835,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppstreamEntitlement.DataAwsccAppstreamEntitlementAttributesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamentitlement"
 
 dataawsccappstreamentitlement.NewDataAwsccAppstreamEntitlementAttributesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAppstreamEntitlementAttributesList
 ```
@@ -984,7 +984,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppstreamEntitlement.DataAwsccAppstreamEntitlementAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamentitlement"
 
 dataawsccappstreamentitlement.NewDataAwsccAppstreamEntitlementAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAppstreamEntitlementAttributesOutputReference
 ```

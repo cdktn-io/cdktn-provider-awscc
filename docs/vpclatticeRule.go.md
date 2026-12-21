@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 vpclatticerule.NewVpclatticeRule(scope Construct, id *string, config VpclatticeRuleConfig) VpclatticeRule
 ```
@@ -502,7 +502,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 vpclatticerule.VpclatticeRule_IsConstruct(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 vpclatticerule.VpclatticeRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ vpclatticerule.VpclatticeRule_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRule.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 vpclatticerule.VpclatticeRule_IsTerraformResource(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ vpclatticerule.VpclatticeRule_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 vpclatticerule.VpclatticeRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -978,11 +978,11 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleAction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 &vpclatticerule.VpclatticeRuleAction {
-	FixedResponse: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.vpclatticeRule.VpclatticeRuleActionFixedResponse,
-	Forward: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.vpclatticeRule.VpclatticeRuleActionForward,
+	FixedResponse: github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3.vpclatticeRule.VpclatticeRuleActionFixedResponse,
+	Forward: github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3.vpclatticeRule.VpclatticeRuleActionForward,
 }
 ```
 
@@ -1024,7 +1024,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleActionFixedResponse.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 &vpclatticerule.VpclatticeRuleActionFixedResponse {
 	StatusCode: *f64,
@@ -1056,7 +1056,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleActionForward.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 &vpclatticerule.VpclatticeRuleActionForward {
 	TargetGroups: interface{},
@@ -1088,7 +1088,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleActionForwardTargetGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 &vpclatticerule.VpclatticeRuleActionForwardTargetGroups {
 	TargetGroupIdentifier: *string,
@@ -1134,7 +1134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 &vpclatticerule.VpclatticeRuleConfig {
 	Connection: interface{},
@@ -1144,8 +1144,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Action: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.vpclatticeRule.VpclatticeRuleAction,
-	Match: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.vpclatticeRule.VpclatticeRuleMatch,
+	Action: github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3.vpclatticeRule.VpclatticeRuleAction,
+	Match: github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3.vpclatticeRule.VpclatticeRuleMatch,
 	Priority: *f64,
 	ListenerIdentifier: *string,
 	Name: *string,
@@ -1334,10 +1334,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleMatch.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 &vpclatticerule.VpclatticeRuleMatch {
-	HttpMatch: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.vpclatticeRule.VpclatticeRuleMatchHttpMatch,
+	HttpMatch: github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3.vpclatticeRule.VpclatticeRuleMatchHttpMatch,
 }
 ```
 
@@ -1366,12 +1366,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleMatchHttpMatch.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 &vpclatticerule.VpclatticeRuleMatchHttpMatch {
 	HeaderMatches: interface{},
 	Method: *string,
-	PathMatch: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.vpclatticeRule.VpclatticeRuleMatchHttpMatchPathMatch,
+	PathMatch: github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3.vpclatticeRule.VpclatticeRuleMatchHttpMatchPathMatch,
 }
 ```
 
@@ -1426,11 +1426,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleMatchHttpMatchHeaderMatches.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 &vpclatticerule.VpclatticeRuleMatchHttpMatchHeaderMatches {
 	CaseSensitive: interface{},
-	Match: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.vpclatticeRule.VpclatticeRuleMatchHttpMatchHeaderMatchesMatch,
+	Match: github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3.vpclatticeRule.VpclatticeRuleMatchHttpMatchHeaderMatchesMatch,
 	Name: *string,
 }
 ```
@@ -1486,7 +1486,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleMatchHttpMatchHeaderMatchesMatch.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 &vpclatticerule.VpclatticeRuleMatchHttpMatchHeaderMatchesMatch {
 	Contains: *string,
@@ -1546,11 +1546,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleMatchHttpMatchPathMatch.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 &vpclatticerule.VpclatticeRuleMatchHttpMatchPathMatch {
 	CaseSensitive: interface{},
-	Match: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.vpclatticeRule.VpclatticeRuleMatchHttpMatchPathMatchMatch,
+	Match: github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3.vpclatticeRule.VpclatticeRuleMatchHttpMatchPathMatchMatch,
 }
 ```
 
@@ -1592,7 +1592,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleMatchHttpMatchPathMatchMatch.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 &vpclatticerule.VpclatticeRuleMatchHttpMatchPathMatchMatch {
 	Exact: *string,
@@ -1638,7 +1638,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 &vpclatticerule.VpclatticeRuleTags {
 	Key: *string,
@@ -1686,7 +1686,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleActionFixedResponseOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 vpclatticerule.NewVpclatticeRuleActionFixedResponseOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VpclatticeRuleActionFixedResponseOutputReference
 ```
@@ -1964,7 +1964,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleActionForwardOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 vpclatticerule.NewVpclatticeRuleActionForwardOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VpclatticeRuleActionForwardOutputReference
 ```
@@ -2255,7 +2255,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleActionForwardTargetGroupsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 vpclatticerule.NewVpclatticeRuleActionForwardTargetGroupsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VpclatticeRuleActionForwardTargetGroupsList
 ```
@@ -2415,7 +2415,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleActionForwardTargetGroupsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 vpclatticerule.NewVpclatticeRuleActionForwardTargetGroupsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VpclatticeRuleActionForwardTargetGroupsOutputReference
 ```
@@ -2740,7 +2740,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleActionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 vpclatticerule.NewVpclatticeRuleActionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VpclatticeRuleActionOutputReference
 ```
@@ -3073,7 +3073,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleMatchHttpMatchHeaderMatchesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 vpclatticerule.NewVpclatticeRuleMatchHttpMatchHeaderMatchesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VpclatticeRuleMatchHttpMatchHeaderMatchesList
 ```
@@ -3233,7 +3233,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleMatchHttpMatchHeaderMatchesMatchOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 vpclatticerule.NewVpclatticeRuleMatchHttpMatchHeaderMatchesMatchOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VpclatticeRuleMatchHttpMatchHeaderMatchesMatchOutputReference
 ```
@@ -3569,7 +3569,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleMatchHttpMatchHeaderMatchesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 vpclatticerule.NewVpclatticeRuleMatchHttpMatchHeaderMatchesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VpclatticeRuleMatchHttpMatchHeaderMatchesOutputReference
 ```
@@ -3936,7 +3936,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleMatchHttpMatchOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 vpclatticerule.NewVpclatticeRuleMatchHttpMatchOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VpclatticeRuleMatchHttpMatchOutputReference
 ```
@@ -4298,7 +4298,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleMatchHttpMatchPathMatchMatchOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 vpclatticerule.NewVpclatticeRuleMatchHttpMatchPathMatchMatchOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VpclatticeRuleMatchHttpMatchPathMatchMatchOutputReference
 ```
@@ -4605,7 +4605,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleMatchHttpMatchPathMatchOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 vpclatticerule.NewVpclatticeRuleMatchHttpMatchPathMatchOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VpclatticeRuleMatchHttpMatchPathMatchOutputReference
 ```
@@ -4925,7 +4925,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleMatchOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 vpclatticerule.NewVpclatticeRuleMatchOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VpclatticeRuleMatchOutputReference
 ```
@@ -5209,7 +5209,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 vpclatticerule.NewVpclatticeRuleTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VpclatticeRuleTagsList
 ```
@@ -5369,7 +5369,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeRule.VpclatticeRuleTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticerule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticerule"
 
 vpclatticerule.NewVpclatticeRuleTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VpclatticeRuleTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastore.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.NewIotanalyticsDatastore(scope Construct, id *string, config IotanalyticsDatastoreConfig) IotanalyticsDatastore
 ```
@@ -542,7 +542,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastore.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.IotanalyticsDatastore_IsConstruct(x interface{}) *bool
 ```
@@ -574,7 +574,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastore.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.IotanalyticsDatastore_IsTerraformElement(x interface{}) *bool
 ```
@@ -588,7 +588,7 @@ iotanalyticsdatastore.IotanalyticsDatastore_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastore.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.IotanalyticsDatastore_IsTerraformResource(x interface{}) *bool
 ```
@@ -602,7 +602,7 @@ iotanalyticsdatastore.IotanalyticsDatastore_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastore.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.IotanalyticsDatastore_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -985,7 +985,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 &iotanalyticsdatastore.IotanalyticsDatastoreConfig {
 	Connection: interface{},
@@ -996,10 +996,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatasto
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	DatastoreName: *string,
-	DatastorePartitions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotanalyticsDatastore.IotanalyticsDatastoreDatastorePartitions,
-	DatastoreStorage: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotanalyticsDatastore.IotanalyticsDatastoreDatastoreStorage,
-	FileFormatConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotanalyticsDatastore.IotanalyticsDatastoreFileFormatConfiguration,
-	RetentionPeriod: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotanalyticsDatastore.IotanalyticsDatastoreRetentionPeriod,
+	DatastorePartitions: github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3.iotanalyticsDatastore.IotanalyticsDatastoreDatastorePartitions,
+	DatastoreStorage: github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3.iotanalyticsDatastore.IotanalyticsDatastoreDatastoreStorage,
+	FileFormatConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3.iotanalyticsDatastore.IotanalyticsDatastoreFileFormatConfiguration,
+	RetentionPeriod: github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3.iotanalyticsDatastore.IotanalyticsDatastoreRetentionPeriod,
 	Tags: interface{},
 }
 ```
@@ -1171,7 +1171,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreDatastorePartitions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 &iotanalyticsdatastore.IotanalyticsDatastoreDatastorePartitions {
 	Partitions: interface{},
@@ -1203,11 +1203,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreDatastorePartitionsPartitions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 &iotanalyticsdatastore.IotanalyticsDatastoreDatastorePartitionsPartitions {
-	Partition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotanalyticsDatastore.IotanalyticsDatastoreDatastorePartitionsPartitionsPartition,
-	TimestampPartition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotanalyticsDatastore.IotanalyticsDatastoreDatastorePartitionsPartitionsTimestampPartition,
+	Partition: github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3.iotanalyticsDatastore.IotanalyticsDatastoreDatastorePartitionsPartitionsPartition,
+	TimestampPartition: github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3.iotanalyticsDatastore.IotanalyticsDatastoreDatastorePartitionsPartitionsTimestampPartition,
 }
 ```
 
@@ -1249,7 +1249,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreDatastorePartitionsPartitionsPartition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 &iotanalyticsdatastore.IotanalyticsDatastoreDatastorePartitionsPartitionsPartition {
 	AttributeName: *string,
@@ -1281,7 +1281,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreDatastorePartitionsPartitionsTimestampPartition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 &iotanalyticsdatastore.IotanalyticsDatastoreDatastorePartitionsPartitionsTimestampPartition {
 	AttributeName: *string,
@@ -1327,11 +1327,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreDatastoreStorage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 &iotanalyticsdatastore.IotanalyticsDatastoreDatastoreStorage {
-	CustomerManagedS3: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotanalyticsDatastore.IotanalyticsDatastoreDatastoreStorageCustomerManagedS3,
-	IotSiteWiseMultiLayerStorage: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotanalyticsDatastore.IotanalyticsDatastoreDatastoreStorageIotSiteWiseMultiLayerStorage,
+	CustomerManagedS3: github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3.iotanalyticsDatastore.IotanalyticsDatastoreDatastoreStorageCustomerManagedS3,
+	IotSiteWiseMultiLayerStorage: github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3.iotanalyticsDatastore.IotanalyticsDatastoreDatastoreStorageIotSiteWiseMultiLayerStorage,
 	ServiceManagedS3: *string,
 }
 ```
@@ -1387,7 +1387,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreDatastoreStorageCustomerManagedS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 &iotanalyticsdatastore.IotanalyticsDatastoreDatastoreStorageCustomerManagedS3 {
 	Bucket: *string,
@@ -1447,10 +1447,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreDatastoreStorageIotSiteWiseMultiLayerStorage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 &iotanalyticsdatastore.IotanalyticsDatastoreDatastoreStorageIotSiteWiseMultiLayerStorage {
-	CustomerManagedS3Storage: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotanalyticsDatastore.IotanalyticsDatastoreDatastoreStorageIotSiteWiseMultiLayerStorageCustomerManagedS3Storage,
+	CustomerManagedS3Storage: github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3.iotanalyticsDatastore.IotanalyticsDatastoreDatastoreStorageIotSiteWiseMultiLayerStorageCustomerManagedS3Storage,
 }
 ```
 
@@ -1479,7 +1479,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreDatastoreStorageIotSiteWiseMultiLayerStorageCustomerManagedS3Storage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 &iotanalyticsdatastore.IotanalyticsDatastoreDatastoreStorageIotSiteWiseMultiLayerStorageCustomerManagedS3Storage {
 	Bucket: *string,
@@ -1525,11 +1525,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreFileFormatConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 &iotanalyticsdatastore.IotanalyticsDatastoreFileFormatConfiguration {
 	JsonConfiguration: *string,
-	ParquetConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotanalyticsDatastore.IotanalyticsDatastoreFileFormatConfigurationParquetConfiguration,
+	ParquetConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3.iotanalyticsDatastore.IotanalyticsDatastoreFileFormatConfigurationParquetConfiguration,
 }
 ```
 
@@ -1571,10 +1571,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreFileFormatConfigurationParquetConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 &iotanalyticsdatastore.IotanalyticsDatastoreFileFormatConfigurationParquetConfiguration {
-	SchemaDefinition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotanalyticsDatastore.IotanalyticsDatastoreFileFormatConfigurationParquetConfigurationSchemaDefinition,
+	SchemaDefinition: github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3.iotanalyticsDatastore.IotanalyticsDatastoreFileFormatConfigurationParquetConfigurationSchemaDefinition,
 }
 ```
 
@@ -1603,7 +1603,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreFileFormatConfigurationParquetConfigurationSchemaDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 &iotanalyticsdatastore.IotanalyticsDatastoreFileFormatConfigurationParquetConfigurationSchemaDefinition {
 	Columns: interface{},
@@ -1635,7 +1635,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreFileFormatConfigurationParquetConfigurationSchemaDefinitionColumns.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 &iotanalyticsdatastore.IotanalyticsDatastoreFileFormatConfigurationParquetConfigurationSchemaDefinitionColumns {
 	Name: *string,
@@ -1681,7 +1681,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreRetentionPeriod.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 &iotanalyticsdatastore.IotanalyticsDatastoreRetentionPeriod {
 	NumberOfDays: *f64,
@@ -1727,7 +1727,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 &iotanalyticsdatastore.IotanalyticsDatastoreTags {
 	Key: *string,
@@ -1775,7 +1775,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreDatastorePartitionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.NewIotanalyticsDatastoreDatastorePartitionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotanalyticsDatastoreDatastorePartitionsOutputReference
 ```
@@ -2066,7 +2066,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreDatastorePartitionsPartitionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.NewIotanalyticsDatastoreDatastorePartitionsPartitionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotanalyticsDatastoreDatastorePartitionsPartitionsList
 ```
@@ -2226,7 +2226,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreDatastorePartitionsPartitionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.NewIotanalyticsDatastoreDatastorePartitionsPartitionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotanalyticsDatastoreDatastorePartitionsPartitionsOutputReference
 ```
@@ -2577,7 +2577,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreDatastorePartitionsPartitionsPartitionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.NewIotanalyticsDatastoreDatastorePartitionsPartitionsPartitionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotanalyticsDatastoreDatastorePartitionsPartitionsPartitionOutputReference
 ```
@@ -2855,7 +2855,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreDatastorePartitionsPartitionsTimestampPartitionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.NewIotanalyticsDatastoreDatastorePartitionsPartitionsTimestampPartitionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotanalyticsDatastoreDatastorePartitionsPartitionsTimestampPartitionOutputReference
 ```
@@ -3162,7 +3162,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreDatastoreStorageCustomerManagedS3OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.NewIotanalyticsDatastoreDatastoreStorageCustomerManagedS3OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotanalyticsDatastoreDatastoreStorageCustomerManagedS3OutputReference
 ```
@@ -3498,7 +3498,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreDatastoreStorageIotSiteWiseMultiLayerStorageCustomerManagedS3StorageOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.NewIotanalyticsDatastoreDatastoreStorageIotSiteWiseMultiLayerStorageCustomerManagedS3StorageOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotanalyticsDatastoreDatastoreStorageIotSiteWiseMultiLayerStorageCustomerManagedS3StorageOutputReference
 ```
@@ -3805,7 +3805,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreDatastoreStorageIotSiteWiseMultiLayerStorageOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.NewIotanalyticsDatastoreDatastoreStorageIotSiteWiseMultiLayerStorageOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotanalyticsDatastoreDatastoreStorageIotSiteWiseMultiLayerStorageOutputReference
 ```
@@ -4096,7 +4096,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreDatastoreStorageOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.NewIotanalyticsDatastoreDatastoreStorageOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotanalyticsDatastoreDatastoreStorageOutputReference
 ```
@@ -4458,7 +4458,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreFileFormatConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.NewIotanalyticsDatastoreFileFormatConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotanalyticsDatastoreFileFormatConfigurationOutputReference
 ```
@@ -4778,7 +4778,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreFileFormatConfigurationParquetConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.NewIotanalyticsDatastoreFileFormatConfigurationParquetConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotanalyticsDatastoreFileFormatConfigurationParquetConfigurationOutputReference
 ```
@@ -5069,7 +5069,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreFileFormatConfigurationParquetConfigurationSchemaDefinitionColumnsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.NewIotanalyticsDatastoreFileFormatConfigurationParquetConfigurationSchemaDefinitionColumnsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotanalyticsDatastoreFileFormatConfigurationParquetConfigurationSchemaDefinitionColumnsList
 ```
@@ -5229,7 +5229,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreFileFormatConfigurationParquetConfigurationSchemaDefinitionColumnsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.NewIotanalyticsDatastoreFileFormatConfigurationParquetConfigurationSchemaDefinitionColumnsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotanalyticsDatastoreFileFormatConfigurationParquetConfigurationSchemaDefinitionColumnsOutputReference
 ```
@@ -5554,7 +5554,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreFileFormatConfigurationParquetConfigurationSchemaDefinitionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.NewIotanalyticsDatastoreFileFormatConfigurationParquetConfigurationSchemaDefinitionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotanalyticsDatastoreFileFormatConfigurationParquetConfigurationSchemaDefinitionOutputReference
 ```
@@ -5845,7 +5845,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreRetentionPeriodOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.NewIotanalyticsDatastoreRetentionPeriodOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotanalyticsDatastoreRetentionPeriodOutputReference
 ```
@@ -6152,7 +6152,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.NewIotanalyticsDatastoreTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotanalyticsDatastoreTagsList
 ```
@@ -6312,7 +6312,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsDatastore.IotanalyticsDatastoreTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticsdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticsdatastore"
 
 iotanalyticsdatastore.NewIotanalyticsDatastoreTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotanalyticsDatastoreTagsOutputReference
 ```

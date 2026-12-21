@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsClusterCapacityProviderAssociations.EcsClusterCapacityProviderAssociations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsclustercapacityproviderassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsclustercapacityproviderassociations"
 
 ecsclustercapacityproviderassociations.NewEcsClusterCapacityProviderAssociations(scope Construct, id *string, config EcsClusterCapacityProviderAssociationsConfig) EcsClusterCapacityProviderAssociations
 ```
@@ -455,7 +455,7 @@ func ResetCapacityProviders()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ecsClusterCapacityProviderAssociations.EcsClusterCapacityProviderAssociations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsclustercapacityproviderassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsclustercapacityproviderassociations"
 
 ecsclustercapacityproviderassociations.EcsClusterCapacityProviderAssociations_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ecsClusterCapacityProviderAssociations.EcsClusterCapacityProviderAssociations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsclustercapacityproviderassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsclustercapacityproviderassociations"
 
 ecsclustercapacityproviderassociations.EcsClusterCapacityProviderAssociations_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ ecsclustercapacityproviderassociations.EcsClusterCapacityProviderAssociations_Is
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ecsClusterCapacityProviderAssociations.EcsClusterCapacityProviderAssociations.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsclustercapacityproviderassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsclustercapacityproviderassociations"
 
 ecsclustercapacityproviderassociations.EcsClusterCapacityProviderAssociations_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ ecsclustercapacityproviderassociations.EcsClusterCapacityProviderAssociations_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ecsClusterCapacityProviderAssociations.EcsClusterCapacityProviderAssociations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsclustercapacityproviderassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsclustercapacityproviderassociations"
 
 ecsclustercapacityproviderassociations.EcsClusterCapacityProviderAssociations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -821,7 +821,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsClusterCapacityProviderAssociations.EcsClusterCapacityProviderAssociationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsclustercapacityproviderassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsclustercapacityproviderassociations"
 
 &ecsclustercapacityproviderassociations.EcsClusterCapacityProviderAssociationsConfig {
 	Connection: interface{},
@@ -971,7 +971,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsClusterCapacityProviderAssociations.EcsClusterCapacityProviderAssociationsDefaultCapacityProviderStrategy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsclustercapacityproviderassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsclustercapacityproviderassociations"
 
 &ecsclustercapacityproviderassociations.EcsClusterCapacityProviderAssociationsDefaultCapacityProviderStrategy {
 	CapacityProvider: *string,
@@ -1035,7 +1035,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsClusterCapacityProviderAssociations.EcsClusterCapacityProviderAssociationsDefaultCapacityProviderStrategyList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsclustercapacityproviderassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsclustercapacityproviderassociations"
 
 ecsclustercapacityproviderassociations.NewEcsClusterCapacityProviderAssociationsDefaultCapacityProviderStrategyList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsClusterCapacityProviderAssociationsDefaultCapacityProviderStrategyList
 ```
@@ -1195,7 +1195,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsClusterCapacityProviderAssociations.EcsClusterCapacityProviderAssociationsDefaultCapacityProviderStrategyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsclustercapacityproviderassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsclustercapacityproviderassociations"
 
 ecsclustercapacityproviderassociations.NewEcsClusterCapacityProviderAssociationsDefaultCapacityProviderStrategyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsClusterCapacityProviderAssociationsDefaultCapacityProviderStrategyOutputReference
 ```

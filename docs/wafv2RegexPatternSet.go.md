@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2RegexPatternSet.Wafv2RegexPatternSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2regexpatternset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2regexpatternset"
 
 wafv2regexpatternset.NewWafv2RegexPatternSet(scope Construct, id *string, config Wafv2RegexPatternSetConfig) Wafv2RegexPatternSet
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.wafv2RegexPatternSet.Wafv2RegexPatternSet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2regexpatternset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2regexpatternset"
 
 wafv2regexpatternset.Wafv2RegexPatternSet_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.wafv2RegexPatternSet.Wafv2RegexPatternSet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2regexpatternset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2regexpatternset"
 
 wafv2regexpatternset.Wafv2RegexPatternSet_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ wafv2regexpatternset.Wafv2RegexPatternSet_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.wafv2RegexPatternSet.Wafv2RegexPatternSet.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2regexpatternset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2regexpatternset"
 
 wafv2regexpatternset.Wafv2RegexPatternSet_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ wafv2regexpatternset.Wafv2RegexPatternSet_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.wafv2RegexPatternSet.Wafv2RegexPatternSet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2regexpatternset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2regexpatternset"
 
 wafv2regexpatternset.Wafv2RegexPatternSet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -901,7 +901,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wafv2RegexPatternSet.Wafv2RegexPatternSetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2regexpatternset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2regexpatternset"
 
 &wafv2regexpatternset.Wafv2RegexPatternSetConfig {
 	Connection: interface{},
@@ -1079,7 +1079,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wafv2RegexPatternSet.Wafv2RegexPatternSetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2regexpatternset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2regexpatternset"
 
 &wafv2regexpatternset.Wafv2RegexPatternSetTags {
 	Key: *string,
@@ -1127,7 +1127,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2RegexPatternSet.Wafv2RegexPatternSetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2regexpatternset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2regexpatternset"
 
 wafv2regexpatternset.NewWafv2RegexPatternSetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Wafv2RegexPatternSetTagsList
 ```
@@ -1287,7 +1287,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2RegexPatternSet.Wafv2RegexPatternSetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2regexpatternset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2regexpatternset"
 
 wafv2regexpatternset.NewWafv2RegexPatternSetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Wafv2RegexPatternSetTagsOutputReference
 ```

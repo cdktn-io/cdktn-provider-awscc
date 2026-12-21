@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsSyncConfiguration.DataAwsccCodestarconnectionsSyncConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionssyncconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionssyncconfiguration"
 
 dataawscccodestarconnectionssyncconfiguration.NewDataAwsccCodestarconnectionsSyncConfiguration(scope Construct, id *string, config DataAwsccCodestarconnectionsSyncConfigurationConfig) DataAwsccCodestarconnectionsSyncConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsSyncConfiguration.DataAwsccCodestarconnectionsSyncConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionssyncconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionssyncconfiguration"
 
 dataawscccodestarconnectionssyncconfiguration.DataAwsccCodestarconnectionsSyncConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsSyncConfiguration.DataAwsccCodestarconnectionsSyncConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionssyncconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionssyncconfiguration"
 
 dataawscccodestarconnectionssyncconfiguration.DataAwsccCodestarconnectionsSyncConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccodestarconnectionssyncconfiguration.DataAwsccCodestarconnectionsSyncCo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsSyncConfiguration.DataAwsccCodestarconnectionsSyncConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionssyncconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionssyncconfiguration"
 
 dataawscccodestarconnectionssyncconfiguration.DataAwsccCodestarconnectionsSyncConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccodestarconnectionssyncconfiguration.DataAwsccCodestarconnectionsSyncCo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsSyncConfiguration.DataAwsccCodestarconnectionsSyncConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionssyncconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionssyncconfiguration"
 
 dataawscccodestarconnectionssyncconfiguration.DataAwsccCodestarconnectionsSyncConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsSyncConfiguration.DataAwsccCodestarconnectionsSyncConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionssyncconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionssyncconfiguration"
 
 &dataawscccodestarconnectionssyncconfiguration.DataAwsccCodestarconnectionsSyncConfigurationConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 observabilityadminorganizationcentralizationrule.NewObservabilityadminOrganizationCentralizationRule(scope Construct, id *string, config ObservabilityadminOrganizationCentralizationRuleConfig) ObservabilityadminOrganizationCentralizationRule
 ```
@@ -468,7 +468,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 observabilityadminorganizationcentralizationrule.ObservabilityadminOrganizationCentralizationRule_IsConstruct(x interface{}) *bool
 ```
@@ -500,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 observabilityadminorganizationcentralizationrule.ObservabilityadminOrganizationCentralizationRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ observabilityadminorganizationcentralizationrule.ObservabilityadminOrganizationC
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRule.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 observabilityadminorganizationcentralizationrule.ObservabilityadminOrganizationCentralizationRule_IsTerraformResource(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ observabilityadminorganizationcentralizationrule.ObservabilityadminOrganizationC
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 observabilityadminorganizationcentralizationrule.ObservabilityadminOrganizationCentralizationRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -845,7 +845,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 &observabilityadminorganizationcentralizationrule.ObservabilityadminOrganizationCentralizationRuleConfig {
 	Connection: interface{},
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadmino
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Rule: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRule,
+	Rule: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRule,
 	RuleName: *string,
 	Tags: interface{},
 }
@@ -991,11 +991,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 &observabilityadminorganizationcentralizationrule.ObservabilityadminOrganizationCentralizationRuleRule {
-	Destination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestination,
-	Source: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleSource,
+	Destination: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestination,
+	Source: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleSource,
 }
 ```
 
@@ -1037,13 +1037,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 &observabilityadminorganizationcentralizationrule.ObservabilityadminOrganizationCentralizationRuleRuleDestination {
 	Region: *string,
 	Account: *string,
-	DestinationLogsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfiguration,
-	DestinationMetricsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationMetricsConfiguration,
+	DestinationLogsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfiguration,
+	DestinationMetricsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationMetricsConfiguration,
 }
 ```
 
@@ -1111,13 +1111,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 &observabilityadminorganizationcentralizationrule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfiguration {
-	BackupConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationBackupConfiguration,
-	LogGroupNameConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationLogGroupNameConfiguration,
-	LogsEncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationLogsEncryptionConfiguration,
-	TagPropagationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationTagPropagationConfiguration,
+	BackupConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationBackupConfiguration,
+	LogGroupNameConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationLogGroupNameConfiguration,
+	LogsEncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationLogsEncryptionConfiguration,
+	TagPropagationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationTagPropagationConfiguration,
 }
 ```
 
@@ -1185,7 +1185,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationBackupConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 &observabilityadminorganizationcentralizationrule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationBackupConfiguration {
 	KmsKeyArn: *string,
@@ -1231,7 +1231,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationLogGroupNameConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 &observabilityadminorganizationcentralizationrule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationLogGroupNameConfiguration {
 	LogGroupNamePattern: *string,
@@ -1263,7 +1263,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationLogsEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 &observabilityadminorganizationcentralizationrule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationLogsEncryptionConfiguration {
 	EncryptionConflictResolutionStrategy: *string,
@@ -1337,7 +1337,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationTagPropagationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 &observabilityadminorganizationcentralizationrule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationTagPropagationConfiguration {
 	DestinationRoleArn: *string,
@@ -1387,10 +1387,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationMetricsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 &observabilityadminorganizationcentralizationrule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationMetricsConfiguration {
-	BackupConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationMetricsConfigurationBackupConfiguration,
+	BackupConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationMetricsConfigurationBackupConfiguration,
 }
 ```
 
@@ -1419,7 +1419,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationMetricsConfigurationBackupConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 &observabilityadminorganizationcentralizationrule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationMetricsConfigurationBackupConfiguration {
 	Region: *string,
@@ -1451,13 +1451,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 &observabilityadminorganizationcentralizationrule.ObservabilityadminOrganizationCentralizationRuleRuleSource {
 	Regions: *[]*string,
 	Scope: *string,
-	SourceLogsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleSourceSourceLogsConfiguration,
-	SourceMetricsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleSourceSourceMetricsConfiguration,
+	SourceLogsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleSourceSourceLogsConfiguration,
+	SourceMetricsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleSourceSourceMetricsConfiguration,
 }
 ```
 
@@ -1525,7 +1525,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleSourceSourceLogsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 &observabilityadminorganizationcentralizationrule.ObservabilityadminOrganizationCentralizationRuleRuleSourceSourceLogsConfiguration {
 	DataSourceSelectionCriteria: *string,
@@ -1585,7 +1585,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleSourceSourceMetricsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 &observabilityadminorganizationcentralizationrule.ObservabilityadminOrganizationCentralizationRuleRuleSourceSourceMetricsConfiguration {
 	MetricsSelectionCriteria: *string,
@@ -1617,7 +1617,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 &observabilityadminorganizationcentralizationrule.ObservabilityadminOrganizationCentralizationRuleTags {
 	Key: *string,
@@ -1673,7 +1673,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationBackupConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 observabilityadminorganizationcentralizationrule.NewObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationBackupConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationBackupConfigurationOutputReference
 ```
@@ -1980,7 +1980,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationLogGroupNameConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 observabilityadminorganizationcentralizationrule.NewObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationLogGroupNameConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationLogGroupNameConfigurationOutputReference
 ```
@@ -2258,7 +2258,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationLogsEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 observabilityadminorganizationcentralizationrule.NewObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationLogsEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationLogsEncryptionConfigurationOutputReference
 ```
@@ -2623,7 +2623,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 observabilityadminorganizationcentralizationrule.NewObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationOutputReference
 ```
@@ -3040,7 +3040,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationTagPropagationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 observabilityadminorganizationcentralizationrule.NewObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationTagPropagationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationLogsConfigurationTagPropagationConfigurationOutputReference
 ```
@@ -3347,7 +3347,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationMetricsConfigurationBackupConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 observabilityadminorganizationcentralizationrule.NewObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationMetricsConfigurationBackupConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationMetricsConfigurationBackupConfigurationOutputReference
 ```
@@ -3625,7 +3625,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationMetricsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 observabilityadminorganizationcentralizationrule.NewObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationMetricsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationCentralizationRuleRuleDestinationDestinationMetricsConfigurationOutputReference
 ```
@@ -3916,7 +3916,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 observabilityadminorganizationcentralizationrule.NewObservabilityadminOrganizationCentralizationRuleRuleDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationCentralizationRuleRuleDestinationOutputReference
 ```
@@ -4300,7 +4300,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 observabilityadminorganizationcentralizationrule.NewObservabilityadminOrganizationCentralizationRuleRuleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationCentralizationRuleRuleOutputReference
 ```
@@ -4619,7 +4619,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 observabilityadminorganizationcentralizationrule.NewObservabilityadminOrganizationCentralizationRuleRuleSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationCentralizationRuleRuleSourceOutputReference
 ```
@@ -5003,7 +5003,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleSourceSourceLogsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 observabilityadminorganizationcentralizationrule.NewObservabilityadminOrganizationCentralizationRuleRuleSourceSourceLogsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationCentralizationRuleRuleSourceSourceLogsConfigurationOutputReference
 ```
@@ -5339,7 +5339,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleRuleSourceSourceMetricsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 observabilityadminorganizationcentralizationrule.NewObservabilityadminOrganizationCentralizationRuleRuleSourceSourceMetricsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationCentralizationRuleRuleSourceSourceMetricsConfigurationOutputReference
 ```
@@ -5617,7 +5617,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 observabilityadminorganizationcentralizationrule.NewObservabilityadminOrganizationCentralizationRuleTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ObservabilityadminOrganizationCentralizationRuleTagsList
 ```
@@ -5777,7 +5777,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationCentralizationRule.ObservabilityadminOrganizationCentralizationRuleTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationcentralizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationcentralizationrule"
 
 observabilityadminorganizationcentralizationrule.NewObservabilityadminOrganizationCentralizationRuleTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ObservabilityadminOrganizationCentralizationRuleTagsOutputReference
 ```

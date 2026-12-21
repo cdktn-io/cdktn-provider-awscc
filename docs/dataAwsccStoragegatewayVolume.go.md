@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccStoragegatewayVolume.DataAwsccStoragegatewayVolume.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewayvolume"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewayvolume"
 
 dataawsccstoragegatewayvolume.NewDataAwsccStoragegatewayVolume(scope Construct, id *string, config DataAwsccStoragegatewayVolumeConfig) DataAwsccStoragegatewayVolume
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccStoragegatewayVolume.DataAwsccStoragegatewayVolume.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewayvolume"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewayvolume"
 
 dataawsccstoragegatewayvolume.DataAwsccStoragegatewayVolume_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccStoragegatewayVolume.DataAwsccStoragegatewayVolume.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewayvolume"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewayvolume"
 
 dataawsccstoragegatewayvolume.DataAwsccStoragegatewayVolume_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccstoragegatewayvolume.DataAwsccStoragegatewayVolume_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccStoragegatewayVolume.DataAwsccStoragegatewayVolume.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewayvolume"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewayvolume"
 
 dataawsccstoragegatewayvolume.DataAwsccStoragegatewayVolume_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccstoragegatewayvolume.DataAwsccStoragegatewayVolume_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccStoragegatewayVolume.DataAwsccStoragegatewayVolume.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewayvolume"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewayvolume"
 
 dataawsccstoragegatewayvolume.DataAwsccStoragegatewayVolume_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -809,7 +809,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccStoragegatewayVolume.DataAwsccStoragegatewayVolumeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewayvolume"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewayvolume"
 
 &dataawsccstoragegatewayvolume.DataAwsccStoragegatewayVolumeConfig {
 	Connection: interface{},
@@ -930,7 +930,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccStoragegatewayVolume.DataAwsccStoragegatewayVolumeTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewayvolume"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewayvolume"
 
 &dataawsccstoragegatewayvolume.DataAwsccStoragegatewayVolumeTags {
 
@@ -945,7 +945,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegat
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccStoragegatewayVolume.DataAwsccStoragegatewayVolumeTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewayvolume"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewayvolume"
 
 dataawsccstoragegatewayvolume.NewDataAwsccStoragegatewayVolumeTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccStoragegatewayVolumeTagsList
 ```
@@ -1094,7 +1094,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccStoragegatewayVolume.DataAwsccStoragegatewayVolumeTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewayvolume"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewayvolume"
 
 dataawsccstoragegatewayvolume.NewDataAwsccStoragegatewayVolumeTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccStoragegatewayVolumeTagsOutputReference
 ```

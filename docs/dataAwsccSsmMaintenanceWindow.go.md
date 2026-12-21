@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmMaintenanceWindow.DataAwsccSsmMaintenanceWindow.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmmaintenancewindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmmaintenancewindow"
 
 dataawsccssmmaintenancewindow.NewDataAwsccSsmMaintenanceWindow(scope Construct, id *string, config DataAwsccSsmMaintenanceWindowConfig) DataAwsccSsmMaintenanceWindow
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSsmMaintenanceWindow.DataAwsccSsmMaintenanceWindow.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmmaintenancewindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmmaintenancewindow"
 
 dataawsccssmmaintenancewindow.DataAwsccSsmMaintenanceWindow_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSsmMaintenanceWindow.DataAwsccSsmMaintenanceWindow.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmmaintenancewindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmmaintenancewindow"
 
 dataawsccssmmaintenancewindow.DataAwsccSsmMaintenanceWindow_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccssmmaintenancewindow.DataAwsccSsmMaintenanceWindow_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSsmMaintenanceWindow.DataAwsccSsmMaintenanceWindow.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmmaintenancewindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmmaintenancewindow"
 
 dataawsccssmmaintenancewindow.DataAwsccSsmMaintenanceWindow_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccssmmaintenancewindow.DataAwsccSsmMaintenanceWindow_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSsmMaintenanceWindow.DataAwsccSsmMaintenanceWindow.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmmaintenancewindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmmaintenancewindow"
 
 dataawsccssmmaintenancewindow.DataAwsccSsmMaintenanceWindow_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmMaintenanceWindow.DataAwsccSsmMaintenanceWindowConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmmaintenancewindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmmaintenancewindow"
 
 &dataawsccssmmaintenancewindow.DataAwsccSsmMaintenanceWindowConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmMaintenanceWindow.DataAwsccSsmMaintenanceWindowTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmmaintenancewindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmmaintenancewindow"
 
 &dataawsccssmmaintenancewindow.DataAwsccSsmMaintenanceWindowTags {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmmainten
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmMaintenanceWindow.DataAwsccSsmMaintenanceWindowTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmmaintenancewindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmmaintenancewindow"
 
 dataawsccssmmaintenancewindow.NewDataAwsccSsmMaintenanceWindowTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSsmMaintenanceWindowTagsList
 ```
@@ -1039,7 +1039,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmMaintenanceWindow.DataAwsccSsmMaintenanceWindowTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmmaintenancewindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmmaintenancewindow"
 
 dataawsccssmmaintenancewindow.NewDataAwsccSsmMaintenanceWindowTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSsmMaintenanceWindowTagsOutputReference
 ```

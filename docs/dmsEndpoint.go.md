@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.NewDmsEndpoint(scope Construct, id *string, config DmsEndpointConfig) DmsEndpoint
 ```
@@ -872,7 +872,7 @@ func ResetUsername()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.DmsEndpoint_IsConstruct(x interface{}) *bool
 ```
@@ -904,7 +904,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.DmsEndpoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -918,7 +918,7 @@ dmsendpoint.DmsEndpoint_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpoint.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.DmsEndpoint_IsTerraformResource(x interface{}) *bool
 ```
@@ -932,7 +932,7 @@ dmsendpoint.DmsEndpoint_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.DmsEndpoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1876,7 +1876,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 &dmsendpoint.DmsEndpointConfig {
 	Connection: interface{},
@@ -1890,31 +1890,31 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
 	EngineName: *string,
 	CertificateArn: *string,
 	DatabaseName: *string,
-	DocDbSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dmsEndpoint.DmsEndpointDocDbSettings,
-	DynamoDbSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dmsEndpoint.DmsEndpointDynamoDbSettings,
-	ElasticsearchSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dmsEndpoint.DmsEndpointElasticsearchSettings,
+	DocDbSettings: github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3.dmsEndpoint.DmsEndpointDocDbSettings,
+	DynamoDbSettings: github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3.dmsEndpoint.DmsEndpointDynamoDbSettings,
+	ElasticsearchSettings: github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3.dmsEndpoint.DmsEndpointElasticsearchSettings,
 	EndpointIdentifier: *string,
 	ExtraConnectionAttributes: *string,
-	GcpMySqlSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dmsEndpoint.DmsEndpointGcpMySqlSettings,
-	IbmDb2Settings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dmsEndpoint.DmsEndpointIbmDb2Settings,
-	KafkaSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dmsEndpoint.DmsEndpointKafkaSettings,
-	KinesisSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dmsEndpoint.DmsEndpointKinesisSettings,
+	GcpMySqlSettings: github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3.dmsEndpoint.DmsEndpointGcpMySqlSettings,
+	IbmDb2Settings: github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3.dmsEndpoint.DmsEndpointIbmDb2Settings,
+	KafkaSettings: github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3.dmsEndpoint.DmsEndpointKafkaSettings,
+	KinesisSettings: github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3.dmsEndpoint.DmsEndpointKinesisSettings,
 	KmsKeyId: *string,
-	MicrosoftSqlServerSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dmsEndpoint.DmsEndpointMicrosoftSqlServerSettings,
-	MongoDbSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dmsEndpoint.DmsEndpointMongoDbSettings,
-	MySqlSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dmsEndpoint.DmsEndpointMySqlSettings,
-	NeptuneSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dmsEndpoint.DmsEndpointNeptuneSettings,
-	OracleSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dmsEndpoint.DmsEndpointOracleSettings,
+	MicrosoftSqlServerSettings: github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3.dmsEndpoint.DmsEndpointMicrosoftSqlServerSettings,
+	MongoDbSettings: github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3.dmsEndpoint.DmsEndpointMongoDbSettings,
+	MySqlSettings: github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3.dmsEndpoint.DmsEndpointMySqlSettings,
+	NeptuneSettings: github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3.dmsEndpoint.DmsEndpointNeptuneSettings,
+	OracleSettings: github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3.dmsEndpoint.DmsEndpointOracleSettings,
 	Password: *string,
 	Port: *f64,
-	PostgreSqlSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dmsEndpoint.DmsEndpointPostgreSqlSettings,
-	RedisSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dmsEndpoint.DmsEndpointRedisSettings,
-	RedshiftSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dmsEndpoint.DmsEndpointRedshiftSettings,
+	PostgreSqlSettings: github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3.dmsEndpoint.DmsEndpointPostgreSqlSettings,
+	RedisSettings: github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3.dmsEndpoint.DmsEndpointRedisSettings,
+	RedshiftSettings: github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3.dmsEndpoint.DmsEndpointRedshiftSettings,
 	ResourceIdentifier: *string,
-	S3Settings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dmsEndpoint.DmsEndpointS3Settings,
+	S3Settings: github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3.dmsEndpoint.DmsEndpointS3Settings,
 	ServerName: *string,
 	SslMode: *string,
-	SybaseSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dmsEndpoint.DmsEndpointSybaseSettings,
+	SybaseSettings: github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3.dmsEndpoint.DmsEndpointSybaseSettings,
 	Tags: interface{},
 	Username: *string,
 }
@@ -2478,7 +2478,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointDocDbSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 &dmsendpoint.DmsEndpointDocDbSettings {
 	DocsToInvestigate: *f64,
@@ -2582,7 +2582,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointDynamoDbSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 &dmsendpoint.DmsEndpointDynamoDbSettings {
 	ServiceAccessRoleArn: *string,
@@ -2618,7 +2618,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointElasticsearchSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 &dmsendpoint.DmsEndpointElasticsearchSettings {
 	EndpointUri: *string,
@@ -2704,7 +2704,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointGcpMySqlSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 &dmsendpoint.DmsEndpointGcpMySqlSettings {
 	AfterConnectScript: *string,
@@ -2942,7 +2942,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointIbmDb2Settings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 &dmsendpoint.DmsEndpointIbmDb2Settings {
 	CurrentLsn: *string,
@@ -3108,7 +3108,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointKafkaSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 &dmsendpoint.DmsEndpointKafkaSettings {
 	Broker: *string,
@@ -3430,7 +3430,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointKinesisSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 &dmsendpoint.DmsEndpointKinesisSettings {
 	IncludeControlDetails: interface{},
@@ -3616,7 +3616,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointMicrosoftSqlServerSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 &dmsendpoint.DmsEndpointMicrosoftSqlServerSettings {
 	BcpPacketSize: *f64,
@@ -3916,7 +3916,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointMongoDbSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 &dmsendpoint.DmsEndpointMongoDbSettings {
 	AuthMechanism: *string,
@@ -4144,7 +4144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointMySqlSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 &dmsendpoint.DmsEndpointMySqlSettings {
 	AfterConnectScript: *string,
@@ -4312,7 +4312,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointNeptuneSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 &dmsendpoint.DmsEndpointNeptuneSettings {
 	ErrorRetryDuration: *f64,
@@ -4448,7 +4448,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointOracleSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 &dmsendpoint.DmsEndpointOracleSettings {
 	AccessAlternateDirectly: interface{},
@@ -5032,7 +5032,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointPostgreSqlSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 &dmsendpoint.DmsEndpointPostgreSqlSettings {
 	AfterConnectScript: *string,
@@ -5308,7 +5308,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointRedisSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 &dmsendpoint.DmsEndpointRedisSettings {
 	AuthPassword: *string,
@@ -5438,7 +5438,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointRedshiftSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 &dmsendpoint.DmsEndpointRedshiftSettings {
 	AcceptAnyDate: interface{},
@@ -5888,7 +5888,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointS3Settings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 &dmsendpoint.DmsEndpointS3Settings {
 	AddColumnName: interface{},
@@ -6576,7 +6576,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointSybaseSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 &dmsendpoint.DmsEndpointSybaseSettings {
 	SecretsManagerAccessRoleArn: *string,
@@ -6626,7 +6626,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 &dmsendpoint.DmsEndpointTags {
 	Key: *string,
@@ -6678,7 +6678,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointDocDbSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.NewDmsEndpointDocDbSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DmsEndpointDocDbSettingsOutputReference
 ```
@@ -7072,7 +7072,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointDynamoDbSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.NewDmsEndpointDynamoDbSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DmsEndpointDynamoDbSettingsOutputReference
 ```
@@ -7350,7 +7350,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointElasticsearchSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.NewDmsEndpointElasticsearchSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DmsEndpointElasticsearchSettingsOutputReference
 ```
@@ -7715,7 +7715,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointGcpMySqlSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.NewDmsEndpointGcpMySqlSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DmsEndpointGcpMySqlSettingsOutputReference
 ```
@@ -8341,7 +8341,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointIbmDb2SettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.NewDmsEndpointIbmDb2SettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DmsEndpointIbmDb2SettingsOutputReference
 ```
@@ -8851,7 +8851,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointKafkaSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.NewDmsEndpointKafkaSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DmsEndpointKafkaSettingsOutputReference
 ```
@@ -9622,7 +9622,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointKinesisSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.NewDmsEndpointKinesisSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DmsEndpointKinesisSettingsOutputReference
 ```
@@ -10161,7 +10161,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointMicrosoftSqlServerSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.NewDmsEndpointMicrosoftSqlServerSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DmsEndpointMicrosoftSqlServerSettingsOutputReference
 ```
@@ -10903,7 +10903,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointMongoDbSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.NewDmsEndpointMongoDbSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DmsEndpointMongoDbSettingsOutputReference
 ```
@@ -11529,7 +11529,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointMySqlSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.NewDmsEndpointMySqlSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DmsEndpointMySqlSettingsOutputReference
 ```
@@ -12039,7 +12039,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointNeptuneSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.NewDmsEndpointNeptuneSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DmsEndpointNeptuneSettingsOutputReference
 ```
@@ -12491,7 +12491,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointOracleSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.NewDmsEndpointOracleSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DmsEndpointOracleSettingsOutputReference
 ```
@@ -13755,7 +13755,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointPostgreSqlSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.NewDmsEndpointPostgreSqlSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DmsEndpointPostgreSqlSettingsOutputReference
 ```
@@ -14468,7 +14468,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointRedisSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.NewDmsEndpointRedisSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DmsEndpointRedisSettingsOutputReference
 ```
@@ -14920,7 +14920,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointRedshiftSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.NewDmsEndpointRedshiftSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DmsEndpointRedshiftSettingsOutputReference
 ```
@@ -15923,7 +15923,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointS3SettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.NewDmsEndpointS3SettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DmsEndpointS3SettingsOutputReference
 ```
@@ -17361,7 +17361,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointSybaseSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.NewDmsEndpointSybaseSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DmsEndpointSybaseSettingsOutputReference
 ```
@@ -17668,7 +17668,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.NewDmsEndpointTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DmsEndpointTagsList
 ```
@@ -17828,7 +17828,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsEndpoint.DmsEndpointTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsendpoint"
 
 dmsendpoint.NewDmsEndpointTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DmsEndpointTagsOutputReference
 ```

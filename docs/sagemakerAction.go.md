@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerAction.SagemakerAction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraction"
 
 sagemakeraction.NewSagemakerAction(scope Construct, id *string, config SagemakerActionConfig) SagemakerAction
 ```
@@ -509,7 +509,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sagemakerAction.SagemakerAction.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraction"
 
 sagemakeraction.SagemakerAction_IsConstruct(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sagemakerAction.SagemakerAction.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraction"
 
 sagemakeraction.SagemakerAction_IsTerraformElement(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ sagemakeraction.SagemakerAction_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sagemakerAction.SagemakerAction.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraction"
 
 sagemakeraction.SagemakerAction_IsTerraformResource(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ sagemakeraction.SagemakerAction_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sagemakerAction.SagemakerAction.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraction"
 
 sagemakeraction.SagemakerAction_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1018,7 +1018,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerAction.SagemakerActionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraction"
 
 &sagemakeraction.SagemakerActionConfig {
 	Connection: interface{},
@@ -1030,9 +1030,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraction"
 	Provisioners: *[]interface{},
 	ActionName: *string,
 	ActionType: *string,
-	Source: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerAction.SagemakerActionSource,
+	Source: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerAction.SagemakerActionSource,
 	Description: *string,
-	MetadataProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerAction.SagemakerActionMetadataProperties,
+	MetadataProperties: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerAction.SagemakerActionMetadataProperties,
 	Properties: *map[string]*string,
 	Status: *string,
 	Tags: interface{},
@@ -1248,7 +1248,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerAction.SagemakerActionMetadataProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraction"
 
 &sagemakeraction.SagemakerActionMetadataProperties {
 	CommitId: *string,
@@ -1330,7 +1330,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerAction.SagemakerActionSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraction"
 
 &sagemakeraction.SagemakerActionSource {
 	SourceUri: *string,
@@ -1396,7 +1396,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerAction.SagemakerActionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraction"
 
 &sagemakeraction.SagemakerActionTags {
 	Key: *string,
@@ -1448,7 +1448,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerAction.SagemakerActionMetadataPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraction"
 
 sagemakeraction.NewSagemakerActionMetadataPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerActionMetadataPropertiesOutputReference
 ```
@@ -1813,7 +1813,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerAction.SagemakerActionSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraction"
 
 sagemakeraction.NewSagemakerActionSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerActionSourceOutputReference
 ```
@@ -2142,7 +2142,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerAction.SagemakerActionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraction"
 
 sagemakeraction.NewSagemakerActionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerActionTagsList
 ```
@@ -2302,7 +2302,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerAction.SagemakerActionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakeraction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakeraction"
 
 sagemakeraction.NewSagemakerActionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerActionTagsOutputReference
 ```

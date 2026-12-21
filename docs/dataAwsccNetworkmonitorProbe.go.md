@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkmonitorProbe.DataAwsccNetworkmonitorProbe.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmonitorprobe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmonitor/v3/dataawsccnetworkmonitorprobe"
 
 dataawsccnetworkmonitorprobe.NewDataAwsccNetworkmonitorProbe(scope Construct, id *string, config DataAwsccNetworkmonitorProbeConfig) DataAwsccNetworkmonitorProbe
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNetworkmonitorProbe.DataAwsccNetworkmonitorProbe.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmonitorprobe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmonitor/v3/dataawsccnetworkmonitorprobe"
 
 dataawsccnetworkmonitorprobe.DataAwsccNetworkmonitorProbe_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNetworkmonitorProbe.DataAwsccNetworkmonitorProbe.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmonitorprobe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmonitor/v3/dataawsccnetworkmonitorprobe"
 
 dataawsccnetworkmonitorprobe.DataAwsccNetworkmonitorProbe_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccnetworkmonitorprobe.DataAwsccNetworkmonitorProbe_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNetworkmonitorProbe.DataAwsccNetworkmonitorProbe.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmonitorprobe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmonitor/v3/dataawsccnetworkmonitorprobe"
 
 dataawsccnetworkmonitorprobe.DataAwsccNetworkmonitorProbe_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccnetworkmonitorprobe.DataAwsccNetworkmonitorProbe_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNetworkmonitorProbe.DataAwsccNetworkmonitorProbe.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmonitorprobe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmonitor/v3/dataawsccnetworkmonitorprobe"
 
 dataawsccnetworkmonitorprobe.DataAwsccNetworkmonitorProbe_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -776,7 +776,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworkmonitorProbe.DataAwsccNetworkmonitorProbeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmonitorprobe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmonitor/v3/dataawsccnetworkmonitorprobe"
 
 &dataawsccnetworkmonitorprobe.DataAwsccNetworkmonitorProbeConfig {
 	Connection: interface{},
@@ -897,7 +897,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworkmonitorProbe.DataAwsccNetworkmonitorProbeTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmonitorprobe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmonitor/v3/dataawsccnetworkmonitorprobe"
 
 &dataawsccnetworkmonitorprobe.DataAwsccNetworkmonitorProbeTags {
 
@@ -912,7 +912,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmon
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkmonitorProbe.DataAwsccNetworkmonitorProbeTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmonitorprobe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmonitor/v3/dataawsccnetworkmonitorprobe"
 
 dataawsccnetworkmonitorprobe.NewDataAwsccNetworkmonitorProbeTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccNetworkmonitorProbeTagsList
 ```
@@ -1061,7 +1061,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkmonitorProbe.DataAwsccNetworkmonitorProbeTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmonitorprobe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmonitor/v3/dataawsccnetworkmonitorprobe"
 
 dataawsccnetworkmonitorprobe.NewDataAwsccNetworkmonitorProbeTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccNetworkmonitorProbeTagsOutputReference
 ```

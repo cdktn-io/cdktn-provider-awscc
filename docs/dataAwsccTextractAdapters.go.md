@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTextractAdapters.DataAwsccTextractAdapters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctextractadapters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/textract/v3/dataawscctextractadapters"
 
 dataawscctextractadapters.NewDataAwsccTextractAdapters(scope Construct, id *string, config DataAwsccTextractAdaptersConfig) DataAwsccTextractAdapters
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccTextractAdapters.DataAwsccTextractAdapters.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctextractadapters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/textract/v3/dataawscctextractadapters"
 
 dataawscctextractadapters.DataAwsccTextractAdapters_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccTextractAdapters.DataAwsccTextractAdapters.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctextractadapters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/textract/v3/dataawscctextractadapters"
 
 dataawscctextractadapters.DataAwsccTextractAdapters_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscctextractadapters.DataAwsccTextractAdapters_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccTextractAdapters.DataAwsccTextractAdapters.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctextractadapters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/textract/v3/dataawscctextractadapters"
 
 dataawscctextractadapters.DataAwsccTextractAdapters_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscctextractadapters.DataAwsccTextractAdapters_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccTextractAdapters.DataAwsccTextractAdapters.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctextractadapters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/textract/v3/dataawscctextractadapters"
 
 dataawscctextractadapters.DataAwsccTextractAdapters_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTextractAdapters.DataAwsccTextractAdaptersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctextractadapters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/textract/v3/dataawscctextractadapters"
 
 &dataawscctextractadapters.DataAwsccTextractAdaptersConfig {
 	Connection: interface{},

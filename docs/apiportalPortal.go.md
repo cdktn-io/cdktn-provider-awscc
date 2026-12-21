@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortal.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 apiportalportal.NewApiportalPortal(scope Construct, id *string, config ApiportalPortalConfig) ApiportalPortal
 ```
@@ -515,7 +515,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortal.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 apiportalportal.ApiportalPortal_IsConstruct(x interface{}) *bool
 ```
@@ -547,7 +547,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortal.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 apiportalportal.ApiportalPortal_IsTerraformElement(x interface{}) *bool
 ```
@@ -561,7 +561,7 @@ apiportalportal.ApiportalPortal_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortal.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 apiportalportal.ApiportalPortal_IsTerraformResource(x interface{}) *bool
 ```
@@ -575,7 +575,7 @@ apiportalportal.ApiportalPortal_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortal.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 apiportalportal.ApiportalPortal_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1046,10 +1046,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalAuthorization.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 &apiportalportal.ApiportalPortalAuthorization {
-	AuthorizationConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apiportalPortal.ApiportalPortalAuthorizationAuthorizationConfig,
+	AuthorizationConfig: github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3.apiportalPortal.ApiportalPortalAuthorizationAuthorizationConfig,
 	FineGrainedAccessControl: *string,
 }
 ```
@@ -1096,10 +1096,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalAuthorizationAuthorizationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 &apiportalportal.ApiportalPortalAuthorizationAuthorizationConfig {
-	CognitoConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apiportalPortal.ApiportalPortalAuthorizationAuthorizationConfigCognitoConfig,
+	CognitoConfig: github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3.apiportalPortal.ApiportalPortalAuthorizationAuthorizationConfigCognitoConfig,
 	None: *string,
 }
 ```
@@ -1146,7 +1146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalAuthorizationAuthorizationConfigCognitoConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 &apiportalportal.ApiportalPortalAuthorizationAuthorizationConfigCognitoConfig {
 	AppClientId: *string,
@@ -1212,7 +1212,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 &apiportalportal.ApiportalPortalConfig {
 	Connection: interface{},
@@ -1222,9 +1222,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Authorization: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apiportalPortal.ApiportalPortalAuthorization,
-	EndpointConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apiportalPortal.ApiportalPortalEndpointConfiguration,
-	PortalContent: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apiportalPortal.ApiportalPortalPortalContent,
+	Authorization: github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3.apiportalPortal.ApiportalPortalAuthorization,
+	EndpointConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3.apiportalPortal.ApiportalPortalEndpointConfiguration,
+	PortalContent: github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3.apiportalPortal.ApiportalPortalPortalContent,
 	IncludedProductArns: *[]*string,
 	LogoUri: *string,
 	RumAppMonitorName: *string,
@@ -1426,10 +1426,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalEndpointConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 &apiportalportal.ApiportalPortalEndpointConfiguration {
-	AcmManaged: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apiportalPortal.ApiportalPortalEndpointConfigurationAcmManaged,
+	AcmManaged: github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3.apiportalPortal.ApiportalPortalEndpointConfigurationAcmManaged,
 	None: *string,
 }
 ```
@@ -1476,7 +1476,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalEndpointConfigurationAcmManaged.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 &apiportalportal.ApiportalPortalEndpointConfigurationAcmManaged {
 	CertificateArn: *string,
@@ -1526,11 +1526,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalPortalContent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 &apiportalportal.ApiportalPortalPortalContent {
 	DisplayName: *string,
-	Theme: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apiportalPortal.ApiportalPortalPortalContentTheme,
+	Theme: github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3.apiportalPortal.ApiportalPortalPortalContentTheme,
 	Description: *string,
 }
 ```
@@ -1592,10 +1592,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalPortalContentTheme.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 &apiportalportal.ApiportalPortalPortalContentTheme {
-	CustomColors: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apiportalPortal.ApiportalPortalPortalContentThemeCustomColors,
+	CustomColors: github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3.apiportalPortal.ApiportalPortalPortalContentThemeCustomColors,
 }
 ```
 
@@ -1626,7 +1626,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalPortalContentThemeCustomColors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 &apiportalportal.ApiportalPortalPortalContentThemeCustomColors {
 	AccentColor: *string,
@@ -1728,7 +1728,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalStatusException.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 &apiportalportal.ApiportalPortalStatusException {
 
@@ -1741,7 +1741,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 &apiportalportal.ApiportalPortalTags {
 	Key: *string,
@@ -1789,7 +1789,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalAuthorizationAuthorizationConfigCognitoConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 apiportalportal.NewApiportalPortalAuthorizationAuthorizationConfigCognitoConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApiportalPortalAuthorizationAuthorizationConfigCognitoConfigOutputReference
 ```
@@ -2125,7 +2125,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalAuthorizationAuthorizationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 apiportalportal.NewApiportalPortalAuthorizationAuthorizationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApiportalPortalAuthorizationAuthorizationConfigOutputReference
 ```
@@ -2445,7 +2445,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalAuthorizationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 apiportalportal.NewApiportalPortalAuthorizationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApiportalPortalAuthorizationOutputReference
 ```
@@ -2751,7 +2751,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalEndpointConfigurationAcmManagedOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 apiportalportal.NewApiportalPortalEndpointConfigurationAcmManagedOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApiportalPortalEndpointConfigurationAcmManagedOutputReference
 ```
@@ -3058,7 +3058,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalEndpointConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 apiportalportal.NewApiportalPortalEndpointConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApiportalPortalEndpointConfigurationOutputReference
 ```
@@ -3422,7 +3422,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalPortalContentOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 apiportalportal.NewApiportalPortalPortalContentOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApiportalPortalPortalContentOutputReference
 ```
@@ -3757,7 +3757,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalPortalContentThemeCustomColorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 apiportalportal.NewApiportalPortalPortalContentThemeCustomColorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApiportalPortalPortalContentThemeCustomColorsOutputReference
 ```
@@ -4138,7 +4138,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalPortalContentThemeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 apiportalportal.NewApiportalPortalPortalContentThemeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApiportalPortalPortalContentThemeOutputReference
 ```
@@ -4433,7 +4433,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalStatusExceptionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 apiportalportal.NewApiportalPortalStatusExceptionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApiportalPortalStatusExceptionOutputReference
 ```
@@ -4704,7 +4704,7 @@ func InternalValue() ApiportalPortalStatusException
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 apiportalportal.NewApiportalPortalTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApiportalPortalTagsList
 ```
@@ -4864,7 +4864,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalPortal.ApiportalPortalTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalportal"
 
 apiportalportal.NewApiportalPortalTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApiportalPortalTagsOutputReference
 ```

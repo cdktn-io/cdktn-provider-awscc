@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLocationPlaceIndices.DataAwsccLocationPlaceIndices.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationplaceindices"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationplaceindices"
 
 dataawscclocationplaceindices.NewDataAwsccLocationPlaceIndices(scope Construct, id *string, config DataAwsccLocationPlaceIndicesConfig) DataAwsccLocationPlaceIndices
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLocationPlaceIndices.DataAwsccLocationPlaceIndices.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationplaceindices"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationplaceindices"
 
 dataawscclocationplaceindices.DataAwsccLocationPlaceIndices_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLocationPlaceIndices.DataAwsccLocationPlaceIndices.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationplaceindices"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationplaceindices"
 
 dataawscclocationplaceindices.DataAwsccLocationPlaceIndices_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclocationplaceindices.DataAwsccLocationPlaceIndices_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLocationPlaceIndices.DataAwsccLocationPlaceIndices.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationplaceindices"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationplaceindices"
 
 dataawscclocationplaceindices.DataAwsccLocationPlaceIndices_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclocationplaceindices.DataAwsccLocationPlaceIndices_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLocationPlaceIndices.DataAwsccLocationPlaceIndices.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationplaceindices"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationplaceindices"
 
 dataawscclocationplaceindices.DataAwsccLocationPlaceIndices_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLocationPlaceIndices.DataAwsccLocationPlaceIndicesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationplaceindices"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationplaceindices"
 
 &dataawscclocationplaceindices.DataAwsccLocationPlaceIndicesConfig {
 	Connection: interface{},

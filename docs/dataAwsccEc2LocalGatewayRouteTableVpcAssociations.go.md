@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayRouteTableVpcAssociations.DataAwsccEc2LocalGatewayRouteTableVpcAssociations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayroutetablevpcassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayroutetablevpcassociations"
 
 dataawsccec2localgatewayroutetablevpcassociations.NewDataAwsccEc2LocalGatewayRouteTableVpcAssociations(scope Construct, id *string, config DataAwsccEc2LocalGatewayRouteTableVpcAssociationsConfig) DataAwsccEc2LocalGatewayRouteTableVpcAssociations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayRouteTableVpcAssociations.DataAwsccEc2LocalGatewayRouteTableVpcAssociations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayroutetablevpcassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayroutetablevpcassociations"
 
 dataawsccec2localgatewayroutetablevpcassociations.DataAwsccEc2LocalGatewayRouteTableVpcAssociations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayRouteTableVpcAssociations.DataAwsccEc2LocalGatewayRouteTableVpcAssociations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayroutetablevpcassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayroutetablevpcassociations"
 
 dataawsccec2localgatewayroutetablevpcassociations.DataAwsccEc2LocalGatewayRouteTableVpcAssociations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2localgatewayroutetablevpcassociations.DataAwsccEc2LocalGatewayRouteT
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayRouteTableVpcAssociations.DataAwsccEc2LocalGatewayRouteTableVpcAssociations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayroutetablevpcassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayroutetablevpcassociations"
 
 dataawsccec2localgatewayroutetablevpcassociations.DataAwsccEc2LocalGatewayRouteTableVpcAssociations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2localgatewayroutetablevpcassociations.DataAwsccEc2LocalGatewayRouteT
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayRouteTableVpcAssociations.DataAwsccEc2LocalGatewayRouteTableVpcAssociations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayroutetablevpcassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayroutetablevpcassociations"
 
 dataawsccec2localgatewayroutetablevpcassociations.DataAwsccEc2LocalGatewayRouteTableVpcAssociations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayRouteTableVpcAssociations.DataAwsccEc2LocalGatewayRouteTableVpcAssociationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayroutetablevpcassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayroutetablevpcassociations"
 
 &dataawsccec2localgatewayroutetablevpcassociations.DataAwsccEc2LocalGatewayRouteTableVpcAssociationsConfig {
 	Connection: interface{},

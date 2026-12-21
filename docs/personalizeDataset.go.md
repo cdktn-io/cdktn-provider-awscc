@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeDataset.PersonalizeDataset.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedataset"
 
 personalizedataset.NewPersonalizeDataset(scope Construct, id *string, config PersonalizeDatasetConfig) PersonalizeDataset
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.personalizeDataset.PersonalizeDataset.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedataset"
 
 personalizedataset.PersonalizeDataset_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.personalizeDataset.PersonalizeDataset.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedataset"
 
 personalizedataset.PersonalizeDataset_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ personalizedataset.PersonalizeDataset_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.personalizeDataset.PersonalizeDataset.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedataset"
 
 personalizedataset.PersonalizeDataset_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ personalizedataset.PersonalizeDataset_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.personalizeDataset.PersonalizeDataset.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedataset"
 
 personalizedataset.PersonalizeDataset_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -918,7 +918,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.personalizeDataset.PersonalizeDatasetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedataset"
 
 &personalizedataset.PersonalizeDatasetConfig {
 	Connection: interface{},
@@ -932,7 +932,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedataset"
 	DatasetType: *string,
 	Name: *string,
 	SchemaArn: *string,
-	DatasetImportJob: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.personalizeDataset.PersonalizeDatasetDatasetImportJob,
+	DatasetImportJob: github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3.personalizeDataset.PersonalizeDatasetDatasetImportJob,
 	Tags: interface{},
 }
 ```
@@ -1116,12 +1116,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.personalizeDataset.PersonalizeDatasetDatasetImportJob.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedataset"
 
 &personalizedataset.PersonalizeDatasetDatasetImportJob {
 	DatasetArn: *string,
 	DatasetImportJobArn: *string,
-	DataSource: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.personalizeDataset.PersonalizeDatasetDatasetImportJobDataSource,
+	DataSource: github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3.personalizeDataset.PersonalizeDatasetDatasetImportJobDataSource,
 	JobName: *string,
 	RoleArn: *string,
 }
@@ -1214,7 +1214,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.personalizeDataset.PersonalizeDatasetDatasetImportJobDataSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedataset"
 
 &personalizedataset.PersonalizeDatasetDatasetImportJobDataSource {
 	DataLocation: *string,
@@ -1248,7 +1248,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.personalizeDataset.PersonalizeDatasetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedataset"
 
 &personalizedataset.PersonalizeDatasetTags {
 	Key: *string,
@@ -1296,7 +1296,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeDataset.PersonalizeDatasetDatasetImportJobDataSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedataset"
 
 personalizedataset.NewPersonalizeDatasetDatasetImportJobDataSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PersonalizeDatasetDatasetImportJobDataSourceOutputReference
 ```
@@ -1574,7 +1574,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeDataset.PersonalizeDatasetDatasetImportJobOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedataset"
 
 personalizedataset.NewPersonalizeDatasetDatasetImportJobOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PersonalizeDatasetDatasetImportJobOutputReference
 ```
@@ -1981,7 +1981,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeDataset.PersonalizeDatasetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedataset"
 
 personalizedataset.NewPersonalizeDatasetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) PersonalizeDatasetTagsList
 ```
@@ -2141,7 +2141,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeDataset.PersonalizeDatasetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedataset"
 
 personalizedataset.NewPersonalizeDatasetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) PersonalizeDatasetTagsOutputReference
 ```

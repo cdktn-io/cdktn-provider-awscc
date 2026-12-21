@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCleanroomsmlConfiguredModelAlgorithms.DataAwsccCleanroomsmlConfiguredModelAlgorithms.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccleanroomsmlconfiguredmodelalgorithms"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/dataawscccleanroomsmlconfiguredmodelalgorithms"
 
 dataawscccleanroomsmlconfiguredmodelalgorithms.NewDataAwsccCleanroomsmlConfiguredModelAlgorithms(scope Construct, id *string, config DataAwsccCleanroomsmlConfiguredModelAlgorithmsConfig) DataAwsccCleanroomsmlConfiguredModelAlgorithms
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCleanroomsmlConfiguredModelAlgorithms.DataAwsccCleanroomsmlConfiguredModelAlgorithms.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccleanroomsmlconfiguredmodelalgorithms"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/dataawscccleanroomsmlconfiguredmodelalgorithms"
 
 dataawscccleanroomsmlconfiguredmodelalgorithms.DataAwsccCleanroomsmlConfiguredModelAlgorithms_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCleanroomsmlConfiguredModelAlgorithms.DataAwsccCleanroomsmlConfiguredModelAlgorithms.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccleanroomsmlconfiguredmodelalgorithms"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/dataawscccleanroomsmlconfiguredmodelalgorithms"
 
 dataawscccleanroomsmlconfiguredmodelalgorithms.DataAwsccCleanroomsmlConfiguredModelAlgorithms_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccleanroomsmlconfiguredmodelalgorithms.DataAwsccCleanroomsmlConfiguredMo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCleanroomsmlConfiguredModelAlgorithms.DataAwsccCleanroomsmlConfiguredModelAlgorithms.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccleanroomsmlconfiguredmodelalgorithms"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/dataawscccleanroomsmlconfiguredmodelalgorithms"
 
 dataawscccleanroomsmlconfiguredmodelalgorithms.DataAwsccCleanroomsmlConfiguredModelAlgorithms_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccleanroomsmlconfiguredmodelalgorithms.DataAwsccCleanroomsmlConfiguredMo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCleanroomsmlConfiguredModelAlgorithms.DataAwsccCleanroomsmlConfiguredModelAlgorithms.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccleanroomsmlconfiguredmodelalgorithms"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/dataawscccleanroomsmlconfiguredmodelalgorithms"
 
 dataawscccleanroomsmlconfiguredmodelalgorithms.DataAwsccCleanroomsmlConfiguredModelAlgorithms_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCleanroomsmlConfiguredModelAlgorithms.DataAwsccCleanroomsmlConfiguredModelAlgorithmsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccleanroomsmlconfiguredmodelalgorithms"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/dataawscccleanroomsmlconfiguredmodelalgorithms"
 
 &dataawscccleanroomsmlconfiguredmodelalgorithms.DataAwsccCleanroomsmlConfiguredModelAlgorithmsConfig {
 	Connection: interface{},

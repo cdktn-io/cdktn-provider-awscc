@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.stepfunctionsActivity.StepfunctionsActivity.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsactivity"
 
 stepfunctionsactivity.NewStepfunctionsActivity(scope Construct, id *string, config StepfunctionsActivityConfig) StepfunctionsActivity
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.stepfunctionsActivity.StepfunctionsActivity.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsactivity"
 
 stepfunctionsactivity.StepfunctionsActivity_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.stepfunctionsActivity.StepfunctionsActivity.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsactivity"
 
 stepfunctionsactivity.StepfunctionsActivity_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ stepfunctionsactivity.StepfunctionsActivity_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.stepfunctionsActivity.StepfunctionsActivity.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsactivity"
 
 stepfunctionsactivity.StepfunctionsActivity_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ stepfunctionsactivity.StepfunctionsActivity_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.stepfunctionsActivity.StepfunctionsActivity.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsactivity"
 
 stepfunctionsactivity.StepfunctionsActivity_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -852,7 +852,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.stepfunctionsActivity.StepfunctionsActivityConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsactivity"
 
 &stepfunctionsactivity.StepfunctionsActivityConfig {
 	Connection: interface{},
@@ -863,7 +863,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsactivi
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Name: *string,
-	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.stepfunctionsActivity.StepfunctionsActivityEncryptionConfiguration,
+	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3.stepfunctionsActivity.StepfunctionsActivityEncryptionConfiguration,
 	Tags: interface{},
 }
 ```
@@ -996,7 +996,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.stepfunctionsActivity.StepfunctionsActivityEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsactivity"
 
 &stepfunctionsactivity.StepfunctionsActivityEncryptionConfiguration {
 	KmsDataKeyReusePeriodSeconds: *f64,
@@ -1056,7 +1056,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.stepfunctionsActivity.StepfunctionsActivityTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsactivity"
 
 &stepfunctionsactivity.StepfunctionsActivityTags {
 	Key: *string,
@@ -1104,7 +1104,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.stepfunctionsActivity.StepfunctionsActivityEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsactivity"
 
 stepfunctionsactivity.NewStepfunctionsActivityEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) StepfunctionsActivityEncryptionConfigurationOutputReference
 ```
@@ -1440,7 +1440,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.stepfunctionsActivity.StepfunctionsActivityTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsactivity"
 
 stepfunctionsactivity.NewStepfunctionsActivityTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) StepfunctionsActivityTagsList
 ```
@@ -1600,7 +1600,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.stepfunctionsActivity.StepfunctionsActivityTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsactivity"
 
 stepfunctionsactivity.NewStepfunctionsActivityTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) StepfunctionsActivityTagsOutputReference
 ```

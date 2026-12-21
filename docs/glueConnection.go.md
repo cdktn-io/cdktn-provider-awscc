@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnection.GlueConnection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 glueconnection.NewGlueConnection(scope Construct, id *string, config GlueConnectionConfig) GlueConnection
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.glueConnection.GlueConnection.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 glueconnection.GlueConnection_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.glueConnection.GlueConnection.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 glueconnection.GlueConnection_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ glueconnection.GlueConnection_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.glueConnection.GlueConnection.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 glueconnection.GlueConnection_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ glueconnection.GlueConnection_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.glueConnection.GlueConnection.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 glueconnection.GlueConnection_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -832,7 +832,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 &glueconnection.GlueConnectionConfig {
 	Connection: interface{},
@@ -843,7 +843,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	CatalogId: *string,
-	ConnectionInput: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueConnection.GlueConnectionConnectionInput,
+	ConnectionInput: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueConnection.GlueConnectionConnectionInput,
 	Tags: *string,
 }
 ```
@@ -984,17 +984,17 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInput.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 &glueconnection.GlueConnectionConnectionInput {
 	ConnectionType: *string,
 	AthenaProperties: *string,
-	AuthenticationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueConnection.GlueConnectionConnectionInputAuthenticationConfiguration,
+	AuthenticationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueConnection.GlueConnectionConnectionInputAuthenticationConfiguration,
 	ConnectionProperties: *string,
 	Description: *string,
 	MatchCriteria: *[]*string,
 	Name: *string,
-	PhysicalConnectionRequirements: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueConnection.GlueConnectionConnectionInputPhysicalConnectionRequirements,
+	PhysicalConnectionRequirements: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueConnection.GlueConnectionConnectionInputPhysicalConnectionRequirements,
 	PythonProperties: *string,
 	SparkProperties: *string,
 	ValidateCredentials: interface{},
@@ -1192,14 +1192,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 &glueconnection.GlueConnectionConnectionInputAuthenticationConfiguration {
 	AuthenticationType: *string,
-	BasicAuthenticationCredentials: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationBasicAuthenticationCredentials,
+	BasicAuthenticationCredentials: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationBasicAuthenticationCredentials,
 	CustomAuthenticationCredentials: *string,
 	KmsKeyArn: *string,
-	OAuth2Properties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2Properties,
+	OAuth2Properties: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2Properties,
 	SecretArn: *string,
 }
 ```
@@ -1306,7 +1306,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationBasicAuthenticationCredentials.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 &glueconnection.GlueConnectionConnectionInputAuthenticationConfigurationBasicAuthenticationCredentials {
 	Password: *string,
@@ -1356,12 +1356,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2Properties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 &glueconnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2Properties {
-	AuthorizationCodeProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties,
-	OAuth2ClientApplication: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplication,
-	OAuth2Credentials: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2Credentials,
+	AuthorizationCodeProperties: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties,
+	OAuth2ClientApplication: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplication,
+	OAuth2Credentials: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2Credentials,
 	OAuth2GrantType: *string,
 	TokenUrl: *string,
 	TokenUrlParametersMap: *string,
@@ -1470,7 +1470,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 &glueconnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties {
 	AuthorizationCode: *string,
@@ -1520,7 +1520,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 &glueconnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplication {
 	AwsManagedClientApplicationReference: *string,
@@ -1570,7 +1570,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2Credentials.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 &glueconnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2Credentials {
 	AccessToken: *string,
@@ -1652,7 +1652,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputPhysicalConnectionRequirements.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 &glueconnection.GlueConnectionConnectionInputPhysicalConnectionRequirements {
 	AvailabilityZone: *string,
@@ -1720,7 +1720,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationBasicAuthenticationCredentialsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 glueconnection.NewGlueConnectionConnectionInputAuthenticationConfigurationBasicAuthenticationCredentialsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueConnectionConnectionInputAuthenticationConfigurationBasicAuthenticationCredentialsOutputReference
 ```
@@ -2027,7 +2027,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 glueconnection.NewGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesOutputReference
 ```
@@ -2334,7 +2334,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplicationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 glueconnection.NewGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplicationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplicationOutputReference
 ```
@@ -2641,7 +2641,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2CredentialsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 glueconnection.NewGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2CredentialsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2CredentialsOutputReference
 ```
@@ -3006,7 +3006,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 glueconnection.NewGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOutputReference
 ```
@@ -3468,7 +3468,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 glueconnection.NewGlueConnectionConnectionInputAuthenticationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueConnectionConnectionInputAuthenticationConfigurationOutputReference
 ```
@@ -3917,7 +3917,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 glueconnection.NewGlueConnectionConnectionInputOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueConnectionConnectionInputOutputReference
 ```
@@ -4533,7 +4533,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputPhysicalConnectionRequirementsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 
 glueconnection.NewGlueConnectionConnectionInputPhysicalConnectionRequirementsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueConnectionConnectionInputPhysicalConnectionRequirementsOutputReference
 ```

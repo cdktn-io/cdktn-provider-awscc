@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDirectconnectPrivateVirtualInterface.DataAwsccDirectconnectPrivateVirtualInterface.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectprivatevirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectprivatevirtualinterface"
 
 dataawsccdirectconnectprivatevirtualinterface.NewDataAwsccDirectconnectPrivateVirtualInterface(scope Construct, id *string, config DataAwsccDirectconnectPrivateVirtualInterfaceConfig) DataAwsccDirectconnectPrivateVirtualInterface
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDirectconnectPrivateVirtualInterface.DataAwsccDirectconnectPrivateVirtualInterface.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectprivatevirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectprivatevirtualinterface"
 
 dataawsccdirectconnectprivatevirtualinterface.DataAwsccDirectconnectPrivateVirtualInterface_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDirectconnectPrivateVirtualInterface.DataAwsccDirectconnectPrivateVirtualInterface.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectprivatevirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectprivatevirtualinterface"
 
 dataawsccdirectconnectprivatevirtualinterface.DataAwsccDirectconnectPrivateVirtualInterface_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdirectconnectprivatevirtualinterface.DataAwsccDirectconnectPrivateVirtu
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDirectconnectPrivateVirtualInterface.DataAwsccDirectconnectPrivateVirtualInterface.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectprivatevirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectprivatevirtualinterface"
 
 dataawsccdirectconnectprivatevirtualinterface.DataAwsccDirectconnectPrivateVirtualInterface_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdirectconnectprivatevirtualinterface.DataAwsccDirectconnectPrivateVirtu
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDirectconnectPrivateVirtualInterface.DataAwsccDirectconnectPrivateVirtualInterface.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectprivatevirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectprivatevirtualinterface"
 
 dataawsccdirectconnectprivatevirtualinterface.DataAwsccDirectconnectPrivateVirtualInterface_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -765,7 +765,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDirectconnectPrivateVirtualInterface.DataAwsccDirectconnectPrivateVirtualInterfaceBgpPeers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectprivatevirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectprivatevirtualinterface"
 
 &dataawsccdirectconnectprivatevirtualinterface.DataAwsccDirectconnectPrivateVirtualInterfaceBgpPeers {
 
@@ -778,7 +778,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconn
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDirectconnectPrivateVirtualInterface.DataAwsccDirectconnectPrivateVirtualInterfaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectprivatevirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectprivatevirtualinterface"
 
 &dataawsccdirectconnectprivatevirtualinterface.DataAwsccDirectconnectPrivateVirtualInterfaceConfig {
 	Connection: interface{},
@@ -899,7 +899,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDirectconnectPrivateVirtualInterface.DataAwsccDirectconnectPrivateVirtualInterfaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectprivatevirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectprivatevirtualinterface"
 
 &dataawsccdirectconnectprivatevirtualinterface.DataAwsccDirectconnectPrivateVirtualInterfaceTags {
 
@@ -914,7 +914,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconn
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDirectconnectPrivateVirtualInterface.DataAwsccDirectconnectPrivateVirtualInterfaceBgpPeersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectprivatevirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectprivatevirtualinterface"
 
 dataawsccdirectconnectprivatevirtualinterface.NewDataAwsccDirectconnectPrivateVirtualInterfaceBgpPeersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDirectconnectPrivateVirtualInterfaceBgpPeersList
 ```
@@ -1063,7 +1063,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDirectconnectPrivateVirtualInterface.DataAwsccDirectconnectPrivateVirtualInterfaceBgpPeersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectprivatevirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectprivatevirtualinterface"
 
 dataawsccdirectconnectprivatevirtualinterface.NewDataAwsccDirectconnectPrivateVirtualInterfaceBgpPeersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDirectconnectPrivateVirtualInterfaceBgpPeersOutputReference
 ```
@@ -1396,7 +1396,7 @@ func InternalValue() DataAwsccDirectconnectPrivateVirtualInterfaceBgpPeers
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDirectconnectPrivateVirtualInterface.DataAwsccDirectconnectPrivateVirtualInterfaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectprivatevirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectprivatevirtualinterface"
 
 dataawsccdirectconnectprivatevirtualinterface.NewDataAwsccDirectconnectPrivateVirtualInterfaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDirectconnectPrivateVirtualInterfaceTagsList
 ```
@@ -1545,7 +1545,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDirectconnectPrivateVirtualInterface.DataAwsccDirectconnectPrivateVirtualInterfaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectprivatevirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectprivatevirtualinterface"
 
 dataawsccdirectconnectprivatevirtualinterface.NewDataAwsccDirectconnectPrivateVirtualInterfaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDirectconnectPrivateVirtualInterfaceTagsOutputReference
 ```

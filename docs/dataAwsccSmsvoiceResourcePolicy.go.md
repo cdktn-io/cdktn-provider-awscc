@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSmsvoiceResourcePolicy.DataAwsccSmsvoiceResourcePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceresourcepolicy"
 
 dataawsccsmsvoiceresourcepolicy.NewDataAwsccSmsvoiceResourcePolicy(scope Construct, id *string, config DataAwsccSmsvoiceResourcePolicyConfig) DataAwsccSmsvoiceResourcePolicy
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSmsvoiceResourcePolicy.DataAwsccSmsvoiceResourcePolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceresourcepolicy"
 
 dataawsccsmsvoiceresourcepolicy.DataAwsccSmsvoiceResourcePolicy_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSmsvoiceResourcePolicy.DataAwsccSmsvoiceResourcePolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceresourcepolicy"
 
 dataawsccsmsvoiceresourcepolicy.DataAwsccSmsvoiceResourcePolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsmsvoiceresourcepolicy.DataAwsccSmsvoiceResourcePolicy_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSmsvoiceResourcePolicy.DataAwsccSmsvoiceResourcePolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceresourcepolicy"
 
 dataawsccsmsvoiceresourcepolicy.DataAwsccSmsvoiceResourcePolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsmsvoiceresourcepolicy.DataAwsccSmsvoiceResourcePolicy_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSmsvoiceResourcePolicy.DataAwsccSmsvoiceResourcePolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceresourcepolicy"
 
 dataawsccsmsvoiceresourcepolicy.DataAwsccSmsvoiceResourcePolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -644,7 +644,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSmsvoiceResourcePolicy.DataAwsccSmsvoiceResourcePolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceresourcepolicy"
 
 &dataawsccsmsvoiceresourcepolicy.DataAwsccSmsvoiceResourcePolicyConfig {
 	Connection: interface{},

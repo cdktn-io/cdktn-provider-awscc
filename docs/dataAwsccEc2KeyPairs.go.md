@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2KeyPairs.DataAwsccEc2KeyPairs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2keypairs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2keypairs"
 
 dataawsccec2keypairs.NewDataAwsccEc2KeyPairs(scope Construct, id *string, config DataAwsccEc2KeyPairsConfig) DataAwsccEc2KeyPairs
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2KeyPairs.DataAwsccEc2KeyPairs.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2keypairs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2keypairs"
 
 dataawsccec2keypairs.DataAwsccEc2KeyPairs_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2KeyPairs.DataAwsccEc2KeyPairs.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2keypairs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2keypairs"
 
 dataawsccec2keypairs.DataAwsccEc2KeyPairs_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2keypairs.DataAwsccEc2KeyPairs_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2KeyPairs.DataAwsccEc2KeyPairs.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2keypairs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2keypairs"
 
 dataawsccec2keypairs.DataAwsccEc2KeyPairs_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2keypairs.DataAwsccEc2KeyPairs_IsTerraformDataSource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2KeyPairs.DataAwsccEc2KeyPairs.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2keypairs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2keypairs"
 
 dataawsccec2keypairs.DataAwsccEc2KeyPairs_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2KeyPairs.DataAwsccEc2KeyPairsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2keypairs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2keypairs"
 
 &dataawsccec2keypairs.DataAwsccEc2KeyPairsConfig {
 	Connection: interface{},

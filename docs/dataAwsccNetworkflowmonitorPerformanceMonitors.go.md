@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorPerformanceMonitors.DataAwsccNetworkflowmonitorPerformanceMonitors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorperformancemonitors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorperformancemonitors"
 
 dataawsccnetworkflowmonitorperformancemonitors.NewDataAwsccNetworkflowmonitorPerformanceMonitors(scope Construct, id *string, config DataAwsccNetworkflowmonitorPerformanceMonitorsConfig) DataAwsccNetworkflowmonitorPerformanceMonitors
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorPerformanceMonitors.DataAwsccNetworkflowmonitorPerformanceMonitors.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorperformancemonitors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorperformancemonitors"
 
 dataawsccnetworkflowmonitorperformancemonitors.DataAwsccNetworkflowmonitorPerformanceMonitors_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorPerformanceMonitors.DataAwsccNetworkflowmonitorPerformanceMonitors.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorperformancemonitors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorperformancemonitors"
 
 dataawsccnetworkflowmonitorperformancemonitors.DataAwsccNetworkflowmonitorPerformanceMonitors_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccnetworkflowmonitorperformancemonitors.DataAwsccNetworkflowmonitorPerfor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorPerformanceMonitors.DataAwsccNetworkflowmonitorPerformanceMonitors.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorperformancemonitors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorperformancemonitors"
 
 dataawsccnetworkflowmonitorperformancemonitors.DataAwsccNetworkflowmonitorPerformanceMonitors_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccnetworkflowmonitorperformancemonitors.DataAwsccNetworkflowmonitorPerfor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorPerformanceMonitors.DataAwsccNetworkflowmonitorPerformanceMonitors.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorperformancemonitors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorperformancemonitors"
 
 dataawsccnetworkflowmonitorperformancemonitors.DataAwsccNetworkflowmonitorPerformanceMonitors_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorPerformanceMonitors.DataAwsccNetworkflowmonitorPerformanceMonitorsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorperformancemonitors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorperformancemonitors"
 
 &dataawsccnetworkflowmonitorperformancemonitors.DataAwsccNetworkflowmonitorPerformanceMonitorsConfig {
 	Connection: interface{},

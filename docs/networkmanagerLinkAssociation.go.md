@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerLinkAssociation.NetworkmanagerLinkAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagerlinkassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagerlinkassociation"
 
 networkmanagerlinkassociation.NewNetworkmanagerLinkAssociation(scope Construct, id *string, config NetworkmanagerLinkAssociationConfig) NetworkmanagerLinkAssociation
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.networkmanagerLinkAssociation.NetworkmanagerLinkAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagerlinkassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagerlinkassociation"
 
 networkmanagerlinkassociation.NetworkmanagerLinkAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.networkmanagerLinkAssociation.NetworkmanagerLinkAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagerlinkassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagerlinkassociation"
 
 networkmanagerlinkassociation.NetworkmanagerLinkAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ networkmanagerlinkassociation.NetworkmanagerLinkAssociation_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.networkmanagerLinkAssociation.NetworkmanagerLinkAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagerlinkassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagerlinkassociation"
 
 networkmanagerlinkassociation.NetworkmanagerLinkAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ networkmanagerlinkassociation.NetworkmanagerLinkAssociation_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.networkmanagerLinkAssociation.NetworkmanagerLinkAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagerlinkassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagerlinkassociation"
 
 networkmanagerlinkassociation.NetworkmanagerLinkAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -801,7 +801,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkmanagerLinkAssociation.NetworkmanagerLinkAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagerlinkassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagerlinkassociation"
 
 &networkmanagerlinkassociation.NetworkmanagerLinkAssociationConfig {
 	Connection: interface{},

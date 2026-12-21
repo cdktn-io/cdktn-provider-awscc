@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerArchive.SesMailManagerArchive.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanagerarchive"
 
 sesmailmanagerarchive.NewSesMailManagerArchive(scope Construct, id *string, config SesMailManagerArchiveConfig) SesMailManagerArchive
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sesMailManagerArchive.SesMailManagerArchive.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanagerarchive"
 
 sesmailmanagerarchive.SesMailManagerArchive_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sesMailManagerArchive.SesMailManagerArchive.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanagerarchive"
 
 sesmailmanagerarchive.SesMailManagerArchive_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ sesmailmanagerarchive.SesMailManagerArchive_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sesMailManagerArchive.SesMailManagerArchive.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanagerarchive"
 
 sesmailmanagerarchive.SesMailManagerArchive_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ sesmailmanagerarchive.SesMailManagerArchive_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sesMailManagerArchive.SesMailManagerArchive.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanagerarchive"
 
 sesmailmanagerarchive.SesMailManagerArchive_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -910,7 +910,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesMailManagerArchive.SesMailManagerArchiveConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanagerarchive"
 
 &sesmailmanagerarchive.SesMailManagerArchiveConfig {
 	Connection: interface{},
@@ -922,7 +922,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanagerarchi
 	Provisioners: *[]interface{},
 	ArchiveName: *string,
 	KmsKeyArn: *string,
-	Retention: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesMailManagerArchive.SesMailManagerArchiveRetention,
+	Retention: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesMailManagerArchive.SesMailManagerArchiveRetention,
 	Tags: interface{},
 }
 ```
@@ -1068,7 +1068,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesMailManagerArchive.SesMailManagerArchiveRetention.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanagerarchive"
 
 &sesmailmanagerarchive.SesMailManagerArchiveRetention {
 	RetentionPeriod: *string,
@@ -1100,7 +1100,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesMailManagerArchive.SesMailManagerArchiveTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanagerarchive"
 
 &sesmailmanagerarchive.SesMailManagerArchiveTags {
 	Key: *string,
@@ -1148,7 +1148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerArchive.SesMailManagerArchiveRetentionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanagerarchive"
 
 sesmailmanagerarchive.NewSesMailManagerArchiveRetentionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesMailManagerArchiveRetentionOutputReference
 ```
@@ -1426,7 +1426,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerArchive.SesMailManagerArchiveTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanagerarchive"
 
 sesmailmanagerarchive.NewSesMailManagerArchiveTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SesMailManagerArchiveTagsList
 ```
@@ -1586,7 +1586,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerArchive.SesMailManagerArchiveTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanagerarchive"
 
 sesmailmanagerarchive.NewSesMailManagerArchiveTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SesMailManagerArchiveTagsOutputReference
 ```

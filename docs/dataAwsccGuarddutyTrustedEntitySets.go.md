@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGuarddutyTrustedEntitySets.DataAwsccGuarddutyTrustedEntitySets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutytrustedentitysets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutytrustedentitysets"
 
 dataawsccguarddutytrustedentitysets.NewDataAwsccGuarddutyTrustedEntitySets(scope Construct, id *string, config DataAwsccGuarddutyTrustedEntitySetsConfig) DataAwsccGuarddutyTrustedEntitySets
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGuarddutyTrustedEntitySets.DataAwsccGuarddutyTrustedEntitySets.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutytrustedentitysets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutytrustedentitysets"
 
 dataawsccguarddutytrustedentitysets.DataAwsccGuarddutyTrustedEntitySets_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGuarddutyTrustedEntitySets.DataAwsccGuarddutyTrustedEntitySets.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutytrustedentitysets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutytrustedentitysets"
 
 dataawsccguarddutytrustedentitysets.DataAwsccGuarddutyTrustedEntitySets_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccguarddutytrustedentitysets.DataAwsccGuarddutyTrustedEntitySets_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGuarddutyTrustedEntitySets.DataAwsccGuarddutyTrustedEntitySets.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutytrustedentitysets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutytrustedentitysets"
 
 dataawsccguarddutytrustedentitysets.DataAwsccGuarddutyTrustedEntitySets_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccguarddutytrustedentitysets.DataAwsccGuarddutyTrustedEntitySets_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGuarddutyTrustedEntitySets.DataAwsccGuarddutyTrustedEntitySets.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutytrustedentitysets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutytrustedentitysets"
 
 dataawsccguarddutytrustedentitysets.DataAwsccGuarddutyTrustedEntitySets_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGuarddutyTrustedEntitySets.DataAwsccGuarddutyTrustedEntitySetsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutytrustedentitysets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutytrustedentitysets"
 
 &dataawsccguarddutytrustedentitysets.DataAwsccGuarddutyTrustedEntitySetsConfig {
 	Connection: interface{},

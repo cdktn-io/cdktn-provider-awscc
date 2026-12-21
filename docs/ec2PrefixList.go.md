@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2PrefixList.Ec2PrefixList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2prefixlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2prefixlist"
 
 ec2prefixlist.NewEc2PrefixList(scope Construct, id *string, config Ec2PrefixListConfig) Ec2PrefixList
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2PrefixList.Ec2PrefixList.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2prefixlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2prefixlist"
 
 ec2prefixlist.Ec2PrefixList_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2PrefixList.Ec2PrefixList.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2prefixlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2prefixlist"
 
 ec2prefixlist.Ec2PrefixList_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ ec2prefixlist.Ec2PrefixList_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2PrefixList.Ec2PrefixList.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2prefixlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2prefixlist"
 
 ec2prefixlist.Ec2PrefixList_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ ec2prefixlist.Ec2PrefixList_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2PrefixList.Ec2PrefixList.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2prefixlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2prefixlist"
 
 ec2prefixlist.Ec2PrefixList_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -936,7 +936,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2PrefixList.Ec2PrefixListConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2prefixlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2prefixlist"
 
 &ec2prefixlist.Ec2PrefixListConfig {
 	Connection: interface{},
@@ -1118,7 +1118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2PrefixList.Ec2PrefixListEntries.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2prefixlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2prefixlist"
 
 &ec2prefixlist.Ec2PrefixListEntries {
 	Cidr: *string,
@@ -1164,7 +1164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2PrefixList.Ec2PrefixListTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2prefixlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2prefixlist"
 
 &ec2prefixlist.Ec2PrefixListTags {
 	Key: *string,
@@ -1212,7 +1212,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2PrefixList.Ec2PrefixListEntriesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2prefixlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2prefixlist"
 
 ec2prefixlist.NewEc2PrefixListEntriesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2PrefixListEntriesList
 ```
@@ -1372,7 +1372,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2PrefixList.Ec2PrefixListEntriesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2prefixlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2prefixlist"
 
 ec2prefixlist.NewEc2PrefixListEntriesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2PrefixListEntriesOutputReference
 ```
@@ -1697,7 +1697,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2PrefixList.Ec2PrefixListTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2prefixlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2prefixlist"
 
 ec2prefixlist.NewEc2PrefixListTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2PrefixListTagsList
 ```
@@ -1857,7 +1857,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2PrefixList.Ec2PrefixListTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2prefixlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2prefixlist"
 
 ec2prefixlist.NewEc2PrefixListTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2PrefixListTagsOutputReference
 ```

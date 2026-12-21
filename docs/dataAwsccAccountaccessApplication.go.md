@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAccountaccessApplication.DataAwsccAccountaccessApplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessapplication"
 
 dataawsccaccountaccessapplication.NewDataAwsccAccountaccessApplication(scope Construct, id *string, config DataAwsccAccountaccessApplicationConfig) DataAwsccAccountaccessApplication
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAccountaccessApplication.DataAwsccAccountaccessApplication.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessapplication"
 
 dataawsccaccountaccessapplication.DataAwsccAccountaccessApplication_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAccountaccessApplication.DataAwsccAccountaccessApplication.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessapplication"
 
 dataawsccaccountaccessapplication.DataAwsccAccountaccessApplication_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccaccountaccessapplication.DataAwsccAccountaccessApplication_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAccountaccessApplication.DataAwsccAccountaccessApplication.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessapplication"
 
 dataawsccaccountaccessapplication.DataAwsccAccountaccessApplication_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccaccountaccessapplication.DataAwsccAccountaccessApplication_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAccountaccessApplication.DataAwsccAccountaccessApplication.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessapplication"
 
 dataawsccaccountaccessapplication.DataAwsccAccountaccessApplication_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAccountaccessApplication.DataAwsccAccountaccessApplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessapplication"
 
 &dataawsccaccountaccessapplication.DataAwsccAccountaccessApplicationConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAccountaccessApplication.DataAwsccAccountaccessApplicationIdentitySource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessapplication"
 
 &dataawsccaccountaccessapplication.DataAwsccAccountaccessApplicationIdentitySource {
 
@@ -833,7 +833,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountacc
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAccountaccessApplication.DataAwsccAccountaccessApplicationIdentitySourceIdentityCenter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessapplication"
 
 &dataawsccaccountaccessapplication.DataAwsccAccountaccessApplicationIdentitySourceIdentityCenter {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountacc
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAccountaccessApplication.DataAwsccAccountaccessApplicationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessapplication"
 
 &dataawsccaccountaccessapplication.DataAwsccAccountaccessApplicationTags {
 
@@ -861,7 +861,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountacc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAccountaccessApplication.DataAwsccAccountaccessApplicationIdentitySourceIdentityCenterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessapplication"
 
 dataawsccaccountaccessapplication.NewDataAwsccAccountaccessApplicationIdentitySourceIdentityCenterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAccountaccessApplicationIdentitySourceIdentityCenterOutputReference
 ```
@@ -1132,7 +1132,7 @@ func InternalValue() DataAwsccAccountaccessApplicationIdentitySourceIdentityCent
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAccountaccessApplication.DataAwsccAccountaccessApplicationIdentitySourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessapplication"
 
 dataawsccaccountaccessapplication.NewDataAwsccAccountaccessApplicationIdentitySourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAccountaccessApplicationIdentitySourceOutputReference
 ```
@@ -1392,7 +1392,7 @@ func InternalValue() DataAwsccAccountaccessApplicationIdentitySource
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAccountaccessApplication.DataAwsccAccountaccessApplicationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessapplication"
 
 dataawsccaccountaccessapplication.NewDataAwsccAccountaccessApplicationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAccountaccessApplicationTagsList
 ```
@@ -1541,7 +1541,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAccountaccessApplication.DataAwsccAccountaccessApplicationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessapplication"
 
 dataawsccaccountaccessapplication.NewDataAwsccAccountaccessApplicationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAccountaccessApplicationTagsOutputReference
 ```

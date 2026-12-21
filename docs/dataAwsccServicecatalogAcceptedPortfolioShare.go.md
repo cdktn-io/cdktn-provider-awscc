@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicecatalogAcceptedPortfolioShare.DataAwsccServicecatalogAcceptedPortfolioShare.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogacceptedportfolioshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogacceptedportfolioshare"
 
 dataawsccservicecatalogacceptedportfolioshare.NewDataAwsccServicecatalogAcceptedPortfolioShare(scope Construct, id *string, config DataAwsccServicecatalogAcceptedPortfolioShareConfig) DataAwsccServicecatalogAcceptedPortfolioShare
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccServicecatalogAcceptedPortfolioShare.DataAwsccServicecatalogAcceptedPortfolioShare.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogacceptedportfolioshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogacceptedportfolioshare"
 
 dataawsccservicecatalogacceptedportfolioshare.DataAwsccServicecatalogAcceptedPortfolioShare_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccServicecatalogAcceptedPortfolioShare.DataAwsccServicecatalogAcceptedPortfolioShare.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogacceptedportfolioshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogacceptedportfolioshare"
 
 dataawsccservicecatalogacceptedportfolioshare.DataAwsccServicecatalogAcceptedPortfolioShare_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccservicecatalogacceptedportfolioshare.DataAwsccServicecatalogAcceptedPor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccServicecatalogAcceptedPortfolioShare.DataAwsccServicecatalogAcceptedPortfolioShare.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogacceptedportfolioshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogacceptedportfolioshare"
 
 dataawsccservicecatalogacceptedportfolioshare.DataAwsccServicecatalogAcceptedPortfolioShare_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccservicecatalogacceptedportfolioshare.DataAwsccServicecatalogAcceptedPor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccServicecatalogAcceptedPortfolioShare.DataAwsccServicecatalogAcceptedPortfolioShare.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogacceptedportfolioshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogacceptedportfolioshare"
 
 dataawsccservicecatalogacceptedportfolioshare.DataAwsccServicecatalogAcceptedPortfolioShare_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -644,7 +644,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicecatalogAcceptedPortfolioShare.DataAwsccServicecatalogAcceptedPortfolioShareConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogacceptedportfolioshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogacceptedportfolioshare"
 
 &dataawsccservicecatalogacceptedportfolioshare.DataAwsccServicecatalogAcceptedPortfolioShareConfig {
 	Connection: interface{},

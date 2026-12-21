@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockagentcoreRuntimeEndpoint.BedrockagentcoreRuntimeEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcoreruntimeendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcoreruntimeendpoint"
 
 bedrockagentcoreruntimeendpoint.NewBedrockagentcoreRuntimeEndpoint(scope Construct, id *string, config BedrockagentcoreRuntimeEndpointConfig) BedrockagentcoreRuntimeEndpoint
 ```
@@ -456,7 +456,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.bedrockagentcoreRuntimeEndpoint.BedrockagentcoreRuntimeEndpoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcoreruntimeendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcoreruntimeendpoint"
 
 bedrockagentcoreruntimeendpoint.BedrockagentcoreRuntimeEndpoint_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.bedrockagentcoreRuntimeEndpoint.BedrockagentcoreRuntimeEndpoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcoreruntimeendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcoreruntimeendpoint"
 
 bedrockagentcoreruntimeendpoint.BedrockagentcoreRuntimeEndpoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ bedrockagentcoreruntimeendpoint.BedrockagentcoreRuntimeEndpoint_IsTerraformEleme
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.bedrockagentcoreRuntimeEndpoint.BedrockagentcoreRuntimeEndpoint.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcoreruntimeendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcoreruntimeendpoint"
 
 bedrockagentcoreruntimeendpoint.BedrockagentcoreRuntimeEndpoint_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ bedrockagentcoreruntimeendpoint.BedrockagentcoreRuntimeEndpoint_IsTerraformResou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.bedrockagentcoreRuntimeEndpoint.BedrockagentcoreRuntimeEndpoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcoreruntimeendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcoreruntimeendpoint"
 
 bedrockagentcoreruntimeendpoint.BedrockagentcoreRuntimeEndpoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -965,7 +965,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockagentcoreRuntimeEndpoint.BedrockagentcoreRuntimeEndpointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcoreruntimeendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcoreruntimeendpoint"
 
 &bedrockagentcoreruntimeendpoint.BedrockagentcoreRuntimeEndpointConfig {
 	Connection: interface{},

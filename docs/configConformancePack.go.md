@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConformancePack.ConfigConformancePack.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconformancepack"
 
 configconformancepack.NewConfigConformancePack(scope Construct, id *string, config ConfigConformancePackConfig) ConfigConformancePack
 ```
@@ -563,7 +563,7 @@ func ResetTemplateSsmDocumentDetails()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.configConformancePack.ConfigConformancePack.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconformancepack"
 
 configconformancepack.ConfigConformancePack_IsConstruct(x interface{}) *bool
 ```
@@ -595,7 +595,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.configConformancePack.ConfigConformancePack.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconformancepack"
 
 configconformancepack.ConfigConformancePack_IsTerraformElement(x interface{}) *bool
 ```
@@ -609,7 +609,7 @@ configconformancepack.ConfigConformancePack_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.configConformancePack.ConfigConformancePack.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconformancepack"
 
 configconformancepack.ConfigConformancePack_IsTerraformResource(x interface{}) *bool
 ```
@@ -623,7 +623,7 @@ configconformancepack.ConfigConformancePack_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.configConformancePack.ConfigConformancePack.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconformancepack"
 
 configconformancepack.ConfigConformancePack_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1105,7 +1105,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configConformancePack.ConfigConformancePackConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconformancepack"
 
 &configconformancepack.ConfigConformancePackConfig {
 	Connection: interface{},
@@ -1119,12 +1119,12 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconformancepa
 	ConformancePackInputParameters: interface{},
 	DeliveryS3Bucket: *string,
 	DeliveryS3KeyPrefix: *string,
-	Scope: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.configConformancePack.ConfigConformancePackScope,
-	Source: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.configConformancePack.ConfigConformancePackSource,
+	Scope: github.com/cdktn-io/cdktn-provider-awscc-go/config/v3.configConformancePack.ConfigConformancePackScope,
+	Source: github.com/cdktn-io/cdktn-provider-awscc-go/config/v3.configConformancePack.ConfigConformancePackSource,
 	Tags: interface{},
 	TemplateBody: *string,
 	TemplateS3Uri: *string,
-	TemplateSsmDocumentDetails: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.configConformancePack.ConfigConformancePackTemplateSsmDocumentDetails,
+	TemplateSsmDocumentDetails: github.com/cdktn-io/cdktn-provider-awscc-go/config/v3.configConformancePack.ConfigConformancePackTemplateSsmDocumentDetails,
 }
 ```
 
@@ -1375,7 +1375,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configConformancePack.ConfigConformancePackConformancePackInputParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconformancepack"
 
 &configconformancepack.ConfigConformancePackConformancePackInputParameters {
 	ParameterName: *string,
@@ -1425,7 +1425,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configConformancePack.ConfigConformancePackScope.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconformancepack"
 
 &configconformancepack.ConfigConformancePackScope {
 	TagKey: *string,
@@ -1479,7 +1479,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configConformancePack.ConfigConformancePackSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconformancepack"
 
 &configconformancepack.ConfigConformancePackSource {
 	SourceIdentifier: *string,
@@ -1513,7 +1513,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configConformancePack.ConfigConformancePackTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconformancepack"
 
 &configconformancepack.ConfigConformancePackTags {
 	Key: *string,
@@ -1567,7 +1567,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configConformancePack.ConfigConformancePackTemplateSsmDocumentDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconformancepack"
 
 &configconformancepack.ConfigConformancePackTemplateSsmDocumentDetails {
 	DocumentName: *string,
@@ -1615,7 +1615,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConformancePack.ConfigConformancePackConformancePackInputParametersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconformancepack"
 
 configconformancepack.NewConfigConformancePackConformancePackInputParametersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ConfigConformancePackConformancePackInputParametersList
 ```
@@ -1775,7 +1775,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConformancePack.ConfigConformancePackConformancePackInputParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconformancepack"
 
 configconformancepack.NewConfigConformancePackConformancePackInputParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ConfigConformancePackConformancePackInputParametersOutputReference
 ```
@@ -2100,7 +2100,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConformancePack.ConfigConformancePackScopeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconformancepack"
 
 configconformancepack.NewConfigConformancePackScopeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConfigConformancePackScopeOutputReference
 ```
@@ -2407,7 +2407,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConformancePack.ConfigConformancePackSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconformancepack"
 
 configconformancepack.NewConfigConformancePackSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConfigConformancePackSourceOutputReference
 ```
@@ -2685,7 +2685,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConformancePack.ConfigConformancePackTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconformancepack"
 
 configconformancepack.NewConfigConformancePackTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ConfigConformancePackTagsList
 ```
@@ -2845,7 +2845,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConformancePack.ConfigConformancePackTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconformancepack"
 
 configconformancepack.NewConfigConformancePackTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ConfigConformancePackTagsOutputReference
 ```
@@ -3170,7 +3170,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConformancePack.ConfigConformancePackTemplateSsmDocumentDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconformancepack"
 
 configconformancepack.NewConfigConformancePackTemplateSsmDocumentDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConfigConformancePackTemplateSsmDocumentDetailsOutputReference
 ```

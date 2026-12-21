@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectSecurityKey.ConnectSecurityKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectsecuritykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectsecuritykey"
 
 connectsecuritykey.NewConnectSecurityKey(scope Construct, id *string, config ConnectSecurityKeyConfig) ConnectSecurityKey
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.connectSecurityKey.ConnectSecurityKey.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectsecuritykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectsecuritykey"
 
 connectsecuritykey.ConnectSecurityKey_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.connectSecurityKey.ConnectSecurityKey.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectsecuritykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectsecuritykey"
 
 connectsecuritykey.ConnectSecurityKey_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ connectsecuritykey.ConnectSecurityKey_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.connectSecurityKey.ConnectSecurityKey.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectsecuritykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectsecuritykey"
 
 connectsecuritykey.ConnectSecurityKey_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ connectsecuritykey.ConnectSecurityKey_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.connectSecurityKey.ConnectSecurityKey.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectsecuritykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectsecuritykey"
 
 connectsecuritykey.ConnectSecurityKey_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -790,7 +790,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectSecurityKey.ConnectSecurityKeyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectsecuritykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectsecuritykey"
 
 &connectsecuritykey.ConnectSecurityKeyConfig {
 	Connection: interface{},

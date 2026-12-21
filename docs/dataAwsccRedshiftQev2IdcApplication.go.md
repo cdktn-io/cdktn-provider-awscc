@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftQev2IdcApplication.DataAwsccRedshiftQev2IdcApplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftqev2idcapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftqev2idcapplication"
 
 dataawsccredshiftqev2idcapplication.NewDataAwsccRedshiftQev2IdcApplication(scope Construct, id *string, config DataAwsccRedshiftQev2IdcApplicationConfig) DataAwsccRedshiftQev2IdcApplication
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRedshiftQev2IdcApplication.DataAwsccRedshiftQev2IdcApplication.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftqev2idcapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftqev2idcapplication"
 
 dataawsccredshiftqev2idcapplication.DataAwsccRedshiftQev2IdcApplication_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRedshiftQev2IdcApplication.DataAwsccRedshiftQev2IdcApplication.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftqev2idcapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftqev2idcapplication"
 
 dataawsccredshiftqev2idcapplication.DataAwsccRedshiftQev2IdcApplication_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccredshiftqev2idcapplication.DataAwsccRedshiftQev2IdcApplication_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRedshiftQev2IdcApplication.DataAwsccRedshiftQev2IdcApplication.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftqev2idcapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftqev2idcapplication"
 
 dataawsccredshiftqev2idcapplication.DataAwsccRedshiftQev2IdcApplication_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccredshiftqev2idcapplication.DataAwsccRedshiftQev2IdcApplication_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRedshiftQev2IdcApplication.DataAwsccRedshiftQev2IdcApplication.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftqev2idcapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftqev2idcapplication"
 
 dataawsccredshiftqev2idcapplication.DataAwsccRedshiftQev2IdcApplication_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRedshiftQev2IdcApplication.DataAwsccRedshiftQev2IdcApplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftqev2idcapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftqev2idcapplication"
 
 &dataawsccredshiftqev2idcapplication.DataAwsccRedshiftQev2IdcApplicationConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRedshiftQev2IdcApplication.DataAwsccRedshiftQev2IdcApplicationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftqev2idcapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftqev2idcapplication"
 
 &dataawsccredshiftqev2idcapplication.DataAwsccRedshiftQev2IdcApplicationTags {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftqe
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftQev2IdcApplication.DataAwsccRedshiftQev2IdcApplicationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftqev2idcapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftqev2idcapplication"
 
 dataawsccredshiftqev2idcapplication.NewDataAwsccRedshiftQev2IdcApplicationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRedshiftQev2IdcApplicationTagsList
 ```
@@ -984,7 +984,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftQev2IdcApplication.DataAwsccRedshiftQev2IdcApplicationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftqev2idcapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftqev2idcapplication"
 
 dataawsccredshiftqev2idcapplication.NewDataAwsccRedshiftQev2IdcApplicationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRedshiftQev2IdcApplicationTagsOutputReference
 ```

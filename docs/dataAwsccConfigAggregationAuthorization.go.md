@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigAggregationAuthorization.DataAwsccConfigAggregationAuthorization.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigaggregationauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigaggregationauthorization"
 
 dataawsccconfigaggregationauthorization.NewDataAwsccConfigAggregationAuthorization(scope Construct, id *string, config DataAwsccConfigAggregationAuthorizationConfig) DataAwsccConfigAggregationAuthorization
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConfigAggregationAuthorization.DataAwsccConfigAggregationAuthorization.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigaggregationauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigaggregationauthorization"
 
 dataawsccconfigaggregationauthorization.DataAwsccConfigAggregationAuthorization_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConfigAggregationAuthorization.DataAwsccConfigAggregationAuthorization.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigaggregationauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigaggregationauthorization"
 
 dataawsccconfigaggregationauthorization.DataAwsccConfigAggregationAuthorization_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconfigaggregationauthorization.DataAwsccConfigAggregationAuthorization_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConfigAggregationAuthorization.DataAwsccConfigAggregationAuthorization.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigaggregationauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigaggregationauthorization"
 
 dataawsccconfigaggregationauthorization.DataAwsccConfigAggregationAuthorization_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconfigaggregationauthorization.DataAwsccConfigAggregationAuthorization_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConfigAggregationAuthorization.DataAwsccConfigAggregationAuthorization.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigaggregationauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigaggregationauthorization"
 
 dataawsccconfigaggregationauthorization.DataAwsccConfigAggregationAuthorization_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigAggregationAuthorization.DataAwsccConfigAggregationAuthorizationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigaggregationauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigaggregationauthorization"
 
 &dataawsccconfigaggregationauthorization.DataAwsccConfigAggregationAuthorizationConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigAggregationAuthorization.DataAwsccConfigAggregationAuthorizationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigaggregationauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigaggregationauthorization"
 
 &dataawsccconfigaggregationauthorization.DataAwsccConfigAggregationAuthorizationTags {
 
@@ -802,7 +802,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigaggr
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigAggregationAuthorization.DataAwsccConfigAggregationAuthorizationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigaggregationauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigaggregationauthorization"
 
 dataawsccconfigaggregationauthorization.NewDataAwsccConfigAggregationAuthorizationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccConfigAggregationAuthorizationTagsList
 ```
@@ -951,7 +951,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigAggregationAuthorization.DataAwsccConfigAggregationAuthorizationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigaggregationauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigaggregationauthorization"
 
 dataawsccconfigaggregationauthorization.NewDataAwsccConfigAggregationAuthorizationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccConfigAggregationAuthorizationTagsOutputReference
 ```

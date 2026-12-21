@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IPv4Pool.DataAwsccEc2IPv4Pool.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipv4pool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipv4pool"
 
 dataawsccec2ipv4pool.NewDataAwsccEc2IPv4Pool(scope Construct, id *string, config DataAwsccEc2IPv4PoolConfig) DataAwsccEc2IPv4Pool
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2IPv4Pool.DataAwsccEc2IPv4Pool.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipv4pool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipv4pool"
 
 dataawsccec2ipv4pool.DataAwsccEc2IPv4Pool_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2IPv4Pool.DataAwsccEc2IPv4Pool.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipv4pool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipv4pool"
 
 dataawsccec2ipv4pool.DataAwsccEc2IPv4Pool_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2ipv4pool.DataAwsccEc2IPv4Pool_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2IPv4Pool.DataAwsccEc2IPv4Pool.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipv4pool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipv4pool"
 
 dataawsccec2ipv4pool.DataAwsccEc2IPv4Pool_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2ipv4pool.DataAwsccEc2IPv4Pool_IsTerraformDataSource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2IPv4Pool.DataAwsccEc2IPv4Pool.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipv4pool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipv4pool"
 
 dataawsccec2ipv4pool.DataAwsccEc2IPv4Pool_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2IPv4Pool.DataAwsccEc2IPv4PoolConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipv4pool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipv4pool"
 
 &dataawsccec2ipv4pool.DataAwsccEc2IPv4PoolConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2IPv4Pool.DataAwsccEc2IPv4PoolTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipv4pool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipv4pool"
 
 &dataawsccec2ipv4pool.DataAwsccEc2IPv4PoolTags {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipv4poo
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IPv4Pool.DataAwsccEc2IPv4PoolTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipv4pool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipv4pool"
 
 dataawsccec2ipv4pool.NewDataAwsccEc2IPv4PoolTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2IPv4PoolTagsList
 ```
@@ -984,7 +984,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IPv4Pool.DataAwsccEc2IPv4PoolTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipv4pool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipv4pool"
 
 dataawsccec2ipv4pool.NewDataAwsccEc2IPv4PoolTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2IPv4PoolTagsOutputReference
 ```

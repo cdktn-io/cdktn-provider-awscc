@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3VectorsIndex.DataAwsccS3VectorsIndex.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsindex"
 
 dataawsccs3vectorsindex.NewDataAwsccS3VectorsIndex(scope Construct, id *string, config DataAwsccS3VectorsIndexConfig) DataAwsccS3VectorsIndex
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccS3VectorsIndex.DataAwsccS3VectorsIndex.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsindex"
 
 dataawsccs3vectorsindex.DataAwsccS3VectorsIndex_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccS3VectorsIndex.DataAwsccS3VectorsIndex.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsindex"
 
 dataawsccs3vectorsindex.DataAwsccS3VectorsIndex_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccs3vectorsindex.DataAwsccS3VectorsIndex_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccS3VectorsIndex.DataAwsccS3VectorsIndex.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsindex"
 
 dataawsccs3vectorsindex.DataAwsccS3VectorsIndex_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccs3vectorsindex.DataAwsccS3VectorsIndex_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccS3VectorsIndex.DataAwsccS3VectorsIndex.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsindex"
 
 dataawsccs3vectorsindex.DataAwsccS3VectorsIndex_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3VectorsIndex.DataAwsccS3VectorsIndexConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsindex"
 
 &dataawsccs3vectorsindex.DataAwsccS3VectorsIndexConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3VectorsIndex.DataAwsccS3VectorsIndexEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsindex"
 
 &dataawsccs3vectorsindex.DataAwsccS3VectorsIndexEncryptionConfiguration {
 
@@ -877,7 +877,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3VectorsIndex.DataAwsccS3VectorsIndexMetadataConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsindex"
 
 &dataawsccs3vectorsindex.DataAwsccS3VectorsIndexMetadataConfiguration {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3VectorsIndex.DataAwsccS3VectorsIndexMetadataConfigurationTextSearchConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsindex"
 
 &dataawsccs3vectorsindex.DataAwsccS3VectorsIndexMetadataConfigurationTextSearchConfigurations {
 
@@ -903,7 +903,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3VectorsIndex.DataAwsccS3VectorsIndexTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsindex"
 
 &dataawsccs3vectorsindex.DataAwsccS3VectorsIndexTags {
 
@@ -918,7 +918,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3VectorsIndex.DataAwsccS3VectorsIndexEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsindex"
 
 dataawsccs3vectorsindex.NewDataAwsccS3VectorsIndexEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccS3VectorsIndexEncryptionConfigurationOutputReference
 ```
@@ -1189,7 +1189,7 @@ func InternalValue() DataAwsccS3VectorsIndexEncryptionConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3VectorsIndex.DataAwsccS3VectorsIndexMetadataConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsindex"
 
 dataawsccs3vectorsindex.NewDataAwsccS3VectorsIndexMetadataConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccS3VectorsIndexMetadataConfigurationOutputReference
 ```
@@ -1460,7 +1460,7 @@ func InternalValue() DataAwsccS3VectorsIndexMetadataConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3VectorsIndex.DataAwsccS3VectorsIndexMetadataConfigurationTextSearchConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsindex"
 
 dataawsccs3vectorsindex.NewDataAwsccS3VectorsIndexMetadataConfigurationTextSearchConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccS3VectorsIndexMetadataConfigurationTextSearchConfigurationsList
 ```
@@ -1609,7 +1609,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3VectorsIndex.DataAwsccS3VectorsIndexMetadataConfigurationTextSearchConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsindex"
 
 dataawsccs3vectorsindex.NewDataAwsccS3VectorsIndexMetadataConfigurationTextSearchConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccS3VectorsIndexMetadataConfigurationTextSearchConfigurationsOutputReference
 ```
@@ -1898,7 +1898,7 @@ func InternalValue() DataAwsccS3VectorsIndexMetadataConfigurationTextSearchConfi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3VectorsIndex.DataAwsccS3VectorsIndexTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsindex"
 
 dataawsccs3vectorsindex.NewDataAwsccS3VectorsIndexTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccS3VectorsIndexTagsList
 ```
@@ -2047,7 +2047,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3VectorsIndex.DataAwsccS3VectorsIndexTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsindex"
 
 dataawsccs3vectorsindex.NewDataAwsccS3VectorsIndexTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccS3VectorsIndexTagsOutputReference
 ```

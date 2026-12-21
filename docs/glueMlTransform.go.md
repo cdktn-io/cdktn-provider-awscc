@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransform.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluemltransform"
 
 gluemltransform.NewGlueMlTransform(scope Construct, id *string, config GlueMlTransformConfig) GlueMlTransform
 ```
@@ -544,7 +544,7 @@ func ResetWorkerType()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransform.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluemltransform"
 
 gluemltransform.GlueMlTransform_IsConstruct(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransform.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluemltransform"
 
 gluemltransform.GlueMlTransform_IsTerraformElement(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ gluemltransform.GlueMlTransform_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransform.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluemltransform"
 
 gluemltransform.GlueMlTransform_IsTerraformResource(x interface{}) *bool
 ```
@@ -604,7 +604,7 @@ gluemltransform.GlueMlTransform_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransform.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluemltransform"
 
 gluemltransform.GlueMlTransform_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1141,7 +1141,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluemltransform"
 
 &gluemltransform.GlueMlTransformConfig {
 	Connection: interface{},
@@ -1151,9 +1151,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	InputRecordTables: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueMlTransform.GlueMlTransformInputRecordTables,
+	InputRecordTables: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueMlTransform.GlueMlTransformInputRecordTables,
 	Role: *string,
-	TransformParameters: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueMlTransform.GlueMlTransformTransformParameters,
+	TransformParameters: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueMlTransform.GlueMlTransformTransformParameters,
 	Description: *string,
 	GlueVersion: *string,
 	MaxCapacity: *f64,
@@ -1162,7 +1162,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
 	NumberOfWorkers: *f64,
 	Tags: *map[string]*string,
 	Timeout: *f64,
-	TransformEncryption: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueMlTransform.GlueMlTransformTransformEncryption,
+	TransformEncryption: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueMlTransform.GlueMlTransformTransformEncryption,
 	WorkerType: *string,
 }
 ```
@@ -1451,7 +1451,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformInputRecordTables.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluemltransform"
 
 &gluemltransform.GlueMlTransformInputRecordTables {
 	GlueTables: interface{},
@@ -1485,7 +1485,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformInputRecordTablesGlueTables.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluemltransform"
 
 &gluemltransform.GlueMlTransformInputRecordTablesGlueTables {
 	CatalogId: *string,
@@ -1567,10 +1567,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformTransformEncryption.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluemltransform"
 
 &gluemltransform.GlueMlTransformTransformEncryption {
-	MlUserDataEncryption: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueMlTransform.GlueMlTransformTransformEncryptionMlUserDataEncryption,
+	MlUserDataEncryption: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueMlTransform.GlueMlTransformTransformEncryptionMlUserDataEncryption,
 	TaskRunSecurityConfigurationName: *string,
 }
 ```
@@ -1617,7 +1617,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformTransformEncryptionMlUserDataEncryption.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluemltransform"
 
 &gluemltransform.GlueMlTransformTransformEncryptionMlUserDataEncryption {
 	KmsKeyId: *string,
@@ -1667,11 +1667,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformTransformParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluemltransform"
 
 &gluemltransform.GlueMlTransformTransformParameters {
 	TransformType: *string,
-	FindMatchesParameters: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueMlTransform.GlueMlTransformTransformParametersFindMatchesParameters,
+	FindMatchesParameters: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueMlTransform.GlueMlTransformTransformParametersFindMatchesParameters,
 }
 ```
 
@@ -1717,7 +1717,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformTransformParametersFindMatchesParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluemltransform"
 
 &gluemltransform.GlueMlTransformTransformParametersFindMatchesParameters {
 	AccuracyCostTradeoff: *f64,
@@ -1801,7 +1801,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformInputRecordTablesGlueTablesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluemltransform"
 
 gluemltransform.NewGlueMlTransformInputRecordTablesGlueTablesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GlueMlTransformInputRecordTablesGlueTablesList
 ```
@@ -1961,7 +1961,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformInputRecordTablesGlueTablesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluemltransform"
 
 gluemltransform.NewGlueMlTransformInputRecordTablesGlueTablesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GlueMlTransformInputRecordTablesGlueTablesOutputReference
 ```
@@ -2344,7 +2344,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformInputRecordTablesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluemltransform"
 
 gluemltransform.NewGlueMlTransformInputRecordTablesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueMlTransformInputRecordTablesOutputReference
 ```
@@ -2635,7 +2635,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformTransformEncryptionMlUserDataEncryptionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluemltransform"
 
 gluemltransform.NewGlueMlTransformTransformEncryptionMlUserDataEncryptionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueMlTransformTransformEncryptionMlUserDataEncryptionOutputReference
 ```
@@ -2942,7 +2942,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformTransformEncryptionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluemltransform"
 
 gluemltransform.NewGlueMlTransformTransformEncryptionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueMlTransformTransformEncryptionOutputReference
 ```
@@ -3262,7 +3262,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformTransformParametersFindMatchesParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluemltransform"
 
 gluemltransform.NewGlueMlTransformTransformParametersFindMatchesParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueMlTransformTransformParametersFindMatchesParametersOutputReference
 ```
@@ -3627,7 +3627,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformTransformParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluemltransform"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluemltransform"
 
 gluemltransform.NewGlueMlTransformTransformParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueMlTransformTransformParametersOutputReference
 ```

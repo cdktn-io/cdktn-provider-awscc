@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotwirelessServiceProfile.DataAwsccIotwirelessServiceProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelessserviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelessserviceprofile"
 
 dataawscciotwirelessserviceprofile.NewDataAwsccIotwirelessServiceProfile(scope Construct, id *string, config DataAwsccIotwirelessServiceProfileConfig) DataAwsccIotwirelessServiceProfile
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotwirelessServiceProfile.DataAwsccIotwirelessServiceProfile.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelessserviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelessserviceprofile"
 
 dataawscciotwirelessserviceprofile.DataAwsccIotwirelessServiceProfile_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotwirelessServiceProfile.DataAwsccIotwirelessServiceProfile.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelessserviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelessserviceprofile"
 
 dataawscciotwirelessserviceprofile.DataAwsccIotwirelessServiceProfile_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotwirelessserviceprofile.DataAwsccIotwirelessServiceProfile_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotwirelessServiceProfile.DataAwsccIotwirelessServiceProfile.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelessserviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelessserviceprofile"
 
 dataawscciotwirelessserviceprofile.DataAwsccIotwirelessServiceProfile_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotwirelessserviceprofile.DataAwsccIotwirelessServiceProfile_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotwirelessServiceProfile.DataAwsccIotwirelessServiceProfile.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelessserviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelessserviceprofile"
 
 dataawscciotwirelessserviceprofile.DataAwsccIotwirelessServiceProfile_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotwirelessServiceProfile.DataAwsccIotwirelessServiceProfileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelessserviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelessserviceprofile"
 
 &dataawscciotwirelessserviceprofile.DataAwsccIotwirelessServiceProfileConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotwirelessServiceProfile.DataAwsccIotwirelessServiceProfileLoRaWan.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelessserviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelessserviceprofile"
 
 &dataawscciotwirelessserviceprofile.DataAwsccIotwirelessServiceProfileLoRaWan {
 
@@ -811,7 +811,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwireles
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotwirelessServiceProfile.DataAwsccIotwirelessServiceProfileTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelessserviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelessserviceprofile"
 
 &dataawscciotwirelessserviceprofile.DataAwsccIotwirelessServiceProfileTags {
 
@@ -826,7 +826,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwireles
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotwirelessServiceProfile.DataAwsccIotwirelessServiceProfileLoRaWanOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelessserviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelessserviceprofile"
 
 dataawscciotwirelessserviceprofile.NewDataAwsccIotwirelessServiceProfileLoRaWanOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotwirelessServiceProfileLoRaWanOutputReference
 ```
@@ -1284,7 +1284,7 @@ func InternalValue() DataAwsccIotwirelessServiceProfileLoRaWan
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotwirelessServiceProfile.DataAwsccIotwirelessServiceProfileTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelessserviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelessserviceprofile"
 
 dataawscciotwirelessserviceprofile.NewDataAwsccIotwirelessServiceProfileTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotwirelessServiceProfileTagsList
 ```
@@ -1433,7 +1433,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotwirelessServiceProfile.DataAwsccIotwirelessServiceProfileTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelessserviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelessserviceprofile"
 
 dataawscciotwirelessserviceprofile.NewDataAwsccIotwirelessServiceProfileTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotwirelessServiceProfileTagsOutputReference
 ```

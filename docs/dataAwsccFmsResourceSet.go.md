@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFmsResourceSet.DataAwsccFmsResourceSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsresourceset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsresourceset"
 
 dataawsccfmsresourceset.NewDataAwsccFmsResourceSet(scope Construct, id *string, config DataAwsccFmsResourceSetConfig) DataAwsccFmsResourceSet
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccFmsResourceSet.DataAwsccFmsResourceSet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsresourceset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsresourceset"
 
 dataawsccfmsresourceset.DataAwsccFmsResourceSet_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccFmsResourceSet.DataAwsccFmsResourceSet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsresourceset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsresourceset"
 
 dataawsccfmsresourceset.DataAwsccFmsResourceSet_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccfmsresourceset.DataAwsccFmsResourceSet_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccFmsResourceSet.DataAwsccFmsResourceSet.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsresourceset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsresourceset"
 
 dataawsccfmsresourceset.DataAwsccFmsResourceSet_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccfmsresourceset.DataAwsccFmsResourceSet_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccFmsResourceSet.DataAwsccFmsResourceSet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsresourceset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsresourceset"
 
 dataawsccfmsresourceset.DataAwsccFmsResourceSet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccFmsResourceSet.DataAwsccFmsResourceSetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsresourceset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsresourceset"
 
 &dataawsccfmsresourceset.DataAwsccFmsResourceSetConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccFmsResourceSet.DataAwsccFmsResourceSetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsresourceset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsresourceset"
 
 &dataawsccfmsresourceset.DataAwsccFmsResourceSetTags {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsresourc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFmsResourceSet.DataAwsccFmsResourceSetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsresourceset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsresourceset"
 
 dataawsccfmsresourceset.NewDataAwsccFmsResourceSetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccFmsResourceSetTagsList
 ```
@@ -973,7 +973,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFmsResourceSet.DataAwsccFmsResourceSetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsresourceset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsresourceset"
 
 dataawsccfmsresourceset.NewDataAwsccFmsResourceSetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccFmsResourceSetTagsOutputReference
 ```

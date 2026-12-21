@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfigurations.DataAwsccRedshiftserverlessExpressConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfigurations"
 
 dataawsccredshiftserverlessexpressconfigurations.NewDataAwsccRedshiftserverlessExpressConfigurations(scope Construct, id *string, config DataAwsccRedshiftserverlessExpressConfigurationsConfig) DataAwsccRedshiftserverlessExpressConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfigurations.DataAwsccRedshiftserverlessExpressConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfigurations"
 
 dataawsccredshiftserverlessexpressconfigurations.DataAwsccRedshiftserverlessExpressConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfigurations.DataAwsccRedshiftserverlessExpressConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfigurations"
 
 dataawsccredshiftserverlessexpressconfigurations.DataAwsccRedshiftserverlessExpressConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccredshiftserverlessexpressconfigurations.DataAwsccRedshiftserverlessExpr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfigurations.DataAwsccRedshiftserverlessExpressConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfigurations"
 
 dataawsccredshiftserverlessexpressconfigurations.DataAwsccRedshiftserverlessExpressConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccredshiftserverlessexpressconfigurations.DataAwsccRedshiftserverlessExpr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfigurations.DataAwsccRedshiftserverlessExpressConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfigurations"
 
 dataawsccredshiftserverlessexpressconfigurations.DataAwsccRedshiftserverlessExpressConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfigurations.DataAwsccRedshiftserverlessExpressConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfigurations"
 
 &dataawsccredshiftserverlessexpressconfigurations.DataAwsccRedshiftserverlessExpressConfigurationsConfig {
 	Connection: interface{},

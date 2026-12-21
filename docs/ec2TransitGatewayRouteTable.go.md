@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayRouteTable.Ec2TransitGatewayRouteTable.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewayroutetable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewayroutetable"
 
 ec2transitgatewayroutetable.NewEc2TransitGatewayRouteTable(scope Construct, id *string, config Ec2TransitGatewayRouteTableConfig) Ec2TransitGatewayRouteTable
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2TransitGatewayRouteTable.Ec2TransitGatewayRouteTable.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewayroutetable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewayroutetable"
 
 ec2transitgatewayroutetable.Ec2TransitGatewayRouteTable_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2TransitGatewayRouteTable.Ec2TransitGatewayRouteTable.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewayroutetable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewayroutetable"
 
 ec2transitgatewayroutetable.Ec2TransitGatewayRouteTable_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ ec2transitgatewayroutetable.Ec2TransitGatewayRouteTable_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2TransitGatewayRouteTable.Ec2TransitGatewayRouteTable.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewayroutetable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewayroutetable"
 
 ec2transitgatewayroutetable.Ec2TransitGatewayRouteTable_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ ec2transitgatewayroutetable.Ec2TransitGatewayRouteTable_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2TransitGatewayRouteTable.Ec2TransitGatewayRouteTable.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewayroutetable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewayroutetable"
 
 ec2transitgatewayroutetable.Ec2TransitGatewayRouteTable_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -810,7 +810,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2TransitGatewayRouteTable.Ec2TransitGatewayRouteTableConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewayroutetable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewayroutetable"
 
 &ec2transitgatewayroutetable.Ec2TransitGatewayRouteTableConfig {
 	Connection: interface{},
@@ -946,7 +946,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2TransitGatewayRouteTable.Ec2TransitGatewayRouteTableTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewayroutetable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewayroutetable"
 
 &ec2transitgatewayroutetable.Ec2TransitGatewayRouteTableTags {
 	Key: *string,
@@ -998,7 +998,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayRouteTable.Ec2TransitGatewayRouteTableTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewayroutetable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewayroutetable"
 
 ec2transitgatewayroutetable.NewEc2TransitGatewayRouteTableTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2TransitGatewayRouteTableTagsList
 ```
@@ -1158,7 +1158,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayRouteTable.Ec2TransitGatewayRouteTableTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewayroutetable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewayroutetable"
 
 ec2transitgatewayroutetable.NewEc2TransitGatewayRouteTableTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2TransitGatewayRouteTableTagsOutputReference
 ```

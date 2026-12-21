@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRekognitionProjects.DataAwsccRekognitionProjects.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrekognitionprojects"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/dataawsccrekognitionprojects"
 
 dataawsccrekognitionprojects.NewDataAwsccRekognitionProjects(scope Construct, id *string, config DataAwsccRekognitionProjectsConfig) DataAwsccRekognitionProjects
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRekognitionProjects.DataAwsccRekognitionProjects.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrekognitionprojects"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/dataawsccrekognitionprojects"
 
 dataawsccrekognitionprojects.DataAwsccRekognitionProjects_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRekognitionProjects.DataAwsccRekognitionProjects.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrekognitionprojects"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/dataawsccrekognitionprojects"
 
 dataawsccrekognitionprojects.DataAwsccRekognitionProjects_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccrekognitionprojects.DataAwsccRekognitionProjects_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRekognitionProjects.DataAwsccRekognitionProjects.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrekognitionprojects"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/dataawsccrekognitionprojects"
 
 dataawsccrekognitionprojects.DataAwsccRekognitionProjects_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccrekognitionprojects.DataAwsccRekognitionProjects_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRekognitionProjects.DataAwsccRekognitionProjects.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrekognitionprojects"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/dataawsccrekognitionprojects"
 
 dataawsccrekognitionprojects.DataAwsccRekognitionProjects_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRekognitionProjects.DataAwsccRekognitionProjectsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrekognitionprojects"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/dataawsccrekognitionprojects"
 
 &dataawsccrekognitionprojects.DataAwsccRekognitionProjectsConfig {
 	Connection: interface{},

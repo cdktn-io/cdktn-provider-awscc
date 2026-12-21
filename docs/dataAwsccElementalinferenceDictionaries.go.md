@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElementalinferenceDictionaries.DataAwsccElementalinferenceDictionaries.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencedictionaries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencedictionaries"
 
 dataawsccelementalinferencedictionaries.NewDataAwsccElementalinferenceDictionaries(scope Construct, id *string, config DataAwsccElementalinferenceDictionariesConfig) DataAwsccElementalinferenceDictionaries
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccElementalinferenceDictionaries.DataAwsccElementalinferenceDictionaries.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencedictionaries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencedictionaries"
 
 dataawsccelementalinferencedictionaries.DataAwsccElementalinferenceDictionaries_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccElementalinferenceDictionaries.DataAwsccElementalinferenceDictionaries.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencedictionaries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencedictionaries"
 
 dataawsccelementalinferencedictionaries.DataAwsccElementalinferenceDictionaries_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccelementalinferencedictionaries.DataAwsccElementalinferenceDictionaries_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccElementalinferenceDictionaries.DataAwsccElementalinferenceDictionaries.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencedictionaries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencedictionaries"
 
 dataawsccelementalinferencedictionaries.DataAwsccElementalinferenceDictionaries_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccelementalinferencedictionaries.DataAwsccElementalinferenceDictionaries_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccElementalinferenceDictionaries.DataAwsccElementalinferenceDictionaries.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencedictionaries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencedictionaries"
 
 dataawsccelementalinferencedictionaries.DataAwsccElementalinferenceDictionaries_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElementalinferenceDictionaries.DataAwsccElementalinferenceDictionariesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencedictionaries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencedictionaries"
 
 &dataawsccelementalinferencedictionaries.DataAwsccElementalinferenceDictionariesConfig {
 	Connection: interface{},

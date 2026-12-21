@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessDestination.IotwirelessDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessdestination"
 
 iotwirelessdestination.NewIotwirelessDestination(scope Construct, id *string, config IotwirelessDestinationConfig) IotwirelessDestination
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotwirelessDestination.IotwirelessDestination.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessdestination"
 
 iotwirelessdestination.IotwirelessDestination_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotwirelessDestination.IotwirelessDestination.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessdestination"
 
 iotwirelessdestination.IotwirelessDestination_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ iotwirelessdestination.IotwirelessDestination_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotwirelessDestination.IotwirelessDestination.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessdestination"
 
 iotwirelessdestination.IotwirelessDestination_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ iotwirelessdestination.IotwirelessDestination_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotwirelessDestination.IotwirelessDestination.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessdestination"
 
 iotwirelessdestination.IotwirelessDestination_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -912,7 +912,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessDestination.IotwirelessDestinationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessdestination"
 
 &iotwirelessdestination.IotwirelessDestinationConfig {
 	Connection: interface{},
@@ -1110,7 +1110,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessDestination.IotwirelessDestinationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessdestination"
 
 &iotwirelessdestination.IotwirelessDestinationTags {
 	Key: *string,
@@ -1158,7 +1158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessDestination.IotwirelessDestinationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessdestination"
 
 iotwirelessdestination.NewIotwirelessDestinationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotwirelessDestinationTagsList
 ```
@@ -1318,7 +1318,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessDestination.IotwirelessDestinationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessdestination"
 
 iotwirelessdestination.NewIotwirelessDestinationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotwirelessDestinationTagsOutputReference
 ```

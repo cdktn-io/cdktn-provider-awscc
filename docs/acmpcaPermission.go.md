@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.acmpcaPermission.AcmpcaPermission.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/acmpcapermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/acmpcapermission"
 
 acmpcapermission.NewAcmpcaPermission(scope Construct, id *string, config AcmpcaPermissionConfig) AcmpcaPermission
 ```
@@ -442,7 +442,7 @@ func ResetSourceAccount()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.acmpcaPermission.AcmpcaPermission.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/acmpcapermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/acmpcapermission"
 
 acmpcapermission.AcmpcaPermission_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.acmpcaPermission.AcmpcaPermission.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/acmpcapermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/acmpcapermission"
 
 acmpcapermission.AcmpcaPermission_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ acmpcapermission.AcmpcaPermission_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.acmpcaPermission.AcmpcaPermission.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/acmpcapermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/acmpcapermission"
 
 acmpcapermission.AcmpcaPermission_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ acmpcapermission.AcmpcaPermission_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.acmpcaPermission.AcmpcaPermission.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/acmpcapermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/acmpcapermission"
 
 acmpcapermission.AcmpcaPermission_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -830,7 +830,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.acmpcaPermission.AcmpcaPermissionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/acmpcapermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/acmpcapermission"
 
 &acmpcapermission.AcmpcaPermissionConfig {
 	Connection: interface{},

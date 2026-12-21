@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53ProfilesProfiles.DataAwsccRoute53ProfilesProfiles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53profilesprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53profiles/v3/dataawsccroute53profilesprofiles"
 
 dataawsccroute53profilesprofiles.NewDataAwsccRoute53ProfilesProfiles(scope Construct, id *string, config DataAwsccRoute53ProfilesProfilesConfig) DataAwsccRoute53ProfilesProfiles
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53ProfilesProfiles.DataAwsccRoute53ProfilesProfiles.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53profilesprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53profiles/v3/dataawsccroute53profilesprofiles"
 
 dataawsccroute53profilesprofiles.DataAwsccRoute53ProfilesProfiles_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53ProfilesProfiles.DataAwsccRoute53ProfilesProfiles.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53profilesprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53profiles/v3/dataawsccroute53profilesprofiles"
 
 dataawsccroute53profilesprofiles.DataAwsccRoute53ProfilesProfiles_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53profilesprofiles.DataAwsccRoute53ProfilesProfiles_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53ProfilesProfiles.DataAwsccRoute53ProfilesProfiles.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53profilesprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53profiles/v3/dataawsccroute53profilesprofiles"
 
 dataawsccroute53profilesprofiles.DataAwsccRoute53ProfilesProfiles_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53profilesprofiles.DataAwsccRoute53ProfilesProfiles_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53ProfilesProfiles.DataAwsccRoute53ProfilesProfiles.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53profilesprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53profiles/v3/dataawsccroute53profilesprofiles"
 
 dataawsccroute53profilesprofiles.DataAwsccRoute53ProfilesProfiles_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53ProfilesProfiles.DataAwsccRoute53ProfilesProfilesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53profilesprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53profiles/v3/dataawsccroute53profilesprofiles"
 
 &dataawsccroute53profilesprofiles.DataAwsccRoute53ProfilesProfilesConfig {
 	Connection: interface{},

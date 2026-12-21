@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.globalacceleratorEndpointGroup.GlobalacceleratorEndpointGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorendpointgroup"
 
 globalacceleratorendpointgroup.NewGlobalacceleratorEndpointGroup(scope Construct, id *string, config GlobalacceleratorEndpointGroupConfig) GlobalacceleratorEndpointGroup
 ```
@@ -517,7 +517,7 @@ func ResetTrafficDialPercentage()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.globalacceleratorEndpointGroup.GlobalacceleratorEndpointGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorendpointgroup"
 
 globalacceleratorendpointgroup.GlobalacceleratorEndpointGroup_IsConstruct(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.globalacceleratorEndpointGroup.GlobalacceleratorEndpointGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorendpointgroup"
 
 globalacceleratorendpointgroup.GlobalacceleratorEndpointGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ globalacceleratorendpointgroup.GlobalacceleratorEndpointGroup_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.globalacceleratorEndpointGroup.GlobalacceleratorEndpointGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorendpointgroup"
 
 globalacceleratorendpointgroup.GlobalacceleratorEndpointGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ globalacceleratorendpointgroup.GlobalacceleratorEndpointGroup_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.globalacceleratorEndpointGroup.GlobalacceleratorEndpointGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorendpointgroup"
 
 globalacceleratorendpointgroup.GlobalacceleratorEndpointGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1048,7 +1048,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.globalacceleratorEndpointGroup.GlobalacceleratorEndpointGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorendpointgroup"
 
 &globalacceleratorendpointgroup.GlobalacceleratorEndpointGroupConfig {
 	Connection: interface{},
@@ -1306,7 +1306,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.globalacceleratorEndpointGroup.GlobalacceleratorEndpointGroupEndpointConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorendpointgroup"
 
 &globalacceleratorendpointgroup.GlobalacceleratorEndpointGroupEndpointConfigurations {
 	AttachmentArn: *string,
@@ -1392,7 +1392,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.globalacceleratorEndpointGroup.GlobalacceleratorEndpointGroupPortOverrides.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorendpointgroup"
 
 &globalacceleratorendpointgroup.GlobalacceleratorEndpointGroupPortOverrides {
 	EndpointPort: *f64,
@@ -1444,7 +1444,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.globalacceleratorEndpointGroup.GlobalacceleratorEndpointGroupEndpointConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorendpointgroup"
 
 globalacceleratorendpointgroup.NewGlobalacceleratorEndpointGroupEndpointConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GlobalacceleratorEndpointGroupEndpointConfigurationsList
 ```
@@ -1604,7 +1604,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.globalacceleratorEndpointGroup.GlobalacceleratorEndpointGroupEndpointConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorendpointgroup"
 
 globalacceleratorendpointgroup.NewGlobalacceleratorEndpointGroupEndpointConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GlobalacceleratorEndpointGroupEndpointConfigurationsOutputReference
 ```
@@ -1987,7 +1987,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.globalacceleratorEndpointGroup.GlobalacceleratorEndpointGroupPortOverridesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorendpointgroup"
 
 globalacceleratorendpointgroup.NewGlobalacceleratorEndpointGroupPortOverridesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GlobalacceleratorEndpointGroupPortOverridesList
 ```
@@ -2147,7 +2147,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.globalacceleratorEndpointGroup.GlobalacceleratorEndpointGroupPortOverridesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorendpointgroup"
 
 globalacceleratorendpointgroup.NewGlobalacceleratorEndpointGroupPortOverridesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GlobalacceleratorEndpointGroupPortOverridesOutputReference
 ```

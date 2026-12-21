@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/directoryservicesimplead"
 
 directoryservicesimplead.NewDirectoryserviceSimpleAd(scope Construct, id *string, config DirectoryserviceSimpleAdConfig) DirectoryserviceSimpleAd
 ```
@@ -503,7 +503,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/directoryservicesimplead"
 
 directoryservicesimplead.DirectoryserviceSimpleAd_IsConstruct(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/directoryservicesimplead"
 
 directoryservicesimplead.DirectoryserviceSimpleAd_IsTerraformElement(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ directoryservicesimplead.DirectoryserviceSimpleAd_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/directoryservicesimplead"
 
 directoryservicesimplead.DirectoryserviceSimpleAd_IsTerraformResource(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ directoryservicesimplead.DirectoryserviceSimpleAd_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/directoryservicesimplead"
 
 directoryservicesimplead.DirectoryserviceSimpleAd_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1034,7 +1034,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/directoryservicesimplead"
 
 &directoryservicesimplead.DirectoryserviceSimpleAdConfig {
 	Connection: interface{},
@@ -1046,7 +1046,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicesim
 	Provisioners: *[]interface{},
 	Name: *string,
 	Size: *string,
-	VpcSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.directoryserviceSimpleAd.DirectoryserviceSimpleAdVpcSettings,
+	VpcSettings: github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3.directoryserviceSimpleAd.DirectoryserviceSimpleAdVpcSettings,
 	CreateAlias: interface{},
 	Description: *string,
 	EnableSso: interface{},
@@ -1278,7 +1278,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/directoryservicesimplead"
 
 &directoryservicesimplead.DirectoryserviceSimpleAdTags {
 	Key: *string,
@@ -1328,7 +1328,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdVpcSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/directoryservicesimplead"
 
 &directoryservicesimplead.DirectoryserviceSimpleAdVpcSettings {
 	SubnetIds: *[]*string,
@@ -1382,7 +1382,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/directoryservicesimplead"
 
 directoryservicesimplead.NewDirectoryserviceSimpleAdTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DirectoryserviceSimpleAdTagsList
 ```
@@ -1542,7 +1542,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/directoryservicesimplead"
 
 directoryservicesimplead.NewDirectoryserviceSimpleAdTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DirectoryserviceSimpleAdTagsOutputReference
 ```
@@ -1867,7 +1867,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdVpcSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/directoryservicesimplead"
 
 directoryservicesimplead.NewDirectoryserviceSimpleAdVpcSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DirectoryserviceSimpleAdVpcSettingsOutputReference
 ```

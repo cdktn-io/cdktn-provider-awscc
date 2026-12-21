@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineMeteredProduct.DeadlineMeteredProduct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinemeteredproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinemeteredproduct"
 
 deadlinemeteredproduct.NewDeadlineMeteredProduct(scope Construct, id *string, config DeadlineMeteredProductConfig) DeadlineMeteredProduct
 ```
@@ -449,7 +449,7 @@ func ResetProductId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.deadlineMeteredProduct.DeadlineMeteredProduct.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinemeteredproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinemeteredproduct"
 
 deadlinemeteredproduct.DeadlineMeteredProduct_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.deadlineMeteredProduct.DeadlineMeteredProduct.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinemeteredproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinemeteredproduct"
 
 deadlinemeteredproduct.DeadlineMeteredProduct_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ deadlinemeteredproduct.DeadlineMeteredProduct_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.deadlineMeteredProduct.DeadlineMeteredProduct.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinemeteredproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinemeteredproduct"
 
 deadlinemeteredproduct.DeadlineMeteredProduct_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ deadlinemeteredproduct.DeadlineMeteredProduct_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.deadlineMeteredProduct.DeadlineMeteredProduct.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinemeteredproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinemeteredproduct"
 
 deadlinemeteredproduct.DeadlineMeteredProduct_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -837,7 +837,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineMeteredProduct.DeadlineMeteredProductConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinemeteredproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinemeteredproduct"
 
 &deadlinemeteredproduct.DeadlineMeteredProductConfig {
 	Connection: interface{},

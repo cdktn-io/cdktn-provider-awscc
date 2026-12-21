@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesTemplate.SesTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sestemplate"
 
 sestemplate.NewSesTemplate(scope Construct, id *string, config SesTemplateConfig) SesTemplate
 ```
@@ -475,7 +475,7 @@ func ResetTemplate()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sesTemplate.SesTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sestemplate"
 
 sestemplate.SesTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sesTemplate.SesTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sestemplate"
 
 sestemplate.SesTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ sestemplate.SesTemplate_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sesTemplate.SesTemplate.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sestemplate"
 
 sestemplate.SesTemplate_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ sestemplate.SesTemplate_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sesTemplate.SesTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sestemplate"
 
 sestemplate.SesTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -830,7 +830,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesTemplate.SesTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sestemplate"
 
 &sestemplate.SesTemplateConfig {
 	Connection: interface{},
@@ -841,7 +841,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sestemplate"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Tags: interface{},
-	Template: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesTemplate.SesTemplateTemplate,
+	Template: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesTemplate.SesTemplateTemplate,
 }
 ```
 
@@ -964,7 +964,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesTemplate.SesTemplateTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sestemplate"
 
 &sestemplate.SesTemplateTags {
 	Key: *string,
@@ -1010,7 +1010,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesTemplate.SesTemplateTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sestemplate"
 
 &sestemplate.SesTemplateTemplate {
 	HtmlPart: *string,
@@ -1094,7 +1094,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesTemplate.SesTemplateTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sestemplate"
 
 sestemplate.NewSesTemplateTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SesTemplateTagsList
 ```
@@ -1254,7 +1254,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesTemplate.SesTemplateTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sestemplate"
 
 sestemplate.NewSesTemplateTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SesTemplateTagsOutputReference
 ```
@@ -1579,7 +1579,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesTemplate.SesTemplateTemplateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sestemplate"
 
 sestemplate.NewSesTemplateTemplateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesTemplateTemplateOutputReference
 ```

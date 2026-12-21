@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsEventBuses.DataAwsccEventsEventBuses.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventseventbuses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/dataawscceventseventbuses"
 
 dataawscceventseventbuses.NewDataAwsccEventsEventBuses(scope Construct, id *string, config DataAwsccEventsEventBusesConfig) DataAwsccEventsEventBuses
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEventsEventBuses.DataAwsccEventsEventBuses.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventseventbuses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/dataawscceventseventbuses"
 
 dataawscceventseventbuses.DataAwsccEventsEventBuses_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEventsEventBuses.DataAwsccEventsEventBuses.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventseventbuses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/dataawscceventseventbuses"
 
 dataawscceventseventbuses.DataAwsccEventsEventBuses_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscceventseventbuses.DataAwsccEventsEventBuses_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEventsEventBuses.DataAwsccEventsEventBuses.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventseventbuses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/dataawscceventseventbuses"
 
 dataawscceventseventbuses.DataAwsccEventsEventBuses_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscceventseventbuses.DataAwsccEventsEventBuses_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEventsEventBuses.DataAwsccEventsEventBuses.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventseventbuses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/dataawscceventseventbuses"
 
 dataawscceventseventbuses.DataAwsccEventsEventBuses_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEventsEventBuses.DataAwsccEventsEventBusesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventseventbuses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/dataawscceventseventbuses"
 
 &dataawscceventseventbuses.DataAwsccEventsEventBusesConfig {
 	Connection: interface{},

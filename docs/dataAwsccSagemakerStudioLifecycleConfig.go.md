@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerStudioLifecycleConfig.DataAwsccSagemakerStudioLifecycleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerstudiolifecycleconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerstudiolifecycleconfig"
 
 dataawsccsagemakerstudiolifecycleconfig.NewDataAwsccSagemakerStudioLifecycleConfig(scope Construct, id *string, config DataAwsccSagemakerStudioLifecycleConfigConfig) DataAwsccSagemakerStudioLifecycleConfig
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSagemakerStudioLifecycleConfig.DataAwsccSagemakerStudioLifecycleConfig.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerstudiolifecycleconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerstudiolifecycleconfig"
 
 dataawsccsagemakerstudiolifecycleconfig.DataAwsccSagemakerStudioLifecycleConfig_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSagemakerStudioLifecycleConfig.DataAwsccSagemakerStudioLifecycleConfig.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerstudiolifecycleconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerstudiolifecycleconfig"
 
 dataawsccsagemakerstudiolifecycleconfig.DataAwsccSagemakerStudioLifecycleConfig_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsagemakerstudiolifecycleconfig.DataAwsccSagemakerStudioLifecycleConfig_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSagemakerStudioLifecycleConfig.DataAwsccSagemakerStudioLifecycleConfig.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerstudiolifecycleconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerstudiolifecycleconfig"
 
 dataawsccsagemakerstudiolifecycleconfig.DataAwsccSagemakerStudioLifecycleConfig_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsagemakerstudiolifecycleconfig.DataAwsccSagemakerStudioLifecycleConfig_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSagemakerStudioLifecycleConfig.DataAwsccSagemakerStudioLifecycleConfig.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerstudiolifecycleconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerstudiolifecycleconfig"
 
 dataawsccsagemakerstudiolifecycleconfig.DataAwsccSagemakerStudioLifecycleConfig_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSagemakerStudioLifecycleConfig.DataAwsccSagemakerStudioLifecycleConfigConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerstudiolifecycleconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerstudiolifecycleconfig"
 
 &dataawsccsagemakerstudiolifecycleconfig.DataAwsccSagemakerStudioLifecycleConfigConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSagemakerStudioLifecycleConfig.DataAwsccSagemakerStudioLifecycleConfigTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerstudiolifecycleconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerstudiolifecycleconfig"
 
 &dataawsccsagemakerstudiolifecycleconfig.DataAwsccSagemakerStudioLifecycleConfigTags {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakers
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerStudioLifecycleConfig.DataAwsccSagemakerStudioLifecycleConfigTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerstudiolifecycleconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerstudiolifecycleconfig"
 
 dataawsccsagemakerstudiolifecycleconfig.NewDataAwsccSagemakerStudioLifecycleConfigTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSagemakerStudioLifecycleConfigTagsList
 ```
@@ -962,7 +962,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerStudioLifecycleConfig.DataAwsccSagemakerStudioLifecycleConfigTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerstudiolifecycleconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerstudiolifecycleconfig"
 
 dataawsccsagemakerstudiolifecycleconfig.NewDataAwsccSagemakerStudioLifecycleConfigTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSagemakerStudioLifecycleConfigTagsOutputReference
 ```

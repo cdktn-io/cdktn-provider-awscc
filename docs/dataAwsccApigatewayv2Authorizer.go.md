@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayv2Authorizer.DataAwsccApigatewayv2Authorizer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2authorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2authorizer"
 
 dataawsccapigatewayv2authorizer.NewDataAwsccApigatewayv2Authorizer(scope Construct, id *string, config DataAwsccApigatewayv2AuthorizerConfig) DataAwsccApigatewayv2Authorizer
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApigatewayv2Authorizer.DataAwsccApigatewayv2Authorizer.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2authorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2authorizer"
 
 dataawsccapigatewayv2authorizer.DataAwsccApigatewayv2Authorizer_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApigatewayv2Authorizer.DataAwsccApigatewayv2Authorizer.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2authorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2authorizer"
 
 dataawsccapigatewayv2authorizer.DataAwsccApigatewayv2Authorizer_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapigatewayv2authorizer.DataAwsccApigatewayv2Authorizer_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApigatewayv2Authorizer.DataAwsccApigatewayv2Authorizer.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2authorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2authorizer"
 
 dataawsccapigatewayv2authorizer.DataAwsccApigatewayv2Authorizer_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapigatewayv2authorizer.DataAwsccApigatewayv2Authorizer_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApigatewayv2Authorizer.DataAwsccApigatewayv2Authorizer.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2authorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2authorizer"
 
 dataawsccapigatewayv2authorizer.DataAwsccApigatewayv2Authorizer_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApigatewayv2Authorizer.DataAwsccApigatewayv2AuthorizerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2authorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2authorizer"
 
 &dataawsccapigatewayv2authorizer.DataAwsccApigatewayv2AuthorizerConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApigatewayv2Authorizer.DataAwsccApigatewayv2AuthorizerJwtConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2authorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2authorizer"
 
 &dataawsccapigatewayv2authorizer.DataAwsccApigatewayv2AuthorizerJwtConfiguration {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigateway
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayv2Authorizer.DataAwsccApigatewayv2AuthorizerJwtConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2authorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2authorizer"
 
 dataawsccapigatewayv2authorizer.NewDataAwsccApigatewayv2AuthorizerJwtConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApigatewayv2AuthorizerJwtConfigurationOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlan.DataAwsccApigatewayUsagePlan.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplan"
 
 dataawsccapigatewayusageplan.NewDataAwsccApigatewayUsagePlan(scope Construct, id *string, config DataAwsccApigatewayUsagePlanConfig) DataAwsccApigatewayUsagePlan
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlan.DataAwsccApigatewayUsagePlan.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplan"
 
 dataawsccapigatewayusageplan.DataAwsccApigatewayUsagePlan_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlan.DataAwsccApigatewayUsagePlan.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplan"
 
 dataawsccapigatewayusageplan.DataAwsccApigatewayUsagePlan_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapigatewayusageplan.DataAwsccApigatewayUsagePlan_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlan.DataAwsccApigatewayUsagePlan.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplan"
 
 dataawsccapigatewayusageplan.DataAwsccApigatewayUsagePlan_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapigatewayusageplan.DataAwsccApigatewayUsagePlan_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlan.DataAwsccApigatewayUsagePlan.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplan"
 
 dataawsccapigatewayusageplan.DataAwsccApigatewayUsagePlan_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlan.DataAwsccApigatewayUsagePlanApiStages.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplan"
 
 &dataawsccapigatewayusageplan.DataAwsccApigatewayUsagePlanApiStages {
 
@@ -712,7 +712,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigateway
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlan.DataAwsccApigatewayUsagePlanApiStagesThrottle.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplan"
 
 &dataawsccapigatewayusageplan.DataAwsccApigatewayUsagePlanApiStagesThrottle {
 
@@ -725,7 +725,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigateway
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlan.DataAwsccApigatewayUsagePlanConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplan"
 
 &dataawsccapigatewayusageplan.DataAwsccApigatewayUsagePlanConfig {
 	Connection: interface{},
@@ -846,7 +846,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlan.DataAwsccApigatewayUsagePlanQuota.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplan"
 
 &dataawsccapigatewayusageplan.DataAwsccApigatewayUsagePlanQuota {
 
@@ -859,7 +859,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigateway
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlan.DataAwsccApigatewayUsagePlanTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplan"
 
 &dataawsccapigatewayusageplan.DataAwsccApigatewayUsagePlanTags {
 
@@ -872,7 +872,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigateway
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlan.DataAwsccApigatewayUsagePlanThrottle.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplan"
 
 &dataawsccapigatewayusageplan.DataAwsccApigatewayUsagePlanThrottle {
 
@@ -887,7 +887,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigateway
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlan.DataAwsccApigatewayUsagePlanApiStagesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplan"
 
 dataawsccapigatewayusageplan.NewDataAwsccApigatewayUsagePlanApiStagesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccApigatewayUsagePlanApiStagesList
 ```
@@ -1036,7 +1036,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlan.DataAwsccApigatewayUsagePlanApiStagesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplan"
 
 dataawsccapigatewayusageplan.NewDataAwsccApigatewayUsagePlanApiStagesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccApigatewayUsagePlanApiStagesOutputReference
 ```
@@ -1336,7 +1336,7 @@ func InternalValue() DataAwsccApigatewayUsagePlanApiStages
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlan.DataAwsccApigatewayUsagePlanApiStagesThrottleMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplan"
 
 dataawsccapigatewayusageplan.NewDataAwsccApigatewayUsagePlanApiStagesThrottleMap(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApigatewayUsagePlanApiStagesThrottleMap
 ```
@@ -1472,7 +1472,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlan.DataAwsccApigatewayUsagePlanApiStagesThrottleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplan"
 
 dataawsccapigatewayusageplan.NewDataAwsccApigatewayUsagePlanApiStagesThrottleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectKey *string) DataAwsccApigatewayUsagePlanApiStagesThrottleOutputReference
 ```
@@ -1752,7 +1752,7 @@ func InternalValue() DataAwsccApigatewayUsagePlanApiStagesThrottle
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlan.DataAwsccApigatewayUsagePlanQuotaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplan"
 
 dataawsccapigatewayusageplan.NewDataAwsccApigatewayUsagePlanQuotaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApigatewayUsagePlanQuotaOutputReference
 ```
@@ -2034,7 +2034,7 @@ func InternalValue() DataAwsccApigatewayUsagePlanQuota
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlan.DataAwsccApigatewayUsagePlanTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplan"
 
 dataawsccapigatewayusageplan.NewDataAwsccApigatewayUsagePlanTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccApigatewayUsagePlanTagsList
 ```
@@ -2183,7 +2183,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlan.DataAwsccApigatewayUsagePlanTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplan"
 
 dataawsccapigatewayusageplan.NewDataAwsccApigatewayUsagePlanTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccApigatewayUsagePlanTagsOutputReference
 ```
@@ -2472,7 +2472,7 @@ func InternalValue() DataAwsccApigatewayUsagePlanTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlan.DataAwsccApigatewayUsagePlanThrottleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplan"
 
 dataawsccapigatewayusageplan.NewDataAwsccApigatewayUsagePlanThrottleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApigatewayUsagePlanThrottleOutputReference
 ```

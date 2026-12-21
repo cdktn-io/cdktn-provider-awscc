@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.casesTemplate.CasesTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casestemplate"
 
 casestemplate.NewCasesTemplate(scope Construct, id *string, config CasesTemplateConfig) CasesTemplate
 ```
@@ -536,7 +536,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.casesTemplate.CasesTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casestemplate"
 
 casestemplate.CasesTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -568,7 +568,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.casesTemplate.CasesTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casestemplate"
 
 casestemplate.CasesTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -582,7 +582,7 @@ casestemplate.CasesTemplate_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.casesTemplate.CasesTemplate.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casestemplate"
 
 casestemplate.CasesTemplate_IsTerraformResource(x interface{}) *bool
 ```
@@ -596,7 +596,7 @@ casestemplate.CasesTemplate_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.casesTemplate.CasesTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casestemplate"
 
 casestemplate.CasesTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1056,7 +1056,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.casesTemplate.CasesTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casestemplate"
 
 &casestemplate.CasesTemplateConfig {
 	Connection: interface{},
@@ -1069,7 +1069,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casestemplate"
 	Name: *string,
 	Description: *string,
 	DomainId: *string,
-	LayoutConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.casesTemplate.CasesTemplateLayoutConfiguration,
+	LayoutConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3.casesTemplate.CasesTemplateLayoutConfiguration,
 	RequiredFields: interface{},
 	Rules: interface{},
 	Status: *string,
@@ -1292,7 +1292,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.casesTemplate.CasesTemplateLayoutConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casestemplate"
 
 &casestemplate.CasesTemplateLayoutConfiguration {
 	DefaultLayout: *string,
@@ -1326,7 +1326,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.casesTemplate.CasesTemplateRequiredFields.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casestemplate"
 
 &casestemplate.CasesTemplateRequiredFields {
 	FieldId: *string,
@@ -1360,7 +1360,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.casesTemplate.CasesTemplateRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casestemplate"
 
 &casestemplate.CasesTemplateRules {
 	CaseRuleId: *string,
@@ -1410,7 +1410,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.casesTemplate.CasesTemplateTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casestemplate"
 
 &casestemplate.CasesTemplateTags {
 	Key: *string,
@@ -1466,7 +1466,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.casesTemplate.CasesTemplateLayoutConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casestemplate"
 
 casestemplate.NewCasesTemplateLayoutConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CasesTemplateLayoutConfigurationOutputReference
 ```
@@ -1744,7 +1744,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.casesTemplate.CasesTemplateRequiredFieldsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casestemplate"
 
 casestemplate.NewCasesTemplateRequiredFieldsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CasesTemplateRequiredFieldsList
 ```
@@ -1904,7 +1904,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.casesTemplate.CasesTemplateRequiredFieldsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casestemplate"
 
 casestemplate.NewCasesTemplateRequiredFieldsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CasesTemplateRequiredFieldsOutputReference
 ```
@@ -2200,7 +2200,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.casesTemplate.CasesTemplateRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casestemplate"
 
 casestemplate.NewCasesTemplateRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CasesTemplateRulesList
 ```
@@ -2360,7 +2360,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.casesTemplate.CasesTemplateRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casestemplate"
 
 casestemplate.NewCasesTemplateRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CasesTemplateRulesOutputReference
 ```
@@ -2685,7 +2685,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.casesTemplate.CasesTemplateTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casestemplate"
 
 casestemplate.NewCasesTemplateTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CasesTemplateTagsList
 ```
@@ -2845,7 +2845,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.casesTemplate.CasesTemplateTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casestemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casestemplate"
 
 casestemplate.NewCasesTemplateTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CasesTemplateTagsOutputReference
 ```

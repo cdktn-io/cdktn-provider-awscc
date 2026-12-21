@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatazoneDomains.DataAwsccDatazoneDomains.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonedomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonedomains"
 
 dataawsccdatazonedomains.NewDataAwsccDatazoneDomains(scope Construct, id *string, config DataAwsccDatazoneDomainsConfig) DataAwsccDatazoneDomains
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDatazoneDomains.DataAwsccDatazoneDomains.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonedomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonedomains"
 
 dataawsccdatazonedomains.DataAwsccDatazoneDomains_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDatazoneDomains.DataAwsccDatazoneDomains.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonedomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonedomains"
 
 dataawsccdatazonedomains.DataAwsccDatazoneDomains_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdatazonedomains.DataAwsccDatazoneDomains_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDatazoneDomains.DataAwsccDatazoneDomains.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonedomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonedomains"
 
 dataawsccdatazonedomains.DataAwsccDatazoneDomains_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdatazonedomains.DataAwsccDatazoneDomains_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDatazoneDomains.DataAwsccDatazoneDomains.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonedomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonedomains"
 
 dataawsccdatazonedomains.DataAwsccDatazoneDomains_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatazoneDomains.DataAwsccDatazoneDomainsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonedomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonedomains"
 
 &dataawsccdatazonedomains.DataAwsccDatazoneDomainsConfig {
 	Connection: interface{},

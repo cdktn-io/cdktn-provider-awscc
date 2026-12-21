@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53ResolverResolverQueryLoggingConfigAssociation.Route53ResolverResolverQueryLoggingConfigAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverqueryloggingconfigassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverqueryloggingconfigassociation"
 
 route53resolverresolverqueryloggingconfigassociation.NewRoute53ResolverResolverQueryLoggingConfigAssociation(scope Construct, id *string, config Route53ResolverResolverQueryLoggingConfigAssociationConfig) Route53ResolverResolverQueryLoggingConfigAssociation
 ```
@@ -449,7 +449,7 @@ func ResetResourceId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.route53ResolverResolverQueryLoggingConfigAssociation.Route53ResolverResolverQueryLoggingConfigAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverqueryloggingconfigassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverqueryloggingconfigassociation"
 
 route53resolverresolverqueryloggingconfigassociation.Route53ResolverResolverQueryLoggingConfigAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.route53ResolverResolverQueryLoggingConfigAssociation.Route53ResolverResolverQueryLoggingConfigAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverqueryloggingconfigassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverqueryloggingconfigassociation"
 
 route53resolverresolverqueryloggingconfigassociation.Route53ResolverResolverQueryLoggingConfigAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ route53resolverresolverqueryloggingconfigassociation.Route53ResolverResolverQuer
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.route53ResolverResolverQueryLoggingConfigAssociation.Route53ResolverResolverQueryLoggingConfigAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverqueryloggingconfigassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverqueryloggingconfigassociation"
 
 route53resolverresolverqueryloggingconfigassociation.Route53ResolverResolverQueryLoggingConfigAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ route53resolverresolverqueryloggingconfigassociation.Route53ResolverResolverQuer
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.route53ResolverResolverQueryLoggingConfigAssociation.Route53ResolverResolverQueryLoggingConfigAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverqueryloggingconfigassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverqueryloggingconfigassociation"
 
 route53resolverresolverqueryloggingconfigassociation.Route53ResolverResolverQueryLoggingConfigAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -848,7 +848,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53ResolverResolverQueryLoggingConfigAssociation.Route53ResolverResolverQueryLoggingConfigAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverqueryloggingconfigassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverqueryloggingconfigassociation"
 
 &route53resolverresolverqueryloggingconfigassociation.Route53ResolverResolverQueryLoggingConfigAssociationConfig {
 	Connection: interface{},

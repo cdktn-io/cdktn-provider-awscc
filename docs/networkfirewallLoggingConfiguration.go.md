@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkfirewallLoggingConfiguration.NetworkfirewallLoggingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallloggingconfiguration"
 
 networkfirewallloggingconfiguration.NewNetworkfirewallLoggingConfiguration(scope Construct, id *string, config NetworkfirewallLoggingConfigurationConfig) NetworkfirewallLoggingConfiguration
 ```
@@ -462,7 +462,7 @@ func ResetFirewallName()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.networkfirewallLoggingConfiguration.NetworkfirewallLoggingConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallloggingconfiguration"
 
 networkfirewallloggingconfiguration.NetworkfirewallLoggingConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.networkfirewallLoggingConfiguration.NetworkfirewallLoggingConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallloggingconfiguration"
 
 networkfirewallloggingconfiguration.NetworkfirewallLoggingConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ networkfirewallloggingconfiguration.NetworkfirewallLoggingConfiguration_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.networkfirewallLoggingConfiguration.NetworkfirewallLoggingConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallloggingconfiguration"
 
 networkfirewallloggingconfiguration.NetworkfirewallLoggingConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ networkfirewallloggingconfiguration.NetworkfirewallLoggingConfiguration_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.networkfirewallLoggingConfiguration.NetworkfirewallLoggingConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallloggingconfiguration"
 
 networkfirewallloggingconfiguration.NetworkfirewallLoggingConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -850,7 +850,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkfirewallLoggingConfiguration.NetworkfirewallLoggingConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallloggingconfiguration"
 
 &networkfirewallloggingconfiguration.NetworkfirewallLoggingConfigurationConfig {
 	Connection: interface{},
@@ -861,7 +861,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewalllogg
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	FirewallArn: *string,
-	LoggingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.networkfirewallLoggingConfiguration.NetworkfirewallLoggingConfigurationLoggingConfiguration,
+	LoggingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3.networkfirewallLoggingConfiguration.NetworkfirewallLoggingConfigurationLoggingConfiguration,
 	EnableMonitoringDashboard: interface{},
 	FirewallName: *string,
 }
@@ -1010,7 +1010,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkfirewallLoggingConfiguration.NetworkfirewallLoggingConfigurationLoggingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallloggingconfiguration"
 
 &networkfirewallloggingconfiguration.NetworkfirewallLoggingConfigurationLoggingConfiguration {
 	LogDestinationConfigs: interface{},
@@ -1042,7 +1042,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkfirewallLoggingConfiguration.NetworkfirewallLoggingConfigurationLoggingConfigurationLogDestinationConfigs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallloggingconfiguration"
 
 &networkfirewallloggingconfiguration.NetworkfirewallLoggingConfigurationLoggingConfigurationLogDestinationConfigs {
 	LogDestination: *map[string]*string,
@@ -1106,7 +1106,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkfirewallLoggingConfiguration.NetworkfirewallLoggingConfigurationLoggingConfigurationLogDestinationConfigsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallloggingconfiguration"
 
 networkfirewallloggingconfiguration.NewNetworkfirewallLoggingConfigurationLoggingConfigurationLogDestinationConfigsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworkfirewallLoggingConfigurationLoggingConfigurationLogDestinationConfigsList
 ```
@@ -1266,7 +1266,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkfirewallLoggingConfiguration.NetworkfirewallLoggingConfigurationLoggingConfigurationLogDestinationConfigsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallloggingconfiguration"
 
 networkfirewallloggingconfiguration.NewNetworkfirewallLoggingConfigurationLoggingConfigurationLogDestinationConfigsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworkfirewallLoggingConfigurationLoggingConfigurationLogDestinationConfigsOutputReference
 ```
@@ -1599,7 +1599,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkfirewallLoggingConfiguration.NetworkfirewallLoggingConfigurationLoggingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallloggingconfiguration"
 
 networkfirewallloggingconfiguration.NewNetworkfirewallLoggingConfigurationLoggingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkfirewallLoggingConfigurationLoggingConfigurationOutputReference
 ```

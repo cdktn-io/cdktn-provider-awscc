@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsService.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsService(scope Construct, id *string, config EcsServiceConfig) EcsService
 ```
@@ -826,7 +826,7 @@ func ResetVpcLatticeConfigurations()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ecsService.EcsService.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.EcsService_IsConstruct(x interface{}) *bool
 ```
@@ -858,7 +858,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ecsService.EcsService.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.EcsService_IsTerraformElement(x interface{}) *bool
 ```
@@ -872,7 +872,7 @@ ecsservice.EcsService_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ecsService.EcsService.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.EcsService_IsTerraformResource(x interface{}) *bool
 ```
@@ -886,7 +886,7 @@ ecsservice.EcsService_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ecsService.EcsService.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.EcsService_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1764,7 +1764,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceCapacityProviderStrategy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceCapacityProviderStrategy {
 	Base: *f64,
@@ -1859,7 +1859,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceConfig {
 	Connection: interface{},
@@ -1872,25 +1872,25 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
 	AvailabilityZoneRebalancing: *string,
 	CapacityProviderStrategy: interface{},
 	Cluster: *string,
-	DeploymentConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceDeploymentConfiguration,
-	DeploymentController: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceDeploymentController,
+	DeploymentConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceDeploymentConfiguration,
+	DeploymentController: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceDeploymentController,
 	DesiredCount: *f64,
 	EnableEcsManagedTags: interface{},
 	EnableExecuteCommand: interface{},
-	ForceNewDeployment: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceForceNewDeployment,
+	ForceNewDeployment: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceForceNewDeployment,
 	GatewayConnectors: interface{},
 	HealthCheckGracePeriodSeconds: *f64,
 	LaunchType: *string,
 	LoadBalancers: interface{},
-	Monitoring: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceMonitoring,
-	NetworkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceNetworkConfiguration,
+	Monitoring: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceMonitoring,
+	NetworkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceNetworkConfiguration,
 	PlacementConstraints: interface{},
 	PlacementStrategies: interface{},
 	PlatformVersion: *string,
 	PropagateTags: *string,
 	Role: *string,
 	SchedulingStrategy: *string,
-	ServiceConnectConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceServiceConnectConfiguration,
+	ServiceConnectConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceServiceConnectConfiguration,
 	ServiceName: *string,
 	ServiceRegistries: interface{},
 	Tags: interface{},
@@ -2488,16 +2488,16 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceDeploymentConfiguration {
-	Alarms: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceDeploymentConfigurationAlarms,
+	Alarms: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceDeploymentConfigurationAlarms,
 	BakeTimeInMinutes: *f64,
-	CanaryConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceDeploymentConfigurationCanaryConfiguration,
-	DeploymentCircuitBreaker: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceDeploymentConfigurationDeploymentCircuitBreaker,
-	EarlySuccessCriteria: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceDeploymentConfigurationEarlySuccessCriteria,
+	CanaryConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceDeploymentConfigurationCanaryConfiguration,
+	DeploymentCircuitBreaker: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceDeploymentConfigurationDeploymentCircuitBreaker,
+	EarlySuccessCriteria: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceDeploymentConfigurationEarlySuccessCriteria,
 	LifecycleHooks: interface{},
-	LinearConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceDeploymentConfigurationLinearConfiguration,
+	LinearConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceDeploymentConfigurationLinearConfiguration,
 	MaximumPercent: *f64,
 	MinimumHealthyPercent: *f64,
 	Strategy: *string,
@@ -2714,7 +2714,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationAlarms.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceDeploymentConfigurationAlarms {
 	AlarmNames: *[]*string,
@@ -2782,7 +2782,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationCanaryConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceDeploymentConfigurationCanaryConfiguration {
 	CanaryBakeTimeInMinutes: *f64,
@@ -2836,13 +2836,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationDeploymentCircuitBreaker.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceDeploymentConfigurationDeploymentCircuitBreaker {
 	Enable: interface{},
 	ResetOnHealthyTask: interface{},
 	Rollback: interface{},
-	ThresholdConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceDeploymentConfigurationDeploymentCircuitBreakerThresholdConfiguration,
+	ThresholdConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceDeploymentConfigurationDeploymentCircuitBreakerThresholdConfiguration,
 }
 ```
 
@@ -2924,7 +2924,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationDeploymentCircuitBreakerThresholdConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceDeploymentConfigurationDeploymentCircuitBreakerThresholdConfiguration {
 	Type: *string,
@@ -2978,7 +2978,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationEarlySuccessCriteria.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceDeploymentConfigurationEarlySuccessCriteria {
 	Enable: interface{},
@@ -3055,7 +3055,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationLifecycleHooks.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceDeploymentConfigurationLifecycleHooks {
 	HookDetails: *string,
@@ -3063,7 +3063,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
 	LifecycleStages: *[]*string,
 	RoleArn: *string,
 	TargetType: *string,
-	TimeoutConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceDeploymentConfigurationLifecycleHooksTimeoutConfiguration,
+	TimeoutConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceDeploymentConfigurationLifecycleHooksTimeoutConfiguration,
 }
 ```
 
@@ -3215,7 +3215,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationLifecycleHooksTimeoutConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceDeploymentConfigurationLifecycleHooksTimeoutConfiguration {
 	Action: *string,
@@ -3261,7 +3261,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationLinearConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceDeploymentConfigurationLinearConfiguration {
 	StepBakeTimeInMinutes: *f64,
@@ -3315,7 +3315,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentController.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceDeploymentController {
 	Type: *string,
@@ -3384,7 +3384,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceForceNewDeployment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceForceNewDeployment {
 	EnableForceNewDeployment: interface{},
@@ -3438,12 +3438,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceGatewayConnectors {
-	DeregistrationDelay: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceGatewayConnectorsDeregistrationDelay,
-	Filters: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceGatewayConnectorsFilters,
-	HealthCheck: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceGatewayConnectorsHealthCheck,
+	DeregistrationDelay: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceGatewayConnectorsDeregistrationDelay,
+	Filters: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceGatewayConnectorsFilters,
+	HealthCheck: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceGatewayConnectorsHealthCheck,
 	PortName: *string,
 }
 ```
@@ -3512,7 +3512,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsDeregistrationDelay.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceGatewayConnectorsDeregistrationDelay {
 	TimeoutSeconds: *f64,
@@ -3544,7 +3544,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceGatewayConnectorsFilters {
 	AccessTypes: *[]*string,
@@ -3576,7 +3576,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheck.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceGatewayConnectorsHealthCheck {
 	HealthCheckIntervalSeconds: *f64,
@@ -3585,7 +3585,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
 	HealthCheckProtocol: *string,
 	HealthCheckTimeoutSeconds: *f64,
 	HealthyThresholdCount: *f64,
-	Matcher: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceGatewayConnectorsHealthCheckMatcher,
+	Matcher: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceGatewayConnectorsHealthCheckMatcher,
 	UnhealthyThresholdCount: *f64,
 }
 ```
@@ -3706,7 +3706,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheckMatcher.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceGatewayConnectorsHealthCheckMatcher {
 	GrpcCode: *string,
@@ -3752,10 +3752,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceLoadBalancers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceLoadBalancers {
-	AdvancedConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceLoadBalancersAdvancedConfiguration,
+	AdvancedConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceLoadBalancersAdvancedConfiguration,
 	ContainerName: *string,
 	ContainerPort: *f64,
 	LoadBalancerName: *string,
@@ -3863,7 +3863,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceLoadBalancersAdvancedConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceLoadBalancersAdvancedConfiguration {
 	AlternateTargetGroupArn: *string,
@@ -3945,7 +3945,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceMonitoring.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceMonitoring {
 	MetricConfigurations: interface{},
@@ -3979,7 +3979,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceMonitoringMetricConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceMonitoringMetricConfigurations {
 	MetricNames: *[]*string,
@@ -4029,10 +4029,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceNetworkConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceNetworkConfiguration {
-	AwsvpcConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceNetworkConfigurationAwsvpcConfiguration,
+	AwsvpcConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceNetworkConfigurationAwsvpcConfiguration,
 }
 ```
 
@@ -4065,7 +4065,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceNetworkConfigurationAwsvpcConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceNetworkConfigurationAwsvpcConfiguration {
 	AssignPublicIp: *string,
@@ -4142,7 +4142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServicePlacementConstraints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServicePlacementConstraints {
 	Expression: *string,
@@ -4196,7 +4196,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServicePlacementStrategies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServicePlacementStrategies {
 	Field: *string,
@@ -4250,13 +4250,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceServiceConnectConfiguration {
-	AccessLogConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceServiceConnectConfigurationAccessLogConfiguration,
+	AccessLogConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceServiceConnectConfigurationAccessLogConfiguration,
 	ContainerConfigurations: interface{},
 	Enabled: interface{},
-	LogConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceServiceConnectConfigurationLogConfiguration,
+	LogConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceServiceConnectConfigurationLogConfiguration,
 	Namespace: *string,
 	Services: interface{},
 }
@@ -4382,7 +4382,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationAccessLogConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceServiceConnectConfigurationAccessLogConfiguration {
 	Format: *string,
@@ -4436,7 +4436,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationContainerConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceServiceConnectConfigurationContainerConfigurations {
 	LogLevel: *string,
@@ -4468,7 +4468,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationLogConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceServiceConnectConfigurationLogConfiguration {
 	LogDriver: *string,
@@ -4555,7 +4555,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationLogConfigurationSecretOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceServiceConnectConfigurationLogConfigurationSecretOptions {
 	Name: *string,
@@ -4609,15 +4609,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServices.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceServiceConnectConfigurationServices {
 	ClientAliases: interface{},
 	DiscoveryName: *string,
 	IngressPortOverride: *f64,
 	PortName: *string,
-	Timeout: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceServiceConnectConfigurationServicesTimeout,
-	Tls: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceServiceConnectConfigurationServicesTls,
+	Timeout: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceServiceConnectConfigurationServicesTimeout,
+	Tls: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceServiceConnectConfigurationServicesTls,
 }
 ```
 
@@ -4734,12 +4734,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliases.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceServiceConnectConfigurationServicesClientAliases {
 	DnsName: *string,
 	Port: *f64,
-	TestTrafficRules: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRules,
+	TestTrafficRules: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRules,
 }
 ```
 
@@ -4809,10 +4809,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRules {
-	Header: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeader,
+	Header: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeader,
 }
 ```
 
@@ -4845,11 +4845,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeader.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeader {
 	Name: *string,
-	Value: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderValue,
+	Value: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderValue,
 }
 ```
 
@@ -4891,7 +4891,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderValue.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderValue {
 	Exact: *string,
@@ -4923,7 +4923,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesTimeout.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceServiceConnectConfigurationServicesTimeout {
 	IdleTimeoutSeconds: *f64,
@@ -4979,10 +4979,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesTls.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceServiceConnectConfigurationServicesTls {
-	IssuerCertificateAuthority: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceServiceConnectConfigurationServicesTlsIssuerCertificateAuthority,
+	IssuerCertificateAuthority: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceServiceConnectConfigurationServicesTlsIssuerCertificateAuthority,
 	KmsKey: *string,
 	RoleArn: *string,
 }
@@ -5045,7 +5045,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesTlsIssuerCertificateAuthority.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceServiceConnectConfigurationServicesTlsIssuerCertificateAuthority {
 	AwsPcaAuthorityArn: *string,
@@ -5079,7 +5079,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceRegistries.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceServiceRegistries {
 	ContainerName: *string,
@@ -5169,7 +5169,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceTags {
 	Key: *string,
@@ -5223,10 +5223,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceVolumeConfigurations {
-	ManagedEbsVolume: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolume,
+	ManagedEbsVolume: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolume,
 	Name: *string,
 }
 ```
@@ -5277,7 +5277,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolume.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceVolumeConfigurationsManagedEbsVolume {
 	Encrypted: interface{},
@@ -5519,7 +5519,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecifications.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecifications {
 	PropagateTags: *string,
@@ -5587,7 +5587,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTags {
 	Key: *string,
@@ -5641,10 +5641,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceVpcLatticeConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceVpcLatticeConfigurations {
-	AdvancedConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsService.EcsServiceVpcLatticeConfigurationsAdvancedConfiguration,
+	AdvancedConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsService.EcsServiceVpcLatticeConfigurationsAdvancedConfiguration,
 	PortName: *string,
 	RoleArn: *string,
 	TargetGroupArn: *string,
@@ -5729,7 +5729,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsService.EcsServiceVpcLatticeConfigurationsAdvancedConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 &ecsservice.EcsServiceVpcLatticeConfigurationsAdvancedConfiguration {
 	AlternateTargetGroupArn: *string,
@@ -5797,7 +5797,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceCapacityProviderStrategyList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceCapacityProviderStrategyList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsServiceCapacityProviderStrategyList
 ```
@@ -5957,7 +5957,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceCapacityProviderStrategyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceCapacityProviderStrategyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsServiceCapacityProviderStrategyOutputReference
 ```
@@ -6311,7 +6311,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationAlarmsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceDeploymentConfigurationAlarmsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceDeploymentConfigurationAlarmsOutputReference
 ```
@@ -6647,7 +6647,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationCanaryConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceDeploymentConfigurationCanaryConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceDeploymentConfigurationCanaryConfigurationOutputReference
 ```
@@ -6954,7 +6954,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationDeploymentCircuitBreakerOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceDeploymentConfigurationDeploymentCircuitBreakerOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceDeploymentConfigurationDeploymentCircuitBreakerOutputReference
 ```
@@ -7332,7 +7332,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationDeploymentCircuitBreakerThresholdConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceDeploymentConfigurationDeploymentCircuitBreakerThresholdConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceDeploymentConfigurationDeploymentCircuitBreakerThresholdConfigurationOutputReference
 ```
@@ -7639,7 +7639,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationEarlySuccessCriteriaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceDeploymentConfigurationEarlySuccessCriteriaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceDeploymentConfigurationEarlySuccessCriteriaOutputReference
 ```
@@ -7975,7 +7975,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationLifecycleHooksList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceDeploymentConfigurationLifecycleHooksList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsServiceDeploymentConfigurationLifecycleHooksList
 ```
@@ -8135,7 +8135,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationLifecycleHooksOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceDeploymentConfigurationLifecycleHooksOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsServiceDeploymentConfigurationLifecycleHooksOutputReference
 ```
@@ -8589,7 +8589,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationLifecycleHooksTimeoutConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceDeploymentConfigurationLifecycleHooksTimeoutConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceDeploymentConfigurationLifecycleHooksTimeoutConfigurationOutputReference
 ```
@@ -8896,7 +8896,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationLinearConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceDeploymentConfigurationLinearConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceDeploymentConfigurationLinearConfigurationOutputReference
 ```
@@ -9203,7 +9203,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceDeploymentConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceDeploymentConfigurationOutputReference
 ```
@@ -9820,7 +9820,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentControllerOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceDeploymentControllerOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceDeploymentControllerOutputReference
 ```
@@ -10098,7 +10098,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceForceNewDeploymentOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceForceNewDeploymentOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceForceNewDeploymentOutputReference
 ```
@@ -10405,7 +10405,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsDeregistrationDelayOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceGatewayConnectorsDeregistrationDelayOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceGatewayConnectorsDeregistrationDelayOutputReference
 ```
@@ -10683,7 +10683,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsFiltersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceGatewayConnectorsFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceGatewayConnectorsFiltersOutputReference
 ```
@@ -10961,7 +10961,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheckMatcherOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceGatewayConnectorsHealthCheckMatcherOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceGatewayConnectorsHealthCheckMatcherOutputReference
 ```
@@ -11268,7 +11268,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheckOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceGatewayConnectorsHealthCheckOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceGatewayConnectorsHealthCheckOutputReference
 ```
@@ -11762,7 +11762,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceGatewayConnectorsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsServiceGatewayConnectorsList
 ```
@@ -11922,7 +11922,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceGatewayConnectorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsServiceGatewayConnectorsOutputReference
 ```
@@ -12344,7 +12344,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceLoadBalancersAdvancedConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceLoadBalancersAdvancedConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceLoadBalancersAdvancedConfigurationOutputReference
 ```
@@ -12709,7 +12709,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceLoadBalancersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceLoadBalancersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsServiceLoadBalancersList
 ```
@@ -12869,7 +12869,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceLoadBalancersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceLoadBalancersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsServiceLoadBalancersOutputReference
 ```
@@ -13294,7 +13294,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceMonitoringMetricConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceMonitoringMetricConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsServiceMonitoringMetricConfigurationsList
 ```
@@ -13454,7 +13454,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceMonitoringMetricConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceMonitoringMetricConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsServiceMonitoringMetricConfigurationsOutputReference
 ```
@@ -13779,7 +13779,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceMonitoringOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceMonitoringOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceMonitoringOutputReference
 ```
@@ -14070,7 +14070,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceNetworkConfigurationAwsvpcConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceNetworkConfigurationAwsvpcConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceNetworkConfigurationAwsvpcConfigurationOutputReference
 ```
@@ -14406,7 +14406,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceNetworkConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceNetworkConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceNetworkConfigurationOutputReference
 ```
@@ -14697,7 +14697,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServicePlacementConstraintsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServicePlacementConstraintsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsServicePlacementConstraintsList
 ```
@@ -14857,7 +14857,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServicePlacementConstraintsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServicePlacementConstraintsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsServicePlacementConstraintsOutputReference
 ```
@@ -15182,7 +15182,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServicePlacementStrategiesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServicePlacementStrategiesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsServicePlacementStrategiesList
 ```
@@ -15342,7 +15342,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServicePlacementStrategiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServicePlacementStrategiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsServicePlacementStrategiesOutputReference
 ```
@@ -15667,7 +15667,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationAccessLogConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceServiceConnectConfigurationAccessLogConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceServiceConnectConfigurationAccessLogConfigurationOutputReference
 ```
@@ -15974,7 +15974,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationContainerConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceServiceConnectConfigurationContainerConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsServiceServiceConnectConfigurationContainerConfigurationsList
 ```
@@ -16134,7 +16134,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationContainerConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceServiceConnectConfigurationContainerConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsServiceServiceConnectConfigurationContainerConfigurationsOutputReference
 ```
@@ -16430,7 +16430,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationLogConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceServiceConnectConfigurationLogConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceServiceConnectConfigurationLogConfigurationOutputReference
 ```
@@ -16779,7 +16779,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationLogConfigurationSecretOptionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceServiceConnectConfigurationLogConfigurationSecretOptionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsServiceServiceConnectConfigurationLogConfigurationSecretOptionsList
 ```
@@ -16939,7 +16939,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationLogConfigurationSecretOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceServiceConnectConfigurationLogConfigurationSecretOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsServiceServiceConnectConfigurationLogConfigurationSecretOptionsOutputReference
 ```
@@ -17264,7 +17264,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceServiceConnectConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceServiceConnectConfigurationOutputReference
 ```
@@ -17739,7 +17739,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceServiceConnectConfigurationServicesClientAliasesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsServiceServiceConnectConfigurationServicesClientAliasesList
 ```
@@ -17899,7 +17899,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceServiceConnectConfigurationServicesClientAliasesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsServiceServiceConnectConfigurationServicesClientAliasesOutputReference
 ```
@@ -18266,7 +18266,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderOutputReference
 ```
@@ -18586,7 +18586,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderValueOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderValueOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderValueOutputReference
 ```
@@ -18864,7 +18864,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesOutputReference
 ```
@@ -19155,7 +19155,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceServiceConnectConfigurationServicesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsServiceServiceConnectConfigurationServicesList
 ```
@@ -19315,7 +19315,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceServiceConnectConfigurationServicesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsServiceServiceConnectConfigurationServicesOutputReference
 ```
@@ -19795,7 +19795,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesTimeoutOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceServiceConnectConfigurationServicesTimeoutOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceServiceConnectConfigurationServicesTimeoutOutputReference
 ```
@@ -20102,7 +20102,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesTlsIssuerCertificateAuthorityOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceServiceConnectConfigurationServicesTlsIssuerCertificateAuthorityOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceServiceConnectConfigurationServicesTlsIssuerCertificateAuthorityOutputReference
 ```
@@ -20380,7 +20380,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesTlsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceServiceConnectConfigurationServicesTlsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceServiceConnectConfigurationServicesTlsOutputReference
 ```
@@ -20729,7 +20729,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceRegistriesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceServiceRegistriesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsServiceServiceRegistriesList
 ```
@@ -20889,7 +20889,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceRegistriesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceServiceRegistriesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsServiceServiceRegistriesOutputReference
 ```
@@ -21272,7 +21272,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsServiceTagsList
 ```
@@ -21432,7 +21432,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsServiceTagsOutputReference
 ```
@@ -21757,7 +21757,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceVolumeConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsServiceVolumeConfigurationsList
 ```
@@ -21917,7 +21917,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceVolumeConfigurationsManagedEbsVolumeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceVolumeConfigurationsManagedEbsVolumeOutputReference
 ```
@@ -22498,7 +22498,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsList
 ```
@@ -22658,7 +22658,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsOutputReference
 ```
@@ -22915,7 +22915,7 @@ func ResetTags()
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsOutputReference.property.tags">Tags</a></code> | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList">EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsOutputReference.property.tags">Tags</a></code> | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceTagsList">EcsServiceTagsList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsOutputReference.property.propagateTagsInput">PropagateTagsInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsOutputReference.property.resourceTypeInput">ResourceTypeInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsOutputReference.property.tagsInput">TagsInput</a></code> | <code>interface{}</code> | *No description.* |
@@ -22952,10 +22952,10 @@ func Fqn() *string
 ##### `Tags`<sup>Required</sup> <a name="Tags" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsOutputReference.property.tags"></a>
 
 ```go
-func Tags() EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList
+func Tags() EcsServiceTagsList
 ```
 
-- *Type:* <a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList">EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList</a>
+- *Type:* <a href="#@cdktn/provider-awscc.ecsService.EcsServiceTagsList">EcsServiceTagsList</a>
 
 ---
 
@@ -23020,497 +23020,12 @@ func InternalValue() interface{}
 ---
 
 
-### EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList <a name="EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
-
-ecsservice.NewEcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* *bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.allWithMapKey"></a>
-
-```go
-func AllWithMapKey(mapKeyAttributeName *string) DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* *string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.get"></a>
-
-```go
-func Get(index *f64) EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.get.parameter.index"></a>
-
-- *Type:* *f64
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsList.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
-### EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference <a name="EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
-
-ecsservice.NewEcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>*f64</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* *f64
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* *bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.resetKey">ResetKey</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.resetValue">ResetValue</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetKey` <a name="ResetKey" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.resetKey"></a>
-
-```go
-func ResetKey()
-```
-
-##### `ResetValue` <a name="ResetValue" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.resetValue"></a>
-
-```go
-func ResetValue()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.property.keyInput">KeyInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.property.valueInput">ValueInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.property.key">Key</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.property.value">Value</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `KeyInput`<sup>Optional</sup> <a name="KeyInput" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.property.keyInput"></a>
-
-```go
-func KeyInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `ValueInput`<sup>Optional</sup> <a name="ValueInput" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.property.valueInput"></a>
-
-```go
-func ValueInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Key`<sup>Required</sup> <a name="Key" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.property.key"></a>
-
-```go
-func Key() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.property.value"></a>
-
-```go
-func Value() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsTagsOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
 ### EcsServiceVolumeConfigurationsOutputReference <a name="EcsServiceVolumeConfigurationsOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceVolumeConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsServiceVolumeConfigurationsOutputReference
 ```
@@ -23848,7 +23363,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceVpcLatticeConfigurationsAdvancedConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceVpcLatticeConfigurationsAdvancedConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsServiceVpcLatticeConfigurationsAdvancedConfigurationOutputReference
 ```
@@ -24184,7 +23699,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceVpcLatticeConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceVpcLatticeConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsServiceVpcLatticeConfigurationsList
 ```
@@ -24344,7 +23859,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceVpcLatticeConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsservice"
 
 ecsservice.NewEcsServiceVpcLatticeConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsServiceVpcLatticeConfigurationsOutputReference
 ```

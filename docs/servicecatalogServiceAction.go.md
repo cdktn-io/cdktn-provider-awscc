@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicecatalogServiceAction.ServicecatalogServiceAction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogserviceaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogserviceaction"
 
 servicecatalogserviceaction.NewServicecatalogServiceAction(scope Construct, id *string, config ServicecatalogServiceActionConfig) ServicecatalogServiceAction
 ```
@@ -462,7 +462,7 @@ func ResetDescription()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.servicecatalogServiceAction.ServicecatalogServiceAction.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogserviceaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogserviceaction"
 
 servicecatalogserviceaction.ServicecatalogServiceAction_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.servicecatalogServiceAction.ServicecatalogServiceAction.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogserviceaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogserviceaction"
 
 servicecatalogserviceaction.ServicecatalogServiceAction_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ servicecatalogserviceaction.ServicecatalogServiceAction_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.servicecatalogServiceAction.ServicecatalogServiceAction.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogserviceaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogserviceaction"
 
 servicecatalogserviceaction.ServicecatalogServiceAction_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ servicecatalogserviceaction.ServicecatalogServiceAction_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.servicecatalogServiceAction.ServicecatalogServiceAction.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogserviceaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogserviceaction"
 
 servicecatalogserviceaction.ServicecatalogServiceAction_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -883,7 +883,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicecatalogServiceAction.ServicecatalogServiceActionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogserviceaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogserviceaction"
 
 &servicecatalogserviceaction.ServicecatalogServiceActionConfig {
 	Connection: interface{},
@@ -1055,7 +1055,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicecatalogServiceAction.ServicecatalogServiceActionDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogserviceaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogserviceaction"
 
 &servicecatalogserviceaction.ServicecatalogServiceActionDefinition {
 	Key: *string,
@@ -1103,7 +1103,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicecatalogServiceAction.ServicecatalogServiceActionDefinitionList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogserviceaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogserviceaction"
 
 servicecatalogserviceaction.NewServicecatalogServiceActionDefinitionList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ServicecatalogServiceActionDefinitionList
 ```
@@ -1263,7 +1263,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicecatalogServiceAction.ServicecatalogServiceActionDefinitionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogserviceaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogserviceaction"
 
 servicecatalogserviceaction.NewServicecatalogServiceActionDefinitionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ServicecatalogServiceActionDefinitionOutputReference
 ```

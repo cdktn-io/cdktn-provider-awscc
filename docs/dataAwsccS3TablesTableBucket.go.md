@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucket.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 dataawsccs3tablestablebucket.NewDataAwsccS3TablesTableBucket(scope Construct, id *string, config DataAwsccS3TablesTableBucketConfig) DataAwsccS3TablesTableBucket
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucket.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 dataawsccs3tablestablebucket.DataAwsccS3TablesTableBucket_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucket.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 dataawsccs3tablestablebucket.DataAwsccS3TablesTableBucket_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccs3tablestablebucket.DataAwsccS3TablesTableBucket_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucket.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 dataawsccs3tablestablebucket.DataAwsccS3TablesTableBucket_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccs3tablestablebucket.DataAwsccS3TablesTableBucket_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucket.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 dataawsccs3tablestablebucket.DataAwsccS3TablesTableBucket_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 &dataawsccs3tablestablebucket.DataAwsccS3TablesTableBucketConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 &dataawsccs3tablestablebucket.DataAwsccS3TablesTableBucketEncryptionConfiguration {
 
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablesta
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketLoggingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 &dataawsccs3tablestablebucket.DataAwsccS3TablesTableBucketLoggingConfiguration {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablesta
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketLoggingConfigurationTargetObjectKeyFormat.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 &dataawsccs3tablestablebucket.DataAwsccS3TablesTableBucketLoggingConfigurationTargetObjectKeyFormat {
 
@@ -881,7 +881,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablesta
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketLoggingConfigurationTargetObjectKeyFormatPartitionedPrefix.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 &dataawsccs3tablestablebucket.DataAwsccS3TablesTableBucketLoggingConfigurationTargetObjectKeyFormatPartitionedPrefix {
 
@@ -894,7 +894,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablesta
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketMetricsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 &dataawsccs3tablestablebucket.DataAwsccS3TablesTableBucketMetricsConfiguration {
 
@@ -907,7 +907,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablesta
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketReplicationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 &dataawsccs3tablestablebucket.DataAwsccS3TablesTableBucketReplicationConfiguration {
 
@@ -920,7 +920,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablesta
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketReplicationConfigurationRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 &dataawsccs3tablestablebucket.DataAwsccS3TablesTableBucketReplicationConfigurationRules {
 
@@ -933,7 +933,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablesta
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketReplicationConfigurationRulesDestinations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 &dataawsccs3tablestablebucket.DataAwsccS3TablesTableBucketReplicationConfigurationRulesDestinations {
 
@@ -946,7 +946,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablesta
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketStorageClassConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 &dataawsccs3tablestablebucket.DataAwsccS3TablesTableBucketStorageClassConfiguration {
 
@@ -959,7 +959,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablesta
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 &dataawsccs3tablestablebucket.DataAwsccS3TablesTableBucketTags {
 
@@ -972,7 +972,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablesta
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketUnreferencedFileRemoval.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 &dataawsccs3tablestablebucket.DataAwsccS3TablesTableBucketUnreferencedFileRemoval {
 
@@ -987,7 +987,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablesta
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 dataawsccs3tablestablebucket.NewDataAwsccS3TablesTableBucketEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccS3TablesTableBucketEncryptionConfigurationOutputReference
 ```
@@ -1258,7 +1258,7 @@ func InternalValue() DataAwsccS3TablesTableBucketEncryptionConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketLoggingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 dataawsccs3tablestablebucket.NewDataAwsccS3TablesTableBucketLoggingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccS3TablesTableBucketLoggingConfigurationOutputReference
 ```
@@ -1540,7 +1540,7 @@ func InternalValue() DataAwsccS3TablesTableBucketLoggingConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketLoggingConfigurationTargetObjectKeyFormatOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 dataawsccs3tablestablebucket.NewDataAwsccS3TablesTableBucketLoggingConfigurationTargetObjectKeyFormatOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccS3TablesTableBucketLoggingConfigurationTargetObjectKeyFormatOutputReference
 ```
@@ -1800,7 +1800,7 @@ func InternalValue() DataAwsccS3TablesTableBucketLoggingConfigurationTargetObjec
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketLoggingConfigurationTargetObjectKeyFormatPartitionedPrefixOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 dataawsccs3tablestablebucket.NewDataAwsccS3TablesTableBucketLoggingConfigurationTargetObjectKeyFormatPartitionedPrefixOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccS3TablesTableBucketLoggingConfigurationTargetObjectKeyFormatPartitionedPrefixOutputReference
 ```
@@ -2060,7 +2060,7 @@ func InternalValue() DataAwsccS3TablesTableBucketLoggingConfigurationTargetObjec
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketMetricsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 dataawsccs3tablestablebucket.NewDataAwsccS3TablesTableBucketMetricsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccS3TablesTableBucketMetricsConfigurationOutputReference
 ```
@@ -2320,7 +2320,7 @@ func InternalValue() DataAwsccS3TablesTableBucketMetricsConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketReplicationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 dataawsccs3tablestablebucket.NewDataAwsccS3TablesTableBucketReplicationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccS3TablesTableBucketReplicationConfigurationOutputReference
 ```
@@ -2591,7 +2591,7 @@ func InternalValue() DataAwsccS3TablesTableBucketReplicationConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketReplicationConfigurationRulesDestinationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 dataawsccs3tablestablebucket.NewDataAwsccS3TablesTableBucketReplicationConfigurationRulesDestinationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccS3TablesTableBucketReplicationConfigurationRulesDestinationsList
 ```
@@ -2740,7 +2740,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketReplicationConfigurationRulesDestinationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 dataawsccs3tablestablebucket.NewDataAwsccS3TablesTableBucketReplicationConfigurationRulesDestinationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccS3TablesTableBucketReplicationConfigurationRulesDestinationsOutputReference
 ```
@@ -3018,7 +3018,7 @@ func InternalValue() DataAwsccS3TablesTableBucketReplicationConfigurationRulesDe
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketReplicationConfigurationRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 dataawsccs3tablestablebucket.NewDataAwsccS3TablesTableBucketReplicationConfigurationRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccS3TablesTableBucketReplicationConfigurationRulesList
 ```
@@ -3167,7 +3167,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketReplicationConfigurationRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 dataawsccs3tablestablebucket.NewDataAwsccS3TablesTableBucketReplicationConfigurationRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccS3TablesTableBucketReplicationConfigurationRulesOutputReference
 ```
@@ -3445,7 +3445,7 @@ func InternalValue() DataAwsccS3TablesTableBucketReplicationConfigurationRules
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketStorageClassConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 dataawsccs3tablestablebucket.NewDataAwsccS3TablesTableBucketStorageClassConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccS3TablesTableBucketStorageClassConfigurationOutputReference
 ```
@@ -3705,7 +3705,7 @@ func InternalValue() DataAwsccS3TablesTableBucketStorageClassConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 dataawsccs3tablestablebucket.NewDataAwsccS3TablesTableBucketTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccS3TablesTableBucketTagsList
 ```
@@ -3854,7 +3854,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 dataawsccs3tablestablebucket.NewDataAwsccS3TablesTableBucketTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccS3TablesTableBucketTagsOutputReference
 ```
@@ -4143,7 +4143,7 @@ func InternalValue() DataAwsccS3TablesTableBucketTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBucket.DataAwsccS3TablesTableBucketUnreferencedFileRemovalOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebucket"
 
 dataawsccs3tablestablebucket.NewDataAwsccS3TablesTableBucketUnreferencedFileRemovalOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccS3TablesTableBucketUnreferencedFileRemovalOutputReference
 ```

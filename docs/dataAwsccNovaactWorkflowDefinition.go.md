@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNovaactWorkflowDefinition.DataAwsccNovaactWorkflowDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnovaactworkflowdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/novaact/v3/dataawsccnovaactworkflowdefinition"
 
 dataawsccnovaactworkflowdefinition.NewDataAwsccNovaactWorkflowDefinition(scope Construct, id *string, config DataAwsccNovaactWorkflowDefinitionConfig) DataAwsccNovaactWorkflowDefinition
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNovaactWorkflowDefinition.DataAwsccNovaactWorkflowDefinition.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnovaactworkflowdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/novaact/v3/dataawsccnovaactworkflowdefinition"
 
 dataawsccnovaactworkflowdefinition.DataAwsccNovaactWorkflowDefinition_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNovaactWorkflowDefinition.DataAwsccNovaactWorkflowDefinition.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnovaactworkflowdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/novaact/v3/dataawsccnovaactworkflowdefinition"
 
 dataawsccnovaactworkflowdefinition.DataAwsccNovaactWorkflowDefinition_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccnovaactworkflowdefinition.DataAwsccNovaactWorkflowDefinition_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNovaactWorkflowDefinition.DataAwsccNovaactWorkflowDefinition.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnovaactworkflowdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/novaact/v3/dataawsccnovaactworkflowdefinition"
 
 dataawsccnovaactworkflowdefinition.DataAwsccNovaactWorkflowDefinition_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccnovaactworkflowdefinition.DataAwsccNovaactWorkflowDefinition_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNovaactWorkflowDefinition.DataAwsccNovaactWorkflowDefinition.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnovaactworkflowdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/novaact/v3/dataawsccnovaactworkflowdefinition"
 
 dataawsccnovaactworkflowdefinition.DataAwsccNovaactWorkflowDefinition_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNovaactWorkflowDefinition.DataAwsccNovaactWorkflowDefinitionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnovaactworkflowdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/novaact/v3/dataawsccnovaactworkflowdefinition"
 
 &dataawsccnovaactworkflowdefinition.DataAwsccNovaactWorkflowDefinitionConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNovaactWorkflowDefinition.DataAwsccNovaactWorkflowDefinitionExportConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnovaactworkflowdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/novaact/v3/dataawsccnovaactworkflowdefinition"
 
 &dataawsccnovaactworkflowdefinition.DataAwsccNovaactWorkflowDefinitionExportConfig {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnovaactwor
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNovaactWorkflowDefinition.DataAwsccNovaactWorkflowDefinitionExportConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnovaactworkflowdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/novaact/v3/dataawsccnovaactworkflowdefinition"
 
 dataawsccnovaactworkflowdefinition.NewDataAwsccNovaactWorkflowDefinitionExportConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccNovaactWorkflowDefinitionExportConfigOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerExperiment.SagemakerExperiment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerexperiment"
 
 sagemakerexperiment.NewSagemakerExperiment(scope Construct, id *string, config SagemakerExperimentConfig) SagemakerExperiment
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sagemakerExperiment.SagemakerExperiment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerexperiment"
 
 sagemakerexperiment.SagemakerExperiment_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sagemakerExperiment.SagemakerExperiment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerexperiment"
 
 sagemakerexperiment.SagemakerExperiment_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ sagemakerexperiment.SagemakerExperiment_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sagemakerExperiment.SagemakerExperiment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerexperiment"
 
 sagemakerexperiment.SagemakerExperiment_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ sagemakerexperiment.SagemakerExperiment_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sagemakerExperiment.SagemakerExperiment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerexperiment"
 
 sagemakerexperiment.SagemakerExperiment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -890,7 +890,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerExperiment.SagemakerExperimentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerexperiment"
 
 &sagemakerexperiment.SagemakerExperimentConfig {
 	Connection: interface{},
@@ -1056,7 +1056,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerExperiment.SagemakerExperimentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerexperiment"
 
 &sagemakerexperiment.SagemakerExperimentTags {
 	Key: *string,
@@ -1108,7 +1108,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerExperiment.SagemakerExperimentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerexperiment"
 
 sagemakerexperiment.NewSagemakerExperimentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerExperimentTagsList
 ```
@@ -1268,7 +1268,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerExperiment.SagemakerExperimentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerexperiment"
 
 sagemakerexperiment.NewSagemakerExperimentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerExperimentTagsOutputReference
 ```

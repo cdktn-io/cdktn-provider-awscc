@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccForecastDatasetGroups.DataAwsccForecastDatasetGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdatasetgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdatasetgroups"
 
 dataawsccforecastdatasetgroups.NewDataAwsccForecastDatasetGroups(scope Construct, id *string, config DataAwsccForecastDatasetGroupsConfig) DataAwsccForecastDatasetGroups
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccForecastDatasetGroups.DataAwsccForecastDatasetGroups.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdatasetgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdatasetgroups"
 
 dataawsccforecastdatasetgroups.DataAwsccForecastDatasetGroups_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccForecastDatasetGroups.DataAwsccForecastDatasetGroups.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdatasetgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdatasetgroups"
 
 dataawsccforecastdatasetgroups.DataAwsccForecastDatasetGroups_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccforecastdatasetgroups.DataAwsccForecastDatasetGroups_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccForecastDatasetGroups.DataAwsccForecastDatasetGroups.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdatasetgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdatasetgroups"
 
 dataawsccforecastdatasetgroups.DataAwsccForecastDatasetGroups_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccforecastdatasetgroups.DataAwsccForecastDatasetGroups_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccForecastDatasetGroups.DataAwsccForecastDatasetGroups.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdatasetgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdatasetgroups"
 
 dataawsccforecastdatasetgroups.DataAwsccForecastDatasetGroups_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccForecastDatasetGroups.DataAwsccForecastDatasetGroupsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdatasetgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdatasetgroups"
 
 &dataawsccforecastdatasetgroups.DataAwsccForecastDatasetGroupsConfig {
 	Connection: interface{},

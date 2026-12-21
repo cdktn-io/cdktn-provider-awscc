@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfiguration.DataAwsccIvschatLoggingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfiguration"
 
 dataawsccivschatloggingconfiguration.NewDataAwsccIvschatLoggingConfiguration(scope Construct, id *string, config DataAwsccIvschatLoggingConfigurationConfig) DataAwsccIvschatLoggingConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfiguration.DataAwsccIvschatLoggingConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfiguration"
 
 dataawsccivschatloggingconfiguration.DataAwsccIvschatLoggingConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfiguration.DataAwsccIvschatLoggingConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfiguration"
 
 dataawsccivschatloggingconfiguration.DataAwsccIvschatLoggingConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccivschatloggingconfiguration.DataAwsccIvschatLoggingConfiguration_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfiguration.DataAwsccIvschatLoggingConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfiguration"
 
 dataawsccivschatloggingconfiguration.DataAwsccIvschatLoggingConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccivschatloggingconfiguration.DataAwsccIvschatLoggingConfiguration_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfiguration.DataAwsccIvschatLoggingConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfiguration"
 
 dataawsccivschatloggingconfiguration.DataAwsccIvschatLoggingConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfiguration.DataAwsccIvschatLoggingConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfiguration"
 
 &dataawsccivschatloggingconfiguration.DataAwsccIvschatLoggingConfigurationConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfiguration.DataAwsccIvschatLoggingConfigurationDestinationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfiguration"
 
 &dataawsccivschatloggingconfiguration.DataAwsccIvschatLoggingConfigurationDestinationConfiguration {
 
@@ -822,7 +822,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatlog
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfiguration.DataAwsccIvschatLoggingConfigurationDestinationConfigurationCloudwatchLogs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfiguration"
 
 &dataawsccivschatloggingconfiguration.DataAwsccIvschatLoggingConfigurationDestinationConfigurationCloudwatchLogs {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatlog
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfiguration.DataAwsccIvschatLoggingConfigurationDestinationConfigurationFirehose.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfiguration"
 
 &dataawsccivschatloggingconfiguration.DataAwsccIvschatLoggingConfigurationDestinationConfigurationFirehose {
 
@@ -848,7 +848,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatlog
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfiguration.DataAwsccIvschatLoggingConfigurationDestinationConfigurationS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfiguration"
 
 &dataawsccivschatloggingconfiguration.DataAwsccIvschatLoggingConfigurationDestinationConfigurationS3 {
 
@@ -861,7 +861,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatlog
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfiguration.DataAwsccIvschatLoggingConfigurationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfiguration"
 
 &dataawsccivschatloggingconfiguration.DataAwsccIvschatLoggingConfigurationTags {
 
@@ -876,7 +876,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatlog
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfiguration.DataAwsccIvschatLoggingConfigurationDestinationConfigurationCloudwatchLogsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfiguration"
 
 dataawsccivschatloggingconfiguration.NewDataAwsccIvschatLoggingConfigurationDestinationConfigurationCloudwatchLogsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIvschatLoggingConfigurationDestinationConfigurationCloudwatchLogsOutputReference
 ```
@@ -1136,7 +1136,7 @@ func InternalValue() DataAwsccIvschatLoggingConfigurationDestinationConfiguratio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfiguration.DataAwsccIvschatLoggingConfigurationDestinationConfigurationFirehoseOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfiguration"
 
 dataawsccivschatloggingconfiguration.NewDataAwsccIvschatLoggingConfigurationDestinationConfigurationFirehoseOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIvschatLoggingConfigurationDestinationConfigurationFirehoseOutputReference
 ```
@@ -1396,7 +1396,7 @@ func InternalValue() DataAwsccIvschatLoggingConfigurationDestinationConfiguratio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfiguration.DataAwsccIvschatLoggingConfigurationDestinationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfiguration"
 
 dataawsccivschatloggingconfiguration.NewDataAwsccIvschatLoggingConfigurationDestinationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIvschatLoggingConfigurationDestinationConfigurationOutputReference
 ```
@@ -1678,7 +1678,7 @@ func InternalValue() DataAwsccIvschatLoggingConfigurationDestinationConfiguratio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfiguration.DataAwsccIvschatLoggingConfigurationDestinationConfigurationS3OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfiguration"
 
 dataawsccivschatloggingconfiguration.NewDataAwsccIvschatLoggingConfigurationDestinationConfigurationS3OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIvschatLoggingConfigurationDestinationConfigurationS3OutputReference
 ```
@@ -1938,7 +1938,7 @@ func InternalValue() DataAwsccIvschatLoggingConfigurationDestinationConfiguratio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfiguration.DataAwsccIvschatLoggingConfigurationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfiguration"
 
 dataawsccivschatloggingconfiguration.NewDataAwsccIvschatLoggingConfigurationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIvschatLoggingConfigurationTagsList
 ```
@@ -2087,7 +2087,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfiguration.DataAwsccIvschatLoggingConfigurationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfiguration"
 
 dataawsccivschatloggingconfiguration.NewDataAwsccIvschatLoggingConfigurationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIvschatLoggingConfigurationTagsOutputReference
 ```

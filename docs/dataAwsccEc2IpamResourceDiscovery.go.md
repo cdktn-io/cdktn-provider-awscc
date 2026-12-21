@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IpamResourceDiscovery.DataAwsccEc2IpamResourceDiscovery.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamresourcediscovery"
 
 dataawsccec2ipamresourcediscovery.NewDataAwsccEc2IpamResourceDiscovery(scope Construct, id *string, config DataAwsccEc2IpamResourceDiscoveryConfig) DataAwsccEc2IpamResourceDiscovery
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2IpamResourceDiscovery.DataAwsccEc2IpamResourceDiscovery.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamresourcediscovery"
 
 dataawsccec2ipamresourcediscovery.DataAwsccEc2IpamResourceDiscovery_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2IpamResourceDiscovery.DataAwsccEc2IpamResourceDiscovery.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamresourcediscovery"
 
 dataawsccec2ipamresourcediscovery.DataAwsccEc2IpamResourceDiscovery_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2ipamresourcediscovery.DataAwsccEc2IpamResourceDiscovery_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2IpamResourceDiscovery.DataAwsccEc2IpamResourceDiscovery.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamresourcediscovery"
 
 dataawsccec2ipamresourcediscovery.DataAwsccEc2IpamResourceDiscovery_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2ipamresourcediscovery.DataAwsccEc2IpamResourceDiscovery_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2IpamResourceDiscovery.DataAwsccEc2IpamResourceDiscovery.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamresourcediscovery"
 
 dataawsccec2ipamresourcediscovery.DataAwsccEc2IpamResourceDiscovery_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2IpamResourceDiscovery.DataAwsccEc2IpamResourceDiscoveryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamresourcediscovery"
 
 &dataawsccec2ipamresourcediscovery.DataAwsccEc2IpamResourceDiscoveryConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2IpamResourceDiscovery.DataAwsccEc2IpamResourceDiscoveryOperatingRegions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamresourcediscovery"
 
 &dataawsccec2ipamresourcediscovery.DataAwsccEc2IpamResourceDiscoveryOperatingRegions {
 
@@ -866,7 +866,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamres
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2IpamResourceDiscovery.DataAwsccEc2IpamResourceDiscoveryOrganizationalUnitExclusions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamresourcediscovery"
 
 &dataawsccec2ipamresourcediscovery.DataAwsccEc2IpamResourceDiscoveryOrganizationalUnitExclusions {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamres
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2IpamResourceDiscovery.DataAwsccEc2IpamResourceDiscoveryTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamresourcediscovery"
 
 &dataawsccec2ipamresourcediscovery.DataAwsccEc2IpamResourceDiscoveryTags {
 
@@ -894,7 +894,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamres
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IpamResourceDiscovery.DataAwsccEc2IpamResourceDiscoveryOperatingRegionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamresourcediscovery"
 
 dataawsccec2ipamresourcediscovery.NewDataAwsccEc2IpamResourceDiscoveryOperatingRegionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2IpamResourceDiscoveryOperatingRegionsList
 ```
@@ -1043,7 +1043,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IpamResourceDiscovery.DataAwsccEc2IpamResourceDiscoveryOperatingRegionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamresourcediscovery"
 
 dataawsccec2ipamresourcediscovery.NewDataAwsccEc2IpamResourceDiscoveryOperatingRegionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2IpamResourceDiscoveryOperatingRegionsOutputReference
 ```
@@ -1321,7 +1321,7 @@ func InternalValue() DataAwsccEc2IpamResourceDiscoveryOperatingRegions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IpamResourceDiscovery.DataAwsccEc2IpamResourceDiscoveryOrganizationalUnitExclusionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamresourcediscovery"
 
 dataawsccec2ipamresourcediscovery.NewDataAwsccEc2IpamResourceDiscoveryOrganizationalUnitExclusionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2IpamResourceDiscoveryOrganizationalUnitExclusionsList
 ```
@@ -1470,7 +1470,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IpamResourceDiscovery.DataAwsccEc2IpamResourceDiscoveryOrganizationalUnitExclusionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamresourcediscovery"
 
 dataawsccec2ipamresourcediscovery.NewDataAwsccEc2IpamResourceDiscoveryOrganizationalUnitExclusionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2IpamResourceDiscoveryOrganizationalUnitExclusionsOutputReference
 ```
@@ -1748,7 +1748,7 @@ func InternalValue() DataAwsccEc2IpamResourceDiscoveryOrganizationalUnitExclusio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IpamResourceDiscovery.DataAwsccEc2IpamResourceDiscoveryTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamresourcediscovery"
 
 dataawsccec2ipamresourcediscovery.NewDataAwsccEc2IpamResourceDiscoveryTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2IpamResourceDiscoveryTagsList
 ```
@@ -1897,7 +1897,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IpamResourceDiscovery.DataAwsccEc2IpamResourceDiscoveryTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamresourcediscovery"
 
 dataawsccec2ipamresourcediscovery.NewDataAwsccEc2IpamResourceDiscoveryTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2IpamResourceDiscoveryTagsOutputReference
 ```

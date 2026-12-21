@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLocationApiKeys.DataAwsccLocationApiKeys.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikeys"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikeys"
 
 dataawscclocationapikeys.NewDataAwsccLocationApiKeys(scope Construct, id *string, config DataAwsccLocationApiKeysConfig) DataAwsccLocationApiKeys
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLocationApiKeys.DataAwsccLocationApiKeys.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikeys"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikeys"
 
 dataawscclocationapikeys.DataAwsccLocationApiKeys_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLocationApiKeys.DataAwsccLocationApiKeys.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikeys"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikeys"
 
 dataawscclocationapikeys.DataAwsccLocationApiKeys_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclocationapikeys.DataAwsccLocationApiKeys_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLocationApiKeys.DataAwsccLocationApiKeys.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikeys"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikeys"
 
 dataawscclocationapikeys.DataAwsccLocationApiKeys_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclocationapikeys.DataAwsccLocationApiKeys_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLocationApiKeys.DataAwsccLocationApiKeys.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikeys"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikeys"
 
 dataawscclocationapikeys.DataAwsccLocationApiKeys_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLocationApiKeys.DataAwsccLocationApiKeysConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikeys"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikeys"
 
 &dataawscclocationapikeys.DataAwsccLocationApiKeysConfig {
 	Connection: interface{},

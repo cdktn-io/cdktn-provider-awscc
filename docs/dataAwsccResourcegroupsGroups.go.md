@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccResourcegroupsGroups.DataAwsccResourcegroupsGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourcegroupsgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/dataawsccresourcegroupsgroups"
 
 dataawsccresourcegroupsgroups.NewDataAwsccResourcegroupsGroups(scope Construct, id *string, config DataAwsccResourcegroupsGroupsConfig) DataAwsccResourcegroupsGroups
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccResourcegroupsGroups.DataAwsccResourcegroupsGroups.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourcegroupsgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/dataawsccresourcegroupsgroups"
 
 dataawsccresourcegroupsgroups.DataAwsccResourcegroupsGroups_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccResourcegroupsGroups.DataAwsccResourcegroupsGroups.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourcegroupsgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/dataawsccresourcegroupsgroups"
 
 dataawsccresourcegroupsgroups.DataAwsccResourcegroupsGroups_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccresourcegroupsgroups.DataAwsccResourcegroupsGroups_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccResourcegroupsGroups.DataAwsccResourcegroupsGroups.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourcegroupsgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/dataawsccresourcegroupsgroups"
 
 dataawsccresourcegroupsgroups.DataAwsccResourcegroupsGroups_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccresourcegroupsgroups.DataAwsccResourcegroupsGroups_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccResourcegroupsGroups.DataAwsccResourcegroupsGroups.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourcegroupsgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/dataawsccresourcegroupsgroups"
 
 dataawsccresourcegroupsgroups.DataAwsccResourcegroupsGroups_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccResourcegroupsGroups.DataAwsccResourcegroupsGroupsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourcegroupsgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/dataawsccresourcegroupsgroups"
 
 &dataawsccresourcegroupsgroups.DataAwsccResourcegroupsGroupsConfig {
 	Connection: interface{},

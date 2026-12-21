@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.serverlessrepoApplication.ServerlessrepoApplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/serverlessrepoapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/serverlessrepo/v3/serverlessrepoapplication"
 
 serverlessrepoapplication.NewServerlessrepoApplication(scope Construct, id *string, config ServerlessrepoApplicationConfig) ServerlessrepoApplication
 ```
@@ -491,7 +491,7 @@ func ResetTemplateBody()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.serverlessrepoApplication.ServerlessrepoApplication.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/serverlessrepoapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/serverlessrepo/v3/serverlessrepoapplication"
 
 serverlessrepoapplication.ServerlessrepoApplication_IsConstruct(x interface{}) *bool
 ```
@@ -523,7 +523,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.serverlessrepoApplication.ServerlessrepoApplication.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/serverlessrepoapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/serverlessrepo/v3/serverlessrepoapplication"
 
 serverlessrepoapplication.ServerlessrepoApplication_IsTerraformElement(x interface{}) *bool
 ```
@@ -537,7 +537,7 @@ serverlessrepoapplication.ServerlessrepoApplication_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.serverlessrepoApplication.ServerlessrepoApplication.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/serverlessrepoapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/serverlessrepo/v3/serverlessrepoapplication"
 
 serverlessrepoapplication.ServerlessrepoApplication_IsTerraformResource(x interface{}) *bool
 ```
@@ -551,7 +551,7 @@ serverlessrepoapplication.ServerlessrepoApplication_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.serverlessrepoApplication.ServerlessrepoApplication.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/serverlessrepoapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/serverlessrepo/v3/serverlessrepoapplication"
 
 serverlessrepoapplication.ServerlessrepoApplication_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1066,7 +1066,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.serverlessrepoApplication.ServerlessrepoApplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/serverlessrepoapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/serverlessrepo/v3/serverlessrepoapplication"
 
 &serverlessrepoapplication.ServerlessrepoApplicationConfig {
 	Connection: interface{},

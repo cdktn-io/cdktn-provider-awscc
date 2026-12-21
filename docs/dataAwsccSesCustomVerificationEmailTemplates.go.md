@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesCustomVerificationEmailTemplates.DataAwsccSesCustomVerificationEmailTemplates.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsescustomverificationemailtemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsescustomverificationemailtemplates"
 
 dataawsccsescustomverificationemailtemplates.NewDataAwsccSesCustomVerificationEmailTemplates(scope Construct, id *string, config DataAwsccSesCustomVerificationEmailTemplatesConfig) DataAwsccSesCustomVerificationEmailTemplates
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSesCustomVerificationEmailTemplates.DataAwsccSesCustomVerificationEmailTemplates.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsescustomverificationemailtemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsescustomverificationemailtemplates"
 
 dataawsccsescustomverificationemailtemplates.DataAwsccSesCustomVerificationEmailTemplates_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSesCustomVerificationEmailTemplates.DataAwsccSesCustomVerificationEmailTemplates.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsescustomverificationemailtemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsescustomverificationemailtemplates"
 
 dataawsccsescustomverificationemailtemplates.DataAwsccSesCustomVerificationEmailTemplates_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsescustomverificationemailtemplates.DataAwsccSesCustomVerificationEmail
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSesCustomVerificationEmailTemplates.DataAwsccSesCustomVerificationEmailTemplates.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsescustomverificationemailtemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsescustomverificationemailtemplates"
 
 dataawsccsescustomverificationemailtemplates.DataAwsccSesCustomVerificationEmailTemplates_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsescustomverificationemailtemplates.DataAwsccSesCustomVerificationEmail
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSesCustomVerificationEmailTemplates.DataAwsccSesCustomVerificationEmailTemplates.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsescustomverificationemailtemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsescustomverificationemailtemplates"
 
 dataawsccsescustomverificationemailtemplates.DataAwsccSesCustomVerificationEmailTemplates_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesCustomVerificationEmailTemplates.DataAwsccSesCustomVerificationEmailTemplatesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsescustomverificationemailtemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsescustomverificationemailtemplates"
 
 &dataawsccsescustomverificationemailtemplates.DataAwsccSesCustomVerificationEmailTemplatesConfig {
 	Connection: interface{},

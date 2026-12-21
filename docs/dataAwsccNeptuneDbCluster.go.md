@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNeptuneDbCluster.DataAwsccNeptuneDbCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbcluster"
 
 dataawsccneptunedbcluster.NewDataAwsccNeptuneDbCluster(scope Construct, id *string, config DataAwsccNeptuneDbClusterConfig) DataAwsccNeptuneDbCluster
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNeptuneDbCluster.DataAwsccNeptuneDbCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbcluster"
 
 dataawsccneptunedbcluster.DataAwsccNeptuneDbCluster_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNeptuneDbCluster.DataAwsccNeptuneDbCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbcluster"
 
 dataawsccneptunedbcluster.DataAwsccNeptuneDbCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccneptunedbcluster.DataAwsccNeptuneDbCluster_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNeptuneDbCluster.DataAwsccNeptuneDbCluster.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbcluster"
 
 dataawsccneptunedbcluster.DataAwsccNeptuneDbCluster_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccneptunedbcluster.DataAwsccNeptuneDbCluster_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNeptuneDbCluster.DataAwsccNeptuneDbCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbcluster"
 
 dataawsccneptunedbcluster.DataAwsccNeptuneDbCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -963,7 +963,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNeptuneDbCluster.DataAwsccNeptuneDbClusterAssociatedRoles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbcluster"
 
 &dataawsccneptunedbcluster.DataAwsccNeptuneDbClusterAssociatedRoles {
 
@@ -976,7 +976,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbc
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNeptuneDbCluster.DataAwsccNeptuneDbClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbcluster"
 
 &dataawsccneptunedbcluster.DataAwsccNeptuneDbClusterConfig {
 	Connection: interface{},
@@ -1097,7 +1097,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNeptuneDbCluster.DataAwsccNeptuneDbClusterServerlessScalingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbcluster"
 
 &dataawsccneptunedbcluster.DataAwsccNeptuneDbClusterServerlessScalingConfiguration {
 
@@ -1110,7 +1110,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbc
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNeptuneDbCluster.DataAwsccNeptuneDbClusterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbcluster"
 
 &dataawsccneptunedbcluster.DataAwsccNeptuneDbClusterTags {
 
@@ -1125,7 +1125,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNeptuneDbCluster.DataAwsccNeptuneDbClusterAssociatedRolesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbcluster"
 
 dataawsccneptunedbcluster.NewDataAwsccNeptuneDbClusterAssociatedRolesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccNeptuneDbClusterAssociatedRolesList
 ```
@@ -1274,7 +1274,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNeptuneDbCluster.DataAwsccNeptuneDbClusterAssociatedRolesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbcluster"
 
 dataawsccneptunedbcluster.NewDataAwsccNeptuneDbClusterAssociatedRolesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccNeptuneDbClusterAssociatedRolesOutputReference
 ```
@@ -1563,7 +1563,7 @@ func InternalValue() DataAwsccNeptuneDbClusterAssociatedRoles
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNeptuneDbCluster.DataAwsccNeptuneDbClusterServerlessScalingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbcluster"
 
 dataawsccneptunedbcluster.NewDataAwsccNeptuneDbClusterServerlessScalingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccNeptuneDbClusterServerlessScalingConfigurationOutputReference
 ```
@@ -1834,7 +1834,7 @@ func InternalValue() DataAwsccNeptuneDbClusterServerlessScalingConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNeptuneDbCluster.DataAwsccNeptuneDbClusterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbcluster"
 
 dataawsccneptunedbcluster.NewDataAwsccNeptuneDbClusterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccNeptuneDbClusterTagsList
 ```
@@ -1983,7 +1983,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNeptuneDbCluster.DataAwsccNeptuneDbClusterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbcluster"
 
 dataawsccneptunedbcluster.NewDataAwsccNeptuneDbClusterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccNeptuneDbClusterTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudtrailEventDataStores.DataAwsccCloudtrailEventDataStores.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudtraileventdatastores"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/dataawscccloudtraileventdatastores"
 
 dataawscccloudtraileventdatastores.NewDataAwsccCloudtrailEventDataStores(scope Construct, id *string, config DataAwsccCloudtrailEventDataStoresConfig) DataAwsccCloudtrailEventDataStores
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloudtrailEventDataStores.DataAwsccCloudtrailEventDataStores.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudtraileventdatastores"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/dataawscccloudtraileventdatastores"
 
 dataawscccloudtraileventdatastores.DataAwsccCloudtrailEventDataStores_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloudtrailEventDataStores.DataAwsccCloudtrailEventDataStores.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudtraileventdatastores"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/dataawscccloudtraileventdatastores"
 
 dataawscccloudtraileventdatastores.DataAwsccCloudtrailEventDataStores_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloudtraileventdatastores.DataAwsccCloudtrailEventDataStores_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloudtrailEventDataStores.DataAwsccCloudtrailEventDataStores.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudtraileventdatastores"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/dataawscccloudtraileventdatastores"
 
 dataawscccloudtraileventdatastores.DataAwsccCloudtrailEventDataStores_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloudtraileventdatastores.DataAwsccCloudtrailEventDataStores_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloudtrailEventDataStores.DataAwsccCloudtrailEventDataStores.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudtraileventdatastores"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/dataawscccloudtraileventdatastores"
 
 dataawscccloudtraileventdatastores.DataAwsccCloudtrailEventDataStores_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudtrailEventDataStores.DataAwsccCloudtrailEventDataStoresConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudtraileventdatastores"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/dataawscccloudtraileventdatastores"
 
 &dataawscccloudtraileventdatastores.DataAwsccCloudtrailEventDataStoresConfig {
 	Connection: interface{},

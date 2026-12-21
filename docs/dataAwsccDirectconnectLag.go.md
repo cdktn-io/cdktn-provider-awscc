@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDirectconnectLag.DataAwsccDirectconnectLag.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectlag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectlag"
 
 dataawsccdirectconnectlag.NewDataAwsccDirectconnectLag(scope Construct, id *string, config DataAwsccDirectconnectLagConfig) DataAwsccDirectconnectLag
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDirectconnectLag.DataAwsccDirectconnectLag.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectlag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectlag"
 
 dataawsccdirectconnectlag.DataAwsccDirectconnectLag_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDirectconnectLag.DataAwsccDirectconnectLag.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectlag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectlag"
 
 dataawsccdirectconnectlag.DataAwsccDirectconnectLag_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdirectconnectlag.DataAwsccDirectconnectLag_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDirectconnectLag.DataAwsccDirectconnectLag.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectlag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectlag"
 
 dataawsccdirectconnectlag.DataAwsccDirectconnectLag_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdirectconnectlag.DataAwsccDirectconnectLag_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDirectconnectLag.DataAwsccDirectconnectLag.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectlag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectlag"
 
 dataawsccdirectconnectlag.DataAwsccDirectconnectLag_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDirectconnectLag.DataAwsccDirectconnectLagConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectlag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectlag"
 
 &dataawsccdirectconnectlag.DataAwsccDirectconnectLagConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDirectconnectLag.DataAwsccDirectconnectLagTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectlag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectlag"
 
 &dataawsccdirectconnectlag.DataAwsccDirectconnectLagTags {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconn
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDirectconnectLag.DataAwsccDirectconnectLagTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectlag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectlag"
 
 dataawsccdirectconnectlag.NewDataAwsccDirectconnectLagTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDirectconnectLagTagsList
 ```
@@ -1017,7 +1017,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDirectconnectLag.DataAwsccDirectconnectLagTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectlag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectlag"
 
 dataawsccdirectconnectlag.NewDataAwsccDirectconnectLagTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDirectconnectLagTagsOutputReference
 ```

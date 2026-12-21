@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDirectconnectResiliencyGroups.DataAwsccDirectconnectResiliencyGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectresiliencygroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectresiliencygroups"
 
 dataawsccdirectconnectresiliencygroups.NewDataAwsccDirectconnectResiliencyGroups(scope Construct, id *string, config DataAwsccDirectconnectResiliencyGroupsConfig) DataAwsccDirectconnectResiliencyGroups
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDirectconnectResiliencyGroups.DataAwsccDirectconnectResiliencyGroups.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectresiliencygroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectresiliencygroups"
 
 dataawsccdirectconnectresiliencygroups.DataAwsccDirectconnectResiliencyGroups_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDirectconnectResiliencyGroups.DataAwsccDirectconnectResiliencyGroups.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectresiliencygroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectresiliencygroups"
 
 dataawsccdirectconnectresiliencygroups.DataAwsccDirectconnectResiliencyGroups_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdirectconnectresiliencygroups.DataAwsccDirectconnectResiliencyGroups_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDirectconnectResiliencyGroups.DataAwsccDirectconnectResiliencyGroups.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectresiliencygroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectresiliencygroups"
 
 dataawsccdirectconnectresiliencygroups.DataAwsccDirectconnectResiliencyGroups_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdirectconnectresiliencygroups.DataAwsccDirectconnectResiliencyGroups_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDirectconnectResiliencyGroups.DataAwsccDirectconnectResiliencyGroups.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectresiliencygroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectresiliencygroups"
 
 dataawsccdirectconnectresiliencygroups.DataAwsccDirectconnectResiliencyGroups_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDirectconnectResiliencyGroups.DataAwsccDirectconnectResiliencyGroupsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectresiliencygroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectresiliencygroups"
 
 &dataawsccdirectconnectresiliencygroups.DataAwsccDirectconnectResiliencyGroupsConfig {
 	Connection: interface{},

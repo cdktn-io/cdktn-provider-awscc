@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 dataawsccgluepartition.NewDataAwsccGluePartition(scope Construct, id *string, config DataAwsccGluePartitionConfig) DataAwsccGluePartition
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartition.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 dataawsccgluepartition.DataAwsccGluePartition_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartition.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 dataawsccgluepartition.DataAwsccGluePartition_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccgluepartition.DataAwsccGluePartition_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartition.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 dataawsccgluepartition.DataAwsccGluePartition_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccgluepartition.DataAwsccGluePartition_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartition.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 dataawsccgluepartition.DataAwsccGluePartition_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartitionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 &dataawsccgluepartition.DataAwsccGluePartitionConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartitionPartitionInput.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 &dataawsccgluepartition.DataAwsccGluePartitionPartitionInput {
 
@@ -811,7 +811,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartit
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartitionPartitionInputStorageDescriptor.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 &dataawsccgluepartition.DataAwsccGluePartitionPartitionInputStorageDescriptor {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartit
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartitionPartitionInputStorageDescriptorColumns.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 &dataawsccgluepartition.DataAwsccGluePartitionPartitionInputStorageDescriptorColumns {
 
@@ -837,7 +837,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartit
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartitionPartitionInputStorageDescriptorSchemaReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 &dataawsccgluepartition.DataAwsccGluePartitionPartitionInputStorageDescriptorSchemaReference {
 
@@ -850,7 +850,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartit
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartitionPartitionInputStorageDescriptorSchemaReferenceSchemaId.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 &dataawsccgluepartition.DataAwsccGluePartitionPartitionInputStorageDescriptorSchemaReferenceSchemaId {
 
@@ -863,7 +863,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartit
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartitionPartitionInputStorageDescriptorSerdeInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 &dataawsccgluepartition.DataAwsccGluePartitionPartitionInputStorageDescriptorSerdeInfo {
 
@@ -876,7 +876,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartit
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartitionPartitionInputStorageDescriptorSkewedInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 &dataawsccgluepartition.DataAwsccGluePartitionPartitionInputStorageDescriptorSkewedInfo {
 
@@ -889,7 +889,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartit
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartitionPartitionInputStorageDescriptorSortColumns.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 &dataawsccgluepartition.DataAwsccGluePartitionPartitionInputStorageDescriptorSortColumns {
 
@@ -904,7 +904,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartit
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartitionPartitionInputOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 dataawsccgluepartition.NewDataAwsccGluePartitionPartitionInputOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGluePartitionPartitionInputOutputReference
 ```
@@ -1186,7 +1186,7 @@ func InternalValue() DataAwsccGluePartitionPartitionInput
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartitionPartitionInputStorageDescriptorColumnsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 dataawsccgluepartition.NewDataAwsccGluePartitionPartitionInputStorageDescriptorColumnsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccGluePartitionPartitionInputStorageDescriptorColumnsList
 ```
@@ -1335,7 +1335,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartitionPartitionInputStorageDescriptorColumnsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 dataawsccgluepartition.NewDataAwsccGluePartitionPartitionInputStorageDescriptorColumnsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccGluePartitionPartitionInputStorageDescriptorColumnsOutputReference
 ```
@@ -1635,7 +1635,7 @@ func InternalValue() DataAwsccGluePartitionPartitionInputStorageDescriptorColumn
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartitionPartitionInputStorageDescriptorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 dataawsccgluepartition.NewDataAwsccGluePartitionPartitionInputStorageDescriptorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGluePartitionPartitionInputStorageDescriptorOutputReference
 ```
@@ -2027,7 +2027,7 @@ func InternalValue() DataAwsccGluePartitionPartitionInputStorageDescriptor
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartitionPartitionInputStorageDescriptorSchemaReferenceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 dataawsccgluepartition.NewDataAwsccGluePartitionPartitionInputStorageDescriptorSchemaReferenceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGluePartitionPartitionInputStorageDescriptorSchemaReferenceOutputReference
 ```
@@ -2309,7 +2309,7 @@ func InternalValue() DataAwsccGluePartitionPartitionInputStorageDescriptorSchema
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartitionPartitionInputStorageDescriptorSchemaReferenceSchemaIdOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 dataawsccgluepartition.NewDataAwsccGluePartitionPartitionInputStorageDescriptorSchemaReferenceSchemaIdOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGluePartitionPartitionInputStorageDescriptorSchemaReferenceSchemaIdOutputReference
 ```
@@ -2591,7 +2591,7 @@ func InternalValue() DataAwsccGluePartitionPartitionInputStorageDescriptorSchema
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartitionPartitionInputStorageDescriptorSerdeInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 dataawsccgluepartition.NewDataAwsccGluePartitionPartitionInputStorageDescriptorSerdeInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGluePartitionPartitionInputStorageDescriptorSerdeInfoOutputReference
 ```
@@ -2873,7 +2873,7 @@ func InternalValue() DataAwsccGluePartitionPartitionInputStorageDescriptorSerdeI
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartitionPartitionInputStorageDescriptorSkewedInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 dataawsccgluepartition.NewDataAwsccGluePartitionPartitionInputStorageDescriptorSkewedInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGluePartitionPartitionInputStorageDescriptorSkewedInfoOutputReference
 ```
@@ -3155,7 +3155,7 @@ func InternalValue() DataAwsccGluePartitionPartitionInputStorageDescriptorSkewed
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartitionPartitionInputStorageDescriptorSortColumnsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 dataawsccgluepartition.NewDataAwsccGluePartitionPartitionInputStorageDescriptorSortColumnsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccGluePartitionPartitionInputStorageDescriptorSortColumnsList
 ```
@@ -3304,7 +3304,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGluePartition.DataAwsccGluePartitionPartitionInputStorageDescriptorSortColumnsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluepartition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluepartition"
 
 dataawsccgluepartition.NewDataAwsccGluePartitionPartitionInputStorageDescriptorSortColumnsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccGluePartitionPartitionInputStorageDescriptorSortColumnsOutputReference
 ```

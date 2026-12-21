@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRamResourceShare.DataAwsccRamResourceShare.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccramresourceshare"
 
 dataawsccramresourceshare.NewDataAwsccRamResourceShare(scope Construct, id *string, config DataAwsccRamResourceShareConfig) DataAwsccRamResourceShare
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRamResourceShare.DataAwsccRamResourceShare.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccramresourceshare"
 
 dataawsccramresourceshare.DataAwsccRamResourceShare_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRamResourceShare.DataAwsccRamResourceShare.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccramresourceshare"
 
 dataawsccramresourceshare.DataAwsccRamResourceShare_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccramresourceshare.DataAwsccRamResourceShare_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRamResourceShare.DataAwsccRamResourceShare.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccramresourceshare"
 
 dataawsccramresourceshare.DataAwsccRamResourceShare_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccramresourceshare.DataAwsccRamResourceShare_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRamResourceShare.DataAwsccRamResourceShare.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccramresourceshare"
 
 dataawsccramresourceshare.DataAwsccRamResourceShare_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -776,7 +776,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRamResourceShare.DataAwsccRamResourceShareConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccramresourceshare"
 
 &dataawsccramresourceshare.DataAwsccRamResourceShareConfig {
 	Connection: interface{},
@@ -897,7 +897,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRamResourceShare.DataAwsccRamResourceShareResourceShareConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccramresourceshare"
 
 &dataawsccramresourceshare.DataAwsccRamResourceShareResourceShareConfiguration {
 
@@ -910,7 +910,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccramresourc
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRamResourceShare.DataAwsccRamResourceShareTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccramresourceshare"
 
 &dataawsccramresourceshare.DataAwsccRamResourceShareTags {
 
@@ -925,7 +925,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccramresourc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRamResourceShare.DataAwsccRamResourceShareResourceShareConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccramresourceshare"
 
 dataawsccramresourceshare.NewDataAwsccRamResourceShareResourceShareConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRamResourceShareResourceShareConfigurationOutputReference
 ```
@@ -1196,7 +1196,7 @@ func InternalValue() DataAwsccRamResourceShareResourceShareConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRamResourceShare.DataAwsccRamResourceShareTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccramresourceshare"
 
 dataawsccramresourceshare.NewDataAwsccRamResourceShareTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRamResourceShareTagsList
 ```
@@ -1345,7 +1345,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRamResourceShare.DataAwsccRamResourceShareTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccramresourceshare"
 
 dataawsccramresourceshare.NewDataAwsccRamResourceShareTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRamResourceShareTagsOutputReference
 ```

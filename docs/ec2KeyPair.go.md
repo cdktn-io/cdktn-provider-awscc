@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2KeyPair.Ec2KeyPair.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2keypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2keypair"
 
 ec2keypair.NewEc2KeyPair(scope Construct, id *string, config Ec2KeyPairConfig) Ec2KeyPair
 ```
@@ -476,7 +476,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2KeyPair.Ec2KeyPair.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2keypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2keypair"
 
 ec2keypair.Ec2KeyPair_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2KeyPair.Ec2KeyPair.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2keypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2keypair"
 
 ec2keypair.Ec2KeyPair_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ ec2keypair.Ec2KeyPair_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2KeyPair.Ec2KeyPair.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2keypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2keypair"
 
 ec2keypair.Ec2KeyPair_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ ec2keypair.Ec2KeyPair_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2KeyPair.Ec2KeyPair.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2keypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2keypair"
 
 ec2keypair.Ec2KeyPair_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -908,7 +908,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2KeyPair.Ec2KeyPairConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2keypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2keypair"
 
 &ec2keypair.Ec2KeyPairConfig {
 	Connection: interface{},
@@ -1096,7 +1096,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2KeyPair.Ec2KeyPairTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2keypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2keypair"
 
 &ec2keypair.Ec2KeyPairTags {
 	Key: *string,
@@ -1148,7 +1148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2KeyPair.Ec2KeyPairTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2keypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2keypair"
 
 ec2keypair.NewEc2KeyPairTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2KeyPairTagsList
 ```
@@ -1308,7 +1308,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2KeyPair.Ec2KeyPairTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2keypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2keypair"
 
 ec2keypair.NewEc2KeyPairTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2KeyPairTagsOutputReference
 ```

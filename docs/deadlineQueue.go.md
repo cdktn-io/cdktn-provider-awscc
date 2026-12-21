@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueue.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 deadlinequeue.NewDeadlineQueue(scope Construct, id *string, config DeadlineQueueConfig) DeadlineQueue
 ```
@@ -550,7 +550,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueue.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 deadlinequeue.DeadlineQueue_IsConstruct(x interface{}) *bool
 ```
@@ -582,7 +582,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueue.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 deadlinequeue.DeadlineQueue_IsTerraformElement(x interface{}) *bool
 ```
@@ -596,7 +596,7 @@ deadlinequeue.DeadlineQueue_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueue.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 deadlinequeue.DeadlineQueue_IsTerraformResource(x interface{}) *bool
 ```
@@ -610,7 +610,7 @@ deadlinequeue.DeadlineQueue_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueue.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 deadlinequeue.DeadlineQueue_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1114,7 +1114,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 &deadlinequeue.DeadlineQueueConfig {
 	Connection: interface{},
@@ -1129,11 +1129,11 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
 	AllowedStorageProfileIds: *[]*string,
 	DefaultBudgetAction: *string,
 	Description: *string,
-	JobAttachmentSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.deadlineQueue.DeadlineQueueJobAttachmentSettings,
-	JobRunAsUser: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.deadlineQueue.DeadlineQueueJobRunAsUser,
+	JobAttachmentSettings: github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3.deadlineQueue.DeadlineQueueJobAttachmentSettings,
+	JobRunAsUser: github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3.deadlineQueue.DeadlineQueueJobRunAsUser,
 	RequiredFileSystemLocationNames: *[]*string,
 	RoleArn: *string,
-	SchedulingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.deadlineQueue.DeadlineQueueSchedulingConfiguration,
+	SchedulingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3.deadlineQueue.DeadlineQueueSchedulingConfiguration,
 	Tags: interface{},
 }
 ```
@@ -1372,7 +1372,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueJobAttachmentSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 &deadlinequeue.DeadlineQueueJobAttachmentSettings {
 	RootPrefix: *string,
@@ -1418,12 +1418,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueJobRunAsUser.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 &deadlinequeue.DeadlineQueueJobRunAsUser {
-	Posix: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.deadlineQueue.DeadlineQueueJobRunAsUserPosix,
+	Posix: github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3.deadlineQueue.DeadlineQueueJobRunAsUserPosix,
 	RunAs: *string,
-	Windows: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.deadlineQueue.DeadlineQueueJobRunAsUserWindows,
+	Windows: github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3.deadlineQueue.DeadlineQueueJobRunAsUserWindows,
 }
 ```
 
@@ -1478,7 +1478,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueJobRunAsUserPosix.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 &deadlinequeue.DeadlineQueueJobRunAsUserPosix {
 	Group: *string,
@@ -1524,7 +1524,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueJobRunAsUserWindows.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 &deadlinequeue.DeadlineQueueJobRunAsUserWindows {
 	PasswordArn: *string,
@@ -1570,12 +1570,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueSchedulingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 &deadlinequeue.DeadlineQueueSchedulingConfiguration {
-	PriorityBalanced: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.deadlineQueue.DeadlineQueueSchedulingConfigurationPriorityBalanced,
+	PriorityBalanced: github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3.deadlineQueue.DeadlineQueueSchedulingConfigurationPriorityBalanced,
 	PriorityFifo: *string,
-	WeightedBalanced: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.deadlineQueue.DeadlineQueueSchedulingConfigurationWeightedBalanced,
+	WeightedBalanced: github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3.deadlineQueue.DeadlineQueueSchedulingConfigurationWeightedBalanced,
 }
 ```
 
@@ -1630,7 +1630,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueSchedulingConfigurationPriorityBalanced.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 &deadlinequeue.DeadlineQueueSchedulingConfigurationPriorityBalanced {
 	RenderingTaskBuffer: *f64,
@@ -1662,12 +1662,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueSchedulingConfigurationWeightedBalanced.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 &deadlinequeue.DeadlineQueueSchedulingConfigurationWeightedBalanced {
 	ErrorWeight: *f64,
-	MaxPriorityOverride: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.deadlineQueue.DeadlineQueueSchedulingConfigurationWeightedBalancedMaxPriorityOverride,
-	MinPriorityOverride: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.deadlineQueue.DeadlineQueueSchedulingConfigurationWeightedBalancedMinPriorityOverride,
+	MaxPriorityOverride: github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3.deadlineQueue.DeadlineQueueSchedulingConfigurationWeightedBalancedMaxPriorityOverride,
+	MinPriorityOverride: github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3.deadlineQueue.DeadlineQueueSchedulingConfigurationWeightedBalancedMinPriorityOverride,
 	PriorityWeight: *f64,
 	RenderingTaskBuffer: *f64,
 	RenderingTaskWeight: *f64,
@@ -1778,7 +1778,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueSchedulingConfigurationWeightedBalancedMaxPriorityOverride.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 &deadlinequeue.DeadlineQueueSchedulingConfigurationWeightedBalancedMaxPriorityOverride {
 	AlwaysScheduleFirst: *string,
@@ -1810,7 +1810,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueSchedulingConfigurationWeightedBalancedMinPriorityOverride.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 &deadlinequeue.DeadlineQueueSchedulingConfigurationWeightedBalancedMinPriorityOverride {
 	AlwaysScheduleLast: *string,
@@ -1842,7 +1842,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 &deadlinequeue.DeadlineQueueTags {
 	Key: *string,
@@ -1898,7 +1898,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueJobAttachmentSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 deadlinequeue.NewDeadlineQueueJobAttachmentSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DeadlineQueueJobAttachmentSettingsOutputReference
 ```
@@ -2205,7 +2205,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueJobRunAsUserOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 deadlinequeue.NewDeadlineQueueJobRunAsUserOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DeadlineQueueJobRunAsUserOutputReference
 ```
@@ -2567,7 +2567,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueJobRunAsUserPosixOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 deadlinequeue.NewDeadlineQueueJobRunAsUserPosixOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DeadlineQueueJobRunAsUserPosixOutputReference
 ```
@@ -2874,7 +2874,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueJobRunAsUserWindowsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 deadlinequeue.NewDeadlineQueueJobRunAsUserWindowsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DeadlineQueueJobRunAsUserWindowsOutputReference
 ```
@@ -3181,7 +3181,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueSchedulingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 deadlinequeue.NewDeadlineQueueSchedulingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DeadlineQueueSchedulingConfigurationOutputReference
 ```
@@ -3543,7 +3543,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueSchedulingConfigurationPriorityBalancedOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 deadlinequeue.NewDeadlineQueueSchedulingConfigurationPriorityBalancedOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DeadlineQueueSchedulingConfigurationPriorityBalancedOutputReference
 ```
@@ -3821,7 +3821,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueSchedulingConfigurationWeightedBalancedMaxPriorityOverrideOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 deadlinequeue.NewDeadlineQueueSchedulingConfigurationWeightedBalancedMaxPriorityOverrideOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DeadlineQueueSchedulingConfigurationWeightedBalancedMaxPriorityOverrideOutputReference
 ```
@@ -4099,7 +4099,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueSchedulingConfigurationWeightedBalancedMinPriorityOverrideOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 deadlinequeue.NewDeadlineQueueSchedulingConfigurationWeightedBalancedMinPriorityOverrideOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DeadlineQueueSchedulingConfigurationWeightedBalancedMinPriorityOverrideOutputReference
 ```
@@ -4377,7 +4377,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueSchedulingConfigurationWeightedBalancedOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 deadlinequeue.NewDeadlineQueueSchedulingConfigurationWeightedBalancedOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DeadlineQueueSchedulingConfigurationWeightedBalancedOutputReference
 ```
@@ -4855,7 +4855,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 deadlinequeue.NewDeadlineQueueTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DeadlineQueueTagsList
 ```
@@ -5015,7 +5015,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineQueue.DeadlineQueueTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinequeue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinequeue"
 
 deadlinequeue.NewDeadlineQueueTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DeadlineQueueTagsOutputReference
 ```

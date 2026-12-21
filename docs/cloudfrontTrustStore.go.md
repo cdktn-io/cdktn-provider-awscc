@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudfrontTrustStore.CloudfrontTrustStore.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfronttruststore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfronttruststore"
 
 cloudfronttruststore.NewCloudfrontTrustStore(scope Construct, id *string, config CloudfrontTrustStoreConfig) CloudfrontTrustStore
 ```
@@ -482,7 +482,7 @@ func ResetUseClientCertificateOcspEndpoint()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cloudfrontTrustStore.CloudfrontTrustStore.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfronttruststore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfronttruststore"
 
 cloudfronttruststore.CloudfrontTrustStore_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cloudfrontTrustStore.CloudfrontTrustStore.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfronttruststore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfronttruststore"
 
 cloudfronttruststore.CloudfrontTrustStore_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ cloudfronttruststore.CloudfrontTrustStore_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cloudfrontTrustStore.CloudfrontTrustStore.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfronttruststore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfronttruststore"
 
 cloudfronttruststore.CloudfrontTrustStore_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ cloudfronttruststore.CloudfrontTrustStore_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cloudfrontTrustStore.CloudfrontTrustStore.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfronttruststore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfronttruststore"
 
 cloudfronttruststore.CloudfrontTrustStore_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -936,10 +936,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudfrontTrustStore.CloudfrontTrustStoreCaCertificatesBundleSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfronttruststore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfronttruststore"
 
 &cloudfronttruststore.CloudfrontTrustStoreCaCertificatesBundleSource {
-	CaCertificatesBundleS3Location: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudfrontTrustStore.CloudfrontTrustStoreCaCertificatesBundleSourceCaCertificatesBundleS3Location,
+	CaCertificatesBundleS3Location: github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3.cloudfrontTrustStore.CloudfrontTrustStoreCaCertificatesBundleSourceCaCertificatesBundleS3Location,
 }
 ```
 
@@ -970,7 +970,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudfrontTrustStore.CloudfrontTrustStoreCaCertificatesBundleSourceCaCertificatesBundleS3Location.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfronttruststore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfronttruststore"
 
 &cloudfronttruststore.CloudfrontTrustStoreCaCertificatesBundleSourceCaCertificatesBundleS3Location {
 	Bucket: *string,
@@ -1052,7 +1052,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudfrontTrustStore.CloudfrontTrustStoreConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfronttruststore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfronttruststore"
 
 &cloudfronttruststore.CloudfrontTrustStoreConfig {
 	Connection: interface{},
@@ -1063,7 +1063,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfronttruststor
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Name: *string,
-	CaCertificatesBundleSource: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudfrontTrustStore.CloudfrontTrustStoreCaCertificatesBundleSource,
+	CaCertificatesBundleSource: github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3.cloudfrontTrustStore.CloudfrontTrustStoreCaCertificatesBundleSource,
 	Tags: interface{},
 	UseClientCertificateOcspEndpoint: interface{},
 }
@@ -1218,7 +1218,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudfrontTrustStore.CloudfrontTrustStoreTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfronttruststore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfronttruststore"
 
 &cloudfronttruststore.CloudfrontTrustStoreTags {
 	Key: *string,
@@ -1270,7 +1270,7 @@ The string length should be between 0 and 256 characters. Valid characters inclu
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudfrontTrustStore.CloudfrontTrustStoreCaCertificatesBundleSourceCaCertificatesBundleS3LocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfronttruststore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfronttruststore"
 
 cloudfronttruststore.NewCloudfrontTrustStoreCaCertificatesBundleSourceCaCertificatesBundleS3LocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudfrontTrustStoreCaCertificatesBundleSourceCaCertificatesBundleS3LocationOutputReference
 ```
@@ -1635,7 +1635,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudfrontTrustStore.CloudfrontTrustStoreCaCertificatesBundleSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfronttruststore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfronttruststore"
 
 cloudfronttruststore.NewCloudfrontTrustStoreCaCertificatesBundleSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudfrontTrustStoreCaCertificatesBundleSourceOutputReference
 ```
@@ -1926,7 +1926,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudfrontTrustStore.CloudfrontTrustStoreTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfronttruststore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfronttruststore"
 
 cloudfronttruststore.NewCloudfrontTrustStoreTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CloudfrontTrustStoreTagsList
 ```
@@ -2086,7 +2086,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudfrontTrustStore.CloudfrontTrustStoreTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfronttruststore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfronttruststore"
 
 cloudfronttruststore.NewCloudfrontTrustStoreTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CloudfrontTrustStoreTagsOutputReference
 ```

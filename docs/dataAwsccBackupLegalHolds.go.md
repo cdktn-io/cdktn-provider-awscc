@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupLegalHolds.DataAwsccBackupLegalHolds.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuplegalholds"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuplegalholds"
 
 dataawsccbackuplegalholds.NewDataAwsccBackupLegalHolds(scope Construct, id *string, config DataAwsccBackupLegalHoldsConfig) DataAwsccBackupLegalHolds
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBackupLegalHolds.DataAwsccBackupLegalHolds.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuplegalholds"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuplegalholds"
 
 dataawsccbackuplegalholds.DataAwsccBackupLegalHolds_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBackupLegalHolds.DataAwsccBackupLegalHolds.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuplegalholds"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuplegalholds"
 
 dataawsccbackuplegalholds.DataAwsccBackupLegalHolds_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbackuplegalholds.DataAwsccBackupLegalHolds_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBackupLegalHolds.DataAwsccBackupLegalHolds.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuplegalholds"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuplegalholds"
 
 dataawsccbackuplegalholds.DataAwsccBackupLegalHolds_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbackuplegalholds.DataAwsccBackupLegalHolds_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBackupLegalHolds.DataAwsccBackupLegalHolds.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuplegalholds"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuplegalholds"
 
 dataawsccbackuplegalholds.DataAwsccBackupLegalHolds_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBackupLegalHolds.DataAwsccBackupLegalHoldsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuplegalholds"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuplegalholds"
 
 &dataawsccbackuplegalholds.DataAwsccBackupLegalHoldsConfig {
 	Connection: interface{},

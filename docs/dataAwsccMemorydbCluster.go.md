@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMemorydbCluster.DataAwsccMemorydbCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbcluster"
 
 dataawsccmemorydbcluster.NewDataAwsccMemorydbCluster(scope Construct, id *string, config DataAwsccMemorydbClusterConfig) DataAwsccMemorydbCluster
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMemorydbCluster.DataAwsccMemorydbCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbcluster"
 
 dataawsccmemorydbcluster.DataAwsccMemorydbCluster_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMemorydbCluster.DataAwsccMemorydbCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbcluster"
 
 dataawsccmemorydbcluster.DataAwsccMemorydbCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmemorydbcluster.DataAwsccMemorydbCluster_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMemorydbCluster.DataAwsccMemorydbCluster.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbcluster"
 
 dataawsccmemorydbcluster.DataAwsccMemorydbCluster_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmemorydbcluster.DataAwsccMemorydbCluster_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMemorydbCluster.DataAwsccMemorydbCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbcluster"
 
 dataawsccmemorydbcluster.DataAwsccMemorydbCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -974,7 +974,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMemorydbCluster.DataAwsccMemorydbClusterClusterEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbcluster"
 
 &dataawsccmemorydbcluster.DataAwsccMemorydbClusterClusterEndpoint {
 
@@ -987,7 +987,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbcl
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMemorydbCluster.DataAwsccMemorydbClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbcluster"
 
 &dataawsccmemorydbcluster.DataAwsccMemorydbClusterConfig {
 	Connection: interface{},
@@ -1108,7 +1108,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMemorydbCluster.DataAwsccMemorydbClusterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbcluster"
 
 &dataawsccmemorydbcluster.DataAwsccMemorydbClusterTags {
 
@@ -1123,7 +1123,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbcl
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMemorydbCluster.DataAwsccMemorydbClusterClusterEndpointOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbcluster"
 
 dataawsccmemorydbcluster.NewDataAwsccMemorydbClusterClusterEndpointOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccMemorydbClusterClusterEndpointOutputReference
 ```
@@ -1394,7 +1394,7 @@ func InternalValue() DataAwsccMemorydbClusterClusterEndpoint
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMemorydbCluster.DataAwsccMemorydbClusterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbcluster"
 
 dataawsccmemorydbcluster.NewDataAwsccMemorydbClusterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccMemorydbClusterTagsList
 ```
@@ -1543,7 +1543,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMemorydbCluster.DataAwsccMemorydbClusterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbcluster"
 
 dataawsccmemorydbcluster.NewDataAwsccMemorydbClusterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccMemorydbClusterTagsOutputReference
 ```

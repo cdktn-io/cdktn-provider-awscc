@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2api"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2api"
 
 apigatewayv2api.NewApigatewayv2Api(scope Construct, id *string, config Apigatewayv2ApiConfig) Apigatewayv2Api
 ```
@@ -587,7 +587,7 @@ func ResetVersion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2api"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2api"
 
 apigatewayv2api.Apigatewayv2Api_IsConstruct(x interface{}) *bool
 ```
@@ -619,7 +619,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2api"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2api"
 
 apigatewayv2api.Apigatewayv2Api_IsTerraformElement(x interface{}) *bool
 ```
@@ -633,7 +633,7 @@ apigatewayv2api.Apigatewayv2Api_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2api"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2api"
 
 apigatewayv2api.Apigatewayv2Api_IsTerraformResource(x interface{}) *bool
 ```
@@ -647,7 +647,7 @@ apigatewayv2api.Apigatewayv2Api_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2api"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2api"
 
 apigatewayv2api.Apigatewayv2Api_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1316,7 +1316,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2ApiBodyS3Location.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2api"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2api"
 
 &apigatewayv2api.Apigatewayv2ApiBodyS3Location {
 	Bucket: *string,
@@ -1398,7 +1398,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2ApiConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2api"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2api"
 
 &apigatewayv2api.Apigatewayv2ApiConfig {
 	Connection: interface{},
@@ -1411,8 +1411,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2api"
 	ApiKeySelectionExpression: *string,
 	BasePath: *string,
 	Body: *string,
-	BodyS3Location: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apigatewayv2Api.Apigatewayv2ApiBodyS3Location,
-	CorsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apigatewayv2Api.Apigatewayv2ApiCorsConfiguration,
+	BodyS3Location: github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3.apigatewayv2Api.Apigatewayv2ApiBodyS3Location,
+	CorsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3.apigatewayv2Api.Apigatewayv2ApiCorsConfiguration,
 	CredentialsArn: *string,
 	Description: *string,
 	DisableExecuteApiEndpoint: interface{},
@@ -1811,7 +1811,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2ApiCorsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2api"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2api"
 
 &apigatewayv2api.Apigatewayv2ApiCorsConfiguration {
 	AllowCredentials: interface{},
@@ -1927,7 +1927,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2ApiBodyS3LocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2api"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2api"
 
 apigatewayv2api.NewApigatewayv2ApiBodyS3LocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Apigatewayv2ApiBodyS3LocationOutputReference
 ```
@@ -2292,7 +2292,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2ApiCorsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2api"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2api"
 
 apigatewayv2api.NewApigatewayv2ApiCorsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Apigatewayv2ApiCorsConfigurationOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityagentSecurityRequirementPack.SecurityagentSecurityRequirementPack.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityagentsecurityrequirementpack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/securityagentsecurityrequirementpack"
 
 securityagentsecurityrequirementpack.NewSecurityagentSecurityRequirementPack(scope Construct, id *string, config SecurityagentSecurityRequirementPackConfig) SecurityagentSecurityRequirementPack
 ```
@@ -496,7 +496,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.securityagentSecurityRequirementPack.SecurityagentSecurityRequirementPack.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityagentsecurityrequirementpack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/securityagentsecurityrequirementpack"
 
 securityagentsecurityrequirementpack.SecurityagentSecurityRequirementPack_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.securityagentSecurityRequirementPack.SecurityagentSecurityRequirementPack.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityagentsecurityrequirementpack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/securityagentsecurityrequirementpack"
 
 securityagentsecurityrequirementpack.SecurityagentSecurityRequirementPack_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ securityagentsecurityrequirementpack.SecurityagentSecurityRequirementPack_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.securityagentSecurityRequirementPack.SecurityagentSecurityRequirementPack.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityagentsecurityrequirementpack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/securityagentsecurityrequirementpack"
 
 securityagentsecurityrequirementpack.SecurityagentSecurityRequirementPack_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ securityagentsecurityrequirementpack.SecurityagentSecurityRequirementPack_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.securityagentSecurityRequirementPack.SecurityagentSecurityRequirementPack.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityagentsecurityrequirementpack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/securityagentsecurityrequirementpack"
 
 securityagentsecurityrequirementpack.SecurityagentSecurityRequirementPack_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -939,7 +939,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.securityagentSecurityRequirementPack.SecurityagentSecurityRequirementPackConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityagentsecurityrequirementpack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/securityagentsecurityrequirementpack"
 
 &securityagentsecurityrequirementpack.SecurityagentSecurityRequirementPackConfig {
 	Connection: interface{},
@@ -1137,7 +1137,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.securityagentSecurityRequirementPack.SecurityagentSecurityRequirementPackSecurityRequirements.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityagentsecurityrequirementpack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/securityagentsecurityrequirementpack"
 
 &securityagentsecurityrequirementpack.SecurityagentSecurityRequirementPackSecurityRequirements {
 	Description: *string,
@@ -1235,7 +1235,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.securityagentSecurityRequirementPack.SecurityagentSecurityRequirementPackTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityagentsecurityrequirementpack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/securityagentsecurityrequirementpack"
 
 &securityagentsecurityrequirementpack.SecurityagentSecurityRequirementPackTags {
 	Key: *string,
@@ -1287,7 +1287,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityagentSecurityRequirementPack.SecurityagentSecurityRequirementPackSecurityRequirementsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityagentsecurityrequirementpack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/securityagentsecurityrequirementpack"
 
 securityagentsecurityrequirementpack.NewSecurityagentSecurityRequirementPackSecurityRequirementsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SecurityagentSecurityRequirementPackSecurityRequirementsList
 ```
@@ -1447,7 +1447,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityagentSecurityRequirementPack.SecurityagentSecurityRequirementPackSecurityRequirementsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityagentsecurityrequirementpack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/securityagentsecurityrequirementpack"
 
 securityagentsecurityrequirementpack.NewSecurityagentSecurityRequirementPackSecurityRequirementsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SecurityagentSecurityRequirementPackSecurityRequirementsOutputReference
 ```
@@ -1859,7 +1859,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityagentSecurityRequirementPack.SecurityagentSecurityRequirementPackTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityagentsecurityrequirementpack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/securityagentsecurityrequirementpack"
 
 securityagentsecurityrequirementpack.NewSecurityagentSecurityRequirementPackTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SecurityagentSecurityRequirementPackTagsList
 ```
@@ -2019,7 +2019,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityagentSecurityRequirementPack.SecurityagentSecurityRequirementPackTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityagentsecurityrequirementpack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/securityagentsecurityrequirementpack"
 
 securityagentsecurityrequirementpack.NewSecurityagentSecurityRequirementPackTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SecurityagentSecurityRequirementPackTagsOutputReference
 ```

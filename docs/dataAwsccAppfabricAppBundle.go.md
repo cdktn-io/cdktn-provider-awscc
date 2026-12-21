@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppfabricAppBundle.DataAwsccAppfabricAppBundle.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappfabricappbundle"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/dataawsccappfabricappbundle"
 
 dataawsccappfabricappbundle.NewDataAwsccAppfabricAppBundle(scope Construct, id *string, config DataAwsccAppfabricAppBundleConfig) DataAwsccAppfabricAppBundle
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAppfabricAppBundle.DataAwsccAppfabricAppBundle.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappfabricappbundle"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/dataawsccappfabricappbundle"
 
 dataawsccappfabricappbundle.DataAwsccAppfabricAppBundle_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAppfabricAppBundle.DataAwsccAppfabricAppBundle.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappfabricappbundle"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/dataawsccappfabricappbundle"
 
 dataawsccappfabricappbundle.DataAwsccAppfabricAppBundle_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccappfabricappbundle.DataAwsccAppfabricAppBundle_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAppfabricAppBundle.DataAwsccAppfabricAppBundle.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappfabricappbundle"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/dataawsccappfabricappbundle"
 
 dataawsccappfabricappbundle.DataAwsccAppfabricAppBundle_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccappfabricappbundle.DataAwsccAppfabricAppBundle_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAppfabricAppBundle.DataAwsccAppfabricAppBundle.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappfabricappbundle"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/dataawsccappfabricappbundle"
 
 dataawsccappfabricappbundle.DataAwsccAppfabricAppBundle_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppfabricAppBundle.DataAwsccAppfabricAppBundleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappfabricappbundle"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/dataawsccappfabricappbundle"
 
 &dataawsccappfabricappbundle.DataAwsccAppfabricAppBundleConfig {
 	Connection: interface{},
@@ -776,7 +776,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppfabricAppBundle.DataAwsccAppfabricAppBundleTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappfabricappbundle"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/dataawsccappfabricappbundle"
 
 &dataawsccappfabricappbundle.DataAwsccAppfabricAppBundleTags {
 
@@ -791,7 +791,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappfabrica
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppfabricAppBundle.DataAwsccAppfabricAppBundleTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappfabricappbundle"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/dataawsccappfabricappbundle"
 
 dataawsccappfabricappbundle.NewDataAwsccAppfabricAppBundleTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAppfabricAppBundleTagsList
 ```
@@ -940,7 +940,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppfabricAppBundle.DataAwsccAppfabricAppBundleTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappfabricappbundle"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/dataawsccappfabricappbundle"
 
 dataawsccappfabricappbundle.NewDataAwsccAppfabricAppBundleTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAppfabricAppBundleTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.healthimagingDatastore.HealthimagingDatastore.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthimagingdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthimaging/v3/healthimagingdatastore"
 
 healthimagingdatastore.NewHealthimagingDatastore(scope Construct, id *string, config HealthimagingDatastoreConfig) HealthimagingDatastore
 ```
@@ -456,7 +456,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.healthimagingDatastore.HealthimagingDatastore.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthimagingdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthimaging/v3/healthimagingdatastore"
 
 healthimagingdatastore.HealthimagingDatastore_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.healthimagingDatastore.HealthimagingDatastore.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthimagingdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthimaging/v3/healthimagingdatastore"
 
 healthimagingdatastore.HealthimagingDatastore_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ healthimagingdatastore.HealthimagingDatastore_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.healthimagingDatastore.HealthimagingDatastore.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthimagingdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthimaging/v3/healthimagingdatastore"
 
 healthimagingdatastore.HealthimagingDatastore_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ healthimagingdatastore.HealthimagingDatastore_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.healthimagingDatastore.HealthimagingDatastore.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthimagingdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthimaging/v3/healthimagingdatastore"
 
 healthimagingdatastore.HealthimagingDatastore_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -877,7 +877,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.healthimagingDatastore.HealthimagingDatastoreConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthimagingdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthimaging/v3/healthimagingdatastore"
 
 &healthimagingdatastore.HealthimagingDatastoreConfig {
 	Connection: interface{},

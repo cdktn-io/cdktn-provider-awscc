@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftMatchmakingRuleSet.GameliftMatchmakingRuleSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftmatchmakingruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftmatchmakingruleset"
 
 gameliftmatchmakingruleset.NewGameliftMatchmakingRuleSet(scope Construct, id *string, config GameliftMatchmakingRuleSetConfig) GameliftMatchmakingRuleSet
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.gameliftMatchmakingRuleSet.GameliftMatchmakingRuleSet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftmatchmakingruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftmatchmakingruleset"
 
 gameliftmatchmakingruleset.GameliftMatchmakingRuleSet_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.gameliftMatchmakingRuleSet.GameliftMatchmakingRuleSet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftmatchmakingruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftmatchmakingruleset"
 
 gameliftmatchmakingruleset.GameliftMatchmakingRuleSet_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ gameliftmatchmakingruleset.GameliftMatchmakingRuleSet_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.gameliftMatchmakingRuleSet.GameliftMatchmakingRuleSet.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftmatchmakingruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftmatchmakingruleset"
 
 gameliftmatchmakingruleset.GameliftMatchmakingRuleSet_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ gameliftmatchmakingruleset.GameliftMatchmakingRuleSet_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.gameliftMatchmakingRuleSet.GameliftMatchmakingRuleSet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftmatchmakingruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftmatchmakingruleset"
 
 gameliftmatchmakingruleset.GameliftMatchmakingRuleSet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -843,7 +843,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftMatchmakingRuleSet.GameliftMatchmakingRuleSetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftmatchmakingruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftmatchmakingruleset"
 
 &gameliftmatchmakingruleset.GameliftMatchmakingRuleSetConfig {
 	Connection: interface{},
@@ -993,7 +993,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftMatchmakingRuleSet.GameliftMatchmakingRuleSetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftmatchmakingruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftmatchmakingruleset"
 
 &gameliftmatchmakingruleset.GameliftMatchmakingRuleSetTags {
 	Key: *string,
@@ -1047,7 +1047,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftMatchmakingRuleSet.GameliftMatchmakingRuleSetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftmatchmakingruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftmatchmakingruleset"
 
 gameliftmatchmakingruleset.NewGameliftMatchmakingRuleSetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GameliftMatchmakingRuleSetTagsList
 ```
@@ -1207,7 +1207,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftMatchmakingRuleSet.GameliftMatchmakingRuleSetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftmatchmakingruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftmatchmakingruleset"
 
 gameliftmatchmakingruleset.NewGameliftMatchmakingRuleSetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GameliftMatchmakingRuleSetTagsOutputReference
 ```

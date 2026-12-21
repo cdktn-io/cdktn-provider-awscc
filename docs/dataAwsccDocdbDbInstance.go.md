@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDocdbDbInstance.DataAwsccDocdbDbInstance.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdocdbdbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/dataawsccdocdbdbinstance"
 
 dataawsccdocdbdbinstance.NewDataAwsccDocdbDbInstance(scope Construct, id *string, config DataAwsccDocdbDbInstanceConfig) DataAwsccDocdbDbInstance
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDocdbDbInstance.DataAwsccDocdbDbInstance.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdocdbdbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/dataawsccdocdbdbinstance"
 
 dataawsccdocdbdbinstance.DataAwsccDocdbDbInstance_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDocdbDbInstance.DataAwsccDocdbDbInstance.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdocdbdbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/dataawsccdocdbdbinstance"
 
 dataawsccdocdbdbinstance.DataAwsccDocdbDbInstance_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdocdbdbinstance.DataAwsccDocdbDbInstance_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDocdbDbInstance.DataAwsccDocdbDbInstance.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdocdbdbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/dataawsccdocdbdbinstance"
 
 dataawsccdocdbdbinstance.DataAwsccDocdbDbInstance_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdocdbdbinstance.DataAwsccDocdbDbInstance_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDocdbDbInstance.DataAwsccDocdbDbInstance.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdocdbdbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/dataawsccdocdbdbinstance"
 
 dataawsccdocdbdbinstance.DataAwsccDocdbDbInstance_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDocdbDbInstance.DataAwsccDocdbDbInstanceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdocdbdbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/dataawsccdocdbdbinstance"
 
 &dataawsccdocdbdbinstance.DataAwsccDocdbDbInstanceConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDocdbDbInstance.DataAwsccDocdbDbInstanceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdocdbdbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/dataawsccdocdbdbinstance"
 
 &dataawsccdocdbdbinstance.DataAwsccDocdbDbInstanceTags {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdocdbdbins
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDocdbDbInstance.DataAwsccDocdbDbInstanceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdocdbdbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/dataawsccdocdbdbinstance"
 
 dataawsccdocdbdbinstance.NewDataAwsccDocdbDbInstanceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDocdbDbInstanceTagsList
 ```
@@ -1039,7 +1039,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDocdbDbInstance.DataAwsccDocdbDbInstanceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdocdbdbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/dataawsccdocdbdbinstance"
 
 dataawsccdocdbdbinstance.NewDataAwsccDocdbDbInstanceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDocdbDbInstanceTagsOutputReference
 ```

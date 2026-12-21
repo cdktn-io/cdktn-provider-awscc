@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBedrockagentcorePaymentCredentialProviders.DataAwsccBedrockagentcorePaymentCredentialProviders.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcorepaymentcredentialproviders"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcorepaymentcredentialproviders"
 
 dataawsccbedrockagentcorepaymentcredentialproviders.NewDataAwsccBedrockagentcorePaymentCredentialProviders(scope Construct, id *string, config DataAwsccBedrockagentcorePaymentCredentialProvidersConfig) DataAwsccBedrockagentcorePaymentCredentialProviders
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBedrockagentcorePaymentCredentialProviders.DataAwsccBedrockagentcorePaymentCredentialProviders.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcorepaymentcredentialproviders"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcorepaymentcredentialproviders"
 
 dataawsccbedrockagentcorepaymentcredentialproviders.DataAwsccBedrockagentcorePaymentCredentialProviders_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBedrockagentcorePaymentCredentialProviders.DataAwsccBedrockagentcorePaymentCredentialProviders.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcorepaymentcredentialproviders"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcorepaymentcredentialproviders"
 
 dataawsccbedrockagentcorepaymentcredentialproviders.DataAwsccBedrockagentcorePaymentCredentialProviders_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbedrockagentcorepaymentcredentialproviders.DataAwsccBedrockagentcorePay
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBedrockagentcorePaymentCredentialProviders.DataAwsccBedrockagentcorePaymentCredentialProviders.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcorepaymentcredentialproviders"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcorepaymentcredentialproviders"
 
 dataawsccbedrockagentcorepaymentcredentialproviders.DataAwsccBedrockagentcorePaymentCredentialProviders_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbedrockagentcorepaymentcredentialproviders.DataAwsccBedrockagentcorePay
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBedrockagentcorePaymentCredentialProviders.DataAwsccBedrockagentcorePaymentCredentialProviders.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcorepaymentcredentialproviders"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcorepaymentcredentialproviders"
 
 dataawsccbedrockagentcorepaymentcredentialproviders.DataAwsccBedrockagentcorePaymentCredentialProviders_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBedrockagentcorePaymentCredentialProviders.DataAwsccBedrockagentcorePaymentCredentialProvidersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcorepaymentcredentialproviders"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcorepaymentcredentialproviders"
 
 &dataawsccbedrockagentcorepaymentcredentialproviders.DataAwsccBedrockagentcorePaymentCredentialProvidersConfig {
 	Connection: interface{},

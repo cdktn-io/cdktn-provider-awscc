@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Snapshot.Ec2Snapshot.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2snapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2snapshot"
 
 ec2snapshot.NewEc2Snapshot(scope Construct, id *string, config Ec2SnapshotConfig) Ec2Snapshot
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2Snapshot.Ec2Snapshot.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2snapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2snapshot"
 
 ec2snapshot.Ec2Snapshot_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2Snapshot.Ec2Snapshot.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2snapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2snapshot"
 
 ec2snapshot.Ec2Snapshot_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ ec2snapshot.Ec2Snapshot_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2Snapshot.Ec2Snapshot.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2snapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2snapshot"
 
 ec2snapshot.Ec2Snapshot_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ ec2snapshot.Ec2Snapshot_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2Snapshot.Ec2Snapshot.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2snapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2snapshot"
 
 ec2snapshot.Ec2Snapshot_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -938,7 +938,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2Snapshot.Ec2SnapshotConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2snapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2snapshot"
 
 &ec2snapshot.Ec2SnapshotConfig {
 	Connection: interface{},
@@ -1088,7 +1088,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2Snapshot.Ec2SnapshotTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2snapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2snapshot"
 
 &ec2snapshot.Ec2SnapshotTags {
 	Key: *string,
@@ -1136,7 +1136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Snapshot.Ec2SnapshotTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2snapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2snapshot"
 
 ec2snapshot.NewEc2SnapshotTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2SnapshotTagsList
 ```
@@ -1296,7 +1296,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Snapshot.Ec2SnapshotTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2snapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2snapshot"
 
 ec2snapshot.NewEc2SnapshotTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2SnapshotTagsOutputReference
 ```

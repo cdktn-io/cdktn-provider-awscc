@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomain.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchdomain"
 
 cloudwatchdomain.NewCloudwatchDomain(scope Construct, id *string, config CloudwatchDomainConfig) CloudwatchDomain
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomain.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchdomain"
 
 cloudwatchdomain.CloudwatchDomain_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomain.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchdomain"
 
 cloudwatchdomain.CloudwatchDomain_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ cloudwatchdomain.CloudwatchDomain_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomain.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchdomain"
 
 cloudwatchdomain.CloudwatchDomain_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ cloudwatchdomain.CloudwatchDomain_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomain.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchdomain"
 
 cloudwatchdomain.CloudwatchDomain_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -962,7 +962,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomainConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchdomain"
 
 &cloudwatchdomain.CloudwatchDomainConfig {
 	Connection: interface{},
@@ -974,7 +974,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchdomain"
 	Provisioners: *[]interface{},
 	IdentityProviders: *[]*string,
 	Name: *string,
-	IdentityProviderConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudwatchDomain.CloudwatchDomainIdentityProviderConfiguration,
+	IdentityProviderConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3.cloudwatchDomain.CloudwatchDomainIdentityProviderConfiguration,
 	Tags: interface{},
 }
 ```
@@ -1128,10 +1128,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomainIdentityProviderConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchdomain"
 
 &cloudwatchdomain.CloudwatchDomainIdentityProviderConfiguration {
-	IdentityCenterConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudwatchDomain.CloudwatchDomainIdentityProviderConfigurationIdentityCenterConfiguration,
+	IdentityCenterConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3.cloudwatchDomain.CloudwatchDomainIdentityProviderConfigurationIdentityCenterConfiguration,
 }
 ```
 
@@ -1162,7 +1162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomainIdentityProviderConfigurationIdentityCenterConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchdomain"
 
 &cloudwatchdomain.CloudwatchDomainIdentityProviderConfigurationIdentityCenterConfiguration {
 	IdentityCenterInstanceArn: *string,
@@ -1196,7 +1196,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomainTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchdomain"
 
 &cloudwatchdomain.CloudwatchDomainTags {
 	Key: *string,
@@ -1248,7 +1248,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomainIdentityProviderConfigurationIdentityCenterConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchdomain"
 
 cloudwatchdomain.NewCloudwatchDomainIdentityProviderConfigurationIdentityCenterConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudwatchDomainIdentityProviderConfigurationIdentityCenterConfigurationOutputReference
 ```
@@ -1526,7 +1526,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomainIdentityProviderConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchdomain"
 
 cloudwatchdomain.NewCloudwatchDomainIdentityProviderConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudwatchDomainIdentityProviderConfigurationOutputReference
 ```
@@ -1817,7 +1817,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomainTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchdomain"
 
 cloudwatchdomain.NewCloudwatchDomainTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CloudwatchDomainTagsList
 ```
@@ -1977,7 +1977,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomainTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchdomain"
 
 cloudwatchdomain.NewCloudwatchDomainTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CloudwatchDomainTagsOutputReference
 ```

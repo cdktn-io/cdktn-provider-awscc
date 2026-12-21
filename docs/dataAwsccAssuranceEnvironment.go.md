@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAssuranceEnvironment.DataAwsccAssuranceEnvironment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccassuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/dataawsccassuranceenvironment"
 
 dataawsccassuranceenvironment.NewDataAwsccAssuranceEnvironment(scope Construct, id *string, config DataAwsccAssuranceEnvironmentConfig) DataAwsccAssuranceEnvironment
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAssuranceEnvironment.DataAwsccAssuranceEnvironment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccassuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/dataawsccassuranceenvironment"
 
 dataawsccassuranceenvironment.DataAwsccAssuranceEnvironment_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAssuranceEnvironment.DataAwsccAssuranceEnvironment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccassuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/dataawsccassuranceenvironment"
 
 dataawsccassuranceenvironment.DataAwsccAssuranceEnvironment_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccassuranceenvironment.DataAwsccAssuranceEnvironment_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAssuranceEnvironment.DataAwsccAssuranceEnvironment.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccassuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/dataawsccassuranceenvironment"
 
 dataawsccassuranceenvironment.DataAwsccAssuranceEnvironment_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccassuranceenvironment.DataAwsccAssuranceEnvironment_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAssuranceEnvironment.DataAwsccAssuranceEnvironment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccassuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/dataawsccassuranceenvironment"
 
 dataawsccassuranceenvironment.DataAwsccAssuranceEnvironment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -798,7 +798,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAssuranceEnvironment.DataAwsccAssuranceEnvironmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccassuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/dataawsccassuranceenvironment"
 
 &dataawsccassuranceenvironment.DataAwsccAssuranceEnvironmentConfig {
 	Connection: interface{},
@@ -919,7 +919,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAssuranceEnvironment.DataAwsccAssuranceEnvironmentIdentityStore.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccassuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/dataawsccassuranceenvironment"
 
 &dataawsccassuranceenvironment.DataAwsccAssuranceEnvironmentIdentityStore {
 
@@ -932,7 +932,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccassurancee
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAssuranceEnvironment.DataAwsccAssuranceEnvironmentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccassuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/dataawsccassuranceenvironment"
 
 &dataawsccassuranceenvironment.DataAwsccAssuranceEnvironmentTags {
 
@@ -947,7 +947,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccassurancee
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAssuranceEnvironment.DataAwsccAssuranceEnvironmentIdentityStoreOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccassuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/dataawsccassuranceenvironment"
 
 dataawsccassuranceenvironment.NewDataAwsccAssuranceEnvironmentIdentityStoreOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAssuranceEnvironmentIdentityStoreOutputReference
 ```
@@ -1240,7 +1240,7 @@ func InternalValue() DataAwsccAssuranceEnvironmentIdentityStore
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAssuranceEnvironment.DataAwsccAssuranceEnvironmentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccassuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/dataawsccassuranceenvironment"
 
 dataawsccassuranceenvironment.NewDataAwsccAssuranceEnvironmentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAssuranceEnvironmentTagsList
 ```
@@ -1389,7 +1389,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAssuranceEnvironment.DataAwsccAssuranceEnvironmentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccassuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/dataawsccassuranceenvironment"
 
 dataawsccassuranceenvironment.NewDataAwsccAssuranceEnvironmentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAssuranceEnvironmentTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingproxyCertificateAssociation.ElasticloadbalancingproxyCertificateAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingproxycertificateassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/elasticloadbalancingproxycertificateassociation"
 
 elasticloadbalancingproxycertificateassociation.NewElasticloadbalancingproxyCertificateAssociation(scope Construct, id *string, config ElasticloadbalancingproxyCertificateAssociationConfig) ElasticloadbalancingproxyCertificateAssociation
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.elasticloadbalancingproxyCertificateAssociation.ElasticloadbalancingproxyCertificateAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingproxycertificateassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/elasticloadbalancingproxycertificateassociation"
 
 elasticloadbalancingproxycertificateassociation.ElasticloadbalancingproxyCertificateAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.elasticloadbalancingproxyCertificateAssociation.ElasticloadbalancingproxyCertificateAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingproxycertificateassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/elasticloadbalancingproxycertificateassociation"
 
 elasticloadbalancingproxycertificateassociation.ElasticloadbalancingproxyCertificateAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ elasticloadbalancingproxycertificateassociation.ElasticloadbalancingproxyCertifi
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.elasticloadbalancingproxyCertificateAssociation.ElasticloadbalancingproxyCertificateAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingproxycertificateassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/elasticloadbalancingproxycertificateassociation"
 
 elasticloadbalancingproxycertificateassociation.ElasticloadbalancingproxyCertificateAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ elasticloadbalancingproxycertificateassociation.ElasticloadbalancingproxyCertifi
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.elasticloadbalancingproxyCertificateAssociation.ElasticloadbalancingproxyCertificateAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingproxycertificateassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/elasticloadbalancingproxycertificateassociation"
 
 elasticloadbalancingproxycertificateassociation.ElasticloadbalancingproxyCertificateAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -845,7 +845,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingproxyCertificateAssociation.ElasticloadbalancingproxyCertificateAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingproxycertificateassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/elasticloadbalancingproxycertificateassociation"
 
 &elasticloadbalancingproxycertificateassociation.ElasticloadbalancingproxyCertificateAssociationConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3OutpostsEndpoint.S3OutpostsEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/s3outpostsendpoint"
 
 s3outpostsendpoint.NewS3OutpostsEndpoint(scope Construct, id *string, config S3OutpostsEndpointConfig) S3OutpostsEndpoint
 ```
@@ -469,7 +469,7 @@ func ResetFailedReason()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.s3OutpostsEndpoint.S3OutpostsEndpoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/s3outpostsendpoint"
 
 s3outpostsendpoint.S3OutpostsEndpoint_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.s3OutpostsEndpoint.S3OutpostsEndpoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/s3outpostsendpoint"
 
 s3outpostsendpoint.S3OutpostsEndpoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ s3outpostsendpoint.S3OutpostsEndpoint_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.s3OutpostsEndpoint.S3OutpostsEndpoint.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/s3outpostsendpoint"
 
 s3outpostsendpoint.S3OutpostsEndpoint_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ s3outpostsendpoint.S3OutpostsEndpoint_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.s3OutpostsEndpoint.S3OutpostsEndpoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/s3outpostsendpoint"
 
 s3outpostsendpoint.S3OutpostsEndpoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -967,7 +967,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3OutpostsEndpoint.S3OutpostsEndpointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/s3outpostsendpoint"
 
 &s3outpostsendpoint.S3OutpostsEndpointConfig {
 	Connection: interface{},
@@ -982,7 +982,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3outpostsendpoint"
 	SubnetId: *string,
 	AccessType: *string,
 	CustomerOwnedIpv4Pool: *string,
-	FailedReason: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3OutpostsEndpoint.S3OutpostsEndpointFailedReason,
+	FailedReason: github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3.s3OutpostsEndpoint.S3OutpostsEndpointFailedReason,
 }
 ```
 
@@ -1169,7 +1169,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3OutpostsEndpoint.S3OutpostsEndpointFailedReason.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/s3outpostsendpoint"
 
 &s3outpostsendpoint.S3OutpostsEndpointFailedReason {
 	ErrorCode: *string,
@@ -1219,7 +1219,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3OutpostsEndpoint.S3OutpostsEndpointNetworkInterfaces.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/s3outpostsendpoint"
 
 &s3outpostsendpoint.S3OutpostsEndpointNetworkInterfaces {
 
@@ -1234,7 +1234,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3outpostsendpoint"
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3OutpostsEndpoint.S3OutpostsEndpointFailedReasonOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/s3outpostsendpoint"
 
 s3outpostsendpoint.NewS3OutpostsEndpointFailedReasonOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3OutpostsEndpointFailedReasonOutputReference
 ```
@@ -1541,7 +1541,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3OutpostsEndpoint.S3OutpostsEndpointNetworkInterfacesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/s3outpostsendpoint"
 
 s3outpostsendpoint.NewS3OutpostsEndpointNetworkInterfacesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3OutpostsEndpointNetworkInterfacesList
 ```
@@ -1690,7 +1690,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3OutpostsEndpoint.S3OutpostsEndpointNetworkInterfacesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/s3outpostsendpoint"
 
 s3outpostsendpoint.NewS3OutpostsEndpointNetworkInterfacesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3OutpostsEndpointNetworkInterfacesOutputReference
 ```

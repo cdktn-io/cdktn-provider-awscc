@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.athenaPreparedStatement.AthenaPreparedStatement.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenapreparedstatement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenapreparedstatement"
 
 athenapreparedstatement.NewAthenaPreparedStatement(scope Construct, id *string, config AthenaPreparedStatementConfig) AthenaPreparedStatement
 ```
@@ -442,7 +442,7 @@ func ResetDescription()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.athenaPreparedStatement.AthenaPreparedStatement.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenapreparedstatement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenapreparedstatement"
 
 athenapreparedstatement.AthenaPreparedStatement_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.athenaPreparedStatement.AthenaPreparedStatement.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenapreparedstatement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenapreparedstatement"
 
 athenapreparedstatement.AthenaPreparedStatement_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ athenapreparedstatement.AthenaPreparedStatement_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.athenaPreparedStatement.AthenaPreparedStatement.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenapreparedstatement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenapreparedstatement"
 
 athenapreparedstatement.AthenaPreparedStatement_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ athenapreparedstatement.AthenaPreparedStatement_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.athenaPreparedStatement.AthenaPreparedStatement.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenapreparedstatement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenapreparedstatement"
 
 athenapreparedstatement.AthenaPreparedStatement_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -830,7 +830,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.athenaPreparedStatement.AthenaPreparedStatementConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenapreparedstatement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenapreparedstatement"
 
 &athenapreparedstatement.AthenaPreparedStatementConfig {
 	Connection: interface{},

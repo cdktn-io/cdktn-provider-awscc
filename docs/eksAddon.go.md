@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksAddon.EksAddon.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaddon"
 
 eksaddon.NewEksAddon(scope Construct, id *string, config EksAddonConfig) EksAddon
 ```
@@ -530,7 +530,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.eksAddon.EksAddon.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaddon"
 
 eksaddon.EksAddon_IsConstruct(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.eksAddon.EksAddon.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaddon"
 
 eksaddon.EksAddon_IsTerraformElement(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ eksaddon.EksAddon_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.eksAddon.EksAddon.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaddon"
 
 eksaddon.EksAddon_IsTerraformResource(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ eksaddon.EksAddon_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.eksAddon.EksAddon.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaddon"
 
 eksaddon.EksAddon_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1061,7 +1061,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eksAddon.EksAddonConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaddon"
 
 &eksaddon.EksAddonConfig {
 	Connection: interface{},
@@ -1075,7 +1075,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaddon"
 	ClusterName: *string,
 	AddonVersion: *string,
 	ConfigurationValues: *string,
-	NamespaceConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.eksAddon.EksAddonNamespaceConfig,
+	NamespaceConfig: github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3.eksAddon.EksAddonNamespaceConfig,
 	PodIdentityAssociations: interface{},
 	PreserveOnDelete: interface{},
 	ResolveConflicts: *string,
@@ -1323,7 +1323,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eksAddon.EksAddonNamespaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaddon"
 
 &eksaddon.EksAddonNamespaceConfig {
 	Namespace: *string,
@@ -1357,7 +1357,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eksAddon.EksAddonPodIdentityAssociations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaddon"
 
 &eksaddon.EksAddonPodIdentityAssociations {
 	RoleArn: *string,
@@ -1407,7 +1407,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eksAddon.EksAddonTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaddon"
 
 &eksaddon.EksAddonTags {
 	Key: *string,
@@ -1463,7 +1463,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksAddon.EksAddonNamespaceConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaddon"
 
 eksaddon.NewEksAddonNamespaceConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EksAddonNamespaceConfigOutputReference
 ```
@@ -1741,7 +1741,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksAddon.EksAddonPodIdentityAssociationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaddon"
 
 eksaddon.NewEksAddonPodIdentityAssociationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EksAddonPodIdentityAssociationsList
 ```
@@ -1901,7 +1901,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksAddon.EksAddonPodIdentityAssociationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaddon"
 
 eksaddon.NewEksAddonPodIdentityAssociationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EksAddonPodIdentityAssociationsOutputReference
 ```
@@ -2226,7 +2226,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksAddon.EksAddonTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaddon"
 
 eksaddon.NewEksAddonTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EksAddonTagsList
 ```
@@ -2386,7 +2386,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksAddon.EksAddonTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaddon"
 
 eksaddon.NewEksAddonTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EksAddonTagsOutputReference
 ```

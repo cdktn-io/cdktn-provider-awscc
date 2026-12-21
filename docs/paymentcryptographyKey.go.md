@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.paymentcryptographyKey.PaymentcryptographyKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographykey"
 
 paymentcryptographykey.NewPaymentcryptographyKey(scope Construct, id *string, config PaymentcryptographyKeyConfig) PaymentcryptographyKey
 ```
@@ -503,7 +503,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.paymentcryptographyKey.PaymentcryptographyKey.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographykey"
 
 paymentcryptographykey.PaymentcryptographyKey_IsConstruct(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.paymentcryptographyKey.PaymentcryptographyKey.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographykey"
 
 paymentcryptographykey.PaymentcryptographyKey_IsTerraformElement(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ paymentcryptographykey.PaymentcryptographyKey_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.paymentcryptographyKey.PaymentcryptographyKey.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographykey"
 
 paymentcryptographykey.PaymentcryptographyKey_IsTerraformResource(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ paymentcryptographykey.PaymentcryptographyKey_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.paymentcryptographyKey.PaymentcryptographyKey.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographykey"
 
 paymentcryptographykey.PaymentcryptographyKey_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1023,7 +1023,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.paymentcryptographyKey.PaymentcryptographyKeyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographykey"
 
 &paymentcryptographykey.PaymentcryptographyKeyConfig {
 	Connection: interface{},
@@ -1034,7 +1034,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptography
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Exportable: interface{},
-	KeyAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.paymentcryptographyKey.PaymentcryptographyKeyKeyAttributes,
+	KeyAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3.paymentcryptographyKey.PaymentcryptographyKeyKeyAttributes,
 	DeriveKeyUsage: *string,
 	Enabled: interface{},
 	KeyCheckValueAlgorithm: *string,
@@ -1239,12 +1239,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.paymentcryptographyKey.PaymentcryptographyKeyKeyAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographykey"
 
 &paymentcryptographykey.PaymentcryptographyKeyKeyAttributes {
 	KeyAlgorithm: *string,
 	KeyClass: *string,
-	KeyModesOfUse: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.paymentcryptographyKey.PaymentcryptographyKeyKeyAttributesKeyModesOfUse,
+	KeyModesOfUse: github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3.paymentcryptographyKey.PaymentcryptographyKeyKeyAttributesKeyModesOfUse,
 	KeyUsage: *string,
 }
 ```
@@ -1313,7 +1313,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.paymentcryptographyKey.PaymentcryptographyKeyKeyAttributesKeyModesOfUse.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographykey"
 
 &paymentcryptographykey.PaymentcryptographyKeyKeyAttributesKeyModesOfUse {
 	Decrypt: interface{},
@@ -1457,7 +1457,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.paymentcryptographyKey.PaymentcryptographyKeyReplicationStatus.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographykey"
 
 &paymentcryptographykey.PaymentcryptographyKeyReplicationStatus {
 
@@ -1470,7 +1470,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptography
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.paymentcryptographyKey.PaymentcryptographyKeyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographykey"
 
 &paymentcryptographykey.PaymentcryptographyKeyTags {
 	Key: *string,
@@ -1518,7 +1518,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.paymentcryptographyKey.PaymentcryptographyKeyKeyAttributesKeyModesOfUseOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographykey"
 
 paymentcryptographykey.NewPaymentcryptographyKeyKeyAttributesKeyModesOfUseOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PaymentcryptographyKeyKeyAttributesKeyModesOfUseOutputReference
 ```
@@ -2028,7 +2028,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.paymentcryptographyKey.PaymentcryptographyKeyKeyAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographykey"
 
 paymentcryptographykey.NewPaymentcryptographyKeyKeyAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PaymentcryptographyKeyKeyAttributesOutputReference
 ```
@@ -2378,7 +2378,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.paymentcryptographyKey.PaymentcryptographyKeyReplicationStatusMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographykey"
 
 paymentcryptographykey.NewPaymentcryptographyKeyReplicationStatusMap(terraformResource IInterpolatingParent, terraformAttribute *string) PaymentcryptographyKeyReplicationStatusMap
 ```
@@ -2514,7 +2514,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.paymentcryptographyKey.PaymentcryptographyKeyReplicationStatusOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographykey"
 
 paymentcryptographykey.NewPaymentcryptographyKeyReplicationStatusOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectKey *string) PaymentcryptographyKeyReplicationStatusOutputReference
 ```
@@ -2816,7 +2816,7 @@ func InternalValue() PaymentcryptographyKeyReplicationStatus
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.paymentcryptographyKey.PaymentcryptographyKeyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographykey"
 
 paymentcryptographykey.NewPaymentcryptographyKeyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) PaymentcryptographyKeyTagsList
 ```
@@ -2976,7 +2976,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.paymentcryptographyKey.PaymentcryptographyKeyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographykey"
 
 paymentcryptographykey.NewPaymentcryptographyKeyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) PaymentcryptographyKeyTagsOutputReference
 ```

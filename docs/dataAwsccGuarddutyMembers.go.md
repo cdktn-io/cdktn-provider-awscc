@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGuarddutyMembers.DataAwsccGuarddutyMembers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutymembers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutymembers"
 
 dataawsccguarddutymembers.NewDataAwsccGuarddutyMembers(scope Construct, id *string, config DataAwsccGuarddutyMembersConfig) DataAwsccGuarddutyMembers
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGuarddutyMembers.DataAwsccGuarddutyMembers.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutymembers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutymembers"
 
 dataawsccguarddutymembers.DataAwsccGuarddutyMembers_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGuarddutyMembers.DataAwsccGuarddutyMembers.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutymembers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutymembers"
 
 dataawsccguarddutymembers.DataAwsccGuarddutyMembers_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccguarddutymembers.DataAwsccGuarddutyMembers_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGuarddutyMembers.DataAwsccGuarddutyMembers.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutymembers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutymembers"
 
 dataawsccguarddutymembers.DataAwsccGuarddutyMembers_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccguarddutymembers.DataAwsccGuarddutyMembers_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGuarddutyMembers.DataAwsccGuarddutyMembers.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutymembers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutymembers"
 
 dataawsccguarddutymembers.DataAwsccGuarddutyMembers_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGuarddutyMembers.DataAwsccGuarddutyMembersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutymembers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutymembers"
 
 &dataawsccguarddutymembers.DataAwsccGuarddutyMembersConfig {
 	Connection: interface{},

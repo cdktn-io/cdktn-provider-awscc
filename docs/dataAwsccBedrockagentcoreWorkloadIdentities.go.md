@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreWorkloadIdentities.DataAwsccBedrockagentcoreWorkloadIdentities.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcoreworkloadidentities"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcoreworkloadidentities"
 
 dataawsccbedrockagentcoreworkloadidentities.NewDataAwsccBedrockagentcoreWorkloadIdentities(scope Construct, id *string, config DataAwsccBedrockagentcoreWorkloadIdentitiesConfig) DataAwsccBedrockagentcoreWorkloadIdentities
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreWorkloadIdentities.DataAwsccBedrockagentcoreWorkloadIdentities.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcoreworkloadidentities"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcoreworkloadidentities"
 
 dataawsccbedrockagentcoreworkloadidentities.DataAwsccBedrockagentcoreWorkloadIdentities_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreWorkloadIdentities.DataAwsccBedrockagentcoreWorkloadIdentities.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcoreworkloadidentities"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcoreworkloadidentities"
 
 dataawsccbedrockagentcoreworkloadidentities.DataAwsccBedrockagentcoreWorkloadIdentities_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbedrockagentcoreworkloadidentities.DataAwsccBedrockagentcoreWorkloadIde
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreWorkloadIdentities.DataAwsccBedrockagentcoreWorkloadIdentities.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcoreworkloadidentities"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcoreworkloadidentities"
 
 dataawsccbedrockagentcoreworkloadidentities.DataAwsccBedrockagentcoreWorkloadIdentities_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbedrockagentcoreworkloadidentities.DataAwsccBedrockagentcoreWorkloadIde
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreWorkloadIdentities.DataAwsccBedrockagentcoreWorkloadIdentities.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcoreworkloadidentities"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcoreworkloadidentities"
 
 dataawsccbedrockagentcoreworkloadidentities.DataAwsccBedrockagentcoreWorkloadIdentities_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreWorkloadIdentities.DataAwsccBedrockagentcoreWorkloadIdentitiesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcoreworkloadidentities"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcoreworkloadidentities"
 
 &dataawsccbedrockagentcoreworkloadidentities.DataAwsccBedrockagentcoreWorkloadIdentitiesConfig {
 	Connection: interface{},

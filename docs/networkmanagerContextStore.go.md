@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStore.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercontextstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercontextstore"
 
 networkmanagercontextstore.NewNetworkmanagerContextStore(scope Construct, id *string, config NetworkmanagerContextStoreConfig) NetworkmanagerContextStore
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStore.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercontextstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercontextstore"
 
 networkmanagercontextstore.NetworkmanagerContextStore_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStore.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercontextstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercontextstore"
 
 networkmanagercontextstore.NetworkmanagerContextStore_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ networkmanagercontextstore.NetworkmanagerContextStore_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStore.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercontextstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercontextstore"
 
 networkmanagercontextstore.NetworkmanagerContextStore_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ networkmanagercontextstore.NetworkmanagerContextStore_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStore.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercontextstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercontextstore"
 
 networkmanagercontextstore.NetworkmanagerContextStore_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -879,7 +879,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStoreConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercontextstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercontextstore"
 
 &networkmanagercontextstore.NetworkmanagerContextStoreConfig {
 	Connection: interface{},
@@ -1027,7 +1027,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStoreTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercontextstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercontextstore"
 
 &networkmanagercontextstore.NetworkmanagerContextStoreTags {
 	Key: *string,
@@ -1075,7 +1075,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStoreTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercontextstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercontextstore"
 
 networkmanagercontextstore.NewNetworkmanagerContextStoreTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworkmanagerContextStoreTagsList
 ```
@@ -1235,7 +1235,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStoreTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercontextstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercontextstore"
 
 networkmanagercontextstore.NewNetworkmanagerContextStoreTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworkmanagerContextStoreTagsOutputReference
 ```

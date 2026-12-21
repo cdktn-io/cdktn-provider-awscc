@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerSecretTargetAttachment.DataAwsccSecretsmanagerSecretTargetAttachment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagersecrettargetattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagersecrettargetattachment"
 
 dataawsccsecretsmanagersecrettargetattachment.NewDataAwsccSecretsmanagerSecretTargetAttachment(scope Construct, id *string, config DataAwsccSecretsmanagerSecretTargetAttachmentConfig) DataAwsccSecretsmanagerSecretTargetAttachment
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerSecretTargetAttachment.DataAwsccSecretsmanagerSecretTargetAttachment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagersecrettargetattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagersecrettargetattachment"
 
 dataawsccsecretsmanagersecrettargetattachment.DataAwsccSecretsmanagerSecretTargetAttachment_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerSecretTargetAttachment.DataAwsccSecretsmanagerSecretTargetAttachment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagersecrettargetattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagersecrettargetattachment"
 
 dataawsccsecretsmanagersecrettargetattachment.DataAwsccSecretsmanagerSecretTargetAttachment_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsecretsmanagersecrettargetattachment.DataAwsccSecretsmanagerSecretTarge
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerSecretTargetAttachment.DataAwsccSecretsmanagerSecretTargetAttachment.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagersecrettargetattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagersecrettargetattachment"
 
 dataawsccsecretsmanagersecrettargetattachment.DataAwsccSecretsmanagerSecretTargetAttachment_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsecretsmanagersecrettargetattachment.DataAwsccSecretsmanagerSecretTarge
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerSecretTargetAttachment.DataAwsccSecretsmanagerSecretTargetAttachment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagersecrettargetattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagersecrettargetattachment"
 
 dataawsccsecretsmanagersecrettargetattachment.DataAwsccSecretsmanagerSecretTargetAttachment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerSecretTargetAttachment.DataAwsccSecretsmanagerSecretTargetAttachmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagersecrettargetattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagersecrettargetattachment"
 
 &dataawsccsecretsmanagersecrettargetattachment.DataAwsccSecretsmanagerSecretTargetAttachmentConfig {
 	Connection: interface{},

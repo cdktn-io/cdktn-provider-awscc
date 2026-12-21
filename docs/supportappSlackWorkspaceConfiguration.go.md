@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.supportappSlackWorkspaceConfiguration.SupportappSlackWorkspaceConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportappslackworkspaceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/supportappslackworkspaceconfiguration"
 
 supportappslackworkspaceconfiguration.NewSupportappSlackWorkspaceConfiguration(scope Construct, id *string, config SupportappSlackWorkspaceConfigurationConfig) SupportappSlackWorkspaceConfiguration
 ```
@@ -442,7 +442,7 @@ func ResetVersionId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.supportappSlackWorkspaceConfiguration.SupportappSlackWorkspaceConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportappslackworkspaceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/supportappslackworkspaceconfiguration"
 
 supportappslackworkspaceconfiguration.SupportappSlackWorkspaceConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.supportappSlackWorkspaceConfiguration.SupportappSlackWorkspaceConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportappslackworkspaceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/supportappslackworkspaceconfiguration"
 
 supportappslackworkspaceconfiguration.SupportappSlackWorkspaceConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ supportappslackworkspaceconfiguration.SupportappSlackWorkspaceConfiguration_IsTe
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.supportappSlackWorkspaceConfiguration.SupportappSlackWorkspaceConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportappslackworkspaceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/supportappslackworkspaceconfiguration"
 
 supportappslackworkspaceconfiguration.SupportappSlackWorkspaceConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ supportappslackworkspaceconfiguration.SupportappSlackWorkspaceConfiguration_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.supportappSlackWorkspaceConfiguration.SupportappSlackWorkspaceConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportappslackworkspaceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/supportappslackworkspaceconfiguration"
 
 supportappslackworkspaceconfiguration.SupportappSlackWorkspaceConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -786,7 +786,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.supportappSlackWorkspaceConfiguration.SupportappSlackWorkspaceConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportappslackworkspaceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/supportappslackworkspaceconfiguration"
 
 &supportappslackworkspaceconfiguration.SupportappSlackWorkspaceConfigurationConfig {
 	Connection: interface{},

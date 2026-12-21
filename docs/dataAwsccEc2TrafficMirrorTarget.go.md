@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TrafficMirrorTarget.DataAwsccEc2TrafficMirrorTarget.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2trafficmirrortarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2trafficmirrortarget"
 
 dataawsccec2trafficmirrortarget.NewDataAwsccEc2TrafficMirrorTarget(scope Construct, id *string, config DataAwsccEc2TrafficMirrorTargetConfig) DataAwsccEc2TrafficMirrorTarget
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2TrafficMirrorTarget.DataAwsccEc2TrafficMirrorTarget.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2trafficmirrortarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2trafficmirrortarget"
 
 dataawsccec2trafficmirrortarget.DataAwsccEc2TrafficMirrorTarget_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2TrafficMirrorTarget.DataAwsccEc2TrafficMirrorTarget.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2trafficmirrortarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2trafficmirrortarget"
 
 dataawsccec2trafficmirrortarget.DataAwsccEc2TrafficMirrorTarget_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2trafficmirrortarget.DataAwsccEc2TrafficMirrorTarget_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2TrafficMirrorTarget.DataAwsccEc2TrafficMirrorTarget.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2trafficmirrortarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2trafficmirrortarget"
 
 dataawsccec2trafficmirrortarget.DataAwsccEc2TrafficMirrorTarget_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2trafficmirrortarget.DataAwsccEc2TrafficMirrorTarget_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2TrafficMirrorTarget.DataAwsccEc2TrafficMirrorTarget.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2trafficmirrortarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2trafficmirrortarget"
 
 dataawsccec2trafficmirrortarget.DataAwsccEc2TrafficMirrorTarget_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2TrafficMirrorTarget.DataAwsccEc2TrafficMirrorTargetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2trafficmirrortarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2trafficmirrortarget"
 
 &dataawsccec2trafficmirrortarget.DataAwsccEc2TrafficMirrorTargetConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2TrafficMirrorTarget.DataAwsccEc2TrafficMirrorTargetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2trafficmirrortarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2trafficmirrortarget"
 
 &dataawsccec2trafficmirrortarget.DataAwsccEc2TrafficMirrorTargetTags {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2traffic
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TrafficMirrorTarget.DataAwsccEc2TrafficMirrorTargetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2trafficmirrortarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2trafficmirrortarget"
 
 dataawsccec2trafficmirrortarget.NewDataAwsccEc2TrafficMirrorTargetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2TrafficMirrorTargetTagsList
 ```
@@ -973,7 +973,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TrafficMirrorTarget.DataAwsccEc2TrafficMirrorTargetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2trafficmirrortarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2trafficmirrortarget"
 
 dataawsccec2trafficmirrortarget.NewDataAwsccEc2TrafficMirrorTargetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2TrafficMirrorTargetTagsOutputReference
 ```

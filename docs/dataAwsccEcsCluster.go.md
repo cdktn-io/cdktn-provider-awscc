@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 dataawsccecscluster.NewDataAwsccEcsCluster(scope Construct, id *string, config DataAwsccEcsClusterConfig) DataAwsccEcsCluster
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 dataawsccecscluster.DataAwsccEcsCluster_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 dataawsccecscluster.DataAwsccEcsCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccecscluster.DataAwsccEcsCluster_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsCluster.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 dataawsccecscluster.DataAwsccEcsCluster_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccecscluster.DataAwsccEcsCluster_IsTerraformDataSource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 dataawsccecscluster.DataAwsccEcsCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsClusterClusterSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 &dataawsccecscluster.DataAwsccEcsClusterClusterSettings {
 
@@ -723,7 +723,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 &dataawsccecscluster.DataAwsccEcsClusterConfig {
 	Connection: interface{},
@@ -844,7 +844,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsClusterConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 &dataawsccecscluster.DataAwsccEcsClusterConfiguration {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsClusterConfigurationExecuteCommandConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 &dataawsccecscluster.DataAwsccEcsClusterConfigurationExecuteCommandConfiguration {
 
@@ -870,7 +870,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsClusterConfigurationExecuteCommandConfigurationLogConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 &dataawsccecscluster.DataAwsccEcsClusterConfigurationExecuteCommandConfigurationLogConfiguration {
 
@@ -883,7 +883,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsClusterConfigurationManagedStorageConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 &dataawsccecscluster.DataAwsccEcsClusterConfigurationManagedStorageConfiguration {
 
@@ -896,7 +896,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsClusterDefaultCapacityProviderStrategy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 &dataawsccecscluster.DataAwsccEcsClusterDefaultCapacityProviderStrategy {
 
@@ -909,7 +909,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsClusterServiceConnectDefaults.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 &dataawsccecscluster.DataAwsccEcsClusterServiceConnectDefaults {
 
@@ -922,7 +922,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsClusterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 &dataawsccecscluster.DataAwsccEcsClusterTags {
 
@@ -937,7 +937,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsClusterClusterSettingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 dataawsccecscluster.NewDataAwsccEcsClusterClusterSettingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEcsClusterClusterSettingsList
 ```
@@ -1086,7 +1086,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsClusterClusterSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 dataawsccecscluster.NewDataAwsccEcsClusterClusterSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEcsClusterClusterSettingsOutputReference
 ```
@@ -1375,7 +1375,7 @@ func InternalValue() DataAwsccEcsClusterClusterSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsClusterConfigurationExecuteCommandConfigurationLogConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 dataawsccecscluster.NewDataAwsccEcsClusterConfigurationExecuteCommandConfigurationLogConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEcsClusterConfigurationExecuteCommandConfigurationLogConfigurationOutputReference
 ```
@@ -1679,7 +1679,7 @@ func InternalValue() DataAwsccEcsClusterConfigurationExecuteCommandConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsClusterConfigurationExecuteCommandConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 dataawsccecscluster.NewDataAwsccEcsClusterConfigurationExecuteCommandConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEcsClusterConfigurationExecuteCommandConfigurationOutputReference
 ```
@@ -1961,7 +1961,7 @@ func InternalValue() DataAwsccEcsClusterConfigurationExecuteCommandConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsClusterConfigurationManagedStorageConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 dataawsccecscluster.NewDataAwsccEcsClusterConfigurationManagedStorageConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEcsClusterConfigurationManagedStorageConfigurationOutputReference
 ```
@@ -2232,7 +2232,7 @@ func InternalValue() DataAwsccEcsClusterConfigurationManagedStorageConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsClusterConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 dataawsccecscluster.NewDataAwsccEcsClusterConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEcsClusterConfigurationOutputReference
 ```
@@ -2503,7 +2503,7 @@ func InternalValue() DataAwsccEcsClusterConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsClusterDefaultCapacityProviderStrategyList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 dataawsccecscluster.NewDataAwsccEcsClusterDefaultCapacityProviderStrategyList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEcsClusterDefaultCapacityProviderStrategyList
 ```
@@ -2652,7 +2652,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsClusterDefaultCapacityProviderStrategyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 dataawsccecscluster.NewDataAwsccEcsClusterDefaultCapacityProviderStrategyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEcsClusterDefaultCapacityProviderStrategyOutputReference
 ```
@@ -2952,7 +2952,7 @@ func InternalValue() DataAwsccEcsClusterDefaultCapacityProviderStrategy
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsClusterServiceConnectDefaultsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 dataawsccecscluster.NewDataAwsccEcsClusterServiceConnectDefaultsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEcsClusterServiceConnectDefaultsOutputReference
 ```
@@ -3212,7 +3212,7 @@ func InternalValue() DataAwsccEcsClusterServiceConnectDefaults
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsClusterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 dataawsccecscluster.NewDataAwsccEcsClusterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEcsClusterTagsList
 ```
@@ -3361,7 +3361,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsCluster.DataAwsccEcsClusterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecscluster"
 
 dataawsccecscluster.NewDataAwsccEcsClusterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEcsClusterTagsOutputReference
 ```

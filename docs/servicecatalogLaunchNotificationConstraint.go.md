@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicecatalogLaunchNotificationConstraint.ServicecatalogLaunchNotificationConstraint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecataloglaunchnotificationconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecataloglaunchnotificationconstraint"
 
 servicecataloglaunchnotificationconstraint.NewServicecatalogLaunchNotificationConstraint(scope Construct, id *string, config ServicecatalogLaunchNotificationConstraintConfig) ServicecatalogLaunchNotificationConstraint
 ```
@@ -449,7 +449,7 @@ func ResetDescription()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.servicecatalogLaunchNotificationConstraint.ServicecatalogLaunchNotificationConstraint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecataloglaunchnotificationconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecataloglaunchnotificationconstraint"
 
 servicecataloglaunchnotificationconstraint.ServicecatalogLaunchNotificationConstraint_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.servicecatalogLaunchNotificationConstraint.ServicecatalogLaunchNotificationConstraint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecataloglaunchnotificationconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecataloglaunchnotificationconstraint"
 
 servicecataloglaunchnotificationconstraint.ServicecatalogLaunchNotificationConstraint_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ servicecataloglaunchnotificationconstraint.ServicecatalogLaunchNotificationConst
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.servicecatalogLaunchNotificationConstraint.ServicecatalogLaunchNotificationConstraint.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecataloglaunchnotificationconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecataloglaunchnotificationconstraint"
 
 servicecataloglaunchnotificationconstraint.ServicecatalogLaunchNotificationConstraint_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ servicecataloglaunchnotificationconstraint.ServicecatalogLaunchNotificationConst
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.servicecatalogLaunchNotificationConstraint.ServicecatalogLaunchNotificationConstraint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecataloglaunchnotificationconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecataloglaunchnotificationconstraint"
 
 servicecataloglaunchnotificationconstraint.ServicecatalogLaunchNotificationConstraint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -870,7 +870,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicecatalogLaunchNotificationConstraint.ServicecatalogLaunchNotificationConstraintConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecataloglaunchnotificationconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecataloglaunchnotificationconstraint"
 
 &servicecataloglaunchnotificationconstraint.ServicecatalogLaunchNotificationConstraintConfig {
 	Connection: interface{},

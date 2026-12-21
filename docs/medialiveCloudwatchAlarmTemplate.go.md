@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveCloudwatchAlarmTemplate.MedialiveCloudwatchAlarmTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivecloudwatchalarmtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivecloudwatchalarmtemplate"
 
 medialivecloudwatchalarmtemplate.NewMedialiveCloudwatchAlarmTemplate(scope Construct, id *string, config MedialiveCloudwatchAlarmTemplateConfig) MedialiveCloudwatchAlarmTemplate
 ```
@@ -484,7 +484,7 @@ func ResetThreshold()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.medialiveCloudwatchAlarmTemplate.MedialiveCloudwatchAlarmTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivecloudwatchalarmtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivecloudwatchalarmtemplate"
 
 medialivecloudwatchalarmtemplate.MedialiveCloudwatchAlarmTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.medialiveCloudwatchAlarmTemplate.MedialiveCloudwatchAlarmTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivecloudwatchalarmtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivecloudwatchalarmtemplate"
 
 medialivecloudwatchalarmtemplate.MedialiveCloudwatchAlarmTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -530,7 +530,7 @@ medialivecloudwatchalarmtemplate.MedialiveCloudwatchAlarmTemplate_IsTerraformEle
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.medialiveCloudwatchAlarmTemplate.MedialiveCloudwatchAlarmTemplate.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivecloudwatchalarmtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivecloudwatchalarmtemplate"
 
 medialivecloudwatchalarmtemplate.MedialiveCloudwatchAlarmTemplate_IsTerraformResource(x interface{}) *bool
 ```
@@ -544,7 +544,7 @@ medialivecloudwatchalarmtemplate.MedialiveCloudwatchAlarmTemplate_IsTerraformRes
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.medialiveCloudwatchAlarmTemplate.MedialiveCloudwatchAlarmTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivecloudwatchalarmtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivecloudwatchalarmtemplate"
 
 medialivecloudwatchalarmtemplate.MedialiveCloudwatchAlarmTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1136,7 +1136,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.medialiveCloudwatchAlarmTemplate.MedialiveCloudwatchAlarmTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivecloudwatchalarmtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivecloudwatchalarmtemplate"
 
 &medialivecloudwatchalarmtemplate.MedialiveCloudwatchAlarmTemplateConfig {
 	Connection: interface{},

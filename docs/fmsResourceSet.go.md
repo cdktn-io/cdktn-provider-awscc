@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fmsResourceSet.FmsResourceSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fmsresourceset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/fmsresourceset"
 
 fmsresourceset.NewFmsResourceSet(scope Construct, id *string, config FmsResourceSetConfig) FmsResourceSet
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.fmsResourceSet.FmsResourceSet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fmsresourceset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/fmsresourceset"
 
 fmsresourceset.FmsResourceSet_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.fmsResourceSet.FmsResourceSet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fmsresourceset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/fmsresourceset"
 
 fmsresourceset.FmsResourceSet_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ fmsresourceset.FmsResourceSet_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.fmsResourceSet.FmsResourceSet.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fmsresourceset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/fmsresourceset"
 
 fmsresourceset.FmsResourceSet_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ fmsresourceset.FmsResourceSet_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.fmsResourceSet.FmsResourceSet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fmsresourceset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/fmsresourceset"
 
 fmsresourceset.FmsResourceSet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -890,7 +890,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.fmsResourceSet.FmsResourceSetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fmsresourceset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/fmsresourceset"
 
 &fmsresourceset.FmsResourceSetConfig {
 	Connection: interface{},
@@ -1062,7 +1062,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.fmsResourceSet.FmsResourceSetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fmsresourceset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/fmsresourceset"
 
 &fmsresourceset.FmsResourceSetTags {
 	Key: *string,
@@ -1110,7 +1110,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fmsResourceSet.FmsResourceSetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fmsresourceset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/fmsresourceset"
 
 fmsresourceset.NewFmsResourceSetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) FmsResourceSetTagsList
 ```
@@ -1270,7 +1270,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fmsResourceSet.FmsResourceSetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fmsresourceset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/fmsresourceset"
 
 fmsresourceset.NewFmsResourceSetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) FmsResourceSetTagsOutputReference
 ```

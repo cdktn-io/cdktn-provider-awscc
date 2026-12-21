@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.detectiveGraph.DetectiveGraph.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/detectivegraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/detectivegraph"
 
 detectivegraph.NewDetectiveGraph(scope Construct, id *string, config DetectiveGraphConfig) DetectiveGraph
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.detectiveGraph.DetectiveGraph.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/detectivegraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/detectivegraph"
 
 detectivegraph.DetectiveGraph_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.detectiveGraph.DetectiveGraph.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/detectivegraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/detectivegraph"
 
 detectivegraph.DetectiveGraph_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ detectivegraph.DetectiveGraph_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.detectiveGraph.DetectiveGraph.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/detectivegraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/detectivegraph"
 
 detectivegraph.DetectiveGraph_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ detectivegraph.DetectiveGraph_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.detectiveGraph.DetectiveGraph.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/detectivegraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/detectivegraph"
 
 detectivegraph.DetectiveGraph_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -817,7 +817,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.detectiveGraph.DetectiveGraphConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/detectivegraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/detectivegraph"
 
 &detectivegraph.DetectiveGraphConfig {
 	Connection: interface{},
@@ -949,7 +949,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.detectiveGraph.DetectiveGraphTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/detectivegraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/detectivegraph"
 
 &detectivegraph.DetectiveGraphTags {
 	Key: *string,
@@ -1005,7 +1005,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.detectiveGraph.DetectiveGraphTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/detectivegraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/detectivegraph"
 
 detectivegraph.NewDetectiveGraphTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DetectiveGraphTagsList
 ```
@@ -1165,7 +1165,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.detectiveGraph.DetectiveGraphTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/detectivegraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/detectivegraph"
 
 detectivegraph.NewDetectiveGraphTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DetectiveGraphTagsOutputReference
 ```

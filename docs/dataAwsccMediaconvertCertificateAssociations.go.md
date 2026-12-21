@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediaconvertCertificateAssociations.DataAwsccMediaconvertCertificateAssociations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconvertcertificateassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/dataawsccmediaconvertcertificateassociations"
 
 dataawsccmediaconvertcertificateassociations.NewDataAwsccMediaconvertCertificateAssociations(scope Construct, id *string, config DataAwsccMediaconvertCertificateAssociationsConfig) DataAwsccMediaconvertCertificateAssociations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMediaconvertCertificateAssociations.DataAwsccMediaconvertCertificateAssociations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconvertcertificateassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/dataawsccmediaconvertcertificateassociations"
 
 dataawsccmediaconvertcertificateassociations.DataAwsccMediaconvertCertificateAssociations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMediaconvertCertificateAssociations.DataAwsccMediaconvertCertificateAssociations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconvertcertificateassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/dataawsccmediaconvertcertificateassociations"
 
 dataawsccmediaconvertcertificateassociations.DataAwsccMediaconvertCertificateAssociations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmediaconvertcertificateassociations.DataAwsccMediaconvertCertificateAss
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMediaconvertCertificateAssociations.DataAwsccMediaconvertCertificateAssociations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconvertcertificateassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/dataawsccmediaconvertcertificateassociations"
 
 dataawsccmediaconvertcertificateassociations.DataAwsccMediaconvertCertificateAssociations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmediaconvertcertificateassociations.DataAwsccMediaconvertCertificateAss
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMediaconvertCertificateAssociations.DataAwsccMediaconvertCertificateAssociations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconvertcertificateassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/dataawsccmediaconvertcertificateassociations"
 
 dataawsccmediaconvertcertificateassociations.DataAwsccMediaconvertCertificateAssociations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediaconvertCertificateAssociations.DataAwsccMediaconvertCertificateAssociationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconvertcertificateassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/dataawsccmediaconvertcertificateassociations"
 
 &dataawsccmediaconvertcertificateassociations.DataAwsccMediaconvertCertificateAssociationsConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppconfigHostedConfigurationVersion.DataAwsccAppconfigHostedConfigurationVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfighostedconfigurationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfighostedconfigurationversion"
 
 dataawsccappconfighostedconfigurationversion.NewDataAwsccAppconfigHostedConfigurationVersion(scope Construct, id *string, config DataAwsccAppconfigHostedConfigurationVersionConfig) DataAwsccAppconfigHostedConfigurationVersion
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAppconfigHostedConfigurationVersion.DataAwsccAppconfigHostedConfigurationVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfighostedconfigurationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfighostedconfigurationversion"
 
 dataawsccappconfighostedconfigurationversion.DataAwsccAppconfigHostedConfigurationVersion_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAppconfigHostedConfigurationVersion.DataAwsccAppconfigHostedConfigurationVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfighostedconfigurationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfighostedconfigurationversion"
 
 dataawsccappconfighostedconfigurationversion.DataAwsccAppconfigHostedConfigurationVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccappconfighostedconfigurationversion.DataAwsccAppconfigHostedConfigurati
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAppconfigHostedConfigurationVersion.DataAwsccAppconfigHostedConfigurationVersion.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfighostedconfigurationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfighostedconfigurationversion"
 
 dataawsccappconfighostedconfigurationversion.DataAwsccAppconfigHostedConfigurationVersion_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccappconfighostedconfigurationversion.DataAwsccAppconfigHostedConfigurati
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAppconfigHostedConfigurationVersion.DataAwsccAppconfigHostedConfigurationVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfighostedconfigurationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfighostedconfigurationversion"
 
 dataawsccappconfighostedconfigurationversion.DataAwsccAppconfigHostedConfigurationVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppconfigHostedConfigurationVersion.DataAwsccAppconfigHostedConfigurationVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfighostedconfigurationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfighostedconfigurationversion"
 
 &dataawsccappconfighostedconfigurationversion.DataAwsccAppconfigHostedConfigurationVersionConfig {
 	Connection: interface{},

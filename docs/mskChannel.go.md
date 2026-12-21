@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannel.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannel(scope Construct, id *string, config MskChannelConfig) MskChannel
 ```
@@ -542,7 +542,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mskChannel.MskChannel.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.MskChannel_IsConstruct(x interface{}) *bool
 ```
@@ -574,7 +574,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mskChannel.MskChannel.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.MskChannel_IsTerraformElement(x interface{}) *bool
 ```
@@ -588,7 +588,7 @@ mskchannel.MskChannel_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mskChannel.MskChannel.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.MskChannel_IsTerraformResource(x interface{}) *bool
 ```
@@ -602,7 +602,7 @@ mskchannel.MskChannel_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mskChannel.MskChannel.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.MskChannel_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1051,7 +1051,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelConfig {
 	Connection: interface{},
@@ -1064,10 +1064,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
 	ChannelName: *string,
 	TopicConfigurationList: interface{},
 	ClusterArn: *string,
-	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mskChannel.MskChannelEncryptionConfiguration,
-	IcebergDestinationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mskChannel.MskChannelIcebergDestinationConfiguration,
-	LoggingInfo: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mskChannel.MskChannelLoggingInfo,
-	S3DestinationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mskChannel.MskChannelS3DestinationConfiguration,
+	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3.mskChannel.MskChannelEncryptionConfiguration,
+	IcebergDestinationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3.mskChannel.MskChannelIcebergDestinationConfiguration,
+	LoggingInfo: github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3.mskChannel.MskChannelLoggingInfo,
+	S3DestinationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3.mskChannel.MskChannelS3DestinationConfiguration,
 	Tags: *map[string]*string,
 }
 ```
@@ -1281,7 +1281,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelEncryptionConfiguration {
 	KmsKeyArn: *string,
@@ -1315,18 +1315,18 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelIcebergDestinationConfiguration {
 	AppendOnly: interface{},
-	Catalog: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mskChannel.MskChannelIcebergDestinationConfigurationCatalog,
+	Catalog: github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3.mskChannel.MskChannelIcebergDestinationConfigurationCatalog,
 	CompressionType: *string,
 	DataFreshnessInSeconds: *f64,
-	DeadLetterQueueS3: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3,
+	DeadLetterQueueS3: github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3,
 	DestinationTableList: interface{},
-	SchemaEvolution: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mskChannel.MskChannelIcebergDestinationConfigurationSchemaEvolution,
+	SchemaEvolution: github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3.mskChannel.MskChannelIcebergDestinationConfigurationSchemaEvolution,
 	ServiceExecutionRoleArn: *string,
-	TableCreation: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mskChannel.MskChannelIcebergDestinationConfigurationTableCreation,
+	TableCreation: github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3.mskChannel.MskChannelIcebergDestinationConfigurationTableCreation,
 }
 ```
 
@@ -1477,7 +1477,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationCatalog.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelIcebergDestinationConfigurationCatalog {
 	CatalogArn: *string,
@@ -1527,7 +1527,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3 {
 	BucketArn: *string,
@@ -1593,7 +1593,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpec {
 	PartitionStrategy: *string,
@@ -1643,7 +1643,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecSourceListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecSourceListStruct {
 	SourceName: *string,
@@ -1677,12 +1677,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelIcebergDestinationConfigurationDestinationTableListStruct {
 	DestinationDatabaseName: *string,
 	DestinationTableName: *string,
-	PartitionSpec: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpec,
+	PartitionSpec: github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpec,
 }
 ```
 
@@ -1743,7 +1743,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationSchemaEvolution.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelIcebergDestinationConfigurationSchemaEvolution {
 	EnableSchemaEvolution: interface{},
@@ -1777,7 +1777,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationTableCreation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelIcebergDestinationConfigurationTableCreation {
 	EnableTableCreation: interface{},
@@ -1811,12 +1811,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelLoggingInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelLoggingInfo {
-	CloudwatchLogs: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mskChannel.MskChannelLoggingInfoCloudwatchLogs,
-	Firehose: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mskChannel.MskChannelLoggingInfoFirehose,
-	S3: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mskChannel.MskChannelLoggingInfoS3,
+	CloudwatchLogs: github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3.mskChannel.MskChannelLoggingInfoCloudwatchLogs,
+	Firehose: github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3.mskChannel.MskChannelLoggingInfoFirehose,
+	S3: github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3.mskChannel.MskChannelLoggingInfoS3,
 }
 ```
 
@@ -1877,7 +1877,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelLoggingInfoCloudwatchLogs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelLoggingInfoCloudwatchLogs {
 	Enabled: interface{},
@@ -1927,7 +1927,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelLoggingInfoFirehose.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelLoggingInfoFirehose {
 	DeliveryStream: *string,
@@ -1977,7 +1977,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelLoggingInfoS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelLoggingInfoS3 {
 	Bucket: *string,
@@ -2043,13 +2043,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelS3DestinationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelS3DestinationConfiguration {
 	DataFreshnessInSeconds: *f64,
-	DeadLetterQueueS3: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mskChannel.MskChannelS3DestinationConfigurationDeadLetterQueueS3,
+	DeadLetterQueueS3: github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3.mskChannel.MskChannelS3DestinationConfigurationDeadLetterQueueS3,
 	ServiceExecutionRoleArn: *string,
-	Storage: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mskChannel.MskChannelS3DestinationConfigurationStorage,
+	Storage: github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3.mskChannel.MskChannelS3DestinationConfigurationStorage,
 }
 ```
 
@@ -2125,7 +2125,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelS3DestinationConfigurationDeadLetterQueueS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelS3DestinationConfigurationDeadLetterQueueS3 {
 	BucketArn: *string,
@@ -2191,7 +2191,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelS3DestinationConfigurationStorage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelS3DestinationConfigurationStorage {
 	BucketArn: *string,
@@ -2305,7 +2305,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelStateInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelStateInfo {
 
@@ -2318,7 +2318,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelTopicConfigurationListRecordConverter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelTopicConfigurationListRecordConverter {
 	ValueConverter: *string,
@@ -2352,7 +2352,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelTopicConfigurationListRecordSchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelTopicConfigurationListRecordSchema {
 	GsrArn: *string,
@@ -2386,12 +2386,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mskChannel.MskChannelTopicConfigurationListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 &mskchannel.MskChannelTopicConfigurationListStruct {
-	RecordConverter: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mskChannel.MskChannelTopicConfigurationListRecordConverter,
+	RecordConverter: github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3.mskChannel.MskChannelTopicConfigurationListRecordConverter,
 	TopicArn: *string,
-	RecordSchema: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mskChannel.MskChannelTopicConfigurationListRecordSchema,
+	RecordSchema: github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3.mskChannel.MskChannelTopicConfigurationListRecordSchema,
 }
 ```
 
@@ -2454,7 +2454,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MskChannelEncryptionConfigurationOutputReference
 ```
@@ -2732,7 +2732,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationCatalogOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelIcebergDestinationConfigurationCatalogOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MskChannelIcebergDestinationConfigurationCatalogOutputReference
 ```
@@ -3034,348 +3034,12 @@ func InternalValue() interface{}
 ---
 
 
-### MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference <a name="MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
-
-mskchannel.NewMskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.resetBucketArn">ResetBucketArn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.resetErrorOutputPrefix">ResetErrorOutputPrefix</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.resetExpectedBucketOwner">ResetExpectedBucketOwner</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetBucketArn` <a name="ResetBucketArn" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.resetBucketArn"></a>
-
-```go
-func ResetBucketArn()
-```
-
-##### `ResetErrorOutputPrefix` <a name="ResetErrorOutputPrefix" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.resetErrorOutputPrefix"></a>
-
-```go
-func ResetErrorOutputPrefix()
-```
-
-##### `ResetExpectedBucketOwner` <a name="ResetExpectedBucketOwner" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.resetExpectedBucketOwner"></a>
-
-```go
-func ResetExpectedBucketOwner()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.property.bucketArnInput">BucketArnInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.property.errorOutputPrefixInput">ErrorOutputPrefixInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.property.expectedBucketOwnerInput">ExpectedBucketOwnerInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.property.bucketArn">BucketArn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.property.errorOutputPrefix">ErrorOutputPrefix</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.property.expectedBucketOwner">ExpectedBucketOwner</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `BucketArnInput`<sup>Optional</sup> <a name="BucketArnInput" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.property.bucketArnInput"></a>
-
-```go
-func BucketArnInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `ErrorOutputPrefixInput`<sup>Optional</sup> <a name="ErrorOutputPrefixInput" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.property.errorOutputPrefixInput"></a>
-
-```go
-func ErrorOutputPrefixInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `ExpectedBucketOwnerInput`<sup>Optional</sup> <a name="ExpectedBucketOwnerInput" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.property.expectedBucketOwnerInput"></a>
-
-```go
-func ExpectedBucketOwnerInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `BucketArn`<sup>Required</sup> <a name="BucketArn" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.property.bucketArn"></a>
-
-```go
-func BucketArn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `ErrorOutputPrefix`<sup>Required</sup> <a name="ErrorOutputPrefix" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.property.errorOutputPrefix"></a>
-
-```go
-func ErrorOutputPrefix() *string
-```
-
-- *Type:* *string
-
----
-
-##### `ExpectedBucketOwner`<sup>Required</sup> <a name="ExpectedBucketOwner" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.property.expectedBucketOwner"></a>
-
-```go
-func ExpectedBucketOwner() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
 ### MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecOutputReference <a name="MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecOutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecOutputReference
 ```
@@ -3695,7 +3359,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecSourceListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecSourceListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecSourceListStructList
 ```
@@ -3855,7 +3519,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecSourceListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecSourceListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecSourceListStructOutputReference
 ```
@@ -4151,7 +3815,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelIcebergDestinationConfigurationDestinationTableListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MskChannelIcebergDestinationConfigurationDestinationTableListStructList
 ```
@@ -4311,7 +3975,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelIcebergDestinationConfigurationDestinationTableListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MskChannelIcebergDestinationConfigurationDestinationTableListStructOutputReference
 ```
@@ -4678,7 +4342,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelIcebergDestinationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MskChannelIcebergDestinationConfigurationOutputReference
 ```
@@ -5012,7 +4676,7 @@ func ResetTableCreation()
 | <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationOutputReference.property.catalog">Catalog</a></code> | <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationCatalogOutputReference">MskChannelIcebergDestinationConfigurationCatalogOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationOutputReference.property.deadLetterQueueS3">DeadLetterQueueS3</a></code> | <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference">MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationOutputReference.property.deadLetterQueueS3">DeadLetterQueueS3</a></code> | <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelS3DestinationConfigurationDeadLetterQueueS3OutputReference">MskChannelS3DestinationConfigurationDeadLetterQueueS3OutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationOutputReference.property.destinationTableList">DestinationTableList</a></code> | <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListStructList">MskChannelIcebergDestinationConfigurationDestinationTableListStructList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationOutputReference.property.schemaEvolution">SchemaEvolution</a></code> | <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationSchemaEvolutionOutputReference">MskChannelIcebergDestinationConfigurationSchemaEvolutionOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationOutputReference.property.tableCreation">TableCreation</a></code> | <code><a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationTableCreationOutputReference">MskChannelIcebergDestinationConfigurationTableCreationOutputReference</a></code> | *No description.* |
@@ -5070,10 +4734,10 @@ func Catalog() MskChannelIcebergDestinationConfigurationCatalogOutputReference
 ##### `DeadLetterQueueS3`<sup>Required</sup> <a name="DeadLetterQueueS3" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationOutputReference.property.deadLetterQueueS3"></a>
 
 ```go
-func DeadLetterQueueS3() MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference
+func DeadLetterQueueS3() MskChannelS3DestinationConfigurationDeadLetterQueueS3OutputReference
 ```
 
-- *Type:* <a href="#@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference">MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference</a>
+- *Type:* <a href="#@cdktn/provider-awscc.mskChannel.MskChannelS3DestinationConfigurationDeadLetterQueueS3OutputReference">MskChannelS3DestinationConfigurationDeadLetterQueueS3OutputReference</a>
 
 ---
 
@@ -5253,7 +4917,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationSchemaEvolutionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelIcebergDestinationConfigurationSchemaEvolutionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MskChannelIcebergDestinationConfigurationSchemaEvolutionOutputReference
 ```
@@ -5531,7 +5195,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationTableCreationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelIcebergDestinationConfigurationTableCreationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MskChannelIcebergDestinationConfigurationTableCreationOutputReference
 ```
@@ -5809,7 +5473,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelLoggingInfoCloudwatchLogsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelLoggingInfoCloudwatchLogsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MskChannelLoggingInfoCloudwatchLogsOutputReference
 ```
@@ -6116,7 +5780,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelLoggingInfoFirehoseOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelLoggingInfoFirehoseOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MskChannelLoggingInfoFirehoseOutputReference
 ```
@@ -6423,7 +6087,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelLoggingInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelLoggingInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MskChannelLoggingInfoOutputReference
 ```
@@ -6798,7 +6462,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelLoggingInfoS3OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelLoggingInfoS3OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MskChannelLoggingInfoS3OutputReference
 ```
@@ -7134,7 +6798,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelS3DestinationConfigurationDeadLetterQueueS3OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelS3DestinationConfigurationDeadLetterQueueS3OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MskChannelS3DestinationConfigurationDeadLetterQueueS3OutputReference
 ```
@@ -7470,7 +7134,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelS3DestinationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelS3DestinationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MskChannelS3DestinationConfigurationOutputReference
 ```
@@ -7861,7 +7525,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelS3DestinationConfigurationStorageOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelS3DestinationConfigurationStorageOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MskChannelS3DestinationConfigurationStorageOutputReference
 ```
@@ -8284,7 +7948,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelStateInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelStateInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MskChannelStateInfoOutputReference
 ```
@@ -8555,7 +8219,7 @@ func InternalValue() MskChannelStateInfo
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelTopicConfigurationListRecordConverterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelTopicConfigurationListRecordConverterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MskChannelTopicConfigurationListRecordConverterOutputReference
 ```
@@ -8826,7 +8490,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelTopicConfigurationListRecordSchemaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelTopicConfigurationListRecordSchemaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MskChannelTopicConfigurationListRecordSchemaOutputReference
 ```
@@ -9104,7 +8768,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelTopicConfigurationListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelTopicConfigurationListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MskChannelTopicConfigurationListStructList
 ```
@@ -9264,7 +8928,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelTopicConfigurationListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mskchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/mskchannel"
 
 mskchannel.NewMskChannelTopicConfigurationListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MskChannelTopicConfigurationListStructOutputReference
 ```

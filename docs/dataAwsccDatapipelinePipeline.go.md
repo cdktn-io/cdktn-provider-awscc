@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipeline.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 dataawsccdatapipelinepipeline.NewDataAwsccDatapipelinePipeline(scope Construct, id *string, config DataAwsccDatapipelinePipelineConfig) DataAwsccDatapipelinePipeline
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipeline.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 dataawsccdatapipelinepipeline.DataAwsccDatapipelinePipeline_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipeline.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 dataawsccdatapipelinepipeline.DataAwsccDatapipelinePipeline_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdatapipelinepipeline.DataAwsccDatapipelinePipeline_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipeline.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 dataawsccdatapipelinepipeline.DataAwsccDatapipelinePipeline_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdatapipelinepipeline.DataAwsccDatapipelinePipeline_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipeline.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 dataawsccdatapipelinepipeline.DataAwsccDatapipelinePipeline_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipelineConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 &dataawsccdatapipelinepipeline.DataAwsccDatapipelinePipelineConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipelineParameterObjects.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 &dataawsccdatapipelinepipeline.DataAwsccDatapipelinePipelineParameterObjects {
 
@@ -844,7 +844,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipeli
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipelineParameterObjectsAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 &dataawsccdatapipelinepipeline.DataAwsccDatapipelinePipelineParameterObjectsAttributes {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipeli
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipelineParameterValues.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 &dataawsccdatapipelinepipeline.DataAwsccDatapipelinePipelineParameterValues {
 
@@ -870,7 +870,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipeli
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipelinePipelineObjects.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 &dataawsccdatapipelinepipeline.DataAwsccDatapipelinePipelinePipelineObjects {
 
@@ -883,7 +883,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipeli
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipelinePipelineObjectsFields.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 &dataawsccdatapipelinepipeline.DataAwsccDatapipelinePipelinePipelineObjectsFields {
 
@@ -896,7 +896,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipeli
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipelinePipelineTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 &dataawsccdatapipelinepipeline.DataAwsccDatapipelinePipelinePipelineTags {
 
@@ -911,7 +911,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipeli
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipelineParameterObjectsAttributesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 dataawsccdatapipelinepipeline.NewDataAwsccDatapipelinePipelineParameterObjectsAttributesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDatapipelinePipelineParameterObjectsAttributesList
 ```
@@ -1060,7 +1060,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipelineParameterObjectsAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 dataawsccdatapipelinepipeline.NewDataAwsccDatapipelinePipelineParameterObjectsAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDatapipelinePipelineParameterObjectsAttributesOutputReference
 ```
@@ -1349,7 +1349,7 @@ func InternalValue() DataAwsccDatapipelinePipelineParameterObjectsAttributes
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipelineParameterObjectsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 dataawsccdatapipelinepipeline.NewDataAwsccDatapipelinePipelineParameterObjectsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDatapipelinePipelineParameterObjectsList
 ```
@@ -1498,7 +1498,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipelineParameterObjectsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 dataawsccdatapipelinepipeline.NewDataAwsccDatapipelinePipelineParameterObjectsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDatapipelinePipelineParameterObjectsOutputReference
 ```
@@ -1787,7 +1787,7 @@ func InternalValue() DataAwsccDatapipelinePipelineParameterObjects
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipelineParameterValuesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 dataawsccdatapipelinepipeline.NewDataAwsccDatapipelinePipelineParameterValuesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDatapipelinePipelineParameterValuesList
 ```
@@ -1936,7 +1936,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipelineParameterValuesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 dataawsccdatapipelinepipeline.NewDataAwsccDatapipelinePipelineParameterValuesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDatapipelinePipelineParameterValuesOutputReference
 ```
@@ -2225,7 +2225,7 @@ func InternalValue() DataAwsccDatapipelinePipelineParameterValues
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipelinePipelineObjectsFieldsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 dataawsccdatapipelinepipeline.NewDataAwsccDatapipelinePipelinePipelineObjectsFieldsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDatapipelinePipelinePipelineObjectsFieldsList
 ```
@@ -2374,7 +2374,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipelinePipelineObjectsFieldsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 dataawsccdatapipelinepipeline.NewDataAwsccDatapipelinePipelinePipelineObjectsFieldsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDatapipelinePipelinePipelineObjectsFieldsOutputReference
 ```
@@ -2674,7 +2674,7 @@ func InternalValue() DataAwsccDatapipelinePipelinePipelineObjectsFields
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipelinePipelineObjectsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 dataawsccdatapipelinepipeline.NewDataAwsccDatapipelinePipelinePipelineObjectsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDatapipelinePipelinePipelineObjectsList
 ```
@@ -2823,7 +2823,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipelinePipelineObjectsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 dataawsccdatapipelinepipeline.NewDataAwsccDatapipelinePipelinePipelineObjectsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDatapipelinePipelinePipelineObjectsOutputReference
 ```
@@ -3123,7 +3123,7 @@ func InternalValue() DataAwsccDatapipelinePipelinePipelineObjects
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipelinePipelineTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 dataawsccdatapipelinepipeline.NewDataAwsccDatapipelinePipelinePipelineTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDatapipelinePipelinePipelineTagsList
 ```
@@ -3272,7 +3272,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatapipelinePipeline.DataAwsccDatapipelinePipelinePipelineTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatapipelinepipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datapipeline/v3/dataawsccdatapipelinepipeline"
 
 dataawsccdatapipelinepipeline.NewDataAwsccDatapipelinePipelinePipelineTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDatapipelinePipelinePipelineTagsOutputReference
 ```

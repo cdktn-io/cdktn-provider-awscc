@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.frauddetectorLabel.FrauddetectorLabel.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/frauddetectorlabel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/frauddetector/v3/frauddetectorlabel"
 
 frauddetectorlabel.NewFrauddetectorLabel(scope Construct, id *string, config FrauddetectorLabelConfig) FrauddetectorLabel
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.frauddetectorLabel.FrauddetectorLabel.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/frauddetectorlabel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/frauddetector/v3/frauddetectorlabel"
 
 frauddetectorlabel.FrauddetectorLabel_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.frauddetectorLabel.FrauddetectorLabel.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/frauddetectorlabel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/frauddetector/v3/frauddetectorlabel"
 
 frauddetectorlabel.FrauddetectorLabel_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ frauddetectorlabel.FrauddetectorLabel_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.frauddetectorLabel.FrauddetectorLabel.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/frauddetectorlabel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/frauddetector/v3/frauddetectorlabel"
 
 frauddetectorlabel.FrauddetectorLabel_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ frauddetectorlabel.FrauddetectorLabel_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.frauddetectorLabel.FrauddetectorLabel.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/frauddetectorlabel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/frauddetector/v3/frauddetectorlabel"
 
 frauddetectorlabel.FrauddetectorLabel_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -861,7 +861,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.frauddetectorLabel.FrauddetectorLabelConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/frauddetectorlabel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/frauddetector/v3/frauddetectorlabel"
 
 &frauddetectorlabel.FrauddetectorLabelConfig {
 	Connection: interface{},
@@ -1011,7 +1011,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.frauddetectorLabel.FrauddetectorLabelTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/frauddetectorlabel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/frauddetector/v3/frauddetectorlabel"
 
 &frauddetectorlabel.FrauddetectorLabelTags {
 	Key: *string,
@@ -1059,7 +1059,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.frauddetectorLabel.FrauddetectorLabelTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/frauddetectorlabel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/frauddetector/v3/frauddetectorlabel"
 
 frauddetectorlabel.NewFrauddetectorLabelTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) FrauddetectorLabelTagsList
 ```
@@ -1219,7 +1219,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.frauddetectorLabel.FrauddetectorLabelTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/frauddetectorlabel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/frauddetector/v3/frauddetectorlabel"
 
 frauddetectorlabel.NewFrauddetectorLabelTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) FrauddetectorLabelTagsOutputReference
 ```

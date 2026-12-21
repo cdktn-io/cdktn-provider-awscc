@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingv2TrustStoreRevocation.DataAwsccElasticloadbalancingv2TrustStoreRevocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/dataawsccelasticloadbalancingv2truststorerevocation"
 
 dataawsccelasticloadbalancingv2truststorerevocation.NewDataAwsccElasticloadbalancingv2TrustStoreRevocation(scope Construct, id *string, config DataAwsccElasticloadbalancingv2TrustStoreRevocationConfig) DataAwsccElasticloadbalancingv2TrustStoreRevocation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingv2TrustStoreRevocation.DataAwsccElasticloadbalancingv2TrustStoreRevocation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/dataawsccelasticloadbalancingv2truststorerevocation"
 
 dataawsccelasticloadbalancingv2truststorerevocation.DataAwsccElasticloadbalancingv2TrustStoreRevocation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingv2TrustStoreRevocation.DataAwsccElasticloadbalancingv2TrustStoreRevocation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/dataawsccelasticloadbalancingv2truststorerevocation"
 
 dataawsccelasticloadbalancingv2truststorerevocation.DataAwsccElasticloadbalancingv2TrustStoreRevocation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccelasticloadbalancingv2truststorerevocation.DataAwsccElasticloadbalancin
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingv2TrustStoreRevocation.DataAwsccElasticloadbalancingv2TrustStoreRevocation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/dataawsccelasticloadbalancingv2truststorerevocation"
 
 dataawsccelasticloadbalancingv2truststorerevocation.DataAwsccElasticloadbalancingv2TrustStoreRevocation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccelasticloadbalancingv2truststorerevocation.DataAwsccElasticloadbalancin
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingv2TrustStoreRevocation.DataAwsccElasticloadbalancingv2TrustStoreRevocation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/dataawsccelasticloadbalancingv2truststorerevocation"
 
 dataawsccelasticloadbalancingv2truststorerevocation.DataAwsccElasticloadbalancingv2TrustStoreRevocation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingv2TrustStoreRevocation.DataAwsccElasticloadbalancingv2TrustStoreRevocationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/dataawsccelasticloadbalancingv2truststorerevocation"
 
 &dataawsccelasticloadbalancingv2truststorerevocation.DataAwsccElasticloadbalancingv2TrustStoreRevocationConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingv2TrustStoreRevocation.DataAwsccElasticloadbalancingv2TrustStoreRevocationRevocationContents.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/dataawsccelasticloadbalancingv2truststorerevocation"
 
 &dataawsccelasticloadbalancingv2truststorerevocation.DataAwsccElasticloadbalancingv2TrustStoreRevocationRevocationContents {
 
@@ -800,7 +800,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloa
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingv2TrustStoreRevocation.DataAwsccElasticloadbalancingv2TrustStoreRevocationTrustStoreRevocations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/dataawsccelasticloadbalancingv2truststorerevocation"
 
 &dataawsccelasticloadbalancingv2truststorerevocation.DataAwsccElasticloadbalancingv2TrustStoreRevocationTrustStoreRevocations {
 
@@ -815,7 +815,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloa
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingv2TrustStoreRevocation.DataAwsccElasticloadbalancingv2TrustStoreRevocationRevocationContentsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/dataawsccelasticloadbalancingv2truststorerevocation"
 
 dataawsccelasticloadbalancingv2truststorerevocation.NewDataAwsccElasticloadbalancingv2TrustStoreRevocationRevocationContentsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccElasticloadbalancingv2TrustStoreRevocationRevocationContentsList
 ```
@@ -964,7 +964,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingv2TrustStoreRevocation.DataAwsccElasticloadbalancingv2TrustStoreRevocationRevocationContentsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/dataawsccelasticloadbalancingv2truststorerevocation"
 
 dataawsccelasticloadbalancingv2truststorerevocation.NewDataAwsccElasticloadbalancingv2TrustStoreRevocationRevocationContentsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccElasticloadbalancingv2TrustStoreRevocationRevocationContentsOutputReference
 ```
@@ -1275,7 +1275,7 @@ func InternalValue() DataAwsccElasticloadbalancingv2TrustStoreRevocationRevocati
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingv2TrustStoreRevocation.DataAwsccElasticloadbalancingv2TrustStoreRevocationTrustStoreRevocationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/dataawsccelasticloadbalancingv2truststorerevocation"
 
 dataawsccelasticloadbalancingv2truststorerevocation.NewDataAwsccElasticloadbalancingv2TrustStoreRevocationTrustStoreRevocationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccElasticloadbalancingv2TrustStoreRevocationTrustStoreRevocationsList
 ```
@@ -1424,7 +1424,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingv2TrustStoreRevocation.DataAwsccElasticloadbalancingv2TrustStoreRevocationTrustStoreRevocationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/dataawsccelasticloadbalancingv2truststorerevocation"
 
 dataawsccelasticloadbalancingv2truststorerevocation.NewDataAwsccElasticloadbalancingv2TrustStoreRevocationTrustStoreRevocationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccElasticloadbalancingv2TrustStoreRevocationTrustStoreRevocationsOutputReference
 ```

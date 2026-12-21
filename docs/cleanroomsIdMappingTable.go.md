@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsIdMappingTable.CleanroomsIdMappingTable.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsidmappingtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsidmappingtable"
 
 cleanroomsidmappingtable.NewCleanroomsIdMappingTable(scope Construct, id *string, config CleanroomsIdMappingTableConfig) CleanroomsIdMappingTable
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cleanroomsIdMappingTable.CleanroomsIdMappingTable.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsidmappingtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsidmappingtable"
 
 cleanroomsidmappingtable.CleanroomsIdMappingTable_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cleanroomsIdMappingTable.CleanroomsIdMappingTable.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsidmappingtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsidmappingtable"
 
 cleanroomsidmappingtable.CleanroomsIdMappingTable_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ cleanroomsidmappingtable.CleanroomsIdMappingTable_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cleanroomsIdMappingTable.CleanroomsIdMappingTable.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsidmappingtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsidmappingtable"
 
 cleanroomsidmappingtable.CleanroomsIdMappingTable_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ cleanroomsidmappingtable.CleanroomsIdMappingTable_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cleanroomsIdMappingTable.CleanroomsIdMappingTable.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsidmappingtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsidmappingtable"
 
 cleanroomsidmappingtable.CleanroomsIdMappingTable_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -980,7 +980,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsIdMappingTable.CleanroomsIdMappingTableConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsidmappingtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsidmappingtable"
 
 &cleanroomsidmappingtable.CleanroomsIdMappingTableConfig {
 	Connection: interface{},
@@ -990,7 +990,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsidmapping
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	InputReferenceConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cleanroomsIdMappingTable.CleanroomsIdMappingTableInputReferenceConfig,
+	InputReferenceConfig: github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3.cleanroomsIdMappingTable.CleanroomsIdMappingTableInputReferenceConfig,
 	MembershipIdentifier: *string,
 	Name: *string,
 	Description: *string,
@@ -1166,7 +1166,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsIdMappingTable.CleanroomsIdMappingTableInputReferenceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsidmappingtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsidmappingtable"
 
 &cleanroomsidmappingtable.CleanroomsIdMappingTableInputReferenceConfig {
 	InputReferenceArn: *string,
@@ -1212,7 +1212,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsIdMappingTable.CleanroomsIdMappingTableInputReferenceProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsidmappingtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsidmappingtable"
 
 &cleanroomsidmappingtable.CleanroomsIdMappingTableInputReferenceProperties {
 
@@ -1225,7 +1225,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsidmapping
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsIdMappingTable.CleanroomsIdMappingTableInputReferencePropertiesIdMappingTableInputSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsidmappingtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsidmappingtable"
 
 &cleanroomsidmappingtable.CleanroomsIdMappingTableInputReferencePropertiesIdMappingTableInputSource {
 
@@ -1238,7 +1238,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsidmapping
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsIdMappingTable.CleanroomsIdMappingTableTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsidmappingtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsidmappingtable"
 
 &cleanroomsidmappingtable.CleanroomsIdMappingTableTags {
 	Key: *string,
@@ -1286,7 +1286,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsIdMappingTable.CleanroomsIdMappingTableInputReferenceConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsidmappingtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsidmappingtable"
 
 cleanroomsidmappingtable.NewCleanroomsIdMappingTableInputReferenceConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsIdMappingTableInputReferenceConfigOutputReference
 ```
@@ -1579,7 +1579,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsIdMappingTable.CleanroomsIdMappingTableInputReferencePropertiesIdMappingTableInputSourceList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsidmappingtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsidmappingtable"
 
 cleanroomsidmappingtable.NewCleanroomsIdMappingTableInputReferencePropertiesIdMappingTableInputSourceList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CleanroomsIdMappingTableInputReferencePropertiesIdMappingTableInputSourceList
 ```
@@ -1728,7 +1728,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsIdMappingTable.CleanroomsIdMappingTableInputReferencePropertiesIdMappingTableInputSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsidmappingtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsidmappingtable"
 
 cleanroomsidmappingtable.NewCleanroomsIdMappingTableInputReferencePropertiesIdMappingTableInputSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CleanroomsIdMappingTableInputReferencePropertiesIdMappingTableInputSourceOutputReference
 ```
@@ -2017,7 +2017,7 @@ func InternalValue() CleanroomsIdMappingTableInputReferencePropertiesIdMappingTa
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsIdMappingTable.CleanroomsIdMappingTableInputReferencePropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsidmappingtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsidmappingtable"
 
 cleanroomsidmappingtable.NewCleanroomsIdMappingTableInputReferencePropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsIdMappingTableInputReferencePropertiesOutputReference
 ```
@@ -2277,7 +2277,7 @@ func InternalValue() CleanroomsIdMappingTableInputReferenceProperties
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsIdMappingTable.CleanroomsIdMappingTableTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsidmappingtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsidmappingtable"
 
 cleanroomsidmappingtable.NewCleanroomsIdMappingTableTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CleanroomsIdMappingTableTagsList
 ```
@@ -2437,7 +2437,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsIdMappingTable.CleanroomsIdMappingTableTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsidmappingtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsidmappingtable"
 
 cleanroomsidmappingtable.NewCleanroomsIdMappingTableTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CleanroomsIdMappingTableTagsOutputReference
 ```

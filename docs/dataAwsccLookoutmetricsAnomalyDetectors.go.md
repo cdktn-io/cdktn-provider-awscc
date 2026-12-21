@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLookoutmetricsAnomalyDetectors.DataAwsccLookoutmetricsAnomalyDetectors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclookoutmetricsanomalydetectors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3/dataawscclookoutmetricsanomalydetectors"
 
 dataawscclookoutmetricsanomalydetectors.NewDataAwsccLookoutmetricsAnomalyDetectors(scope Construct, id *string, config DataAwsccLookoutmetricsAnomalyDetectorsConfig) DataAwsccLookoutmetricsAnomalyDetectors
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLookoutmetricsAnomalyDetectors.DataAwsccLookoutmetricsAnomalyDetectors.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclookoutmetricsanomalydetectors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3/dataawscclookoutmetricsanomalydetectors"
 
 dataawscclookoutmetricsanomalydetectors.DataAwsccLookoutmetricsAnomalyDetectors_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLookoutmetricsAnomalyDetectors.DataAwsccLookoutmetricsAnomalyDetectors.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclookoutmetricsanomalydetectors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3/dataawscclookoutmetricsanomalydetectors"
 
 dataawscclookoutmetricsanomalydetectors.DataAwsccLookoutmetricsAnomalyDetectors_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclookoutmetricsanomalydetectors.DataAwsccLookoutmetricsAnomalyDetectors_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLookoutmetricsAnomalyDetectors.DataAwsccLookoutmetricsAnomalyDetectors.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclookoutmetricsanomalydetectors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3/dataawscclookoutmetricsanomalydetectors"
 
 dataawscclookoutmetricsanomalydetectors.DataAwsccLookoutmetricsAnomalyDetectors_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclookoutmetricsanomalydetectors.DataAwsccLookoutmetricsAnomalyDetectors_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLookoutmetricsAnomalyDetectors.DataAwsccLookoutmetricsAnomalyDetectors.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclookoutmetricsanomalydetectors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3/dataawscclookoutmetricsanomalydetectors"
 
 dataawscclookoutmetricsanomalydetectors.DataAwsccLookoutmetricsAnomalyDetectors_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLookoutmetricsAnomalyDetectors.DataAwsccLookoutmetricsAnomalyDetectorsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclookoutmetricsanomalydetectors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3/dataawscclookoutmetricsanomalydetectors"
 
 &dataawscclookoutmetricsanomalydetectors.DataAwsccLookoutmetricsAnomalyDetectorsConfig {
 	Connection: interface{},

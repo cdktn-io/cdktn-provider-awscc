@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccArczonalshiftZonalAutoshiftConfigurations.DataAwsccArczonalshiftZonalAutoshiftConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccarczonalshiftzonalautoshiftconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/arczonalshift/v3/dataawsccarczonalshiftzonalautoshiftconfigurations"
 
 dataawsccarczonalshiftzonalautoshiftconfigurations.NewDataAwsccArczonalshiftZonalAutoshiftConfigurations(scope Construct, id *string, config DataAwsccArczonalshiftZonalAutoshiftConfigurationsConfig) DataAwsccArczonalshiftZonalAutoshiftConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccArczonalshiftZonalAutoshiftConfigurations.DataAwsccArczonalshiftZonalAutoshiftConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccarczonalshiftzonalautoshiftconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/arczonalshift/v3/dataawsccarczonalshiftzonalautoshiftconfigurations"
 
 dataawsccarczonalshiftzonalautoshiftconfigurations.DataAwsccArczonalshiftZonalAutoshiftConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccArczonalshiftZonalAutoshiftConfigurations.DataAwsccArczonalshiftZonalAutoshiftConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccarczonalshiftzonalautoshiftconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/arczonalshift/v3/dataawsccarczonalshiftzonalautoshiftconfigurations"
 
 dataawsccarczonalshiftzonalautoshiftconfigurations.DataAwsccArczonalshiftZonalAutoshiftConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccarczonalshiftzonalautoshiftconfigurations.DataAwsccArczonalshiftZonalAu
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccArczonalshiftZonalAutoshiftConfigurations.DataAwsccArczonalshiftZonalAutoshiftConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccarczonalshiftzonalautoshiftconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/arczonalshift/v3/dataawsccarczonalshiftzonalautoshiftconfigurations"
 
 dataawsccarczonalshiftzonalautoshiftconfigurations.DataAwsccArczonalshiftZonalAutoshiftConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccarczonalshiftzonalautoshiftconfigurations.DataAwsccArczonalshiftZonalAu
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccArczonalshiftZonalAutoshiftConfigurations.DataAwsccArczonalshiftZonalAutoshiftConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccarczonalshiftzonalautoshiftconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/arczonalshift/v3/dataawsccarczonalshiftzonalautoshiftconfigurations"
 
 dataawsccarczonalshiftzonalautoshiftconfigurations.DataAwsccArczonalshiftZonalAutoshiftConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccArczonalshiftZonalAutoshiftConfigurations.DataAwsccArczonalshiftZonalAutoshiftConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccarczonalshiftzonalautoshiftconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/arczonalshift/v3/dataawsccarczonalshiftzonalautoshiftconfigurations"
 
 &dataawsccarczonalshiftzonalautoshiftconfigurations.DataAwsccArczonalshiftZonalAutoshiftConfigurationsConfig {
 	Connection: interface{},

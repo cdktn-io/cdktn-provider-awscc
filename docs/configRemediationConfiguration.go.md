@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configRemediationConfiguration.ConfigRemediationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configremediationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configremediationconfiguration"
 
 configremediationconfiguration.NewConfigRemediationConfiguration(scope Construct, id *string, config ConfigRemediationConfigurationConfig) ConfigRemediationConfiguration
 ```
@@ -497,7 +497,7 @@ func ResetTargetVersion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.configRemediationConfiguration.ConfigRemediationConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configremediationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configremediationconfiguration"
 
 configremediationconfiguration.ConfigRemediationConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.configRemediationConfiguration.ConfigRemediationConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configremediationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configremediationconfiguration"
 
 configremediationconfiguration.ConfigRemediationConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ configremediationconfiguration.ConfigRemediationConfiguration_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.configRemediationConfiguration.ConfigRemediationConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configremediationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configremediationconfiguration"
 
 configremediationconfiguration.ConfigRemediationConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -557,7 +557,7 @@ configremediationconfiguration.ConfigRemediationConfiguration_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.configRemediationConfiguration.ConfigRemediationConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configremediationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configremediationconfiguration"
 
 configremediationconfiguration.ConfigRemediationConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1017,7 +1017,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configRemediationConfiguration.ConfigRemediationConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configremediationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configremediationconfiguration"
 
 &configremediationconfiguration.ConfigRemediationConfigurationConfig {
 	Connection: interface{},
@@ -1031,7 +1031,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configremediationco
 	TargetId: *string,
 	TargetType: *string,
 	Automatic: interface{},
-	ExecutionControls: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.configRemediationConfiguration.ConfigRemediationConfigurationExecutionControls,
+	ExecutionControls: github.com/cdktn-io/cdktn-provider-awscc-go/config/v3.configRemediationConfiguration.ConfigRemediationConfigurationExecutionControls,
 	MaximumAutomaticAttempts: *f64,
 	Parameters: *string,
 	ResourceType: *string,
@@ -1259,10 +1259,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configRemediationConfiguration.ConfigRemediationConfigurationExecutionControls.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configremediationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configremediationconfiguration"
 
 &configremediationconfiguration.ConfigRemediationConfigurationExecutionControls {
-	SsmControls: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.configRemediationConfiguration.ConfigRemediationConfigurationExecutionControlsSsmControls,
+	SsmControls: github.com/cdktn-io/cdktn-provider-awscc-go/config/v3.configRemediationConfiguration.ConfigRemediationConfigurationExecutionControlsSsmControls,
 }
 ```
 
@@ -1291,7 +1291,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configRemediationConfiguration.ConfigRemediationConfigurationExecutionControlsSsmControls.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configremediationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configremediationconfiguration"
 
 &configremediationconfiguration.ConfigRemediationConfigurationExecutionControlsSsmControls {
 	ConcurrentExecutionRatePercentage: *f64,
@@ -1339,7 +1339,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configRemediationConfiguration.ConfigRemediationConfigurationExecutionControlsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configremediationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configremediationconfiguration"
 
 configremediationconfiguration.NewConfigRemediationConfigurationExecutionControlsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConfigRemediationConfigurationExecutionControlsOutputReference
 ```
@@ -1630,7 +1630,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configRemediationConfiguration.ConfigRemediationConfigurationExecutionControlsSsmControlsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configremediationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configremediationconfiguration"
 
 configremediationconfiguration.NewConfigRemediationConfigurationExecutionControlsSsmControlsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConfigRemediationConfigurationExecutionControlsSsmControlsOutputReference
 ```

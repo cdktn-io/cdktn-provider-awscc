@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotProvisioningTemplate.IotProvisioningTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotprovisioningtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotprovisioningtemplate"
 
 iotprovisioningtemplate.NewIotProvisioningTemplate(scope Construct, id *string, config IotProvisioningTemplateConfig) IotProvisioningTemplate
 ```
@@ -503,7 +503,7 @@ func ResetTemplateType()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotProvisioningTemplate.IotProvisioningTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotprovisioningtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotprovisioningtemplate"
 
 iotprovisioningtemplate.IotProvisioningTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotProvisioningTemplate.IotProvisioningTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotprovisioningtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotprovisioningtemplate"
 
 iotprovisioningtemplate.IotProvisioningTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ iotprovisioningtemplate.IotProvisioningTemplate_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotProvisioningTemplate.IotProvisioningTemplate.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotprovisioningtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotprovisioningtemplate"
 
 iotprovisioningtemplate.IotProvisioningTemplate_IsTerraformResource(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ iotprovisioningtemplate.IotProvisioningTemplate_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotProvisioningTemplate.IotProvisioningTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotprovisioningtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotprovisioningtemplate"
 
 iotprovisioningtemplate.IotProvisioningTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -990,7 +990,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotProvisioningTemplate.IotProvisioningTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotprovisioningtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotprovisioningtemplate"
 
 &iotprovisioningtemplate.IotProvisioningTemplateConfig {
 	Connection: interface{},
@@ -1004,7 +1004,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotprovisioningtemp
 	TemplateBody: *string,
 	Description: *string,
 	Enabled: interface{},
-	PreProvisioningHook: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotProvisioningTemplate.IotProvisioningTemplatePreProvisioningHook,
+	PreProvisioningHook: github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3.iotProvisioningTemplate.IotProvisioningTemplatePreProvisioningHook,
 	Tags: interface{},
 	TemplateName: *string,
 	TemplateType: *string,
@@ -1204,7 +1204,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotProvisioningTemplate.IotProvisioningTemplatePreProvisioningHook.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotprovisioningtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotprovisioningtemplate"
 
 &iotprovisioningtemplate.IotProvisioningTemplatePreProvisioningHook {
 	PayloadVersion: *string,
@@ -1250,7 +1250,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotProvisioningTemplate.IotProvisioningTemplateTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotprovisioningtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotprovisioningtemplate"
 
 &iotprovisioningtemplate.IotProvisioningTemplateTags {
 	Key: *string,
@@ -1298,7 +1298,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotProvisioningTemplate.IotProvisioningTemplatePreProvisioningHookOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotprovisioningtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotprovisioningtemplate"
 
 iotprovisioningtemplate.NewIotProvisioningTemplatePreProvisioningHookOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotProvisioningTemplatePreProvisioningHookOutputReference
 ```
@@ -1605,7 +1605,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotProvisioningTemplate.IotProvisioningTemplateTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotprovisioningtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotprovisioningtemplate"
 
 iotprovisioningtemplate.NewIotProvisioningTemplateTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotProvisioningTemplateTagsList
 ```
@@ -1765,7 +1765,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotProvisioningTemplate.IotProvisioningTemplateTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotprovisioningtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotprovisioningtemplate"
 
 iotprovisioningtemplate.NewIotProvisioningTemplateTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotProvisioningTemplateTagsOutputReference
 ```

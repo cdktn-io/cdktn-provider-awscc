@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessGroup.Ec2VerifiedAccessGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessgroup"
 
 ec2verifiedaccessgroup.NewEc2VerifiedAccessGroup(scope Construct, id *string, config Ec2VerifiedAccessGroupConfig) Ec2VerifiedAccessGroup
 ```
@@ -496,7 +496,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2VerifiedAccessGroup.Ec2VerifiedAccessGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessgroup"
 
 ec2verifiedaccessgroup.Ec2VerifiedAccessGroup_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2VerifiedAccessGroup.Ec2VerifiedAccessGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessgroup"
 
 ec2verifiedaccessgroup.Ec2VerifiedAccessGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ ec2verifiedaccessgroup.Ec2VerifiedAccessGroup_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2VerifiedAccessGroup.Ec2VerifiedAccessGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessgroup"
 
 ec2verifiedaccessgroup.Ec2VerifiedAccessGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ ec2verifiedaccessgroup.Ec2VerifiedAccessGroup_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2VerifiedAccessGroup.Ec2VerifiedAccessGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessgroup"
 
 ec2verifiedaccessgroup.Ec2VerifiedAccessGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -983,7 +983,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VerifiedAccessGroup.Ec2VerifiedAccessGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessgroup"
 
 &ec2verifiedaccessgroup.Ec2VerifiedAccessGroupConfig {
 	Connection: interface{},
@@ -997,7 +997,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessgr
 	Description: *string,
 	PolicyDocument: *string,
 	PolicyEnabled: interface{},
-	SseSpecification: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ec2VerifiedAccessGroup.Ec2VerifiedAccessGroupSseSpecification,
+	SseSpecification: github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3.ec2VerifiedAccessGroup.Ec2VerifiedAccessGroupSseSpecification,
 	Tags: interface{},
 }
 ```
@@ -1181,7 +1181,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VerifiedAccessGroup.Ec2VerifiedAccessGroupSseSpecification.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessgroup"
 
 &ec2verifiedaccessgroup.Ec2VerifiedAccessGroupSseSpecification {
 	CustomerManagedKeyEnabled: interface{},
@@ -1231,7 +1231,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VerifiedAccessGroup.Ec2VerifiedAccessGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessgroup"
 
 &ec2verifiedaccessgroup.Ec2VerifiedAccessGroupTags {
 	Key: *string,
@@ -1287,7 +1287,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessGroup.Ec2VerifiedAccessGroupSseSpecificationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessgroup"
 
 ec2verifiedaccessgroup.NewEc2VerifiedAccessGroupSseSpecificationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2VerifiedAccessGroupSseSpecificationOutputReference
 ```
@@ -1594,7 +1594,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessGroup.Ec2VerifiedAccessGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessgroup"
 
 ec2verifiedaccessgroup.NewEc2VerifiedAccessGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2VerifiedAccessGroupTagsList
 ```
@@ -1754,7 +1754,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessGroup.Ec2VerifiedAccessGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccessgroup"
 
 ec2verifiedaccessgroup.NewEc2VerifiedAccessGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2VerifiedAccessGroupTagsOutputReference
 ```

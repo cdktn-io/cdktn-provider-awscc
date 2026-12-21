@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCustomerprofilesDomainObjectType.DataAwsccCustomerprofilesDomainObjectType.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccustomerprofilesdomainobjecttype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/dataawscccustomerprofilesdomainobjecttype"
 
 dataawscccustomerprofilesdomainobjecttype.NewDataAwsccCustomerprofilesDomainObjectType(scope Construct, id *string, config DataAwsccCustomerprofilesDomainObjectTypeConfig) DataAwsccCustomerprofilesDomainObjectType
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCustomerprofilesDomainObjectType.DataAwsccCustomerprofilesDomainObjectType.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccustomerprofilesdomainobjecttype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/dataawscccustomerprofilesdomainobjecttype"
 
 dataawscccustomerprofilesdomainobjecttype.DataAwsccCustomerprofilesDomainObjectType_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCustomerprofilesDomainObjectType.DataAwsccCustomerprofilesDomainObjectType.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccustomerprofilesdomainobjecttype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/dataawscccustomerprofilesdomainobjecttype"
 
 dataawscccustomerprofilesdomainobjecttype.DataAwsccCustomerprofilesDomainObjectType_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccustomerprofilesdomainobjecttype.DataAwsccCustomerprofilesDomainObjectT
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCustomerprofilesDomainObjectType.DataAwsccCustomerprofilesDomainObjectType.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccustomerprofilesdomainobjecttype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/dataawscccustomerprofilesdomainobjecttype"
 
 dataawscccustomerprofilesdomainobjecttype.DataAwsccCustomerprofilesDomainObjectType_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccustomerprofilesdomainobjecttype.DataAwsccCustomerprofilesDomainObjectT
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCustomerprofilesDomainObjectType.DataAwsccCustomerprofilesDomainObjectType.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccustomerprofilesdomainobjecttype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/dataawscccustomerprofilesdomainobjecttype"
 
 dataawscccustomerprofilesdomainobjecttype.DataAwsccCustomerprofilesDomainObjectType_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCustomerprofilesDomainObjectType.DataAwsccCustomerprofilesDomainObjectTypeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccustomerprofilesdomainobjecttype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/dataawscccustomerprofilesdomainobjecttype"
 
 &dataawscccustomerprofilesdomainobjecttype.DataAwsccCustomerprofilesDomainObjectTypeConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCustomerprofilesDomainObjectType.DataAwsccCustomerprofilesDomainObjectTypeFields.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccustomerprofilesdomainobjecttype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/dataawscccustomerprofilesdomainobjecttype"
 
 &dataawscccustomerprofilesdomainobjecttype.DataAwsccCustomerprofilesDomainObjectTypeFields {
 
@@ -844,7 +844,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccustomerpr
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCustomerprofilesDomainObjectType.DataAwsccCustomerprofilesDomainObjectTypeTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccustomerprofilesdomainobjecttype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/dataawscccustomerprofilesdomainobjecttype"
 
 &dataawscccustomerprofilesdomainobjecttype.DataAwsccCustomerprofilesDomainObjectTypeTags {
 
@@ -859,7 +859,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccustomerpr
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCustomerprofilesDomainObjectType.DataAwsccCustomerprofilesDomainObjectTypeFieldsMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccustomerprofilesdomainobjecttype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/dataawscccustomerprofilesdomainobjecttype"
 
 dataawscccustomerprofilesdomainobjecttype.NewDataAwsccCustomerprofilesDomainObjectTypeFieldsMap(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCustomerprofilesDomainObjectTypeFieldsMap
 ```
@@ -995,7 +995,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCustomerprofilesDomainObjectType.DataAwsccCustomerprofilesDomainObjectTypeFieldsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccustomerprofilesdomainobjecttype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/dataawscccustomerprofilesdomainobjecttype"
 
 dataawscccustomerprofilesdomainobjecttype.NewDataAwsccCustomerprofilesDomainObjectTypeFieldsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectKey *string) DataAwsccCustomerprofilesDomainObjectTypeFieldsOutputReference
 ```
@@ -1297,7 +1297,7 @@ func InternalValue() DataAwsccCustomerprofilesDomainObjectTypeFields
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCustomerprofilesDomainObjectType.DataAwsccCustomerprofilesDomainObjectTypeTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccustomerprofilesdomainobjecttype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/dataawscccustomerprofilesdomainobjecttype"
 
 dataawscccustomerprofilesdomainobjecttype.NewDataAwsccCustomerprofilesDomainObjectTypeTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCustomerprofilesDomainObjectTypeTagsList
 ```
@@ -1446,7 +1446,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCustomerprofilesDomainObjectType.DataAwsccCustomerprofilesDomainObjectTypeTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccustomerprofilesdomainobjecttype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/dataawscccustomerprofilesdomainobjecttype"
 
 dataawscccustomerprofilesdomainobjecttype.NewDataAwsccCustomerprofilesDomainObjectTypeTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCustomerprofilesDomainObjectTypeTagsOutputReference
 ```

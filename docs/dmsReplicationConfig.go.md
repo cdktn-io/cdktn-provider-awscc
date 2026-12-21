@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsReplicationConfig.DmsReplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsreplicationconfig"
 
 dmsreplicationconfig.NewDmsReplicationConfig(scope Construct, id *string, config DmsReplicationConfigConfig) DmsReplicationConfig
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dmsReplicationConfig.DmsReplicationConfig.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsreplicationconfig"
 
 dmsreplicationconfig.DmsReplicationConfig_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dmsReplicationConfig.DmsReplicationConfig.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsreplicationconfig"
 
 dmsreplicationconfig.DmsReplicationConfig_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ dmsreplicationconfig.DmsReplicationConfig_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.dmsReplicationConfig.DmsReplicationConfig.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsreplicationconfig"
 
 dmsreplicationconfig.DmsReplicationConfig_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ dmsreplicationconfig.DmsReplicationConfig_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dmsReplicationConfig.DmsReplicationConfig.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsreplicationconfig"
 
 dmsreplicationconfig.DmsReplicationConfig_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1020,7 +1020,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsReplicationConfig.DmsReplicationConfigComputeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsreplicationconfig"
 
 &dmsreplicationconfig.DmsReplicationConfigComputeConfig {
 	MaxCapacityUnits: *f64,
@@ -1164,7 +1164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsReplicationConfig.DmsReplicationConfigConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsreplicationconfig"
 
 &dmsreplicationconfig.DmsReplicationConfigConfig {
 	Connection: interface{},
@@ -1174,7 +1174,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationconfi
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	ComputeConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dmsReplicationConfig.DmsReplicationConfigComputeConfig,
+	ComputeConfig: github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3.dmsReplicationConfig.DmsReplicationConfigComputeConfig,
 	ReplicationConfigIdentifier: *string,
 	ReplicationType: *string,
 	SourceEndpointArn: *string,
@@ -1426,7 +1426,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsReplicationConfig.DmsReplicationConfigTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsreplicationconfig"
 
 &dmsreplicationconfig.DmsReplicationConfigTags {
 	Key: *string,
@@ -1478,7 +1478,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsReplicationConfig.DmsReplicationConfigComputeConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsreplicationconfig"
 
 dmsreplicationconfig.NewDmsReplicationConfigComputeConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DmsReplicationConfigComputeConfigOutputReference
 ```
@@ -1981,7 +1981,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsReplicationConfig.DmsReplicationConfigTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsreplicationconfig"
 
 dmsreplicationconfig.NewDmsReplicationConfigTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DmsReplicationConfigTagsList
 ```
@@ -2141,7 +2141,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsReplicationConfig.DmsReplicationConfigTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsreplicationconfig"
 
 dmsreplicationconfig.NewDmsReplicationConfigTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DmsReplicationConfigTagsOutputReference
 ```

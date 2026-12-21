@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupRestoreTestingSelections.DataAwsccBackupRestoreTestingSelections.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuprestoretestingselections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuprestoretestingselections"
 
 dataawsccbackuprestoretestingselections.NewDataAwsccBackupRestoreTestingSelections(scope Construct, id *string, config DataAwsccBackupRestoreTestingSelectionsConfig) DataAwsccBackupRestoreTestingSelections
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBackupRestoreTestingSelections.DataAwsccBackupRestoreTestingSelections.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuprestoretestingselections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuprestoretestingselections"
 
 dataawsccbackuprestoretestingselections.DataAwsccBackupRestoreTestingSelections_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBackupRestoreTestingSelections.DataAwsccBackupRestoreTestingSelections.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuprestoretestingselections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuprestoretestingselections"
 
 dataawsccbackuprestoretestingselections.DataAwsccBackupRestoreTestingSelections_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbackuprestoretestingselections.DataAwsccBackupRestoreTestingSelections_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBackupRestoreTestingSelections.DataAwsccBackupRestoreTestingSelections.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuprestoretestingselections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuprestoretestingselections"
 
 dataawsccbackuprestoretestingselections.DataAwsccBackupRestoreTestingSelections_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbackuprestoretestingselections.DataAwsccBackupRestoreTestingSelections_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBackupRestoreTestingSelections.DataAwsccBackupRestoreTestingSelections.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuprestoretestingselections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuprestoretestingselections"
 
 dataawsccbackuprestoretestingselections.DataAwsccBackupRestoreTestingSelections_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBackupRestoreTestingSelections.DataAwsccBackupRestoreTestingSelectionsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuprestoretestingselections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuprestoretestingselections"
 
 &dataawsccbackuprestoretestingselections.DataAwsccBackupRestoreTestingSelectionsConfig {
 	Connection: interface{},

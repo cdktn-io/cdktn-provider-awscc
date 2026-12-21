@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneFormType.DatazoneFormType.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneformtype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneformtype"
 
 datazoneformtype.NewDatazoneFormType(scope Construct, id *string, config DatazoneFormTypeConfig) DatazoneFormType
 ```
@@ -462,7 +462,7 @@ func ResetStatus()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.datazoneFormType.DatazoneFormType.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneformtype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneformtype"
 
 datazoneformtype.DatazoneFormType_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.datazoneFormType.DatazoneFormType.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneformtype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneformtype"
 
 datazoneformtype.DatazoneFormType_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ datazoneformtype.DatazoneFormType_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.datazoneFormType.DatazoneFormType.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneformtype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneformtype"
 
 datazoneformtype.DatazoneFormType_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ datazoneformtype.DatazoneFormType_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.datazoneFormType.DatazoneFormType.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneformtype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneformtype"
 
 datazoneformtype.DatazoneFormType_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -960,7 +960,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneFormType.DatazoneFormTypeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneformtype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneformtype"
 
 &datazoneformtype.DatazoneFormTypeConfig {
 	Connection: interface{},
@@ -971,7 +971,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneformtype"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	DomainIdentifier: *string,
-	Model: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneFormType.DatazoneFormTypeModel,
+	Model: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneFormType.DatazoneFormTypeModel,
 	Name: *string,
 	OwningProjectIdentifier: *string,
 	Description: *string,
@@ -1158,7 +1158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneFormType.DatazoneFormTypeModel.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneformtype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneformtype"
 
 &datazoneformtype.DatazoneFormTypeModel {
 	Smithy: *string,
@@ -1192,7 +1192,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneFormType.DatazoneFormTypeModelOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneformtype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneformtype"
 
 datazoneformtype.NewDatazoneFormTypeModelOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneFormTypeModelOutputReference
 ```

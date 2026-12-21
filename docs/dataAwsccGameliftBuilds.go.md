@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGameliftBuilds.DataAwsccGameliftBuilds.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftbuilds"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftbuilds"
 
 dataawsccgameliftbuilds.NewDataAwsccGameliftBuilds(scope Construct, id *string, config DataAwsccGameliftBuildsConfig) DataAwsccGameliftBuilds
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGameliftBuilds.DataAwsccGameliftBuilds.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftbuilds"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftbuilds"
 
 dataawsccgameliftbuilds.DataAwsccGameliftBuilds_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGameliftBuilds.DataAwsccGameliftBuilds.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftbuilds"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftbuilds"
 
 dataawsccgameliftbuilds.DataAwsccGameliftBuilds_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccgameliftbuilds.DataAwsccGameliftBuilds_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGameliftBuilds.DataAwsccGameliftBuilds.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftbuilds"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftbuilds"
 
 dataawsccgameliftbuilds.DataAwsccGameliftBuilds_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccgameliftbuilds.DataAwsccGameliftBuilds_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGameliftBuilds.DataAwsccGameliftBuilds.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftbuilds"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftbuilds"
 
 dataawsccgameliftbuilds.DataAwsccGameliftBuilds_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGameliftBuilds.DataAwsccGameliftBuildsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftbuilds"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftbuilds"
 
 &dataawsccgameliftbuilds.DataAwsccGameliftBuildsConfig {
 	Connection: interface{},

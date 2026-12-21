@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsChannel.IvsChannel.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivschannel"
 
 ivschannel.NewIvsChannel(scope Construct, id *string, config IvsChannelConfig) IvsChannel
 ```
@@ -531,7 +531,7 @@ func ResetType()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ivsChannel.IvsChannel.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivschannel"
 
 ivschannel.IvsChannel_IsConstruct(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ivsChannel.IvsChannel.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivschannel"
 
 ivschannel.IvsChannel_IsTerraformElement(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ ivschannel.IvsChannel_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ivsChannel.IvsChannel.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivschannel"
 
 ivschannel.IvsChannel_IsTerraformResource(x interface{}) *bool
 ```
@@ -591,7 +591,7 @@ ivschannel.IvsChannel_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ivsChannel.IvsChannel.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivschannel"
 
 ivschannel.IvsChannel_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1084,7 +1084,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsChannel.IvsChannelConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivschannel"
 
 &ivschannel.IvsChannelConfig {
 	Connection: interface{},
@@ -1098,7 +1098,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivschannel"
 	ContainerFormat: *string,
 	InsecureIngest: interface{},
 	LatencyMode: *string,
-	MultitrackInputConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ivsChannel.IvsChannelMultitrackInputConfiguration,
+	MultitrackInputConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3.ivsChannel.IvsChannelMultitrackInputConfiguration,
 	Name: *string,
 	Preset: *string,
 	RecordingConfigurationArn: *string,
@@ -1352,7 +1352,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsChannel.IvsChannelMultitrackInputConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivschannel"
 
 &ivschannel.IvsChannelMultitrackInputConfiguration {
 	Enabled: interface{},
@@ -1420,7 +1420,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsChannel.IvsChannelTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivschannel"
 
 &ivschannel.IvsChannelTags {
 	Key: *string,
@@ -1476,7 +1476,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsChannel.IvsChannelMultitrackInputConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivschannel"
 
 ivschannel.NewIvsChannelMultitrackInputConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IvsChannelMultitrackInputConfigurationOutputReference
 ```
@@ -1812,7 +1812,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsChannel.IvsChannelTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivschannel"
 
 ivschannel.NewIvsChannelTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IvsChannelTagsList
 ```
@@ -1972,7 +1972,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsChannel.IvsChannelTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivschannel"
 
 ivschannel.NewIvsChannelTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IvsChannelTagsOutputReference
 ```

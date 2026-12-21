@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockEnforcedGuardrailConfiguration.BedrockEnforcedGuardrailConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockenforcedguardrailconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockenforcedguardrailconfiguration"
 
 bedrockenforcedguardrailconfiguration.NewBedrockEnforcedGuardrailConfiguration(scope Construct, id *string, config BedrockEnforcedGuardrailConfigurationConfig) BedrockEnforcedGuardrailConfiguration
 ```
@@ -475,7 +475,7 @@ func ResetSelectiveContentGuarding()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.bedrockEnforcedGuardrailConfiguration.BedrockEnforcedGuardrailConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockenforcedguardrailconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockenforcedguardrailconfiguration"
 
 bedrockenforcedguardrailconfiguration.BedrockEnforcedGuardrailConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.bedrockEnforcedGuardrailConfiguration.BedrockEnforcedGuardrailConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockenforcedguardrailconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockenforcedguardrailconfiguration"
 
 bedrockenforcedguardrailconfiguration.BedrockEnforcedGuardrailConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ bedrockenforcedguardrailconfiguration.BedrockEnforcedGuardrailConfiguration_IsTe
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.bedrockEnforcedGuardrailConfiguration.BedrockEnforcedGuardrailConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockenforcedguardrailconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockenforcedguardrailconfiguration"
 
 bedrockenforcedguardrailconfiguration.BedrockEnforcedGuardrailConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ bedrockenforcedguardrailconfiguration.BedrockEnforcedGuardrailConfiguration_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.bedrockEnforcedGuardrailConfiguration.BedrockEnforcedGuardrailConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockenforcedguardrailconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockenforcedguardrailconfiguration"
 
 bedrockenforcedguardrailconfiguration.BedrockEnforcedGuardrailConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -951,7 +951,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockEnforcedGuardrailConfiguration.BedrockEnforcedGuardrailConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockenforcedguardrailconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockenforcedguardrailconfiguration"
 
 &bedrockenforcedguardrailconfiguration.BedrockEnforcedGuardrailConfigurationConfig {
 	Connection: interface{},
@@ -963,8 +963,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockenforcedguar
 	Provisioners: *[]interface{},
 	GuardrailIdentifier: *string,
 	GuardrailVersion: *string,
-	ModelEnforcement: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockEnforcedGuardrailConfiguration.BedrockEnforcedGuardrailConfigurationModelEnforcement,
-	SelectiveContentGuarding: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockEnforcedGuardrailConfiguration.BedrockEnforcedGuardrailConfigurationSelectiveContentGuarding,
+	ModelEnforcement: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockEnforcedGuardrailConfiguration.BedrockEnforcedGuardrailConfigurationModelEnforcement,
+	SelectiveContentGuarding: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockEnforcedGuardrailConfiguration.BedrockEnforcedGuardrailConfigurationSelectiveContentGuarding,
 }
 ```
 
@@ -1117,7 +1117,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockEnforcedGuardrailConfiguration.BedrockEnforcedGuardrailConfigurationModelEnforcement.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockenforcedguardrailconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockenforcedguardrailconfiguration"
 
 &bedrockenforcedguardrailconfiguration.BedrockEnforcedGuardrailConfigurationModelEnforcement {
 	ExcludedModels: *[]*string,
@@ -1167,7 +1167,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockEnforcedGuardrailConfiguration.BedrockEnforcedGuardrailConfigurationSelectiveContentGuarding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockenforcedguardrailconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockenforcedguardrailconfiguration"
 
 &bedrockenforcedguardrailconfiguration.BedrockEnforcedGuardrailConfigurationSelectiveContentGuarding {
 	Messages: *string,
@@ -1219,7 +1219,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockEnforcedGuardrailConfiguration.BedrockEnforcedGuardrailConfigurationModelEnforcementOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockenforcedguardrailconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockenforcedguardrailconfiguration"
 
 bedrockenforcedguardrailconfiguration.NewBedrockEnforcedGuardrailConfigurationModelEnforcementOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockEnforcedGuardrailConfigurationModelEnforcementOutputReference
 ```
@@ -1526,7 +1526,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockEnforcedGuardrailConfiguration.BedrockEnforcedGuardrailConfigurationSelectiveContentGuardingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockenforcedguardrailconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockenforcedguardrailconfiguration"
 
 bedrockenforcedguardrailconfiguration.NewBedrockEnforcedGuardrailConfigurationSelectiveContentGuardingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockEnforcedGuardrailConfigurationSelectiveContentGuardingOutputReference
 ```

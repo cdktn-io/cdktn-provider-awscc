@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimesipmediaapplication"
 
 chimesipmediaapplication.NewChimeSipMediaApplication(scope Construct, id *string, config ChimeSipMediaApplicationConfig) ChimeSipMediaApplication
 ```
@@ -468,7 +468,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplication.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimesipmediaapplication"
 
 chimesipmediaapplication.ChimeSipMediaApplication_IsConstruct(x interface{}) *bool
 ```
@@ -500,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplication.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimesipmediaapplication"
 
 chimesipmediaapplication.ChimeSipMediaApplication_IsTerraformElement(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ chimesipmediaapplication.ChimeSipMediaApplication_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplication.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimesipmediaapplication"
 
 chimesipmediaapplication.ChimeSipMediaApplication_IsTerraformResource(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ chimesipmediaapplication.ChimeSipMediaApplication_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplication.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimesipmediaapplication"
 
 chimesipmediaapplication.ChimeSipMediaApplication_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -900,7 +900,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimesipmediaapplication"
 
 &chimesipmediaapplication.ChimeSipMediaApplicationConfig {
 	Connection: interface{},
@@ -1066,7 +1066,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplicationEndpoints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimesipmediaapplication"
 
 &chimesipmediaapplication.ChimeSipMediaApplicationEndpoints {
 	LambdaArn: *string,
@@ -1100,7 +1100,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplicationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimesipmediaapplication"
 
 &chimesipmediaapplication.ChimeSipMediaApplicationTags {
 	Key: *string,
@@ -1152,7 +1152,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplicationEndpointsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimesipmediaapplication"
 
 chimesipmediaapplication.NewChimeSipMediaApplicationEndpointsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ChimeSipMediaApplicationEndpointsList
 ```
@@ -1312,7 +1312,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplicationEndpointsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimesipmediaapplication"
 
 chimesipmediaapplication.NewChimeSipMediaApplicationEndpointsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ChimeSipMediaApplicationEndpointsOutputReference
 ```
@@ -1601,7 +1601,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplicationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimesipmediaapplication"
 
 chimesipmediaapplication.NewChimeSipMediaApplicationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ChimeSipMediaApplicationTagsList
 ```
@@ -1761,7 +1761,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplicationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimesipmediaapplication"
 
 chimesipmediaapplication.NewChimeSipMediaApplicationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ChimeSipMediaApplicationTagsOutputReference
 ```

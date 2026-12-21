@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceRcsAgent.SmsvoiceRcsAgent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoicercsagent"
 
 smsvoicercsagent.NewSmsvoiceRcsAgent(scope Construct, id *string, config SmsvoiceRcsAgentConfig) SmsvoiceRcsAgent
 ```
@@ -525,7 +525,7 @@ func ResetTwoWayRcsEventsEnabled()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.smsvoiceRcsAgent.SmsvoiceRcsAgent.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoicercsagent"
 
 smsvoicercsagent.SmsvoiceRcsAgent_IsConstruct(x interface{}) *bool
 ```
@@ -557,7 +557,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.smsvoiceRcsAgent.SmsvoiceRcsAgent.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoicercsagent"
 
 smsvoicercsagent.SmsvoiceRcsAgent_IsTerraformElement(x interface{}) *bool
 ```
@@ -571,7 +571,7 @@ smsvoicercsagent.SmsvoiceRcsAgent_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.smsvoiceRcsAgent.SmsvoiceRcsAgent.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoicercsagent"
 
 smsvoicercsagent.SmsvoiceRcsAgent_IsTerraformResource(x interface{}) *bool
 ```
@@ -585,7 +585,7 @@ smsvoicercsagent.SmsvoiceRcsAgent_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.smsvoiceRcsAgent.SmsvoiceRcsAgent.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoicercsagent"
 
 smsvoicercsagent.SmsvoiceRcsAgent_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1133,7 +1133,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.smsvoiceRcsAgent.SmsvoiceRcsAgentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoicercsagent"
 
 &smsvoicercsagent.SmsvoiceRcsAgentConfig {
 	Connection: interface{},
@@ -1417,7 +1417,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.smsvoiceRcsAgent.SmsvoiceRcsAgentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoicercsagent"
 
 &smsvoicercsagent.SmsvoiceRcsAgentTags {
 	Key: *string,
@@ -1467,7 +1467,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.smsvoiceRcsAgent.SmsvoiceRcsAgentTestingAgent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoicercsagent"
 
 &smsvoicercsagent.SmsvoiceRcsAgentTestingAgent {
 
@@ -1482,7 +1482,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoicercsagent"
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceRcsAgent.SmsvoiceRcsAgentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoicercsagent"
 
 smsvoicercsagent.NewSmsvoiceRcsAgentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SmsvoiceRcsAgentTagsList
 ```
@@ -1642,7 +1642,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceRcsAgent.SmsvoiceRcsAgentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoicercsagent"
 
 smsvoicercsagent.NewSmsvoiceRcsAgentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SmsvoiceRcsAgentTagsOutputReference
 ```
@@ -1967,7 +1967,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceRcsAgent.SmsvoiceRcsAgentTestingAgentOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoicercsagent"
 
 smsvoicercsagent.NewSmsvoiceRcsAgentTestingAgentOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SmsvoiceRcsAgentTestingAgentOutputReference
 ```

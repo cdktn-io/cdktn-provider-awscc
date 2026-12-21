@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamRole.DataAwsccIamRole.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamrole"
 
 dataawscciamrole.NewDataAwsccIamRole(scope Construct, id *string, config DataAwsccIamRoleConfig) DataAwsccIamRole
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIamRole.DataAwsccIamRole.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamrole"
 
 dataawscciamrole.DataAwsccIamRole_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIamRole.DataAwsccIamRole.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamrole"
 
 dataawscciamrole.DataAwsccIamRole_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciamrole.DataAwsccIamRole_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIamRole.DataAwsccIamRole.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamrole"
 
 dataawscciamrole.DataAwsccIamRole_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciamrole.DataAwsccIamRole_IsTerraformDataSource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIamRole.DataAwsccIamRole.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamrole"
 
 dataawscciamrole.DataAwsccIamRole_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIamRole.DataAwsccIamRoleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamrole"
 
 &dataawscciamrole.DataAwsccIamRoleConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIamRole.DataAwsccIamRolePolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamrole"
 
 &dataawscciamrole.DataAwsccIamRolePolicies {
 
@@ -877,7 +877,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamrole"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIamRole.DataAwsccIamRoleTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamrole"
 
 &dataawscciamrole.DataAwsccIamRoleTags {
 
@@ -892,7 +892,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamrole"
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamRole.DataAwsccIamRolePoliciesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamrole"
 
 dataawscciamrole.NewDataAwsccIamRolePoliciesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIamRolePoliciesList
 ```
@@ -1041,7 +1041,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamRole.DataAwsccIamRolePoliciesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamrole"
 
 dataawscciamrole.NewDataAwsccIamRolePoliciesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIamRolePoliciesOutputReference
 ```
@@ -1330,7 +1330,7 @@ func InternalValue() DataAwsccIamRolePolicies
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamRole.DataAwsccIamRoleTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamrole"
 
 dataawscciamrole.NewDataAwsccIamRoleTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIamRoleTagsList
 ```
@@ -1479,7 +1479,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamRole.DataAwsccIamRoleTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamrole"
 
 dataawscciamrole.NewDataAwsccIamRoleTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIamRoleTagsOutputReference
 ```

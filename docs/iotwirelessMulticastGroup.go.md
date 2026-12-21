@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessmulticastgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessmulticastgroup"
 
 iotwirelessmulticastgroup.NewIotwirelessMulticastGroup(scope Construct, id *string, config IotwirelessMulticastGroupConfig) IotwirelessMulticastGroup
 ```
@@ -496,7 +496,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessmulticastgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessmulticastgroup"
 
 iotwirelessmulticastgroup.IotwirelessMulticastGroup_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessmulticastgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessmulticastgroup"
 
 iotwirelessmulticastgroup.IotwirelessMulticastGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ iotwirelessmulticastgroup.IotwirelessMulticastGroup_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessmulticastgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessmulticastgroup"
 
 iotwirelessmulticastgroup.IotwirelessMulticastGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ iotwirelessmulticastgroup.IotwirelessMulticastGroup_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessmulticastgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessmulticastgroup"
 
 iotwirelessmulticastgroup.IotwirelessMulticastGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -961,7 +961,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessmulticastgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessmulticastgroup"
 
 &iotwirelessmulticastgroup.IotwirelessMulticastGroupConfig {
 	Connection: interface{},
@@ -971,7 +971,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessmulticas
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	LoRaWan: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotwirelessMulticastGroup.IotwirelessMulticastGroupLoRaWan,
+	LoRaWan: github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3.iotwirelessMulticastGroup.IotwirelessMulticastGroupLoRaWan,
 	AssociateWirelessDevice: *string,
 	Description: *string,
 	DisassociateWirelessDevice: *string,
@@ -1159,7 +1159,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroupLoRaWan.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessmulticastgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessmulticastgroup"
 
 &iotwirelessmulticastgroup.IotwirelessMulticastGroupLoRaWan {
 	DlClass: *string,
@@ -1209,7 +1209,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessmulticastgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessmulticastgroup"
 
 &iotwirelessmulticastgroup.IotwirelessMulticastGroupTags {
 	Key: *string,
@@ -1257,7 +1257,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroupLoRaWanOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessmulticastgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessmulticastgroup"
 
 iotwirelessmulticastgroup.NewIotwirelessMulticastGroupLoRaWanOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotwirelessMulticastGroupLoRaWanOutputReference
 ```
@@ -1572,7 +1572,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessmulticastgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessmulticastgroup"
 
 iotwirelessmulticastgroup.NewIotwirelessMulticastGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotwirelessMulticastGroupTagsList
 ```
@@ -1732,7 +1732,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessmulticastgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessmulticastgroup"
 
 iotwirelessmulticastgroup.NewIotwirelessMulticastGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotwirelessMulticastGroupTagsOutputReference
 ```

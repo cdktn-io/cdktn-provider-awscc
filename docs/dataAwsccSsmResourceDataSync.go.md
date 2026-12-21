@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmResourceDataSync.DataAwsccSsmResourceDataSync.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmresourcedatasync"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmresourcedatasync"
 
 dataawsccssmresourcedatasync.NewDataAwsccSsmResourceDataSync(scope Construct, id *string, config DataAwsccSsmResourceDataSyncConfig) DataAwsccSsmResourceDataSync
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSsmResourceDataSync.DataAwsccSsmResourceDataSync.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmresourcedatasync"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmresourcedatasync"
 
 dataawsccssmresourcedatasync.DataAwsccSsmResourceDataSync_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSsmResourceDataSync.DataAwsccSsmResourceDataSync.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmresourcedatasync"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmresourcedatasync"
 
 dataawsccssmresourcedatasync.DataAwsccSsmResourceDataSync_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccssmresourcedatasync.DataAwsccSsmResourceDataSync_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSsmResourceDataSync.DataAwsccSsmResourceDataSync.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmresourcedatasync"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmresourcedatasync"
 
 dataawsccssmresourcedatasync.DataAwsccSsmResourceDataSync_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccssmresourcedatasync.DataAwsccSsmResourceDataSync_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSsmResourceDataSync.DataAwsccSsmResourceDataSync.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmresourcedatasync"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmresourcedatasync"
 
 dataawsccssmresourcedatasync.DataAwsccSsmResourceDataSync_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmResourceDataSync.DataAwsccSsmResourceDataSyncConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmresourcedatasync"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmresourcedatasync"
 
 &dataawsccssmresourcedatasync.DataAwsccSsmResourceDataSyncConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmResourceDataSync.DataAwsccSsmResourceDataSyncS3Destination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmresourcedatasync"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmresourcedatasync"
 
 &dataawsccssmresourcedatasync.DataAwsccSsmResourceDataSyncS3Destination {
 
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmresourc
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmResourceDataSync.DataAwsccSsmResourceDataSyncSyncSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmresourcedatasync"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmresourcedatasync"
 
 &dataawsccssmresourcedatasync.DataAwsccSsmResourceDataSyncSyncSource {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmresourc
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmResourceDataSync.DataAwsccSsmResourceDataSyncSyncSourceAwsOrganizationsSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmresourcedatasync"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmresourcedatasync"
 
 &dataawsccssmresourcedatasync.DataAwsccSsmResourceDataSyncSyncSourceAwsOrganizationsSource {
 
@@ -883,7 +883,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmresourc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmResourceDataSync.DataAwsccSsmResourceDataSyncS3DestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmresourcedatasync"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmresourcedatasync"
 
 dataawsccssmresourcedatasync.NewDataAwsccSsmResourceDataSyncS3DestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSsmResourceDataSyncS3DestinationOutputReference
 ```
@@ -1187,7 +1187,7 @@ func InternalValue() DataAwsccSsmResourceDataSyncS3Destination
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmResourceDataSync.DataAwsccSsmResourceDataSyncSyncSourceAwsOrganizationsSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmresourcedatasync"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmresourcedatasync"
 
 dataawsccssmresourcedatasync.NewDataAwsccSsmResourceDataSyncSyncSourceAwsOrganizationsSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSsmResourceDataSyncSyncSourceAwsOrganizationsSourceOutputReference
 ```
@@ -1458,7 +1458,7 @@ func InternalValue() DataAwsccSsmResourceDataSyncSyncSourceAwsOrganizationsSourc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmResourceDataSync.DataAwsccSsmResourceDataSyncSyncSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmresourcedatasync"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmresourcedatasync"
 
 dataawsccssmresourcedatasync.NewDataAwsccSsmResourceDataSyncSyncSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSsmResourceDataSyncSyncSourceOutputReference
 ```

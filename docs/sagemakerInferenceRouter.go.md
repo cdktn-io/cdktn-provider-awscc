@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 sagemakerinferencerouter.NewSagemakerInferenceRouter(scope Construct, id *string, config SagemakerInferenceRouterConfig) SagemakerInferenceRouter
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouter.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 sagemakerinferencerouter.SagemakerInferenceRouter_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouter.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 sagemakerinferencerouter.SagemakerInferenceRouter_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ sagemakerinferencerouter.SagemakerInferenceRouter_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouter.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 sagemakerinferencerouter.SagemakerInferenceRouter_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ sagemakerinferencerouter.SagemakerInferenceRouter_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouter.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 sagemakerinferencerouter.SagemakerInferenceRouter_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -885,7 +885,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 &sagemakerinferencerouter.SagemakerInferenceRouterConfig {
 	Connection: interface{},
@@ -1037,12 +1037,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 &sagemakerinferencerouter.SagemakerInferenceRouterRoutingTargets {
 	Destinations: interface{},
 	Name: *string,
-	AsyncInferenceConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfig,
+	AsyncInferenceConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfig,
 	RoutingPreference: *string,
 }
 ```
@@ -1121,11 +1121,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 &sagemakerinferencerouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfig {
-	ClientConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigClientConfig,
-	OutputConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfig,
+	ClientConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigClientConfig,
+	OutputConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfig,
 }
 ```
 
@@ -1171,7 +1171,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigClientConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 &sagemakerinferencerouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigClientConfig {
 	MaxTimeInBacklogSeconds: *f64,
@@ -1207,11 +1207,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 &sagemakerinferencerouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfig {
 	KmsKeyId: *string,
-	NotificationConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfigNotificationConfig,
+	NotificationConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfigNotificationConfig,
 	S3FailurePath: *string,
 	S3OutputPath: *string,
 }
@@ -1293,7 +1293,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfigNotificationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 &sagemakerinferencerouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfigNotificationConfig {
 	ErrorTopic: *string,
@@ -1347,7 +1347,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsDestinations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 &sagemakerinferencerouter.SagemakerInferenceRouterRoutingTargetsDestinations {
 	ResourceArn: *string,
@@ -1383,7 +1383,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 &sagemakerinferencerouter.SagemakerInferenceRouterTags {
 	Key: *string,
@@ -1435,7 +1435,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigClientConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 sagemakerinferencerouter.NewSagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigClientConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigClientConfigOutputReference
 ```
@@ -1713,7 +1713,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfigNotificationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 sagemakerinferencerouter.NewSagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfigNotificationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfigNotificationConfigOutputReference
 ```
@@ -2020,7 +2020,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 sagemakerinferencerouter.NewSagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfigOutputReference
 ```
@@ -2398,7 +2398,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 sagemakerinferencerouter.NewSagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputReference
 ```
@@ -2731,7 +2731,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsDestinationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 sagemakerinferencerouter.NewSagemakerInferenceRouterRoutingTargetsDestinationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerInferenceRouterRoutingTargetsDestinationsList
 ```
@@ -2891,7 +2891,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsDestinationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 sagemakerinferencerouter.NewSagemakerInferenceRouterRoutingTargetsDestinationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerInferenceRouterRoutingTargetsDestinationsOutputReference
 ```
@@ -3180,7 +3180,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 sagemakerinferencerouter.NewSagemakerInferenceRouterRoutingTargetsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerInferenceRouterRoutingTargetsList
 ```
@@ -3340,7 +3340,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 sagemakerinferencerouter.NewSagemakerInferenceRouterRoutingTargetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerInferenceRouterRoutingTargetsOutputReference
 ```
@@ -3735,7 +3735,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 sagemakerinferencerouter.NewSagemakerInferenceRouterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerInferenceRouterTagsList
 ```
@@ -3895,7 +3895,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerinferencerouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerinferencerouter"
 
 sagemakerinferencerouter.NewSagemakerInferenceRouterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerInferenceRouterTagsOutputReference
 ```

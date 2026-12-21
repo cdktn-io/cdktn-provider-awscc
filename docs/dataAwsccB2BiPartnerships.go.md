@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccB2BiPartnerships.DataAwsccB2BiPartnerships.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2bipartnerships"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2bipartnerships"
 
 dataawsccb2bipartnerships.NewDataAwsccB2BiPartnerships(scope Construct, id *string, config DataAwsccB2BiPartnershipsConfig) DataAwsccB2BiPartnerships
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccB2BiPartnerships.DataAwsccB2BiPartnerships.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2bipartnerships"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2bipartnerships"
 
 dataawsccb2bipartnerships.DataAwsccB2BiPartnerships_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccB2BiPartnerships.DataAwsccB2BiPartnerships.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2bipartnerships"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2bipartnerships"
 
 dataawsccb2bipartnerships.DataAwsccB2BiPartnerships_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccb2bipartnerships.DataAwsccB2BiPartnerships_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccB2BiPartnerships.DataAwsccB2BiPartnerships.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2bipartnerships"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2bipartnerships"
 
 dataawsccb2bipartnerships.DataAwsccB2BiPartnerships_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccb2bipartnerships.DataAwsccB2BiPartnerships_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccB2BiPartnerships.DataAwsccB2BiPartnerships.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2bipartnerships"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2bipartnerships"
 
 dataawsccb2bipartnerships.DataAwsccB2BiPartnerships_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccB2BiPartnerships.DataAwsccB2BiPartnershipsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2bipartnerships"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2bipartnerships"
 
 &dataawsccb2bipartnerships.DataAwsccB2BiPartnershipsConfig {
 	Connection: interface{},

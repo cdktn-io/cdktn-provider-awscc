@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessIndex.QbusinessIndex.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessindex"
 
 qbusinessindex.NewQbusinessIndex(scope Construct, id *string, config QbusinessIndexConfig) QbusinessIndex
 ```
@@ -509,7 +509,7 @@ func ResetType()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.qbusinessIndex.QbusinessIndex.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessindex"
 
 qbusinessindex.QbusinessIndex_IsConstruct(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.qbusinessIndex.QbusinessIndex.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessindex"
 
 qbusinessindex.QbusinessIndex_IsTerraformElement(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ qbusinessindex.QbusinessIndex_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.qbusinessIndex.QbusinessIndex.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessindex"
 
 qbusinessindex.QbusinessIndex_IsTerraformResource(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ qbusinessindex.QbusinessIndex_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.qbusinessIndex.QbusinessIndex.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessindex"
 
 qbusinessindex.QbusinessIndex_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1029,7 +1029,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessIndex.QbusinessIndexCapacityConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessindex"
 
 &qbusinessindex.QbusinessIndexCapacityConfiguration {
 	Units: *f64,
@@ -1061,7 +1061,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessIndex.QbusinessIndexConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessindex"
 
 &qbusinessindex.QbusinessIndexConfig {
 	Connection: interface{},
@@ -1073,7 +1073,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
 	Provisioners: *[]interface{},
 	ApplicationId: *string,
 	DisplayName: *string,
-	CapacityConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.qbusinessIndex.QbusinessIndexCapacityConfiguration,
+	CapacityConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3.qbusinessIndex.QbusinessIndexCapacityConfiguration,
 	Description: *string,
 	DocumentAttributeConfigurations: interface{},
 	Tags: interface{},
@@ -1261,7 +1261,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessIndex.QbusinessIndexDocumentAttributeConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessindex"
 
 &qbusinessindex.QbusinessIndexDocumentAttributeConfigurations {
 	Name: *string,
@@ -1321,7 +1321,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessIndex.QbusinessIndexIndexStatistics.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessindex"
 
 &qbusinessindex.QbusinessIndexIndexStatistics {
 
@@ -1334,7 +1334,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessIndex.QbusinessIndexIndexStatisticsTextDocumentStatistics.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessindex"
 
 &qbusinessindex.QbusinessIndexIndexStatisticsTextDocumentStatistics {
 
@@ -1347,7 +1347,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessIndex.QbusinessIndexTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessindex"
 
 &qbusinessindex.QbusinessIndexTags {
 	Key: *string,
@@ -1395,7 +1395,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessIndex.QbusinessIndexCapacityConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessindex"
 
 qbusinessindex.NewQbusinessIndexCapacityConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QbusinessIndexCapacityConfigurationOutputReference
 ```
@@ -1673,7 +1673,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessIndex.QbusinessIndexDocumentAttributeConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessindex"
 
 qbusinessindex.NewQbusinessIndexDocumentAttributeConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QbusinessIndexDocumentAttributeConfigurationsList
 ```
@@ -1833,7 +1833,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessIndex.QbusinessIndexDocumentAttributeConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessindex"
 
 qbusinessindex.NewQbusinessIndexDocumentAttributeConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QbusinessIndexDocumentAttributeConfigurationsOutputReference
 ```
@@ -2187,7 +2187,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessIndex.QbusinessIndexIndexStatisticsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessindex"
 
 qbusinessindex.NewQbusinessIndexIndexStatisticsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QbusinessIndexIndexStatisticsOutputReference
 ```
@@ -2447,7 +2447,7 @@ func InternalValue() QbusinessIndexIndexStatistics
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessIndex.QbusinessIndexIndexStatisticsTextDocumentStatisticsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessindex"
 
 qbusinessindex.NewQbusinessIndexIndexStatisticsTextDocumentStatisticsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QbusinessIndexIndexStatisticsTextDocumentStatisticsOutputReference
 ```
@@ -2718,7 +2718,7 @@ func InternalValue() QbusinessIndexIndexStatisticsTextDocumentStatistics
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessIndex.QbusinessIndexTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessindex"
 
 qbusinessindex.NewQbusinessIndexTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QbusinessIndexTagsList
 ```
@@ -2878,7 +2878,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessIndex.QbusinessIndexTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinessindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinessindex"
 
 qbusinessindex.NewQbusinessIndexTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QbusinessIndexTagsOutputReference
 ```

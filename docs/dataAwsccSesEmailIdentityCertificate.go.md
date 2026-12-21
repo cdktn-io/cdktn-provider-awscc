@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesEmailIdentityCertificate.DataAwsccSesEmailIdentityCertificate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesemailidentitycertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesemailidentitycertificate"
 
 dataawsccsesemailidentitycertificate.NewDataAwsccSesEmailIdentityCertificate(scope Construct, id *string, config DataAwsccSesEmailIdentityCertificateConfig) DataAwsccSesEmailIdentityCertificate
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSesEmailIdentityCertificate.DataAwsccSesEmailIdentityCertificate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesemailidentitycertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesemailidentitycertificate"
 
 dataawsccsesemailidentitycertificate.DataAwsccSesEmailIdentityCertificate_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSesEmailIdentityCertificate.DataAwsccSesEmailIdentityCertificate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesemailidentitycertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesemailidentitycertificate"
 
 dataawsccsesemailidentitycertificate.DataAwsccSesEmailIdentityCertificate_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsesemailidentitycertificate.DataAwsccSesEmailIdentityCertificate_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSesEmailIdentityCertificate.DataAwsccSesEmailIdentityCertificate.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesemailidentitycertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesemailidentitycertificate"
 
 dataawsccsesemailidentitycertificate.DataAwsccSesEmailIdentityCertificate_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsesemailidentitycertificate.DataAwsccSesEmailIdentityCertificate_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSesEmailIdentityCertificate.DataAwsccSesEmailIdentityCertificate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesemailidentitycertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesemailidentitycertificate"
 
 dataawsccsesemailidentitycertificate.DataAwsccSesEmailIdentityCertificate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesEmailIdentityCertificate.DataAwsccSesEmailIdentityCertificateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesemailidentitycertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesemailidentitycertificate"
 
 &dataawsccsesemailidentitycertificate.DataAwsccSesEmailIdentityCertificateConfig {
 	Connection: interface{},

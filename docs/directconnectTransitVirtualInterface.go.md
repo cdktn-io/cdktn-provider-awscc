@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectTransitVirtualInterface.DirectconnectTransitVirtualInterface.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnecttransitvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnecttransitvirtualinterface"
 
 directconnecttransitvirtualinterface.NewDirectconnectTransitVirtualInterface(scope Construct, id *string, config DirectconnectTransitVirtualInterfaceConfig) DirectconnectTransitVirtualInterface
 ```
@@ -496,7 +496,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.directconnectTransitVirtualInterface.DirectconnectTransitVirtualInterface.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnecttransitvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnecttransitvirtualinterface"
 
 directconnecttransitvirtualinterface.DirectconnectTransitVirtualInterface_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.directconnectTransitVirtualInterface.DirectconnectTransitVirtualInterface.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnecttransitvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnecttransitvirtualinterface"
 
 directconnecttransitvirtualinterface.DirectconnectTransitVirtualInterface_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ directconnecttransitvirtualinterface.DirectconnectTransitVirtualInterface_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.directconnectTransitVirtualInterface.DirectconnectTransitVirtualInterface.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnecttransitvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnecttransitvirtualinterface"
 
 directconnecttransitvirtualinterface.DirectconnectTransitVirtualInterface_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ directconnecttransitvirtualinterface.DirectconnectTransitVirtualInterface_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.directconnectTransitVirtualInterface.DirectconnectTransitVirtualInterface.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnecttransitvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnecttransitvirtualinterface"
 
 directconnecttransitvirtualinterface.DirectconnectTransitVirtualInterface_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1038,7 +1038,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.directconnectTransitVirtualInterface.DirectconnectTransitVirtualInterfaceBgpPeers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnecttransitvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnecttransitvirtualinterface"
 
 &directconnecttransitvirtualinterface.DirectconnectTransitVirtualInterfaceBgpPeers {
 	AddressFamily: *string,
@@ -1152,7 +1152,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.directconnectTransitVirtualInterface.DirectconnectTransitVirtualInterfaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnecttransitvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnecttransitvirtualinterface"
 
 &directconnecttransitvirtualinterface.DirectconnectTransitVirtualInterfaceConfig {
 	Connection: interface{},
@@ -1420,7 +1420,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.directconnectTransitVirtualInterface.DirectconnectTransitVirtualInterfaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnecttransitvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnecttransitvirtualinterface"
 
 &directconnecttransitvirtualinterface.DirectconnectTransitVirtualInterfaceTags {
 	Key: *string,
@@ -1476,7 +1476,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectTransitVirtualInterface.DirectconnectTransitVirtualInterfaceBgpPeersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnecttransitvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnecttransitvirtualinterface"
 
 directconnecttransitvirtualinterface.NewDirectconnectTransitVirtualInterfaceBgpPeersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DirectconnectTransitVirtualInterfaceBgpPeersList
 ```
@@ -1636,7 +1636,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectTransitVirtualInterface.DirectconnectTransitVirtualInterfaceBgpPeersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnecttransitvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnecttransitvirtualinterface"
 
 directconnecttransitvirtualinterface.NewDirectconnectTransitVirtualInterfaceBgpPeersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DirectconnectTransitVirtualInterfaceBgpPeersOutputReference
 ```
@@ -2063,7 +2063,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectTransitVirtualInterface.DirectconnectTransitVirtualInterfaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnecttransitvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnecttransitvirtualinterface"
 
 directconnecttransitvirtualinterface.NewDirectconnectTransitVirtualInterfaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DirectconnectTransitVirtualInterfaceTagsList
 ```
@@ -2223,7 +2223,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectTransitVirtualInterface.DirectconnectTransitVirtualInterfaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnecttransitvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnecttransitvirtualinterface"
 
 directconnecttransitvirtualinterface.NewDirectconnectTransitVirtualInterfaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DirectconnectTransitVirtualInterfaceTagsOutputReference
 ```

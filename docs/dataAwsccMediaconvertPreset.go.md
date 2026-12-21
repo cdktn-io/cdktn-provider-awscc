@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediaconvertPreset.DataAwsccMediaconvertPreset.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconvertpreset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/dataawsccmediaconvertpreset"
 
 dataawsccmediaconvertpreset.NewDataAwsccMediaconvertPreset(scope Construct, id *string, config DataAwsccMediaconvertPresetConfig) DataAwsccMediaconvertPreset
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMediaconvertPreset.DataAwsccMediaconvertPreset.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconvertpreset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/dataawsccmediaconvertpreset"
 
 dataawsccmediaconvertpreset.DataAwsccMediaconvertPreset_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMediaconvertPreset.DataAwsccMediaconvertPreset.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconvertpreset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/dataawsccmediaconvertpreset"
 
 dataawsccmediaconvertpreset.DataAwsccMediaconvertPreset_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmediaconvertpreset.DataAwsccMediaconvertPreset_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMediaconvertPreset.DataAwsccMediaconvertPreset.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconvertpreset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/dataawsccmediaconvertpreset"
 
 dataawsccmediaconvertpreset.DataAwsccMediaconvertPreset_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmediaconvertpreset.DataAwsccMediaconvertPreset_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMediaconvertPreset.DataAwsccMediaconvertPreset.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconvertpreset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/dataawsccmediaconvertpreset"
 
 dataawsccmediaconvertpreset.DataAwsccMediaconvertPreset_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediaconvertPreset.DataAwsccMediaconvertPresetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconvertpreset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/dataawsccmediaconvertpreset"
 
 &dataawsccmediaconvertpreset.DataAwsccMediaconvertPresetConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediapackagePackagingGroup.DataAwsccMediapackagePackagingGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackagepackaginggroup"
 
 dataawsccmediapackagepackaginggroup.NewDataAwsccMediapackagePackagingGroup(scope Construct, id *string, config DataAwsccMediapackagePackagingGroupConfig) DataAwsccMediapackagePackagingGroup
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMediapackagePackagingGroup.DataAwsccMediapackagePackagingGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackagepackaginggroup"
 
 dataawsccmediapackagepackaginggroup.DataAwsccMediapackagePackagingGroup_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMediapackagePackagingGroup.DataAwsccMediapackagePackagingGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackagepackaginggroup"
 
 dataawsccmediapackagepackaginggroup.DataAwsccMediapackagePackagingGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmediapackagepackaginggroup.DataAwsccMediapackagePackagingGroup_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMediapackagePackagingGroup.DataAwsccMediapackagePackagingGroup.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackagepackaginggroup"
 
 dataawsccmediapackagepackaginggroup.DataAwsccMediapackagePackagingGroup_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmediapackagepackaginggroup.DataAwsccMediapackagePackagingGroup_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMediapackagePackagingGroup.DataAwsccMediapackagePackagingGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackagepackaginggroup"
 
 dataawsccmediapackagepackaginggroup.DataAwsccMediapackagePackagingGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediapackagePackagingGroup.DataAwsccMediapackagePackagingGroupAuthorization.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackagepackaginggroup"
 
 &dataawsccmediapackagepackaginggroup.DataAwsccMediapackagePackagingGroupAuthorization {
 
@@ -701,7 +701,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapacka
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediapackagePackagingGroup.DataAwsccMediapackagePackagingGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackagepackaginggroup"
 
 &dataawsccmediapackagepackaginggroup.DataAwsccMediapackagePackagingGroupConfig {
 	Connection: interface{},
@@ -822,7 +822,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediapackagePackagingGroup.DataAwsccMediapackagePackagingGroupEgressAccessLogs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackagepackaginggroup"
 
 &dataawsccmediapackagepackaginggroup.DataAwsccMediapackagePackagingGroupEgressAccessLogs {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapacka
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediapackagePackagingGroup.DataAwsccMediapackagePackagingGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackagepackaginggroup"
 
 &dataawsccmediapackagepackaginggroup.DataAwsccMediapackagePackagingGroupTags {
 
@@ -850,7 +850,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapacka
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediapackagePackagingGroup.DataAwsccMediapackagePackagingGroupAuthorizationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackagepackaginggroup"
 
 dataawsccmediapackagepackaginggroup.NewDataAwsccMediapackagePackagingGroupAuthorizationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccMediapackagePackagingGroupAuthorizationOutputReference
 ```
@@ -1121,7 +1121,7 @@ func InternalValue() DataAwsccMediapackagePackagingGroupAuthorization
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediapackagePackagingGroup.DataAwsccMediapackagePackagingGroupEgressAccessLogsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackagepackaginggroup"
 
 dataawsccmediapackagepackaginggroup.NewDataAwsccMediapackagePackagingGroupEgressAccessLogsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccMediapackagePackagingGroupEgressAccessLogsOutputReference
 ```
@@ -1381,7 +1381,7 @@ func InternalValue() DataAwsccMediapackagePackagingGroupEgressAccessLogs
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediapackagePackagingGroup.DataAwsccMediapackagePackagingGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackagepackaginggroup"
 
 dataawsccmediapackagepackaginggroup.NewDataAwsccMediapackagePackagingGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccMediapackagePackagingGroupTagsList
 ```
@@ -1530,7 +1530,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediapackagePackagingGroup.DataAwsccMediapackagePackagingGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackagepackaginggroup"
 
 dataawsccmediapackagepackaginggroup.NewDataAwsccMediapackagePackagingGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccMediapackagePackagingGroupTagsOutputReference
 ```

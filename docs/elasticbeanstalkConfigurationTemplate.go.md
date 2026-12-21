@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkConfigurationTemplate.ElasticbeanstalkConfigurationTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkconfigurationtemplate"
 
 elasticbeanstalkconfigurationtemplate.NewElasticbeanstalkConfigurationTemplate(scope Construct, id *string, config ElasticbeanstalkConfigurationTemplateConfig) ElasticbeanstalkConfigurationTemplate
 ```
@@ -503,7 +503,7 @@ func ResetSourceConfiguration()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.elasticbeanstalkConfigurationTemplate.ElasticbeanstalkConfigurationTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkconfigurationtemplate"
 
 elasticbeanstalkconfigurationtemplate.ElasticbeanstalkConfigurationTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.elasticbeanstalkConfigurationTemplate.ElasticbeanstalkConfigurationTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkconfigurationtemplate"
 
 elasticbeanstalkconfigurationtemplate.ElasticbeanstalkConfigurationTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ elasticbeanstalkconfigurationtemplate.ElasticbeanstalkConfigurationTemplate_IsTe
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.elasticbeanstalkConfigurationTemplate.ElasticbeanstalkConfigurationTemplate.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkconfigurationtemplate"
 
 elasticbeanstalkconfigurationtemplate.ElasticbeanstalkConfigurationTemplate_IsTerraformResource(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ elasticbeanstalkconfigurationtemplate.ElasticbeanstalkConfigurationTemplate_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.elasticbeanstalkConfigurationTemplate.ElasticbeanstalkConfigurationTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkconfigurationtemplate"
 
 elasticbeanstalkconfigurationtemplate.ElasticbeanstalkConfigurationTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -968,7 +968,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticbeanstalkConfigurationTemplate.ElasticbeanstalkConfigurationTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkconfigurationtemplate"
 
 &elasticbeanstalkconfigurationtemplate.ElasticbeanstalkConfigurationTemplateConfig {
 	Connection: interface{},
@@ -984,7 +984,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkcon
 	OptionSettings: interface{},
 	PlatformArn: *string,
 	SolutionStackName: *string,
-	SourceConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.elasticbeanstalkConfigurationTemplate.ElasticbeanstalkConfigurationTemplateSourceConfiguration,
+	SourceConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3.elasticbeanstalkConfigurationTemplate.ElasticbeanstalkConfigurationTemplateSourceConfiguration,
 }
 ```
 
@@ -1202,7 +1202,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticbeanstalkConfigurationTemplate.ElasticbeanstalkConfigurationTemplateOptionSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkconfigurationtemplate"
 
 &elasticbeanstalkconfigurationtemplate.ElasticbeanstalkConfigurationTemplateOptionSettings {
 	Namespace: *string,
@@ -1284,7 +1284,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticbeanstalkConfigurationTemplate.ElasticbeanstalkConfigurationTemplateSourceConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkconfigurationtemplate"
 
 &elasticbeanstalkconfigurationtemplate.ElasticbeanstalkConfigurationTemplateSourceConfiguration {
 	ApplicationName: *string,
@@ -1336,7 +1336,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkConfigurationTemplate.ElasticbeanstalkConfigurationTemplateOptionSettingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkconfigurationtemplate"
 
 elasticbeanstalkconfigurationtemplate.NewElasticbeanstalkConfigurationTemplateOptionSettingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ElasticbeanstalkConfigurationTemplateOptionSettingsList
 ```
@@ -1496,7 +1496,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkConfigurationTemplate.ElasticbeanstalkConfigurationTemplateOptionSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkconfigurationtemplate"
 
 elasticbeanstalkconfigurationtemplate.NewElasticbeanstalkConfigurationTemplateOptionSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ElasticbeanstalkConfigurationTemplateOptionSettingsOutputReference
 ```
@@ -1879,7 +1879,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkConfigurationTemplate.ElasticbeanstalkConfigurationTemplateSourceConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkconfigurationtemplate"
 
 elasticbeanstalkconfigurationtemplate.NewElasticbeanstalkConfigurationTemplateSourceConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ElasticbeanstalkConfigurationTemplateSourceConfigurationOutputReference
 ```

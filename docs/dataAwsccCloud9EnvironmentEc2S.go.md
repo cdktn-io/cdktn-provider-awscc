@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloud9EnvironmentEc2S.DataAwsccCloud9EnvironmentEc2S.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloud9environmentec2s"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloud9/v3/dataawscccloud9environmentec2s"
 
 dataawscccloud9environmentec2s.NewDataAwsccCloud9EnvironmentEc2S(scope Construct, id *string, config DataAwsccCloud9EnvironmentEc2SConfig) DataAwsccCloud9EnvironmentEc2S
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloud9EnvironmentEc2S.DataAwsccCloud9EnvironmentEc2S.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloud9environmentec2s"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloud9/v3/dataawscccloud9environmentec2s"
 
 dataawscccloud9environmentec2s.DataAwsccCloud9EnvironmentEc2S_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloud9EnvironmentEc2S.DataAwsccCloud9EnvironmentEc2S.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloud9environmentec2s"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloud9/v3/dataawscccloud9environmentec2s"
 
 dataawscccloud9environmentec2s.DataAwsccCloud9EnvironmentEc2S_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloud9environmentec2s.DataAwsccCloud9EnvironmentEc2S_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloud9EnvironmentEc2S.DataAwsccCloud9EnvironmentEc2S.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloud9environmentec2s"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloud9/v3/dataawscccloud9environmentec2s"
 
 dataawscccloud9environmentec2s.DataAwsccCloud9EnvironmentEc2S_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloud9environmentec2s.DataAwsccCloud9EnvironmentEc2S_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloud9EnvironmentEc2S.DataAwsccCloud9EnvironmentEc2S.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloud9environmentec2s"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloud9/v3/dataawscccloud9environmentec2s"
 
 dataawscccloud9environmentec2s.DataAwsccCloud9EnvironmentEc2S_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloud9EnvironmentEc2S.DataAwsccCloud9EnvironmentEc2SConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloud9environmentec2s"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloud9/v3/dataawscccloud9environmentec2s"
 
 &dataawscccloud9environmentec2s.DataAwsccCloud9EnvironmentEc2SConfig {
 	Connection: interface{},

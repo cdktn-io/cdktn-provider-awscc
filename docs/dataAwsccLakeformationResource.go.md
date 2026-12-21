@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLakeformationResource.DataAwsccLakeformationResource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationresource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationresource"
 
 dataawscclakeformationresource.NewDataAwsccLakeformationResource(scope Construct, id *string, config DataAwsccLakeformationResourceConfig) DataAwsccLakeformationResource
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLakeformationResource.DataAwsccLakeformationResource.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationresource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationresource"
 
 dataawscclakeformationresource.DataAwsccLakeformationResource_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLakeformationResource.DataAwsccLakeformationResource.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationresource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationresource"
 
 dataawscclakeformationresource.DataAwsccLakeformationResource_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclakeformationresource.DataAwsccLakeformationResource_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLakeformationResource.DataAwsccLakeformationResource.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationresource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationresource"
 
 dataawscclakeformationresource.DataAwsccLakeformationResource_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclakeformationresource.DataAwsccLakeformationResource_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLakeformationResource.DataAwsccLakeformationResource.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationresource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationresource"
 
 dataawscclakeformationresource.DataAwsccLakeformationResource_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLakeformationResource.DataAwsccLakeformationResourceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationresource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationresource"
 
 &dataawscclakeformationresource.DataAwsccLakeformationResourceConfig {
 	Connection: interface{},

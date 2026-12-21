@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockResourcePolicy.BedrockResourcePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockresourcepolicy"
 
 bedrockresourcepolicy.NewBedrockResourcePolicy(scope Construct, id *string, config BedrockResourcePolicyConfig) BedrockResourcePolicy
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.bedrockResourcePolicy.BedrockResourcePolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockresourcepolicy"
 
 bedrockresourcepolicy.BedrockResourcePolicy_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.bedrockResourcePolicy.BedrockResourcePolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockresourcepolicy"
 
 bedrockresourcepolicy.BedrockResourcePolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ bedrockresourcepolicy.BedrockResourcePolicy_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.bedrockResourcePolicy.BedrockResourcePolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockresourcepolicy"
 
 bedrockresourcepolicy.BedrockResourcePolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ bedrockresourcepolicy.BedrockResourcePolicy_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.bedrockResourcePolicy.BedrockResourcePolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockresourcepolicy"
 
 bedrockresourcepolicy.BedrockResourcePolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -779,7 +779,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockResourcePolicy.BedrockResourcePolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockresourcepolicy"
 
 &bedrockresourcepolicy.BedrockResourcePolicyConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.applicationsignalsGroupingConfiguration.ApplicationsignalsGroupingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/applicationsignalsgroupingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/applicationsignalsgroupingconfiguration"
 
 applicationsignalsgroupingconfiguration.NewApplicationsignalsGroupingConfiguration(scope Construct, id *string, config ApplicationsignalsGroupingConfigurationConfig) ApplicationsignalsGroupingConfiguration
 ```
@@ -448,7 +448,7 @@ func PutGroupingAttributeDefinitions(value interface{})
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.applicationsignalsGroupingConfiguration.ApplicationsignalsGroupingConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/applicationsignalsgroupingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/applicationsignalsgroupingconfiguration"
 
 applicationsignalsgroupingconfiguration.ApplicationsignalsGroupingConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -480,7 +480,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.applicationsignalsGroupingConfiguration.ApplicationsignalsGroupingConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/applicationsignalsgroupingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/applicationsignalsgroupingconfiguration"
 
 applicationsignalsgroupingconfiguration.ApplicationsignalsGroupingConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ applicationsignalsgroupingconfiguration.ApplicationsignalsGroupingConfiguration_
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.applicationsignalsGroupingConfiguration.ApplicationsignalsGroupingConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/applicationsignalsgroupingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/applicationsignalsgroupingconfiguration"
 
 applicationsignalsgroupingconfiguration.ApplicationsignalsGroupingConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ applicationsignalsgroupingconfiguration.ApplicationsignalsGroupingConfiguration_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.applicationsignalsGroupingConfiguration.ApplicationsignalsGroupingConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/applicationsignalsgroupingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/applicationsignalsgroupingconfiguration"
 
 applicationsignalsgroupingconfiguration.ApplicationsignalsGroupingConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -792,7 +792,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.applicationsignalsGroupingConfiguration.ApplicationsignalsGroupingConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/applicationsignalsgroupingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/applicationsignalsgroupingconfiguration"
 
 &applicationsignalsgroupingconfiguration.ApplicationsignalsGroupingConfigurationConfig {
 	Connection: interface{},
@@ -908,7 +908,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.applicationsignalsGroupingConfiguration.ApplicationsignalsGroupingConfigurationGroupingAttributeDefinitions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/applicationsignalsgroupingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/applicationsignalsgroupingconfiguration"
 
 &applicationsignalsgroupingconfiguration.ApplicationsignalsGroupingConfigurationGroupingAttributeDefinitions {
 	GroupingName: *string,
@@ -970,7 +970,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.applicationsignalsGroupingConfiguration.ApplicationsignalsGroupingConfigurationGroupingAttributeDefinitionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/applicationsignalsgroupingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/applicationsignalsgroupingconfiguration"
 
 applicationsignalsgroupingconfiguration.NewApplicationsignalsGroupingConfigurationGroupingAttributeDefinitionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApplicationsignalsGroupingConfigurationGroupingAttributeDefinitionsList
 ```
@@ -1130,7 +1130,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.applicationsignalsGroupingConfiguration.ApplicationsignalsGroupingConfigurationGroupingAttributeDefinitionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/applicationsignalsgroupingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/applicationsignalsgroupingconfiguration"
 
 applicationsignalsgroupingconfiguration.NewApplicationsignalsGroupingConfigurationGroupingAttributeDefinitionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApplicationsignalsGroupingConfigurationGroupingAttributeDefinitionsOutputReference
 ```

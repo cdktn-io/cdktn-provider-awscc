@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.auditmanagerAssessmentFramework.AuditmanagerAssessmentFramework.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/auditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/auditmanagerassessmentframework"
 
 auditmanagerassessmentframework.NewAuditmanagerAssessmentFramework(scope Construct, id *string, config AuditmanagerAssessmentFrameworkConfig) AuditmanagerAssessmentFramework
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.auditmanagerAssessmentFramework.AuditmanagerAssessmentFramework.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/auditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/auditmanagerassessmentframework"
 
 auditmanagerassessmentframework.AuditmanagerAssessmentFramework_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.auditmanagerAssessmentFramework.AuditmanagerAssessmentFramework.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/auditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/auditmanagerassessmentframework"
 
 auditmanagerassessmentframework.AuditmanagerAssessmentFramework_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ auditmanagerassessmentframework.AuditmanagerAssessmentFramework_IsTerraformEleme
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.auditmanagerAssessmentFramework.AuditmanagerAssessmentFramework.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/auditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/auditmanagerassessmentframework"
 
 auditmanagerassessmentframework.AuditmanagerAssessmentFramework_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ auditmanagerassessmentframework.AuditmanagerAssessmentFramework_IsTerraformResou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.auditmanagerAssessmentFramework.AuditmanagerAssessmentFramework.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/auditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/auditmanagerassessmentframework"
 
 auditmanagerassessmentframework.AuditmanagerAssessmentFramework_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -969,7 +969,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.auditmanagerAssessmentFramework.AuditmanagerAssessmentFrameworkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/auditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/auditmanagerassessmentframework"
 
 &auditmanagerassessmentframework.AuditmanagerAssessmentFrameworkConfig {
 	Connection: interface{},
@@ -1151,7 +1151,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.auditmanagerAssessmentFramework.AuditmanagerAssessmentFrameworkControlSets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/auditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/auditmanagerassessmentframework"
 
 &auditmanagerassessmentframework.AuditmanagerAssessmentFrameworkControlSets {
 	Controls: interface{},
@@ -1201,7 +1201,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.auditmanagerAssessmentFramework.AuditmanagerAssessmentFrameworkControlSetsControls.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/auditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/auditmanagerassessmentframework"
 
 &auditmanagerassessmentframework.AuditmanagerAssessmentFrameworkControlSetsControls {
 	Id: *string,
@@ -1238,7 +1238,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.auditmanagerAssessmentFramework.AuditmanagerAssessmentFrameworkTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/auditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/auditmanagerassessmentframework"
 
 &auditmanagerassessmentframework.AuditmanagerAssessmentFrameworkTags {
 	Key: *string,
@@ -1290,7 +1290,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.auditmanagerAssessmentFramework.AuditmanagerAssessmentFrameworkControlSetsControlsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/auditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/auditmanagerassessmentframework"
 
 auditmanagerassessmentframework.NewAuditmanagerAssessmentFrameworkControlSetsControlsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AuditmanagerAssessmentFrameworkControlSetsControlsList
 ```
@@ -1450,7 +1450,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.auditmanagerAssessmentFramework.AuditmanagerAssessmentFrameworkControlSetsControlsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/auditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/auditmanagerassessmentframework"
 
 auditmanagerassessmentframework.NewAuditmanagerAssessmentFrameworkControlSetsControlsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AuditmanagerAssessmentFrameworkControlSetsControlsOutputReference
 ```
@@ -1739,7 +1739,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.auditmanagerAssessmentFramework.AuditmanagerAssessmentFrameworkControlSetsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/auditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/auditmanagerassessmentframework"
 
 auditmanagerassessmentframework.NewAuditmanagerAssessmentFrameworkControlSetsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AuditmanagerAssessmentFrameworkControlSetsList
 ```
@@ -1899,7 +1899,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.auditmanagerAssessmentFramework.AuditmanagerAssessmentFrameworkControlSetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/auditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/auditmanagerassessmentframework"
 
 auditmanagerassessmentframework.NewAuditmanagerAssessmentFrameworkControlSetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AuditmanagerAssessmentFrameworkControlSetsOutputReference
 ```
@@ -2223,7 +2223,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.auditmanagerAssessmentFramework.AuditmanagerAssessmentFrameworkTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/auditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/auditmanagerassessmentframework"
 
 auditmanagerassessmentframework.NewAuditmanagerAssessmentFrameworkTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AuditmanagerAssessmentFrameworkTagsList
 ```
@@ -2383,7 +2383,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.auditmanagerAssessmentFramework.AuditmanagerAssessmentFrameworkTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/auditmanagerassessmentframework"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/auditmanagerassessmentframework"
 
 auditmanagerassessmentframework.NewAuditmanagerAssessmentFrameworkTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AuditmanagerAssessmentFrameworkTagsOutputReference
 ```

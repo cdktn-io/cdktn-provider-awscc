@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLink.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLink(scope Construct, id *string, config DataAwsccRtbfabricLinkConfig) DataAwsccRtbfabricLink
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLink.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.DataAwsccRtbfabricLink_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLink.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.DataAwsccRtbfabricLink_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccrtbfabriclink.DataAwsccRtbfabricLink_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLink.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.DataAwsccRtbfabricLink_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccrtbfabriclink.DataAwsccRtbfabricLink_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLink.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.DataAwsccRtbfabricLink_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -765,7 +765,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 &dataawsccrtbfabriclink.DataAwsccRtbfabricLinkConfig {
 	Connection: interface{},
@@ -886,7 +886,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkLinkAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 &dataawsccrtbfabriclink.DataAwsccRtbfabricLinkLinkAttributes {
 
@@ -899,7 +899,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricl
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkLinkAttributesResponderErrorMasking.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 &dataawsccrtbfabriclink.DataAwsccRtbfabricLinkLinkAttributesResponderErrorMasking {
 
@@ -912,7 +912,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricl
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkLinkLogSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 &dataawsccrtbfabriclink.DataAwsccRtbfabricLinkLinkLogSettings {
 
@@ -925,7 +925,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricl
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkLinkLogSettingsApplicationLogs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 &dataawsccrtbfabriclink.DataAwsccRtbfabricLinkLinkLogSettingsApplicationLogs {
 
@@ -938,7 +938,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricl
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkLinkLogSettingsApplicationLogsLinkApplicationLogSampling.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 &dataawsccrtbfabriclink.DataAwsccRtbfabricLinkLinkLogSettingsApplicationLogsLinkApplicationLogSampling {
 
@@ -951,7 +951,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricl
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 &dataawsccrtbfabriclink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParameters {
 
@@ -964,7 +964,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricl
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersNoBid.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 &dataawsccrtbfabriclink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersNoBid {
 
@@ -977,7 +977,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricl
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttribute.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 &dataawsccrtbfabriclink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttribute {
 
@@ -990,7 +990,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricl
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeAction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 &dataawsccrtbfabriclink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeAction {
 
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricl
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionHeaderTag.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 &dataawsccrtbfabriclink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionHeaderTag {
 
@@ -1016,7 +1016,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricl
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionNoBid.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 &dataawsccrtbfabriclink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionNoBid {
 
@@ -1029,7 +1029,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricl
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 &dataawsccrtbfabriclink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfiguration {
 
@@ -1042,7 +1042,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricl
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationCriteria.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 &dataawsccrtbfabriclink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationCriteria {
 
@@ -1055,7 +1055,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricl
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 &dataawsccrtbfabriclink.DataAwsccRtbfabricLinkModuleConfigurationListStruct {
 
@@ -1068,7 +1068,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricl
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 &dataawsccrtbfabriclink.DataAwsccRtbfabricLinkTags {
 
@@ -1083,7 +1083,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricl
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkLinkAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLinkLinkAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRtbfabricLinkLinkAttributesOutputReference
 ```
@@ -1354,7 +1354,7 @@ func InternalValue() DataAwsccRtbfabricLinkLinkAttributes
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkLinkAttributesResponderErrorMaskingList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLinkLinkAttributesResponderErrorMaskingList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRtbfabricLinkLinkAttributesResponderErrorMaskingList
 ```
@@ -1503,7 +1503,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkLinkAttributesResponderErrorMaskingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLinkLinkAttributesResponderErrorMaskingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRtbfabricLinkLinkAttributesResponderErrorMaskingOutputReference
 ```
@@ -1814,7 +1814,7 @@ func InternalValue() DataAwsccRtbfabricLinkLinkAttributesResponderErrorMasking
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkLinkLogSettingsApplicationLogsLinkApplicationLogSamplingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLinkLinkLogSettingsApplicationLogsLinkApplicationLogSamplingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRtbfabricLinkLinkLogSettingsApplicationLogsLinkApplicationLogSamplingOutputReference
 ```
@@ -2085,7 +2085,7 @@ func InternalValue() DataAwsccRtbfabricLinkLinkLogSettingsApplicationLogsLinkApp
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkLinkLogSettingsApplicationLogsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLinkLinkLogSettingsApplicationLogsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRtbfabricLinkLinkLogSettingsApplicationLogsOutputReference
 ```
@@ -2345,7 +2345,7 @@ func InternalValue() DataAwsccRtbfabricLinkLinkLogSettingsApplicationLogs
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkLinkLogSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLinkLinkLogSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRtbfabricLinkLinkLogSettingsOutputReference
 ```
@@ -2605,7 +2605,7 @@ func InternalValue() DataAwsccRtbfabricLinkLinkLogSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersNoBidOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLinkModuleConfigurationListModuleParametersNoBidOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersNoBidOutputReference
 ```
@@ -2887,7 +2887,7 @@ func InternalValue() DataAwsccRtbfabricLinkModuleConfigurationListModuleParamete
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionHeaderTagOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionHeaderTagOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionHeaderTagOutputReference
 ```
@@ -3158,7 +3158,7 @@ func InternalValue() DataAwsccRtbfabricLinkModuleConfigurationListModuleParamete
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionNoBidOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionNoBidOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionNoBidOutputReference
 ```
@@ -3418,7 +3418,7 @@ func InternalValue() DataAwsccRtbfabricLinkModuleConfigurationListModuleParamete
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionOutputReference
 ```
@@ -3689,7 +3689,7 @@ func InternalValue() DataAwsccRtbfabricLinkModuleConfigurationListModuleParamete
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationCriteriaList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationCriteriaList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationCriteriaList
 ```
@@ -3838,7 +3838,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationCriteriaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationCriteriaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationCriteriaOutputReference
 ```
@@ -4127,7 +4127,7 @@ func InternalValue() DataAwsccRtbfabricLinkModuleConfigurationListModuleParamete
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationList
 ```
@@ -4276,7 +4276,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationOutputReference
 ```
@@ -4554,7 +4554,7 @@ func InternalValue() DataAwsccRtbfabricLinkModuleConfigurationListModuleParamete
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeOutputReference
 ```
@@ -4847,7 +4847,7 @@ func InternalValue() DataAwsccRtbfabricLinkModuleConfigurationListModuleParamete
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRtbfabricLinkModuleConfigurationListModuleParametersOutputReference
 ```
@@ -5118,7 +5118,7 @@ func InternalValue() DataAwsccRtbfabricLinkModuleConfigurationListModuleParamete
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLinkModuleConfigurationListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRtbfabricLinkModuleConfigurationListStructList
 ```
@@ -5267,7 +5267,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkModuleConfigurationListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLinkModuleConfigurationListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRtbfabricLinkModuleConfigurationListStructOutputReference
 ```
@@ -5578,7 +5578,7 @@ func InternalValue() DataAwsccRtbfabricLinkModuleConfigurationListStruct
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLinkTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRtbfabricLinkTagsList
 ```
@@ -5727,7 +5727,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricLink.DataAwsccRtbfabricLinkTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabriclink"
 
 dataawsccrtbfabriclink.NewDataAwsccRtbfabricLinkTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRtbfabricLinkTagsOutputReference
 ```

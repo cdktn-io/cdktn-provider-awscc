@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverHostedZoneAssociation.DataAwsccRoute53GlobalresolverHostedZoneAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53globalresolverhostedzoneassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/dataawsccroute53globalresolverhostedzoneassociation"
 
 dataawsccroute53globalresolverhostedzoneassociation.NewDataAwsccRoute53GlobalresolverHostedZoneAssociation(scope Construct, id *string, config DataAwsccRoute53GlobalresolverHostedZoneAssociationConfig) DataAwsccRoute53GlobalresolverHostedZoneAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverHostedZoneAssociation.DataAwsccRoute53GlobalresolverHostedZoneAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53globalresolverhostedzoneassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/dataawsccroute53globalresolverhostedzoneassociation"
 
 dataawsccroute53globalresolverhostedzoneassociation.DataAwsccRoute53GlobalresolverHostedZoneAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverHostedZoneAssociation.DataAwsccRoute53GlobalresolverHostedZoneAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53globalresolverhostedzoneassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/dataawsccroute53globalresolverhostedzoneassociation"
 
 dataawsccroute53globalresolverhostedzoneassociation.DataAwsccRoute53GlobalresolverHostedZoneAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53globalresolverhostedzoneassociation.DataAwsccRoute53Globalresolv
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverHostedZoneAssociation.DataAwsccRoute53GlobalresolverHostedZoneAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53globalresolverhostedzoneassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/dataawsccroute53globalresolverhostedzoneassociation"
 
 dataawsccroute53globalresolverhostedzoneassociation.DataAwsccRoute53GlobalresolverHostedZoneAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53globalresolverhostedzoneassociation.DataAwsccRoute53Globalresolv
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverHostedZoneAssociation.DataAwsccRoute53GlobalresolverHostedZoneAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53globalresolverhostedzoneassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/dataawsccroute53globalresolverhostedzoneassociation"
 
 dataawsccroute53globalresolverhostedzoneassociation.DataAwsccRoute53GlobalresolverHostedZoneAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverHostedZoneAssociation.DataAwsccRoute53GlobalresolverHostedZoneAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53globalresolverhostedzoneassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/dataawsccroute53globalresolverhostedzoneassociation"
 
 &dataawsccroute53globalresolverhostedzoneassociation.DataAwsccRoute53GlobalresolverHostedZoneAssociationConfig {
 	Connection: interface{},

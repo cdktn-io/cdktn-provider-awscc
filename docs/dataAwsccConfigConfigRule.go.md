@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigRule.DataAwsccConfigConfigRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigrule"
 
 dataawsccconfigconfigrule.NewDataAwsccConfigConfigRule(scope Construct, id *string, config DataAwsccConfigConfigRuleConfig) DataAwsccConfigConfigRule
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConfigConfigRule.DataAwsccConfigConfigRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigrule"
 
 dataawsccconfigconfigrule.DataAwsccConfigConfigRule_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConfigConfigRule.DataAwsccConfigConfigRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigrule"
 
 dataawsccconfigconfigrule.DataAwsccConfigConfigRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconfigconfigrule.DataAwsccConfigConfigRule_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConfigConfigRule.DataAwsccConfigConfigRule.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigrule"
 
 dataawsccconfigconfigrule.DataAwsccConfigConfigRule_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconfigconfigrule.DataAwsccConfigConfigRule_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConfigConfigRule.DataAwsccConfigConfigRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigrule"
 
 dataawsccconfigconfigrule.DataAwsccConfigConfigRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigConfigRule.DataAwsccConfigConfigRuleCompliance.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigrule"
 
 &dataawsccconfigconfigrule.DataAwsccConfigConfigRuleCompliance {
 
@@ -745,7 +745,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigConfigRule.DataAwsccConfigConfigRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigrule"
 
 &dataawsccconfigconfigrule.DataAwsccConfigConfigRuleConfig {
 	Connection: interface{},
@@ -866,7 +866,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigConfigRule.DataAwsccConfigConfigRuleEvaluationModes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigrule"
 
 &dataawsccconfigconfigrule.DataAwsccConfigConfigRuleEvaluationModes {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigConfigRule.DataAwsccConfigConfigRuleScope.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigrule"
 
 &dataawsccconfigconfigrule.DataAwsccConfigConfigRuleScope {
 
@@ -892,7 +892,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigConfigRule.DataAwsccConfigConfigRuleSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigrule"
 
 &dataawsccconfigconfigrule.DataAwsccConfigConfigRuleSource {
 
@@ -905,7 +905,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigConfigRule.DataAwsccConfigConfigRuleSourceCustomPolicyDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigrule"
 
 &dataawsccconfigconfigrule.DataAwsccConfigConfigRuleSourceCustomPolicyDetails {
 
@@ -918,7 +918,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigConfigRule.DataAwsccConfigConfigRuleSourceSourceDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigrule"
 
 &dataawsccconfigconfigrule.DataAwsccConfigConfigRuleSourceSourceDetails {
 
@@ -933,7 +933,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconf
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigRule.DataAwsccConfigConfigRuleComplianceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigrule"
 
 dataawsccconfigconfigrule.NewDataAwsccConfigConfigRuleComplianceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConfigConfigRuleComplianceOutputReference
 ```
@@ -1193,7 +1193,7 @@ func InternalValue() DataAwsccConfigConfigRuleCompliance
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigRule.DataAwsccConfigConfigRuleEvaluationModesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigrule"
 
 dataawsccconfigconfigrule.NewDataAwsccConfigConfigRuleEvaluationModesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccConfigConfigRuleEvaluationModesList
 ```
@@ -1342,7 +1342,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigRule.DataAwsccConfigConfigRuleEvaluationModesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigrule"
 
 dataawsccconfigconfigrule.NewDataAwsccConfigConfigRuleEvaluationModesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccConfigConfigRuleEvaluationModesOutputReference
 ```
@@ -1620,7 +1620,7 @@ func InternalValue() DataAwsccConfigConfigRuleEvaluationModes
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigRule.DataAwsccConfigConfigRuleScopeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigrule"
 
 dataawsccconfigconfigrule.NewDataAwsccConfigConfigRuleScopeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConfigConfigRuleScopeOutputReference
 ```
@@ -1913,7 +1913,7 @@ func InternalValue() DataAwsccConfigConfigRuleScope
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigRule.DataAwsccConfigConfigRuleSourceCustomPolicyDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigrule"
 
 dataawsccconfigconfigrule.NewDataAwsccConfigConfigRuleSourceCustomPolicyDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConfigConfigRuleSourceCustomPolicyDetailsOutputReference
 ```
@@ -2195,7 +2195,7 @@ func InternalValue() DataAwsccConfigConfigRuleSourceCustomPolicyDetails
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigRule.DataAwsccConfigConfigRuleSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigrule"
 
 dataawsccconfigconfigrule.NewDataAwsccConfigConfigRuleSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConfigConfigRuleSourceOutputReference
 ```
@@ -2488,7 +2488,7 @@ func InternalValue() DataAwsccConfigConfigRuleSource
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigRule.DataAwsccConfigConfigRuleSourceSourceDetailsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigrule"
 
 dataawsccconfigconfigrule.NewDataAwsccConfigConfigRuleSourceSourceDetailsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccConfigConfigRuleSourceSourceDetailsList
 ```
@@ -2637,7 +2637,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigRule.DataAwsccConfigConfigRuleSourceSourceDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigrule"
 
 dataawsccconfigconfigrule.NewDataAwsccConfigConfigRuleSourceSourceDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccConfigConfigRuleSourceSourceDetailsOutputReference
 ```

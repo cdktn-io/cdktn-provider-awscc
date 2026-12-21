@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 dataawsccimagebuilderlifecyclepolicy.NewDataAwsccImagebuilderLifecyclePolicy(scope Construct, id *string, config DataAwsccImagebuilderLifecyclePolicyConfig) DataAwsccImagebuilderLifecyclePolicy
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 dataawsccimagebuilderlifecyclepolicy.DataAwsccImagebuilderLifecyclePolicy_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 dataawsccimagebuilderlifecyclepolicy.DataAwsccImagebuilderLifecyclePolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccimagebuilderlifecyclepolicy.DataAwsccImagebuilderLifecyclePolicy_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 dataawsccimagebuilderlifecyclepolicy.DataAwsccImagebuilderLifecyclePolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccimagebuilderlifecyclepolicy.DataAwsccImagebuilderLifecyclePolicy_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 dataawsccimagebuilderlifecyclepolicy.DataAwsccImagebuilderLifecyclePolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 &dataawsccimagebuilderlifecyclepolicy.DataAwsccImagebuilderLifecyclePolicyConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 &dataawsccimagebuilderlifecyclepolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetails {
 
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuild
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetailsAction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 &dataawsccimagebuilderlifecyclepolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetailsAction {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuild
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetailsActionIncludeResources.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 &dataawsccimagebuilderlifecyclepolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetailsActionIncludeResources {
 
@@ -881,7 +881,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuild
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetailsExclusionRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 &dataawsccimagebuilderlifecyclepolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetailsExclusionRules {
 
@@ -894,7 +894,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuild
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetailsExclusionRulesAmis.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 &dataawsccimagebuilderlifecyclepolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetailsExclusionRulesAmis {
 
@@ -907,7 +907,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuild
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetailsExclusionRulesAmisLastLaunched.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 &dataawsccimagebuilderlifecyclepolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetailsExclusionRulesAmisLastLaunched {
 
@@ -920,7 +920,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuild
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetailsFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 &dataawsccimagebuilderlifecyclepolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetailsFilter {
 
@@ -933,7 +933,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuild
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyResourceSelection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 &dataawsccimagebuilderlifecyclepolicy.DataAwsccImagebuilderLifecyclePolicyResourceSelection {
 
@@ -946,7 +946,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuild
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyResourceSelectionRecipes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 &dataawsccimagebuilderlifecyclepolicy.DataAwsccImagebuilderLifecyclePolicyResourceSelectionRecipes {
 
@@ -961,7 +961,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuild
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetailsActionIncludeResourcesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 dataawsccimagebuilderlifecyclepolicy.NewDataAwsccImagebuilderLifecyclePolicyPolicyDetailsActionIncludeResourcesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccImagebuilderLifecyclePolicyPolicyDetailsActionIncludeResourcesOutputReference
 ```
@@ -1243,7 +1243,7 @@ func InternalValue() DataAwsccImagebuilderLifecyclePolicyPolicyDetailsActionIncl
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetailsActionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 dataawsccimagebuilderlifecyclepolicy.NewDataAwsccImagebuilderLifecyclePolicyPolicyDetailsActionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccImagebuilderLifecyclePolicyPolicyDetailsActionOutputReference
 ```
@@ -1514,7 +1514,7 @@ func InternalValue() DataAwsccImagebuilderLifecyclePolicyPolicyDetailsAction
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetailsExclusionRulesAmisLastLaunchedOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 dataawsccimagebuilderlifecyclepolicy.NewDataAwsccImagebuilderLifecyclePolicyPolicyDetailsExclusionRulesAmisLastLaunchedOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccImagebuilderLifecyclePolicyPolicyDetailsExclusionRulesAmisLastLaunchedOutputReference
 ```
@@ -1785,7 +1785,7 @@ func InternalValue() DataAwsccImagebuilderLifecyclePolicyPolicyDetailsExclusionR
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetailsExclusionRulesAmisOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 dataawsccimagebuilderlifecyclepolicy.NewDataAwsccImagebuilderLifecyclePolicyPolicyDetailsExclusionRulesAmisOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccImagebuilderLifecyclePolicyPolicyDetailsExclusionRulesAmisOutputReference
 ```
@@ -2089,7 +2089,7 @@ func InternalValue() DataAwsccImagebuilderLifecyclePolicyPolicyDetailsExclusionR
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetailsExclusionRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 dataawsccimagebuilderlifecyclepolicy.NewDataAwsccImagebuilderLifecyclePolicyPolicyDetailsExclusionRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccImagebuilderLifecyclePolicyPolicyDetailsExclusionRulesOutputReference
 ```
@@ -2360,7 +2360,7 @@ func InternalValue() DataAwsccImagebuilderLifecyclePolicyPolicyDetailsExclusionR
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetailsFilterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 dataawsccimagebuilderlifecyclepolicy.NewDataAwsccImagebuilderLifecyclePolicyPolicyDetailsFilterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccImagebuilderLifecyclePolicyPolicyDetailsFilterOutputReference
 ```
@@ -2653,7 +2653,7 @@ func InternalValue() DataAwsccImagebuilderLifecyclePolicyPolicyDetailsFilter
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetailsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 dataawsccimagebuilderlifecyclepolicy.NewDataAwsccImagebuilderLifecyclePolicyPolicyDetailsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccImagebuilderLifecyclePolicyPolicyDetailsList
 ```
@@ -2802,7 +2802,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyPolicyDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 dataawsccimagebuilderlifecyclepolicy.NewDataAwsccImagebuilderLifecyclePolicyPolicyDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccImagebuilderLifecyclePolicyPolicyDetailsOutputReference
 ```
@@ -3102,7 +3102,7 @@ func InternalValue() DataAwsccImagebuilderLifecyclePolicyPolicyDetails
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyResourceSelectionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 dataawsccimagebuilderlifecyclepolicy.NewDataAwsccImagebuilderLifecyclePolicyResourceSelectionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccImagebuilderLifecyclePolicyResourceSelectionOutputReference
 ```
@@ -3373,7 +3373,7 @@ func InternalValue() DataAwsccImagebuilderLifecyclePolicyResourceSelection
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyResourceSelectionRecipesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 dataawsccimagebuilderlifecyclepolicy.NewDataAwsccImagebuilderLifecyclePolicyResourceSelectionRecipesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccImagebuilderLifecyclePolicyResourceSelectionRecipesList
 ```
@@ -3522,7 +3522,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicy.DataAwsccImagebuilderLifecyclePolicyResourceSelectionRecipesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicy"
 
 dataawsccimagebuilderlifecyclepolicy.NewDataAwsccImagebuilderLifecyclePolicyResourceSelectionRecipesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccImagebuilderLifecyclePolicyResourceSelectionRecipesOutputReference
 ```

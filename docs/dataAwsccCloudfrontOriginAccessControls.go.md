@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudfrontOriginAccessControls.DataAwsccCloudfrontOriginAccessControls.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontoriginaccesscontrols"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontoriginaccesscontrols"
 
 dataawscccloudfrontoriginaccesscontrols.NewDataAwsccCloudfrontOriginAccessControls(scope Construct, id *string, config DataAwsccCloudfrontOriginAccessControlsConfig) DataAwsccCloudfrontOriginAccessControls
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloudfrontOriginAccessControls.DataAwsccCloudfrontOriginAccessControls.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontoriginaccesscontrols"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontoriginaccesscontrols"
 
 dataawscccloudfrontoriginaccesscontrols.DataAwsccCloudfrontOriginAccessControls_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloudfrontOriginAccessControls.DataAwsccCloudfrontOriginAccessControls.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontoriginaccesscontrols"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontoriginaccesscontrols"
 
 dataawscccloudfrontoriginaccesscontrols.DataAwsccCloudfrontOriginAccessControls_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloudfrontoriginaccesscontrols.DataAwsccCloudfrontOriginAccessControls_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloudfrontOriginAccessControls.DataAwsccCloudfrontOriginAccessControls.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontoriginaccesscontrols"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontoriginaccesscontrols"
 
 dataawscccloudfrontoriginaccesscontrols.DataAwsccCloudfrontOriginAccessControls_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloudfrontoriginaccesscontrols.DataAwsccCloudfrontOriginAccessControls_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloudfrontOriginAccessControls.DataAwsccCloudfrontOriginAccessControls.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontoriginaccesscontrols"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontoriginaccesscontrols"
 
 dataawscccloudfrontoriginaccesscontrols.DataAwsccCloudfrontOriginAccessControls_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudfrontOriginAccessControls.DataAwsccCloudfrontOriginAccessControlsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontoriginaccesscontrols"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontoriginaccesscontrols"
 
 &dataawscccloudfrontoriginaccesscontrols.DataAwsccCloudfrontOriginAccessControlsConfig {
 	Connection: interface{},

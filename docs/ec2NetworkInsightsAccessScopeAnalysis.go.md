@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NetworkInsightsAccessScopeAnalysis.Ec2NetworkInsightsAccessScopeAnalysis.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinsightsaccessscopeanalysis"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinsightsaccessscopeanalysis"
 
 ec2networkinsightsaccessscopeanalysis.NewEc2NetworkInsightsAccessScopeAnalysis(scope Construct, id *string, config Ec2NetworkInsightsAccessScopeAnalysisConfig) Ec2NetworkInsightsAccessScopeAnalysis
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2NetworkInsightsAccessScopeAnalysis.Ec2NetworkInsightsAccessScopeAnalysis.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinsightsaccessscopeanalysis"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinsightsaccessscopeanalysis"
 
 ec2networkinsightsaccessscopeanalysis.Ec2NetworkInsightsAccessScopeAnalysis_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2NetworkInsightsAccessScopeAnalysis.Ec2NetworkInsightsAccessScopeAnalysis.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinsightsaccessscopeanalysis"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinsightsaccessscopeanalysis"
 
 ec2networkinsightsaccessscopeanalysis.Ec2NetworkInsightsAccessScopeAnalysis_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ ec2networkinsightsaccessscopeanalysis.Ec2NetworkInsightsAccessScopeAnalysis_IsTe
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2NetworkInsightsAccessScopeAnalysis.Ec2NetworkInsightsAccessScopeAnalysis.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinsightsaccessscopeanalysis"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinsightsaccessscopeanalysis"
 
 ec2networkinsightsaccessscopeanalysis.Ec2NetworkInsightsAccessScopeAnalysis_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ ec2networkinsightsaccessscopeanalysis.Ec2NetworkInsightsAccessScopeAnalysis_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2NetworkInsightsAccessScopeAnalysis.Ec2NetworkInsightsAccessScopeAnalysis.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinsightsaccessscopeanalysis"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinsightsaccessscopeanalysis"
 
 ec2networkinsightsaccessscopeanalysis.Ec2NetworkInsightsAccessScopeAnalysis_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -887,7 +887,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2NetworkInsightsAccessScopeAnalysis.Ec2NetworkInsightsAccessScopeAnalysisConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinsightsaccessscopeanalysis"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinsightsaccessscopeanalysis"
 
 &ec2networkinsightsaccessscopeanalysis.Ec2NetworkInsightsAccessScopeAnalysisConfig {
 	Connection: interface{},
@@ -1017,7 +1017,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2NetworkInsightsAccessScopeAnalysis.Ec2NetworkInsightsAccessScopeAnalysisTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinsightsaccessscopeanalysis"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinsightsaccessscopeanalysis"
 
 &ec2networkinsightsaccessscopeanalysis.Ec2NetworkInsightsAccessScopeAnalysisTags {
 	Key: *string,
@@ -1065,7 +1065,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NetworkInsightsAccessScopeAnalysis.Ec2NetworkInsightsAccessScopeAnalysisTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinsightsaccessscopeanalysis"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinsightsaccessscopeanalysis"
 
 ec2networkinsightsaccessscopeanalysis.NewEc2NetworkInsightsAccessScopeAnalysisTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2NetworkInsightsAccessScopeAnalysisTagsList
 ```
@@ -1225,7 +1225,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NetworkInsightsAccessScopeAnalysis.Ec2NetworkInsightsAccessScopeAnalysisTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinsightsaccessscopeanalysis"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinsightsaccessscopeanalysis"
 
 ec2networkinsightsaccessscopeanalysis.NewEc2NetworkInsightsAccessScopeAnalysisTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2NetworkInsightsAccessScopeAnalysisTagsOutputReference
 ```

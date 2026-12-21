@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInputs.DataAwsccMedialiveInputs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialiveinputs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialiveinputs"
 
 dataawsccmedialiveinputs.NewDataAwsccMedialiveInputs(scope Construct, id *string, config DataAwsccMedialiveInputsConfig) DataAwsccMedialiveInputs
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMedialiveInputs.DataAwsccMedialiveInputs.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialiveinputs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialiveinputs"
 
 dataawsccmedialiveinputs.DataAwsccMedialiveInputs_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMedialiveInputs.DataAwsccMedialiveInputs.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialiveinputs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialiveinputs"
 
 dataawsccmedialiveinputs.DataAwsccMedialiveInputs_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmedialiveinputs.DataAwsccMedialiveInputs_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMedialiveInputs.DataAwsccMedialiveInputs.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialiveinputs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialiveinputs"
 
 dataawsccmedialiveinputs.DataAwsccMedialiveInputs_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmedialiveinputs.DataAwsccMedialiveInputs_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMedialiveInputs.DataAwsccMedialiveInputs.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialiveinputs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialiveinputs"
 
 dataawsccmedialiveinputs.DataAwsccMedialiveInputs_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMedialiveInputs.DataAwsccMedialiveInputsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialiveinputs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialiveinputs"
 
 &dataawsccmedialiveinputs.DataAwsccMedialiveInputsConfig {
 	Connection: interface{},

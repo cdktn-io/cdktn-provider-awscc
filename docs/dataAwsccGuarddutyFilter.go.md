@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGuarddutyFilter.DataAwsccGuarddutyFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutyfilter"
 
 dataawsccguarddutyfilter.NewDataAwsccGuarddutyFilter(scope Construct, id *string, config DataAwsccGuarddutyFilterConfig) DataAwsccGuarddutyFilter
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGuarddutyFilter.DataAwsccGuarddutyFilter.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutyfilter"
 
 dataawsccguarddutyfilter.DataAwsccGuarddutyFilter_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGuarddutyFilter.DataAwsccGuarddutyFilter.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutyfilter"
 
 dataawsccguarddutyfilter.DataAwsccGuarddutyFilter_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccguarddutyfilter.DataAwsccGuarddutyFilter_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGuarddutyFilter.DataAwsccGuarddutyFilter.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutyfilter"
 
 dataawsccguarddutyfilter.DataAwsccGuarddutyFilter_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccguarddutyfilter.DataAwsccGuarddutyFilter_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGuarddutyFilter.DataAwsccGuarddutyFilter.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutyfilter"
 
 dataawsccguarddutyfilter.DataAwsccGuarddutyFilter_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGuarddutyFilter.DataAwsccGuarddutyFilterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutyfilter"
 
 &dataawsccguarddutyfilter.DataAwsccGuarddutyFilterConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGuarddutyFilter.DataAwsccGuarddutyFilterFindingCriteria.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutyfilter"
 
 &dataawsccguarddutyfilter.DataAwsccGuarddutyFilterFindingCriteria {
 
@@ -833,7 +833,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutyf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGuarddutyFilter.DataAwsccGuarddutyFilterFindingCriteriaCriterion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutyfilter"
 
 &dataawsccguarddutyfilter.DataAwsccGuarddutyFilterFindingCriteriaCriterion {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutyf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGuarddutyFilter.DataAwsccGuarddutyFilterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutyfilter"
 
 &dataawsccguarddutyfilter.DataAwsccGuarddutyFilterTags {
 
@@ -861,7 +861,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutyf
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGuarddutyFilter.DataAwsccGuarddutyFilterFindingCriteriaCriterionMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutyfilter"
 
 dataawsccguarddutyfilter.NewDataAwsccGuarddutyFilterFindingCriteriaCriterionMap(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGuarddutyFilterFindingCriteriaCriterionMap
 ```
@@ -997,7 +997,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGuarddutyFilter.DataAwsccGuarddutyFilterFindingCriteriaCriterionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutyfilter"
 
 dataawsccguarddutyfilter.NewDataAwsccGuarddutyFilterFindingCriteriaCriterionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectKey *string) DataAwsccGuarddutyFilterFindingCriteriaCriterionOutputReference
 ```
@@ -1409,7 +1409,7 @@ func InternalValue() DataAwsccGuarddutyFilterFindingCriteriaCriterion
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGuarddutyFilter.DataAwsccGuarddutyFilterFindingCriteriaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutyfilter"
 
 dataawsccguarddutyfilter.NewDataAwsccGuarddutyFilterFindingCriteriaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGuarddutyFilterFindingCriteriaOutputReference
 ```
@@ -1669,7 +1669,7 @@ func InternalValue() DataAwsccGuarddutyFilterFindingCriteria
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGuarddutyFilter.DataAwsccGuarddutyFilterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutyfilter"
 
 dataawsccguarddutyfilter.NewDataAwsccGuarddutyFilterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccGuarddutyFilterTagsList
 ```
@@ -1818,7 +1818,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGuarddutyFilter.DataAwsccGuarddutyFilterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutyfilter"
 
 dataawsccguarddutyfilter.NewDataAwsccGuarddutyFilterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccGuarddutyFilterTagsOutputReference
 ```

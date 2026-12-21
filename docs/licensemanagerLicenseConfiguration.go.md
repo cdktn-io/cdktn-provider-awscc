@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerLicenseConfiguration.LicensemanagerLicenseConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlicenseconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerlicenseconfiguration"
 
 licensemanagerlicenseconfiguration.NewLicensemanagerLicenseConfiguration(scope Construct, id *string, config LicensemanagerLicenseConfigurationConfig) LicensemanagerLicenseConfiguration
 ```
@@ -517,7 +517,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.licensemanagerLicenseConfiguration.LicensemanagerLicenseConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlicenseconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerlicenseconfiguration"
 
 licensemanagerlicenseconfiguration.LicensemanagerLicenseConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.licensemanagerLicenseConfiguration.LicensemanagerLicenseConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlicenseconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerlicenseconfiguration"
 
 licensemanagerlicenseconfiguration.LicensemanagerLicenseConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ licensemanagerlicenseconfiguration.LicensemanagerLicenseConfiguration_IsTerrafor
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.licensemanagerLicenseConfiguration.LicensemanagerLicenseConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlicenseconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerlicenseconfiguration"
 
 licensemanagerlicenseconfiguration.LicensemanagerLicenseConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ licensemanagerlicenseconfiguration.LicensemanagerLicenseConfiguration_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.licensemanagerLicenseConfiguration.LicensemanagerLicenseConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlicenseconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerlicenseconfiguration"
 
 licensemanagerlicenseconfiguration.LicensemanagerLicenseConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1081,7 +1081,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerLicenseConfiguration.LicensemanagerLicenseConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlicenseconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerlicenseconfiguration"
 
 &licensemanagerlicenseconfiguration.LicensemanagerLicenseConfigurationConfig {
 	Connection: interface{},
@@ -1343,7 +1343,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerLicenseConfiguration.LicensemanagerLicenseConfigurationProductInformationListProductInformationFilterListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlicenseconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerlicenseconfiguration"
 
 &licensemanagerlicenseconfiguration.LicensemanagerLicenseConfigurationProductInformationListProductInformationFilterListStruct {
 	ProductInformationFilterComparator: *string,
@@ -1409,7 +1409,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerLicenseConfiguration.LicensemanagerLicenseConfigurationProductInformationListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlicenseconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerlicenseconfiguration"
 
 &licensemanagerlicenseconfiguration.LicensemanagerLicenseConfigurationProductInformationListStruct {
 	ProductInformationFilterList: interface{},
@@ -1459,7 +1459,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerLicenseConfiguration.LicensemanagerLicenseConfigurationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlicenseconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerlicenseconfiguration"
 
 &licensemanagerlicenseconfiguration.LicensemanagerLicenseConfigurationTags {
 	Key: *string,
@@ -1507,7 +1507,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerLicenseConfiguration.LicensemanagerLicenseConfigurationProductInformationListProductInformationFilterListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlicenseconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerlicenseconfiguration"
 
 licensemanagerlicenseconfiguration.NewLicensemanagerLicenseConfigurationProductInformationListProductInformationFilterListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LicensemanagerLicenseConfigurationProductInformationListProductInformationFilterListStructList
 ```
@@ -1667,7 +1667,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerLicenseConfiguration.LicensemanagerLicenseConfigurationProductInformationListProductInformationFilterListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlicenseconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerlicenseconfiguration"
 
 licensemanagerlicenseconfiguration.NewLicensemanagerLicenseConfigurationProductInformationListProductInformationFilterListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LicensemanagerLicenseConfigurationProductInformationListProductInformationFilterListStructOutputReference
 ```
@@ -2021,7 +2021,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerLicenseConfiguration.LicensemanagerLicenseConfigurationProductInformationListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlicenseconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerlicenseconfiguration"
 
 licensemanagerlicenseconfiguration.NewLicensemanagerLicenseConfigurationProductInformationListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LicensemanagerLicenseConfigurationProductInformationListStructList
 ```
@@ -2181,7 +2181,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerLicenseConfiguration.LicensemanagerLicenseConfigurationProductInformationListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlicenseconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerlicenseconfiguration"
 
 licensemanagerlicenseconfiguration.NewLicensemanagerLicenseConfigurationProductInformationListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LicensemanagerLicenseConfigurationProductInformationListStructOutputReference
 ```
@@ -2519,7 +2519,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerLicenseConfiguration.LicensemanagerLicenseConfigurationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlicenseconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerlicenseconfiguration"
 
 licensemanagerlicenseconfiguration.NewLicensemanagerLicenseConfigurationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LicensemanagerLicenseConfigurationTagsList
 ```
@@ -2679,7 +2679,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerLicenseConfiguration.LicensemanagerLicenseConfigurationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlicenseconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerlicenseconfiguration"
 
 licensemanagerlicenseconfiguration.NewLicensemanagerLicenseConfigurationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LicensemanagerLicenseConfigurationTagsOutputReference
 ```

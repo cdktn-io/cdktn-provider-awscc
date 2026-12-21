@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 dataawsccglueconnection.NewDataAwsccGlueConnection(scope Construct, id *string, config DataAwsccGlueConnectionConfig) DataAwsccGlueConnection
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnection.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 dataawsccglueconnection.DataAwsccGlueConnection_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnection.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 dataawsccglueconnection.DataAwsccGlueConnection_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccglueconnection.DataAwsccGlueConnection_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnection.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 dataawsccglueconnection.DataAwsccGlueConnection_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccglueconnection.DataAwsccGlueConnection_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnection.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 dataawsccglueconnection.DataAwsccGlueConnection_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnectionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 &dataawsccglueconnection.DataAwsccGlueConnectionConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnectionConnectionInput.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 &dataawsccglueconnection.DataAwsccGlueConnectionConnectionInput {
 
@@ -800,7 +800,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnec
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnectionConnectionInputAuthenticationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 &dataawsccglueconnection.DataAwsccGlueConnectionConnectionInputAuthenticationConfiguration {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnec
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationBasicAuthenticationCredentials.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 &dataawsccglueconnection.DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationBasicAuthenticationCredentials {
 
@@ -826,7 +826,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnec
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOAuth2Properties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 &dataawsccglueconnection.DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOAuth2Properties {
 
@@ -839,7 +839,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnec
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 &dataawsccglueconnection.DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties {
 
@@ -852,7 +852,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnec
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 &dataawsccglueconnection.DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplication {
 
@@ -865,7 +865,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnec
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2Credentials.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 &dataawsccglueconnection.DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2Credentials {
 
@@ -878,7 +878,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnec
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnectionConnectionInputPhysicalConnectionRequirements.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 &dataawsccglueconnection.DataAwsccGlueConnectionConnectionInputPhysicalConnectionRequirements {
 
@@ -893,7 +893,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnec
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationBasicAuthenticationCredentialsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 dataawsccglueconnection.NewDataAwsccGlueConnectionConnectionInputAuthenticationConfigurationBasicAuthenticationCredentialsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationBasicAuthenticationCredentialsOutputReference
 ```
@@ -1164,7 +1164,7 @@ func InternalValue() DataAwsccGlueConnectionConnectionInputAuthenticationConfigu
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 dataawsccglueconnection.NewDataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesOutputReference
 ```
@@ -1435,7 +1435,7 @@ func InternalValue() DataAwsccGlueConnectionConnectionInputAuthenticationConfigu
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplicationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 dataawsccglueconnection.NewDataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplicationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplicationOutputReference
 ```
@@ -1706,7 +1706,7 @@ func InternalValue() DataAwsccGlueConnectionConnectionInputAuthenticationConfigu
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2CredentialsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 dataawsccglueconnection.NewDataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2CredentialsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2CredentialsOutputReference
 ```
@@ -1999,7 +1999,7 @@ func InternalValue() DataAwsccGlueConnectionConnectionInputAuthenticationConfigu
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 dataawsccglueconnection.NewDataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOutputReference
 ```
@@ -2314,7 +2314,7 @@ func InternalValue() DataAwsccGlueConnectionConnectionInputAuthenticationConfigu
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 dataawsccglueconnection.NewDataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueConnectionConnectionInputAuthenticationConfigurationOutputReference
 ```
@@ -2629,7 +2629,7 @@ func InternalValue() DataAwsccGlueConnectionConnectionInputAuthenticationConfigu
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnectionConnectionInputOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 dataawsccglueconnection.NewDataAwsccGlueConnectionConnectionInputOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueConnectionConnectionInputOutputReference
 ```
@@ -3010,7 +3010,7 @@ func InternalValue() DataAwsccGlueConnectionConnectionInput
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueConnection.DataAwsccGlueConnectionConnectionInputPhysicalConnectionRequirementsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueconnection"
 
 dataawsccglueconnection.NewDataAwsccGlueConnectionConnectionInputPhysicalConnectionRequirementsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueConnectionConnectionInputPhysicalConnectionRequirementsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeSchema.PersonalizeSchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizeschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizeschema"
 
 personalizeschema.NewPersonalizeSchema(scope Construct, id *string, config PersonalizeSchemaConfig) PersonalizeSchema
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.personalizeSchema.PersonalizeSchema.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizeschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizeschema"
 
 personalizeschema.PersonalizeSchema_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.personalizeSchema.PersonalizeSchema.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizeschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizeschema"
 
 personalizeschema.PersonalizeSchema_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ personalizeschema.PersonalizeSchema_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.personalizeSchema.PersonalizeSchema.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizeschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizeschema"
 
 personalizeschema.PersonalizeSchema_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ personalizeschema.PersonalizeSchema_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.personalizeSchema.PersonalizeSchema.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizeschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizeschema"
 
 personalizeschema.PersonalizeSchema_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -861,7 +861,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.personalizeSchema.PersonalizeSchemaConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizeschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizeschema"
 
 &personalizeschema.PersonalizeSchemaConfig {
 	Connection: interface{},
@@ -1027,7 +1027,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.personalizeSchema.PersonalizeSchemaTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizeschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizeschema"
 
 &personalizeschema.PersonalizeSchemaTags {
 	Key: *string,
@@ -1075,7 +1075,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeSchema.PersonalizeSchemaTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizeschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizeschema"
 
 personalizeschema.NewPersonalizeSchemaTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) PersonalizeSchemaTagsList
 ```
@@ -1235,7 +1235,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeSchema.PersonalizeSchemaTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizeschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizeschema"
 
 personalizeschema.NewPersonalizeSchemaTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) PersonalizeSchemaTagsOutputReference
 ```

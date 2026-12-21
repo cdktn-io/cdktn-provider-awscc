@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTrigger.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.NewCustomerprofilesEventTrigger(scope Construct, id *string, config CustomerprofilesEventTriggerConfig) CustomerprofilesEventTrigger
 ```
@@ -522,7 +522,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTrigger.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.CustomerprofilesEventTrigger_IsConstruct(x interface{}) *bool
 ```
@@ -554,7 +554,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTrigger.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.CustomerprofilesEventTrigger_IsTerraformElement(x interface{}) *bool
 ```
@@ -568,7 +568,7 @@ customerprofileseventtrigger.CustomerprofilesEventTrigger_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTrigger.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.CustomerprofilesEventTrigger_IsTerraformResource(x interface{}) *bool
 ```
@@ -582,7 +582,7 @@ customerprofileseventtrigger.CustomerprofilesEventTrigger_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTrigger.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.CustomerprofilesEventTrigger_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1042,7 +1042,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 &customerprofileseventtrigger.CustomerprofilesEventTriggerConfig {
 	Connection: interface{},
@@ -1057,8 +1057,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseve
 	EventTriggerName: *string,
 	ObjectTypeName: *string,
 	Description: *string,
-	EventTriggerLimits: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.customerprofilesEventTrigger.CustomerprofilesEventTriggerEventTriggerLimits,
-	IntentFilterDefinition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.customerprofilesEventTrigger.CustomerprofilesEventTriggerIntentFilterDefinition,
+	EventTriggerLimits: github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3.customerprofilesEventTrigger.CustomerprofilesEventTriggerEventTriggerLimits,
+	IntentFilterDefinition: github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3.customerprofilesEventTrigger.CustomerprofilesEventTriggerIntentFilterDefinition,
 	SegmentFilter: *string,
 	Tags: interface{},
 }
@@ -1288,7 +1288,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerEventTriggerConditions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 &customerprofileseventtrigger.CustomerprofilesEventTriggerEventTriggerConditions {
 	EventTriggerDimensions: interface{},
@@ -1338,7 +1338,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerEventTriggerConditionsEventTriggerDimensions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 &customerprofileseventtrigger.CustomerprofilesEventTriggerEventTriggerConditionsEventTriggerDimensions {
 	ObjectAttributes: interface{},
@@ -1372,7 +1372,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerEventTriggerConditionsEventTriggerDimensionsObjectAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 &customerprofileseventtrigger.CustomerprofilesEventTriggerEventTriggerConditionsEventTriggerDimensionsObjectAttributes {
 	ComparisonOperator: *string,
@@ -1454,7 +1454,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerEventTriggerLimits.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 &customerprofileseventtrigger.CustomerprofilesEventTriggerEventTriggerLimits {
 	EventExpiration: *f64,
@@ -1504,7 +1504,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerEventTriggerLimitsPeriods.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 &customerprofileseventtrigger.CustomerprofilesEventTriggerEventTriggerLimitsPeriods {
 	MaxInvocationsPerProfile: *f64,
@@ -1588,7 +1588,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerIntentFilterDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 &customerprofileseventtrigger.CustomerprofilesEventTriggerIntentFilterDefinition {
 	Groups: interface{},
@@ -1638,7 +1638,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerIntentFilterDefinitionGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 &customerprofileseventtrigger.CustomerprofilesEventTriggerIntentFilterDefinitionGroups {
 	Conditions: interface{},
@@ -1688,11 +1688,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerIntentFilterDefinitionGroupsConditions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 &customerprofileseventtrigger.CustomerprofilesEventTriggerIntentFilterDefinitionGroupsConditions {
 	ComparisonOperator: *string,
-	Intent: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.customerprofilesEventTrigger.CustomerprofilesEventTriggerIntentFilterDefinitionGroupsConditionsIntent,
+	Intent: github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3.customerprofilesEventTrigger.CustomerprofilesEventTriggerIntentFilterDefinitionGroupsConditionsIntent,
 	Values: *[]*string,
 }
 ```
@@ -1754,7 +1754,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerIntentFilterDefinitionGroupsConditionsIntent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 &customerprofileseventtrigger.CustomerprofilesEventTriggerIntentFilterDefinitionGroupsConditionsIntent {
 	IntentDomain: *string,
@@ -1804,7 +1804,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 &customerprofileseventtrigger.CustomerprofilesEventTriggerTags {
 	Key: *string,
@@ -1860,7 +1860,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerEventTriggerConditionsEventTriggerDimensionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.NewCustomerprofilesEventTriggerEventTriggerConditionsEventTriggerDimensionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CustomerprofilesEventTriggerEventTriggerConditionsEventTriggerDimensionsList
 ```
@@ -2020,7 +2020,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerEventTriggerConditionsEventTriggerDimensionsObjectAttributesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.NewCustomerprofilesEventTriggerEventTriggerConditionsEventTriggerDimensionsObjectAttributesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CustomerprofilesEventTriggerEventTriggerConditionsEventTriggerDimensionsObjectAttributesList
 ```
@@ -2180,7 +2180,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerEventTriggerConditionsEventTriggerDimensionsObjectAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.NewCustomerprofilesEventTriggerEventTriggerConditionsEventTriggerDimensionsObjectAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CustomerprofilesEventTriggerEventTriggerConditionsEventTriggerDimensionsObjectAttributesOutputReference
 ```
@@ -2549,7 +2549,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerEventTriggerConditionsEventTriggerDimensionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.NewCustomerprofilesEventTriggerEventTriggerConditionsEventTriggerDimensionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CustomerprofilesEventTriggerEventTriggerConditionsEventTriggerDimensionsOutputReference
 ```
@@ -2851,7 +2851,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerEventTriggerConditionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.NewCustomerprofilesEventTriggerEventTriggerConditionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CustomerprofilesEventTriggerEventTriggerConditionsList
 ```
@@ -3011,7 +3011,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerEventTriggerConditionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.NewCustomerprofilesEventTriggerEventTriggerConditionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CustomerprofilesEventTriggerEventTriggerConditionsOutputReference
 ```
@@ -3335,7 +3335,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerEventTriggerLimitsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.NewCustomerprofilesEventTriggerEventTriggerLimitsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CustomerprofilesEventTriggerEventTriggerLimitsOutputReference
 ```
@@ -3655,7 +3655,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerEventTriggerLimitsPeriodsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.NewCustomerprofilesEventTriggerEventTriggerLimitsPeriodsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CustomerprofilesEventTriggerEventTriggerLimitsPeriodsList
 ```
@@ -3815,7 +3815,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerEventTriggerLimitsPeriodsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.NewCustomerprofilesEventTriggerEventTriggerLimitsPeriodsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CustomerprofilesEventTriggerEventTriggerLimitsPeriodsOutputReference
 ```
@@ -4198,7 +4198,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerIntentFilterDefinitionGroupsConditionsIntentOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.NewCustomerprofilesEventTriggerIntentFilterDefinitionGroupsConditionsIntentOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CustomerprofilesEventTriggerIntentFilterDefinitionGroupsConditionsIntentOutputReference
 ```
@@ -4505,7 +4505,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerIntentFilterDefinitionGroupsConditionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.NewCustomerprofilesEventTriggerIntentFilterDefinitionGroupsConditionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CustomerprofilesEventTriggerIntentFilterDefinitionGroupsConditionsList
 ```
@@ -4665,7 +4665,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerIntentFilterDefinitionGroupsConditionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.NewCustomerprofilesEventTriggerIntentFilterDefinitionGroupsConditionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CustomerprofilesEventTriggerIntentFilterDefinitionGroupsConditionsOutputReference
 ```
@@ -5032,7 +5032,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerIntentFilterDefinitionGroupsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.NewCustomerprofilesEventTriggerIntentFilterDefinitionGroupsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CustomerprofilesEventTriggerIntentFilterDefinitionGroupsList
 ```
@@ -5192,7 +5192,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerIntentFilterDefinitionGroupsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.NewCustomerprofilesEventTriggerIntentFilterDefinitionGroupsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CustomerprofilesEventTriggerIntentFilterDefinitionGroupsOutputReference
 ```
@@ -5530,7 +5530,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerIntentFilterDefinitionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.NewCustomerprofilesEventTriggerIntentFilterDefinitionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CustomerprofilesEventTriggerIntentFilterDefinitionOutputReference
 ```
@@ -5850,7 +5850,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.NewCustomerprofilesEventTriggerTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CustomerprofilesEventTriggerTagsList
 ```
@@ -6010,7 +6010,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesEventTrigger.CustomerprofilesEventTriggerTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofileseventtrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofileseventtrigger"
 
 customerprofileseventtrigger.NewCustomerprofilesEventTriggerTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CustomerprofilesEventTriggerTagsOutputReference
 ```

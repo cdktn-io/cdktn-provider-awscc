@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucket.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 s3expressdirectorybucket.NewS3ExpressDirectoryBucket(scope Construct, id *string, config S3ExpressDirectoryBucketConfig) S3ExpressDirectoryBucket
 ```
@@ -542,7 +542,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucket.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 s3expressdirectorybucket.S3ExpressDirectoryBucket_IsConstruct(x interface{}) *bool
 ```
@@ -574,7 +574,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucket.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 s3expressdirectorybucket.S3ExpressDirectoryBucket_IsTerraformElement(x interface{}) *bool
 ```
@@ -588,7 +588,7 @@ s3expressdirectorybucket.S3ExpressDirectoryBucket_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucket.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 s3expressdirectorybucket.S3ExpressDirectoryBucket_IsTerraformResource(x interface{}) *bool
 ```
@@ -602,7 +602,7 @@ s3expressdirectorybucket.S3ExpressDirectoryBucket_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucket.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 s3expressdirectorybucket.S3ExpressDirectoryBucket_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1040,7 +1040,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketBucketEncryption.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 &s3expressdirectorybucket.S3ExpressDirectoryBucketBucketEncryption {
 	ServerSideEncryptionConfiguration: interface{},
@@ -1074,11 +1074,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketBucketEncryptionServerSideEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 &s3expressdirectorybucket.S3ExpressDirectoryBucketBucketEncryptionServerSideEncryptionConfiguration {
 	BucketKeyEnabled: interface{},
-	ServerSideEncryptionByDefault: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefault,
+	ServerSideEncryptionByDefault: github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefault,
 }
 ```
 
@@ -1128,7 +1128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefault.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 &s3expressdirectorybucket.S3ExpressDirectoryBucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefault {
 	KmsMasterKeyId: *string,
@@ -1178,7 +1178,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 &s3expressdirectorybucket.S3ExpressDirectoryBucketConfig {
 	Connection: interface{},
@@ -1190,10 +1190,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectoryb
 	Provisioners: *[]interface{},
 	DataRedundancy: *string,
 	LocationName: *string,
-	BucketEncryption: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketBucketEncryption,
+	BucketEncryption: github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketBucketEncryption,
 	BucketName: *string,
 	InventoryConfigurations: interface{},
-	LifecycleConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketLifecycleConfiguration,
+	LifecycleConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketLifecycleConfiguration,
 	MetricsConfigurations: interface{},
 	Tags: interface{},
 }
@@ -1410,10 +1410,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketInventoryConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 &s3expressdirectorybucket.S3ExpressDirectoryBucketInventoryConfigurations {
-	Destination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketInventoryConfigurationsDestination,
+	Destination: github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketInventoryConfigurationsDestination,
 	Enabled: interface{},
 	Id: *string,
 	IncludedObjectVersions: *string,
@@ -1543,7 +1543,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketInventoryConfigurationsDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 &s3expressdirectorybucket.S3ExpressDirectoryBucketInventoryConfigurationsDestination {
 	BucketAccountId: *string,
@@ -1625,7 +1625,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketLifecycleConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 &s3expressdirectorybucket.S3ExpressDirectoryBucketLifecycleConfiguration {
 	Rules: interface{},
@@ -1659,10 +1659,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketLifecycleConfigurationRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 &s3expressdirectorybucket.S3ExpressDirectoryBucketLifecycleConfigurationRules {
-	AbortIncompleteMultipartUpload: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketLifecycleConfigurationRulesAbortIncompleteMultipartUpload,
+	AbortIncompleteMultipartUpload: github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketLifecycleConfigurationRulesAbortIncompleteMultipartUpload,
 	ExpirationInDays: *f64,
 	Id: *string,
 	ObjectSizeGreaterThan: *string,
@@ -1780,7 +1780,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketLifecycleConfigurationRulesAbortIncompleteMultipartUpload.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 &s3expressdirectorybucket.S3ExpressDirectoryBucketLifecycleConfigurationRulesAbortIncompleteMultipartUpload {
 	DaysAfterInitiation: *f64,
@@ -1814,7 +1814,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketMetricsConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 &s3expressdirectorybucket.S3ExpressDirectoryBucketMetricsConfigurations {
 	AccessPointArn: *string,
@@ -1883,7 +1883,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 &s3expressdirectorybucket.S3ExpressDirectoryBucketTags {
 	Key: *string,
@@ -1931,7 +1931,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketBucketEncryptionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 s3expressdirectorybucket.NewS3ExpressDirectoryBucketBucketEncryptionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3ExpressDirectoryBucketBucketEncryptionOutputReference
 ```
@@ -2222,7 +2222,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketBucketEncryptionServerSideEncryptionConfigurationList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 s3expressdirectorybucket.NewS3ExpressDirectoryBucketBucketEncryptionServerSideEncryptionConfigurationList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3ExpressDirectoryBucketBucketEncryptionServerSideEncryptionConfigurationList
 ```
@@ -2382,7 +2382,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketBucketEncryptionServerSideEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 s3expressdirectorybucket.NewS3ExpressDirectoryBucketBucketEncryptionServerSideEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3ExpressDirectoryBucketBucketEncryptionServerSideEncryptionConfigurationOutputReference
 ```
@@ -2720,7 +2720,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefaultOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 s3expressdirectorybucket.NewS3ExpressDirectoryBucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefaultOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3ExpressDirectoryBucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefaultOutputReference
 ```
@@ -3027,7 +3027,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketInventoryConfigurationsDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 s3expressdirectorybucket.NewS3ExpressDirectoryBucketInventoryConfigurationsDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3ExpressDirectoryBucketInventoryConfigurationsDestinationOutputReference
 ```
@@ -3392,7 +3392,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketInventoryConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 s3expressdirectorybucket.NewS3ExpressDirectoryBucketInventoryConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3ExpressDirectoryBucketInventoryConfigurationsList
 ```
@@ -3552,7 +3552,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketInventoryConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 s3expressdirectorybucket.NewS3ExpressDirectoryBucketInventoryConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3ExpressDirectoryBucketInventoryConfigurationsOutputReference
 ```
@@ -4035,7 +4035,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketLifecycleConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 s3expressdirectorybucket.NewS3ExpressDirectoryBucketLifecycleConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3ExpressDirectoryBucketLifecycleConfigurationOutputReference
 ```
@@ -4326,7 +4326,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketLifecycleConfigurationRulesAbortIncompleteMultipartUploadOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 s3expressdirectorybucket.NewS3ExpressDirectoryBucketLifecycleConfigurationRulesAbortIncompleteMultipartUploadOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3ExpressDirectoryBucketLifecycleConfigurationRulesAbortIncompleteMultipartUploadOutputReference
 ```
@@ -4604,7 +4604,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketLifecycleConfigurationRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 s3expressdirectorybucket.NewS3ExpressDirectoryBucketLifecycleConfigurationRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3ExpressDirectoryBucketLifecycleConfigurationRulesList
 ```
@@ -4764,7 +4764,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketLifecycleConfigurationRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 s3expressdirectorybucket.NewS3ExpressDirectoryBucketLifecycleConfigurationRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3ExpressDirectoryBucketLifecycleConfigurationRulesOutputReference
 ```
@@ -5247,7 +5247,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketMetricsConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 s3expressdirectorybucket.NewS3ExpressDirectoryBucketMetricsConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3ExpressDirectoryBucketMetricsConfigurationsList
 ```
@@ -5407,7 +5407,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketMetricsConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 s3expressdirectorybucket.NewS3ExpressDirectoryBucketMetricsConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3ExpressDirectoryBucketMetricsConfigurationsOutputReference
 ```
@@ -5761,7 +5761,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 s3expressdirectorybucket.NewS3ExpressDirectoryBucketTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3ExpressDirectoryBucketTagsList
 ```
@@ -5921,7 +5921,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressDirectoryBucket.S3ExpressDirectoryBucketTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressdirectorybucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressdirectorybucket"
 
 s3expressdirectorybucket.NewS3ExpressDirectoryBucketTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3ExpressDirectoryBucketTagsOutputReference
 ```

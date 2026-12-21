@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodebuildSourceCredentials.DataAwsccCodebuildSourceCredentials.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildsourcecredentials"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildsourcecredentials"
 
 dataawscccodebuildsourcecredentials.NewDataAwsccCodebuildSourceCredentials(scope Construct, id *string, config DataAwsccCodebuildSourceCredentialsConfig) DataAwsccCodebuildSourceCredentials
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCodebuildSourceCredentials.DataAwsccCodebuildSourceCredentials.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildsourcecredentials"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildsourcecredentials"
 
 dataawscccodebuildsourcecredentials.DataAwsccCodebuildSourceCredentials_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCodebuildSourceCredentials.DataAwsccCodebuildSourceCredentials.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildsourcecredentials"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildsourcecredentials"
 
 dataawscccodebuildsourcecredentials.DataAwsccCodebuildSourceCredentials_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccodebuildsourcecredentials.DataAwsccCodebuildSourceCredentials_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCodebuildSourceCredentials.DataAwsccCodebuildSourceCredentials.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildsourcecredentials"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildsourcecredentials"
 
 dataawscccodebuildsourcecredentials.DataAwsccCodebuildSourceCredentials_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccodebuildsourcecredentials.DataAwsccCodebuildSourceCredentials_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCodebuildSourceCredentials.DataAwsccCodebuildSourceCredentials.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildsourcecredentials"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildsourcecredentials"
 
 dataawscccodebuildsourcecredentials.DataAwsccCodebuildSourceCredentials_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodebuildSourceCredentials.DataAwsccCodebuildSourceCredentialsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildsourcecredentials"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildsourcecredentials"
 
 &dataawscccodebuildsourcecredentials.DataAwsccCodebuildSourceCredentialsConfig {
 	Connection: interface{},

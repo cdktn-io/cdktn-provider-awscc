@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appfabricAppAuthorization.AppfabricAppAuthorization.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappauthorization"
 
 appfabricappauthorization.NewAppfabricAppAuthorization(scope Construct, id *string, config AppfabricAppAuthorizationConfig) AppfabricAppAuthorization
 ```
@@ -488,7 +488,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.appfabricAppAuthorization.AppfabricAppAuthorization.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappauthorization"
 
 appfabricappauthorization.AppfabricAppAuthorization_IsConstruct(x interface{}) *bool
 ```
@@ -520,7 +520,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.appfabricAppAuthorization.AppfabricAppAuthorization.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappauthorization"
 
 appfabricappauthorization.AppfabricAppAuthorization_IsTerraformElement(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ appfabricappauthorization.AppfabricAppAuthorization_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.appfabricAppAuthorization.AppfabricAppAuthorization.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappauthorization"
 
 appfabricappauthorization.AppfabricAppAuthorization_IsTerraformResource(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ appfabricappauthorization.AppfabricAppAuthorization_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.appfabricAppAuthorization.AppfabricAppAuthorization.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappauthorization"
 
 appfabricappauthorization.AppfabricAppAuthorization_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -997,7 +997,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appfabricAppAuthorization.AppfabricAppAuthorizationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappauthorization"
 
 &appfabricappauthorization.AppfabricAppAuthorizationConfig {
 	Connection: interface{},
@@ -1010,8 +1010,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappauthori
 	App: *string,
 	AppBundleIdentifier: *string,
 	AuthType: *string,
-	Tenant: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appfabricAppAuthorization.AppfabricAppAuthorizationTenant,
-	Credential: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appfabricAppAuthorization.AppfabricAppAuthorizationCredential,
+	Tenant: github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3.appfabricAppAuthorization.AppfabricAppAuthorizationTenant,
+	Credential: github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3.appfabricAppAuthorization.AppfabricAppAuthorizationCredential,
 	Tags: interface{},
 }
 ```
@@ -1195,11 +1195,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appfabricAppAuthorization.AppfabricAppAuthorizationCredential.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappauthorization"
 
 &appfabricappauthorization.AppfabricAppAuthorizationCredential {
-	ApiKeyCredential: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appfabricAppAuthorization.AppfabricAppAuthorizationCredentialApiKeyCredential,
-	Oauth2Credential: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appfabricAppAuthorization.AppfabricAppAuthorizationCredentialOauth2Credential,
+	ApiKeyCredential: github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3.appfabricAppAuthorization.AppfabricAppAuthorizationCredentialApiKeyCredential,
+	Oauth2Credential: github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3.appfabricAppAuthorization.AppfabricAppAuthorizationCredentialOauth2Credential,
 }
 ```
 
@@ -1245,7 +1245,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appfabricAppAuthorization.AppfabricAppAuthorizationCredentialApiKeyCredential.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappauthorization"
 
 &appfabricappauthorization.AppfabricAppAuthorizationCredentialApiKeyCredential {
 	ApiKey: *string,
@@ -1279,7 +1279,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appfabricAppAuthorization.AppfabricAppAuthorizationCredentialOauth2Credential.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappauthorization"
 
 &appfabricappauthorization.AppfabricAppAuthorizationCredentialOauth2Credential {
 	ClientId: *string,
@@ -1329,7 +1329,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appfabricAppAuthorization.AppfabricAppAuthorizationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappauthorization"
 
 &appfabricappauthorization.AppfabricAppAuthorizationTags {
 	Key: *string,
@@ -1379,7 +1379,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appfabricAppAuthorization.AppfabricAppAuthorizationTenant.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappauthorization"
 
 &appfabricappauthorization.AppfabricAppAuthorizationTenant {
 	TenantDisplayName: *string,
@@ -1431,7 +1431,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appfabricAppAuthorization.AppfabricAppAuthorizationCredentialApiKeyCredentialOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappauthorization"
 
 appfabricappauthorization.NewAppfabricAppAuthorizationCredentialApiKeyCredentialOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppfabricAppAuthorizationCredentialApiKeyCredentialOutputReference
 ```
@@ -1709,7 +1709,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appfabricAppAuthorization.AppfabricAppAuthorizationCredentialOauth2CredentialOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappauthorization"
 
 appfabricappauthorization.NewAppfabricAppAuthorizationCredentialOauth2CredentialOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppfabricAppAuthorizationCredentialOauth2CredentialOutputReference
 ```
@@ -2016,7 +2016,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appfabricAppAuthorization.AppfabricAppAuthorizationCredentialOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappauthorization"
 
 appfabricappauthorization.NewAppfabricAppAuthorizationCredentialOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppfabricAppAuthorizationCredentialOutputReference
 ```
@@ -2349,7 +2349,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appfabricAppAuthorization.AppfabricAppAuthorizationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappauthorization"
 
 appfabricappauthorization.NewAppfabricAppAuthorizationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AppfabricAppAuthorizationTagsList
 ```
@@ -2509,7 +2509,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appfabricAppAuthorization.AppfabricAppAuthorizationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappauthorization"
 
 appfabricappauthorization.NewAppfabricAppAuthorizationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AppfabricAppAuthorizationTagsOutputReference
 ```
@@ -2834,7 +2834,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appfabricAppAuthorization.AppfabricAppAuthorizationTenantOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appfabricappauthorization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appfabric/v3/appfabricappauthorization"
 
 appfabricappauthorization.NewAppfabricAppAuthorizationTenantOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppfabricAppAuthorizationTenantOutputReference
 ```

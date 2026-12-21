@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicediscoveryService.DataAwsccServicediscoveryService.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryservice"
 
 dataawsccservicediscoveryservice.NewDataAwsccServicediscoveryService(scope Construct, id *string, config DataAwsccServicediscoveryServiceConfig) DataAwsccServicediscoveryService
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccServicediscoveryService.DataAwsccServicediscoveryService.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryservice"
 
 dataawsccservicediscoveryservice.DataAwsccServicediscoveryService_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccServicediscoveryService.DataAwsccServicediscoveryService.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryservice"
 
 dataawsccservicediscoveryservice.DataAwsccServicediscoveryService_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccservicediscoveryservice.DataAwsccServicediscoveryService_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccServicediscoveryService.DataAwsccServicediscoveryService.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryservice"
 
 dataawsccservicediscoveryservice.DataAwsccServicediscoveryService_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccservicediscoveryservice.DataAwsccServicediscoveryService_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccServicediscoveryService.DataAwsccServicediscoveryService.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryservice"
 
 dataawsccservicediscoveryservice.DataAwsccServicediscoveryService_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicediscoveryService.DataAwsccServicediscoveryServiceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryservice"
 
 &dataawsccservicediscoveryservice.DataAwsccServicediscoveryServiceConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicediscoveryService.DataAwsccServicediscoveryServiceDnsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryservice"
 
 &dataawsccservicediscoveryservice.DataAwsccServicediscoveryServiceDnsConfig {
 
@@ -877,7 +877,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicedis
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicediscoveryService.DataAwsccServicediscoveryServiceDnsConfigDnsRecords.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryservice"
 
 &dataawsccservicediscoveryservice.DataAwsccServicediscoveryServiceDnsConfigDnsRecords {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicedis
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicediscoveryService.DataAwsccServicediscoveryServiceHealthCheckConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryservice"
 
 &dataawsccservicediscoveryservice.DataAwsccServicediscoveryServiceHealthCheckConfig {
 
@@ -903,7 +903,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicedis
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicediscoveryService.DataAwsccServicediscoveryServiceHealthCheckCustomConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryservice"
 
 &dataawsccservicediscoveryservice.DataAwsccServicediscoveryServiceHealthCheckCustomConfig {
 
@@ -916,7 +916,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicedis
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicediscoveryService.DataAwsccServicediscoveryServiceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryservice"
 
 &dataawsccservicediscoveryservice.DataAwsccServicediscoveryServiceTags {
 
@@ -931,7 +931,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicedis
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicediscoveryService.DataAwsccServicediscoveryServiceDnsConfigDnsRecordsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryservice"
 
 dataawsccservicediscoveryservice.NewDataAwsccServicediscoveryServiceDnsConfigDnsRecordsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccServicediscoveryServiceDnsConfigDnsRecordsList
 ```
@@ -1080,7 +1080,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicediscoveryService.DataAwsccServicediscoveryServiceDnsConfigDnsRecordsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryservice"
 
 dataawsccservicediscoveryservice.NewDataAwsccServicediscoveryServiceDnsConfigDnsRecordsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccServicediscoveryServiceDnsConfigDnsRecordsOutputReference
 ```
@@ -1369,7 +1369,7 @@ func InternalValue() DataAwsccServicediscoveryServiceDnsConfigDnsRecords
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicediscoveryService.DataAwsccServicediscoveryServiceDnsConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryservice"
 
 dataawsccservicediscoveryservice.NewDataAwsccServicediscoveryServiceDnsConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccServicediscoveryServiceDnsConfigOutputReference
 ```
@@ -1651,7 +1651,7 @@ func InternalValue() DataAwsccServicediscoveryServiceDnsConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicediscoveryService.DataAwsccServicediscoveryServiceHealthCheckConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryservice"
 
 dataawsccservicediscoveryservice.NewDataAwsccServicediscoveryServiceHealthCheckConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccServicediscoveryServiceHealthCheckConfigOutputReference
 ```
@@ -1933,7 +1933,7 @@ func InternalValue() DataAwsccServicediscoveryServiceHealthCheckConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicediscoveryService.DataAwsccServicediscoveryServiceHealthCheckCustomConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryservice"
 
 dataawsccservicediscoveryservice.NewDataAwsccServicediscoveryServiceHealthCheckCustomConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccServicediscoveryServiceHealthCheckCustomConfigOutputReference
 ```
@@ -2193,7 +2193,7 @@ func InternalValue() DataAwsccServicediscoveryServiceHealthCheckCustomConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicediscoveryService.DataAwsccServicediscoveryServiceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryservice"
 
 dataawsccservicediscoveryservice.NewDataAwsccServicediscoveryServiceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccServicediscoveryServiceTagsList
 ```
@@ -2342,7 +2342,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicediscoveryService.DataAwsccServicediscoveryServiceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryservice"
 
 dataawsccservicediscoveryservice.NewDataAwsccServicediscoveryServiceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccServicediscoveryServiceTagsOutputReference
 ```

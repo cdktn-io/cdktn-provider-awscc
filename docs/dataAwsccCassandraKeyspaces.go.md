@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCassandraKeyspaces.DataAwsccCassandraKeyspaces.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandrakeyspaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandrakeyspaces"
 
 dataawscccassandrakeyspaces.NewDataAwsccCassandraKeyspaces(scope Construct, id *string, config DataAwsccCassandraKeyspacesConfig) DataAwsccCassandraKeyspaces
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCassandraKeyspaces.DataAwsccCassandraKeyspaces.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandrakeyspaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandrakeyspaces"
 
 dataawscccassandrakeyspaces.DataAwsccCassandraKeyspaces_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCassandraKeyspaces.DataAwsccCassandraKeyspaces.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandrakeyspaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandrakeyspaces"
 
 dataawscccassandrakeyspaces.DataAwsccCassandraKeyspaces_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccassandrakeyspaces.DataAwsccCassandraKeyspaces_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCassandraKeyspaces.DataAwsccCassandraKeyspaces.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandrakeyspaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandrakeyspaces"
 
 dataawscccassandrakeyspaces.DataAwsccCassandraKeyspaces_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccassandrakeyspaces.DataAwsccCassandraKeyspaces_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCassandraKeyspaces.DataAwsccCassandraKeyspaces.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandrakeyspaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandrakeyspaces"
 
 dataawscccassandrakeyspaces.DataAwsccCassandraKeyspaces_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCassandraKeyspaces.DataAwsccCassandraKeyspacesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandrakeyspaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandrakeyspaces"
 
 &dataawscccassandrakeyspaces.DataAwsccCassandraKeyspacesConfig {
 	Connection: interface{},

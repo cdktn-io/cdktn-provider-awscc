@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudfrontCloudfrontOriginAccessIdentity.CloudfrontCloudfrontOriginAccessIdentity.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontcloudfrontoriginaccessidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontcloudfrontoriginaccessidentity"
 
 cloudfrontcloudfrontoriginaccessidentity.NewCloudfrontCloudfrontOriginAccessIdentity(scope Construct, id *string, config CloudfrontCloudfrontOriginAccessIdentityConfig) CloudfrontCloudfrontOriginAccessIdentity
 ```
@@ -448,7 +448,7 @@ func PutCloudfrontOriginAccessIdentityConfig(value CloudfrontCloudfrontOriginAcc
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cloudfrontCloudfrontOriginAccessIdentity.CloudfrontCloudfrontOriginAccessIdentity.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontcloudfrontoriginaccessidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontcloudfrontoriginaccessidentity"
 
 cloudfrontcloudfrontoriginaccessidentity.CloudfrontCloudfrontOriginAccessIdentity_IsConstruct(x interface{}) *bool
 ```
@@ -480,7 +480,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cloudfrontCloudfrontOriginAccessIdentity.CloudfrontCloudfrontOriginAccessIdentity.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontcloudfrontoriginaccessidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontcloudfrontoriginaccessidentity"
 
 cloudfrontcloudfrontoriginaccessidentity.CloudfrontCloudfrontOriginAccessIdentity_IsTerraformElement(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ cloudfrontcloudfrontoriginaccessidentity.CloudfrontCloudfrontOriginAccessIdentit
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cloudfrontCloudfrontOriginAccessIdentity.CloudfrontCloudfrontOriginAccessIdentity.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontcloudfrontoriginaccessidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontcloudfrontoriginaccessidentity"
 
 cloudfrontcloudfrontoriginaccessidentity.CloudfrontCloudfrontOriginAccessIdentity_IsTerraformResource(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ cloudfrontcloudfrontoriginaccessidentity.CloudfrontCloudfrontOriginAccessIdentit
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cloudfrontCloudfrontOriginAccessIdentity.CloudfrontCloudfrontOriginAccessIdentity.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontcloudfrontoriginaccessidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontcloudfrontoriginaccessidentity"
 
 cloudfrontcloudfrontoriginaccessidentity.CloudfrontCloudfrontOriginAccessIdentity_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -792,7 +792,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudfrontCloudfrontOriginAccessIdentity.CloudfrontCloudfrontOriginAccessIdentityCloudfrontOriginAccessIdentityConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontcloudfrontoriginaccessidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontcloudfrontoriginaccessidentity"
 
 &cloudfrontcloudfrontoriginaccessidentity.CloudfrontCloudfrontOriginAccessIdentityCloudfrontOriginAccessIdentityConfig {
 	Comment: *string,
@@ -826,7 +826,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudfrontCloudfrontOriginAccessIdentity.CloudfrontCloudfrontOriginAccessIdentityConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontcloudfrontoriginaccessidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontcloudfrontoriginaccessidentity"
 
 &cloudfrontcloudfrontoriginaccessidentity.CloudfrontCloudfrontOriginAccessIdentityConfig {
 	Connection: interface{},
@@ -836,7 +836,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontcloudfron
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	CloudfrontOriginAccessIdentityConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudfrontCloudfrontOriginAccessIdentity.CloudfrontCloudfrontOriginAccessIdentityCloudfrontOriginAccessIdentityConfig,
+	CloudfrontOriginAccessIdentityConfig: github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3.cloudfrontCloudfrontOriginAccessIdentity.CloudfrontCloudfrontOriginAccessIdentityCloudfrontOriginAccessIdentityConfig,
 }
 ```
 
@@ -946,7 +946,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudfrontCloudfrontOriginAccessIdentity.CloudfrontCloudfrontOriginAccessIdentityCloudfrontOriginAccessIdentityConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontcloudfrontoriginaccessidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontcloudfrontoriginaccessidentity"
 
 cloudfrontcloudfrontoriginaccessidentity.NewCloudfrontCloudfrontOriginAccessIdentityCloudfrontOriginAccessIdentityConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudfrontCloudfrontOriginAccessIdentityCloudfrontOriginAccessIdentityConfigOutputReference
 ```

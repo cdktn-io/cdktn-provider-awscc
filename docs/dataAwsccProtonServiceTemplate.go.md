@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccProtonServiceTemplate.DataAwsccProtonServiceTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccprotonservicetemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/proton/v3/dataawsccprotonservicetemplate"
 
 dataawsccprotonservicetemplate.NewDataAwsccProtonServiceTemplate(scope Construct, id *string, config DataAwsccProtonServiceTemplateConfig) DataAwsccProtonServiceTemplate
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccProtonServiceTemplate.DataAwsccProtonServiceTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccprotonservicetemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/proton/v3/dataawsccprotonservicetemplate"
 
 dataawsccprotonservicetemplate.DataAwsccProtonServiceTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccProtonServiceTemplate.DataAwsccProtonServiceTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccprotonservicetemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/proton/v3/dataawsccprotonservicetemplate"
 
 dataawsccprotonservicetemplate.DataAwsccProtonServiceTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccprotonservicetemplate.DataAwsccProtonServiceTemplate_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccProtonServiceTemplate.DataAwsccProtonServiceTemplate.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccprotonservicetemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/proton/v3/dataawsccprotonservicetemplate"
 
 dataawsccprotonservicetemplate.DataAwsccProtonServiceTemplate_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccprotonservicetemplate.DataAwsccProtonServiceTemplate_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccProtonServiceTemplate.DataAwsccProtonServiceTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccprotonservicetemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/proton/v3/dataawsccprotonservicetemplate"
 
 dataawsccprotonservicetemplate.DataAwsccProtonServiceTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccProtonServiceTemplate.DataAwsccProtonServiceTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccprotonservicetemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/proton/v3/dataawsccprotonservicetemplate"
 
 &dataawsccprotonservicetemplate.DataAwsccProtonServiceTemplateConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccProtonServiceTemplate.DataAwsccProtonServiceTemplateTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccprotonservicetemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/proton/v3/dataawsccprotonservicetemplate"
 
 &dataawsccprotonservicetemplate.DataAwsccProtonServiceTemplateTags {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccprotonserv
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccProtonServiceTemplate.DataAwsccProtonServiceTemplateTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccprotonservicetemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/proton/v3/dataawsccprotonservicetemplate"
 
 dataawsccprotonservicetemplate.NewDataAwsccProtonServiceTemplateTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccProtonServiceTemplateTagsList
 ```
@@ -984,7 +984,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccProtonServiceTemplate.DataAwsccProtonServiceTemplateTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccprotonservicetemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/proton/v3/dataawsccprotonservicetemplate"
 
 dataawsccprotonservicetemplate.NewDataAwsccProtonServiceTemplateTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccProtonServiceTemplateTagsOutputReference
 ```

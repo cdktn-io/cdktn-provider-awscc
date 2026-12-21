@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductPage.DataAwsccApiportalProductPage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductpage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductpage"
 
 dataawsccapiportalproductpage.NewDataAwsccApiportalProductPage(scope Construct, id *string, config DataAwsccApiportalProductPageConfig) DataAwsccApiportalProductPage
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApiportalProductPage.DataAwsccApiportalProductPage.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductpage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductpage"
 
 dataawsccapiportalproductpage.DataAwsccApiportalProductPage_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApiportalProductPage.DataAwsccApiportalProductPage.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductpage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductpage"
 
 dataawsccapiportalproductpage.DataAwsccApiportalProductPage_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapiportalproductpage.DataAwsccApiportalProductPage_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApiportalProductPage.DataAwsccApiportalProductPage.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductpage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductpage"
 
 dataawsccapiportalproductpage.DataAwsccApiportalProductPage_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapiportalproductpage.DataAwsccApiportalProductPage_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApiportalProductPage.DataAwsccApiportalProductPage.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductpage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductpage"
 
 dataawsccapiportalproductpage.DataAwsccApiportalProductPage_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalProductPage.DataAwsccApiportalProductPageConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductpage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductpage"
 
 &dataawsccapiportalproductpage.DataAwsccApiportalProductPageConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalProductPage.DataAwsccApiportalProductPageDisplayContent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductpage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductpage"
 
 &dataawsccapiportalproductpage.DataAwsccApiportalProductPageDisplayContent {
 
@@ -822,7 +822,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalProductPage.DataAwsccApiportalProductPageTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductpage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductpage"
 
 &dataawsccapiportalproductpage.DataAwsccApiportalProductPageTags {
 
@@ -837,7 +837,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalp
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductPage.DataAwsccApiportalProductPageDisplayContentOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductpage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductpage"
 
 dataawsccapiportalproductpage.NewDataAwsccApiportalProductPageDisplayContentOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApiportalProductPageDisplayContentOutputReference
 ```
@@ -1108,7 +1108,7 @@ func InternalValue() DataAwsccApiportalProductPageDisplayContent
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductPage.DataAwsccApiportalProductPageTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductpage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductpage"
 
 dataawsccapiportalproductpage.NewDataAwsccApiportalProductPageTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccApiportalProductPageTagsList
 ```
@@ -1257,7 +1257,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductPage.DataAwsccApiportalProductPageTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductpage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductpage"
 
 dataawsccapiportalproductpage.NewDataAwsccApiportalProductPageTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccApiportalProductPageTagsOutputReference
 ```

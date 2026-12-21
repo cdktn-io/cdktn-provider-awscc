@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspacesConnectionAlias.DataAwsccWorkspacesConnectionAlias.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesconnectionalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesconnectionalias"
 
 dataawsccworkspacesconnectionalias.NewDataAwsccWorkspacesConnectionAlias(scope Construct, id *string, config DataAwsccWorkspacesConnectionAliasConfig) DataAwsccWorkspacesConnectionAlias
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWorkspacesConnectionAlias.DataAwsccWorkspacesConnectionAlias.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesconnectionalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesconnectionalias"
 
 dataawsccworkspacesconnectionalias.DataAwsccWorkspacesConnectionAlias_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWorkspacesConnectionAlias.DataAwsccWorkspacesConnectionAlias.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesconnectionalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesconnectionalias"
 
 dataawsccworkspacesconnectionalias.DataAwsccWorkspacesConnectionAlias_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccworkspacesconnectionalias.DataAwsccWorkspacesConnectionAlias_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWorkspacesConnectionAlias.DataAwsccWorkspacesConnectionAlias.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesconnectionalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesconnectionalias"
 
 dataawsccworkspacesconnectionalias.DataAwsccWorkspacesConnectionAlias_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccworkspacesconnectionalias.DataAwsccWorkspacesConnectionAlias_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWorkspacesConnectionAlias.DataAwsccWorkspacesConnectionAlias.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesconnectionalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesconnectionalias"
 
 dataawsccworkspacesconnectionalias.DataAwsccWorkspacesConnectionAlias_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspacesConnectionAlias.DataAwsccWorkspacesConnectionAliasAssociations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesconnectionalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesconnectionalias"
 
 &dataawsccworkspacesconnectionalias.DataAwsccWorkspacesConnectionAliasAssociations {
 
@@ -690,7 +690,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaces
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspacesConnectionAlias.DataAwsccWorkspacesConnectionAliasConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesconnectionalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesconnectionalias"
 
 &dataawsccworkspacesconnectionalias.DataAwsccWorkspacesConnectionAliasConfig {
 	Connection: interface{},
@@ -811,7 +811,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspacesConnectionAlias.DataAwsccWorkspacesConnectionAliasTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesconnectionalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesconnectionalias"
 
 &dataawsccworkspacesconnectionalias.DataAwsccWorkspacesConnectionAliasTags {
 
@@ -826,7 +826,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaces
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspacesConnectionAlias.DataAwsccWorkspacesConnectionAliasAssociationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesconnectionalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesconnectionalias"
 
 dataawsccworkspacesconnectionalias.NewDataAwsccWorkspacesConnectionAliasAssociationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccWorkspacesConnectionAliasAssociationsList
 ```
@@ -975,7 +975,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspacesConnectionAlias.DataAwsccWorkspacesConnectionAliasAssociationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesconnectionalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesconnectionalias"
 
 dataawsccworkspacesconnectionalias.NewDataAwsccWorkspacesConnectionAliasAssociationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccWorkspacesConnectionAliasAssociationsOutputReference
 ```
@@ -1286,7 +1286,7 @@ func InternalValue() DataAwsccWorkspacesConnectionAliasAssociations
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspacesConnectionAlias.DataAwsccWorkspacesConnectionAliasTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesconnectionalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesconnectionalias"
 
 dataawsccworkspacesconnectionalias.NewDataAwsccWorkspacesConnectionAliasTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccWorkspacesConnectionAliasTagsList
 ```
@@ -1435,7 +1435,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspacesConnectionAlias.DataAwsccWorkspacesConnectionAliasTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesconnectionalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesconnectionalias"
 
 dataawsccworkspacesconnectionalias.NewDataAwsccWorkspacesConnectionAliasTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccWorkspacesConnectionAliasTagsOutputReference
 ```

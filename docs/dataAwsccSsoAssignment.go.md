@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsoAssignment.DataAwsccSsoAssignment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssoassignment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssoassignment"
 
 dataawsccssoassignment.NewDataAwsccSsoAssignment(scope Construct, id *string, config DataAwsccSsoAssignmentConfig) DataAwsccSsoAssignment
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSsoAssignment.DataAwsccSsoAssignment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssoassignment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssoassignment"
 
 dataawsccssoassignment.DataAwsccSsoAssignment_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSsoAssignment.DataAwsccSsoAssignment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssoassignment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssoassignment"
 
 dataawsccssoassignment.DataAwsccSsoAssignment_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccssoassignment.DataAwsccSsoAssignment_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSsoAssignment.DataAwsccSsoAssignment.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssoassignment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssoassignment"
 
 dataawsccssoassignment.DataAwsccSsoAssignment_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccssoassignment.DataAwsccSsoAssignment_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSsoAssignment.DataAwsccSsoAssignment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssoassignment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssoassignment"
 
 dataawsccssoassignment.DataAwsccSsoAssignment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsoAssignment.DataAwsccSsoAssignmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssoassignment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssoassignment"
 
 &dataawsccssoassignment.DataAwsccSsoAssignmentConfig {
 	Connection: interface{},

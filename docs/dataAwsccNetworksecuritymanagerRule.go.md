@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerRule.DataAwsccNetworksecuritymanagerRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagerrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagerrule"
 
 dataawsccnetworksecuritymanagerrule.NewDataAwsccNetworksecuritymanagerRule(scope Construct, id *string, config DataAwsccNetworksecuritymanagerRuleConfig) DataAwsccNetworksecuritymanagerRule
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerRule.DataAwsccNetworksecuritymanagerRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagerrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagerrule"
 
 dataawsccnetworksecuritymanagerrule.DataAwsccNetworksecuritymanagerRule_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerRule.DataAwsccNetworksecuritymanagerRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagerrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagerrule"
 
 dataawsccnetworksecuritymanagerrule.DataAwsccNetworksecuritymanagerRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccnetworksecuritymanagerrule.DataAwsccNetworksecuritymanagerRule_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerRule.DataAwsccNetworksecuritymanagerRule.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagerrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagerrule"
 
 dataawsccnetworksecuritymanagerrule.DataAwsccNetworksecuritymanagerRule_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccnetworksecuritymanagerrule.DataAwsccNetworksecuritymanagerRule_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerRule.DataAwsccNetworksecuritymanagerRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagerrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagerrule"
 
 dataawsccnetworksecuritymanagerrule.DataAwsccNetworksecuritymanagerRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerRule.DataAwsccNetworksecuritymanagerRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagerrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagerrule"
 
 &dataawsccnetworksecuritymanagerrule.DataAwsccNetworksecuritymanagerRuleConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerRule.DataAwsccNetworksecuritymanagerRuleTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagerrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagerrule"
 
 &dataawsccnetworksecuritymanagerrule.DataAwsccNetworksecuritymanagerRuleTags {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksec
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerRule.DataAwsccNetworksecuritymanagerRuleTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagerrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagerrule"
 
 dataawsccnetworksecuritymanagerrule.NewDataAwsccNetworksecuritymanagerRuleTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccNetworksecuritymanagerRuleTagsList
 ```
@@ -1028,7 +1028,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerRule.DataAwsccNetworksecuritymanagerRuleTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagerrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagerrule"
 
 dataawsccnetworksecuritymanagerrule.NewDataAwsccNetworksecuritymanagerRuleTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccNetworksecuritymanagerRuleTagsOutputReference
 ```

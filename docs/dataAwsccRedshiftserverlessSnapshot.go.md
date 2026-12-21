@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessSnapshot.DataAwsccRedshiftserverlessSnapshot.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlesssnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlesssnapshot"
 
 dataawsccredshiftserverlesssnapshot.NewDataAwsccRedshiftserverlessSnapshot(scope Construct, id *string, config DataAwsccRedshiftserverlessSnapshotConfig) DataAwsccRedshiftserverlessSnapshot
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessSnapshot.DataAwsccRedshiftserverlessSnapshot.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlesssnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlesssnapshot"
 
 dataawsccredshiftserverlesssnapshot.DataAwsccRedshiftserverlessSnapshot_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessSnapshot.DataAwsccRedshiftserverlessSnapshot.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlesssnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlesssnapshot"
 
 dataawsccredshiftserverlesssnapshot.DataAwsccRedshiftserverlessSnapshot_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccredshiftserverlesssnapshot.DataAwsccRedshiftserverlessSnapshot_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessSnapshot.DataAwsccRedshiftserverlessSnapshot.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlesssnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlesssnapshot"
 
 dataawsccredshiftserverlesssnapshot.DataAwsccRedshiftserverlessSnapshot_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccredshiftserverlesssnapshot.DataAwsccRedshiftserverlessSnapshot_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessSnapshot.DataAwsccRedshiftserverlessSnapshot.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlesssnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlesssnapshot"
 
 dataawsccredshiftserverlesssnapshot.DataAwsccRedshiftserverlessSnapshot_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessSnapshot.DataAwsccRedshiftserverlessSnapshotConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlesssnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlesssnapshot"
 
 &dataawsccredshiftserverlesssnapshot.DataAwsccRedshiftserverlessSnapshotConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessSnapshot.DataAwsccRedshiftserverlessSnapshotSnapshot.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlesssnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlesssnapshot"
 
 &dataawsccredshiftserverlesssnapshot.DataAwsccRedshiftserverlessSnapshotSnapshot {
 
@@ -822,7 +822,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessSnapshot.DataAwsccRedshiftserverlessSnapshotTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlesssnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlesssnapshot"
 
 &dataawsccredshiftserverlesssnapshot.DataAwsccRedshiftserverlessSnapshotTags {
 
@@ -837,7 +837,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftse
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessSnapshot.DataAwsccRedshiftserverlessSnapshotSnapshotOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlesssnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlesssnapshot"
 
 dataawsccredshiftserverlesssnapshot.NewDataAwsccRedshiftserverlessSnapshotSnapshotOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRedshiftserverlessSnapshotSnapshotOutputReference
 ```
@@ -1196,7 +1196,7 @@ func InternalValue() DataAwsccRedshiftserverlessSnapshotSnapshot
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessSnapshot.DataAwsccRedshiftserverlessSnapshotTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlesssnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlesssnapshot"
 
 dataawsccredshiftserverlesssnapshot.NewDataAwsccRedshiftserverlessSnapshotTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRedshiftserverlessSnapshotTagsList
 ```
@@ -1345,7 +1345,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessSnapshot.DataAwsccRedshiftserverlessSnapshotTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlesssnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlesssnapshot"
 
 dataawsccredshiftserverlesssnapshot.NewDataAwsccRedshiftserverlessSnapshotTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRedshiftserverlessSnapshotTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSimspaceweaverSimulations.DataAwsccSimspaceweaverSimulations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsimspaceweaversimulations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/simspaceweaver/v3/dataawsccsimspaceweaversimulations"
 
 dataawsccsimspaceweaversimulations.NewDataAwsccSimspaceweaverSimulations(scope Construct, id *string, config DataAwsccSimspaceweaverSimulationsConfig) DataAwsccSimspaceweaverSimulations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSimspaceweaverSimulations.DataAwsccSimspaceweaverSimulations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsimspaceweaversimulations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/simspaceweaver/v3/dataawsccsimspaceweaversimulations"
 
 dataawsccsimspaceweaversimulations.DataAwsccSimspaceweaverSimulations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSimspaceweaverSimulations.DataAwsccSimspaceweaverSimulations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsimspaceweaversimulations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/simspaceweaver/v3/dataawsccsimspaceweaversimulations"
 
 dataawsccsimspaceweaversimulations.DataAwsccSimspaceweaverSimulations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsimspaceweaversimulations.DataAwsccSimspaceweaverSimulations_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSimspaceweaverSimulations.DataAwsccSimspaceweaverSimulations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsimspaceweaversimulations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/simspaceweaver/v3/dataawsccsimspaceweaversimulations"
 
 dataawsccsimspaceweaversimulations.DataAwsccSimspaceweaverSimulations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsimspaceweaversimulations.DataAwsccSimspaceweaverSimulations_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSimspaceweaverSimulations.DataAwsccSimspaceweaverSimulations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsimspaceweaversimulations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/simspaceweaver/v3/dataawsccsimspaceweaversimulations"
 
 dataawsccsimspaceweaversimulations.DataAwsccSimspaceweaverSimulations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSimspaceweaverSimulations.DataAwsccSimspaceweaverSimulationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsimspaceweaversimulations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/simspaceweaver/v3/dataawsccsimspaceweaversimulations"
 
 &dataawsccsimspaceweaversimulations.DataAwsccSimspaceweaverSimulationsConfig {
 	Connection: interface{},

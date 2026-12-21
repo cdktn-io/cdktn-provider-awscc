@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncFunctionConfiguration.AppsyncFunctionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncfunctionconfiguration"
 
 appsyncfunctionconfiguration.NewAppsyncFunctionConfiguration(scope Construct, id *string, config AppsyncFunctionConfigurationConfig) AppsyncFunctionConfiguration
 ```
@@ -538,7 +538,7 @@ func ResetSyncConfig()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.appsyncFunctionConfiguration.AppsyncFunctionConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncfunctionconfiguration"
 
 appsyncfunctionconfiguration.AppsyncFunctionConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -570,7 +570,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.appsyncFunctionConfiguration.AppsyncFunctionConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncfunctionconfiguration"
 
 appsyncfunctionconfiguration.AppsyncFunctionConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -584,7 +584,7 @@ appsyncfunctionconfiguration.AppsyncFunctionConfiguration_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.appsyncFunctionConfiguration.AppsyncFunctionConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncfunctionconfiguration"
 
 appsyncfunctionconfiguration.AppsyncFunctionConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -598,7 +598,7 @@ appsyncfunctionconfiguration.AppsyncFunctionConfiguration_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.appsyncFunctionConfiguration.AppsyncFunctionConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncfunctionconfiguration"
 
 appsyncfunctionconfiguration.AppsyncFunctionConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1168,7 +1168,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appsyncFunctionConfiguration.AppsyncFunctionConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncfunctionconfiguration"
 
 &appsyncfunctionconfiguration.AppsyncFunctionConfigurationConfig {
 	Connection: interface{},
@@ -1190,8 +1190,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncfunctionconf
 	RequestMappingTemplateS3Location: *string,
 	ResponseMappingTemplate: *string,
 	ResponseMappingTemplateS3Location: *string,
-	Runtime: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appsyncFunctionConfiguration.AppsyncFunctionConfigurationRuntime,
-	SyncConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appsyncFunctionConfiguration.AppsyncFunctionConfigurationSyncConfig,
+	Runtime: github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3.appsyncFunctionConfiguration.AppsyncFunctionConfigurationRuntime,
+	SyncConfig: github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3.appsyncFunctionConfiguration.AppsyncFunctionConfigurationSyncConfig,
 }
 ```
 
@@ -1504,7 +1504,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appsyncFunctionConfiguration.AppsyncFunctionConfigurationRuntime.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncfunctionconfiguration"
 
 &appsyncfunctionconfiguration.AppsyncFunctionConfigurationRuntime {
 	Name: *string,
@@ -1554,12 +1554,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appsyncFunctionConfiguration.AppsyncFunctionConfigurationSyncConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncfunctionconfiguration"
 
 &appsyncfunctionconfiguration.AppsyncFunctionConfigurationSyncConfig {
 	ConflictDetection: *string,
 	ConflictHandler: *string,
-	LambdaConflictHandlerConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appsyncFunctionConfiguration.AppsyncFunctionConfigurationSyncConfigLambdaConflictHandlerConfig,
+	LambdaConflictHandlerConfig: github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3.appsyncFunctionConfiguration.AppsyncFunctionConfigurationSyncConfigLambdaConflictHandlerConfig,
 }
 ```
 
@@ -1620,7 +1620,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appsyncFunctionConfiguration.AppsyncFunctionConfigurationSyncConfigLambdaConflictHandlerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncfunctionconfiguration"
 
 &appsyncfunctionconfiguration.AppsyncFunctionConfigurationSyncConfigLambdaConflictHandlerConfig {
 	LambdaConflictHandlerArn: *string,
@@ -1656,7 +1656,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncFunctionConfiguration.AppsyncFunctionConfigurationRuntimeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncfunctionconfiguration"
 
 appsyncfunctionconfiguration.NewAppsyncFunctionConfigurationRuntimeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppsyncFunctionConfigurationRuntimeOutputReference
 ```
@@ -1963,7 +1963,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncFunctionConfiguration.AppsyncFunctionConfigurationSyncConfigLambdaConflictHandlerConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncfunctionconfiguration"
 
 appsyncfunctionconfiguration.NewAppsyncFunctionConfigurationSyncConfigLambdaConflictHandlerConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppsyncFunctionConfigurationSyncConfigLambdaConflictHandlerConfigOutputReference
 ```
@@ -2241,7 +2241,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncFunctionConfiguration.AppsyncFunctionConfigurationSyncConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncfunctionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncfunctionconfiguration"
 
 appsyncfunctionconfiguration.NewAppsyncFunctionConfigurationSyncConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppsyncFunctionConfigurationSyncConfigOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNeptuneDbClusters.DataAwsccNeptuneDbClusters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbclusters"
 
 dataawsccneptunedbclusters.NewDataAwsccNeptuneDbClusters(scope Construct, id *string, config DataAwsccNeptuneDbClustersConfig) DataAwsccNeptuneDbClusters
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNeptuneDbClusters.DataAwsccNeptuneDbClusters.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbclusters"
 
 dataawsccneptunedbclusters.DataAwsccNeptuneDbClusters_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNeptuneDbClusters.DataAwsccNeptuneDbClusters.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbclusters"
 
 dataawsccneptunedbclusters.DataAwsccNeptuneDbClusters_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccneptunedbclusters.DataAwsccNeptuneDbClusters_IsTerraformElement(x inter
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNeptuneDbClusters.DataAwsccNeptuneDbClusters.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbclusters"
 
 dataawsccneptunedbclusters.DataAwsccNeptuneDbClusters_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccneptunedbclusters.DataAwsccNeptuneDbClusters_IsTerraformDataSource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNeptuneDbClusters.DataAwsccNeptuneDbClusters.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbclusters"
 
 dataawsccneptunedbclusters.DataAwsccNeptuneDbClusters_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNeptuneDbClusters.DataAwsccNeptuneDbClustersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbclusters"
 
 &dataawsccneptunedbclusters.DataAwsccNeptuneDbClustersConfig {
 	Connection: interface{},

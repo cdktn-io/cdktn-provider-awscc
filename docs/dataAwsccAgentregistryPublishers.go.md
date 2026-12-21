@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAgentregistryPublishers.DataAwsccAgentregistryPublishers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccagentregistrypublishers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/dataawsccagentregistrypublishers"
 
 dataawsccagentregistrypublishers.NewDataAwsccAgentregistryPublishers(scope Construct, id *string, config DataAwsccAgentregistryPublishersConfig) DataAwsccAgentregistryPublishers
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAgentregistryPublishers.DataAwsccAgentregistryPublishers.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccagentregistrypublishers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/dataawsccagentregistrypublishers"
 
 dataawsccagentregistrypublishers.DataAwsccAgentregistryPublishers_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAgentregistryPublishers.DataAwsccAgentregistryPublishers.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccagentregistrypublishers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/dataawsccagentregistrypublishers"
 
 dataawsccagentregistrypublishers.DataAwsccAgentregistryPublishers_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccagentregistrypublishers.DataAwsccAgentregistryPublishers_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAgentregistryPublishers.DataAwsccAgentregistryPublishers.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccagentregistrypublishers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/dataawsccagentregistrypublishers"
 
 dataawsccagentregistrypublishers.DataAwsccAgentregistryPublishers_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccagentregistrypublishers.DataAwsccAgentregistryPublishers_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAgentregistryPublishers.DataAwsccAgentregistryPublishers.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccagentregistrypublishers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/dataawsccagentregistrypublishers"
 
 dataawsccagentregistrypublishers.DataAwsccAgentregistryPublishers_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAgentregistryPublishers.DataAwsccAgentregistryPublishersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccagentregistrypublishers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/dataawsccagentregistrypublishers"
 
 &dataawsccagentregistrypublishers.DataAwsccAgentregistryPublishersConfig {
 	Connection: interface{},

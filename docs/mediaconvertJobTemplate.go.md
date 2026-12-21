@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconvertJobTemplate.MediaconvertJobTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconvertjobtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/mediaconvertjobtemplate"
 
 mediaconvertjobtemplate.NewMediaconvertJobTemplate(scope Construct, id *string, config MediaconvertJobTemplateConfig) MediaconvertJobTemplate
 ```
@@ -524,7 +524,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mediaconvertJobTemplate.MediaconvertJobTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconvertjobtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/mediaconvertjobtemplate"
 
 mediaconvertjobtemplate.MediaconvertJobTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mediaconvertJobTemplate.MediaconvertJobTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconvertjobtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/mediaconvertjobtemplate"
 
 mediaconvertjobtemplate.MediaconvertJobTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -570,7 +570,7 @@ mediaconvertjobtemplate.MediaconvertJobTemplate_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mediaconvertJobTemplate.MediaconvertJobTemplate.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconvertjobtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/mediaconvertjobtemplate"
 
 mediaconvertjobtemplate.MediaconvertJobTemplate_IsTerraformResource(x interface{}) *bool
 ```
@@ -584,7 +584,7 @@ mediaconvertjobtemplate.MediaconvertJobTemplate_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mediaconvertJobTemplate.MediaconvertJobTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconvertjobtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/mediaconvertjobtemplate"
 
 mediaconvertjobtemplate.MediaconvertJobTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1055,7 +1055,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconvertJobTemplate.MediaconvertJobTemplateAccelerationSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconvertjobtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/mediaconvertjobtemplate"
 
 &mediaconvertjobtemplate.MediaconvertJobTemplateAccelerationSettings {
 	Mode: *string,
@@ -1089,7 +1089,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconvertJobTemplate.MediaconvertJobTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconvertjobtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/mediaconvertjobtemplate"
 
 &mediaconvertjobtemplate.MediaconvertJobTemplateConfig {
 	Connection: interface{},
@@ -1100,7 +1100,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconvertjobtemp
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	SettingsJson: *string,
-	AccelerationSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediaconvertJobTemplate.MediaconvertJobTemplateAccelerationSettings,
+	AccelerationSettings: github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3.mediaconvertJobTemplate.MediaconvertJobTemplateAccelerationSettings,
 	Category: *string,
 	Description: *string,
 	HopDestinations: interface{},
@@ -1361,7 +1361,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconvertJobTemplate.MediaconvertJobTemplateHopDestinations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconvertjobtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/mediaconvertjobtemplate"
 
 &mediaconvertjobtemplate.MediaconvertJobTemplateHopDestinations {
 	Priority: *f64,
@@ -1429,7 +1429,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconvertJobTemplate.MediaconvertJobTemplateAccelerationSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconvertjobtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/mediaconvertjobtemplate"
 
 mediaconvertjobtemplate.NewMediaconvertJobTemplateAccelerationSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediaconvertJobTemplateAccelerationSettingsOutputReference
 ```
@@ -1707,7 +1707,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconvertJobTemplate.MediaconvertJobTemplateHopDestinationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconvertjobtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/mediaconvertjobtemplate"
 
 mediaconvertjobtemplate.NewMediaconvertJobTemplateHopDestinationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MediaconvertJobTemplateHopDestinationsList
 ```
@@ -1867,7 +1867,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconvertJobTemplate.MediaconvertJobTemplateHopDestinationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconvertjobtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/mediaconvertjobtemplate"
 
 mediaconvertjobtemplate.NewMediaconvertJobTemplateHopDestinationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MediaconvertJobTemplateHopDestinationsOutputReference
 ```

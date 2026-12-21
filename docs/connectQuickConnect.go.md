@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnect.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectquickconnect"
 
 connectquickconnect.NewConnectQuickConnect(scope Construct, id *string, config ConnectQuickConnectConfig) ConnectQuickConnect
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnect.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectquickconnect"
 
 connectquickconnect.ConnectQuickConnect_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnect.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectquickconnect"
 
 connectquickconnect.ConnectQuickConnect_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ connectquickconnect.ConnectQuickConnect_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnect.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectquickconnect"
 
 connectquickconnect.ConnectQuickConnect_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ connectquickconnect.ConnectQuickConnect_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnect.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectquickconnect"
 
 connectquickconnect.ConnectQuickConnect_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -907,7 +907,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectquickconnect"
 
 &connectquickconnect.ConnectQuickConnectConfig {
 	Connection: interface{},
@@ -919,7 +919,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectquickconnect
 	Provisioners: *[]interface{},
 	InstanceArn: *string,
 	Name: *string,
-	QuickConnectConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.connectQuickConnect.ConnectQuickConnectQuickConnectConfig,
+	QuickConnectConfig: github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3.connectQuickConnect.ConnectQuickConnectQuickConnectConfig,
 	Description: *string,
 	Tags: interface{},
 }
@@ -1089,14 +1089,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectQuickConnectConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectquickconnect"
 
 &connectquickconnect.ConnectQuickConnectQuickConnectConfig {
 	QuickConnectType: *string,
-	FlowConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.connectQuickConnect.ConnectQuickConnectQuickConnectConfigFlowConfig,
-	PhoneConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.connectQuickConnect.ConnectQuickConnectQuickConnectConfigPhoneConfig,
-	QueueConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.connectQuickConnect.ConnectQuickConnectQuickConnectConfigQueueConfig,
-	UserConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.connectQuickConnect.ConnectQuickConnectQuickConnectConfigUserConfig,
+	FlowConfig: github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3.connectQuickConnect.ConnectQuickConnectQuickConnectConfigFlowConfig,
+	PhoneConfig: github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3.connectQuickConnect.ConnectQuickConnectQuickConnectConfigPhoneConfig,
+	QueueConfig: github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3.connectQuickConnect.ConnectQuickConnectQuickConnectConfigQueueConfig,
+	UserConfig: github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3.connectQuickConnect.ConnectQuickConnectQuickConnectConfigUserConfig,
 }
 ```
 
@@ -1189,7 +1189,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectQuickConnectConfigFlowConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectquickconnect"
 
 &connectquickconnect.ConnectQuickConnectQuickConnectConfigFlowConfig {
 	ContactFlowArn: *string,
@@ -1223,7 +1223,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectQuickConnectConfigPhoneConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectquickconnect"
 
 &connectquickconnect.ConnectQuickConnectQuickConnectConfigPhoneConfig {
 	PhoneNumber: *string,
@@ -1257,7 +1257,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectQuickConnectConfigQueueConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectquickconnect"
 
 &connectquickconnect.ConnectQuickConnectQuickConnectConfigQueueConfig {
 	ContactFlowArn: *string,
@@ -1307,7 +1307,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectQuickConnectConfigUserConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectquickconnect"
 
 &connectquickconnect.ConnectQuickConnectQuickConnectConfigUserConfig {
 	ContactFlowArn: *string,
@@ -1357,7 +1357,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectquickconnect"
 
 &connectquickconnect.ConnectQuickConnectTags {
 	Key: *string,
@@ -1413,7 +1413,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectQuickConnectConfigFlowConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectquickconnect"
 
 connectquickconnect.NewConnectQuickConnectQuickConnectConfigFlowConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConnectQuickConnectQuickConnectConfigFlowConfigOutputReference
 ```
@@ -1691,7 +1691,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectQuickConnectConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectquickconnect"
 
 connectquickconnect.NewConnectQuickConnectQuickConnectConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConnectQuickConnectQuickConnectConfigOutputReference
 ```
@@ -2130,7 +2130,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectQuickConnectConfigPhoneConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectquickconnect"
 
 connectquickconnect.NewConnectQuickConnectQuickConnectConfigPhoneConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConnectQuickConnectQuickConnectConfigPhoneConfigOutputReference
 ```
@@ -2408,7 +2408,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectQuickConnectConfigQueueConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectquickconnect"
 
 connectquickconnect.NewConnectQuickConnectQuickConnectConfigQueueConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConnectQuickConnectQuickConnectConfigQueueConfigOutputReference
 ```
@@ -2715,7 +2715,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectQuickConnectConfigUserConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectquickconnect"
 
 connectquickconnect.NewConnectQuickConnectQuickConnectConfigUserConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConnectQuickConnectQuickConnectConfigUserConfigOutputReference
 ```
@@ -3022,7 +3022,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectquickconnect"
 
 connectquickconnect.NewConnectQuickConnectTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ConnectQuickConnectTagsList
 ```
@@ -3182,7 +3182,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectquickconnect"
 
 connectquickconnect.NewConnectQuickConnectTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ConnectQuickConnectTagsOutputReference
 ```

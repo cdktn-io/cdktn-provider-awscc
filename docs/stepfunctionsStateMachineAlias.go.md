@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.stepfunctionsStateMachineAlias.StepfunctionsStateMachineAlias.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsstatemachinealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsstatemachinealias"
 
 stepfunctionsstatemachinealias.NewStepfunctionsStateMachineAlias(scope Construct, id *string, config StepfunctionsStateMachineAliasConfig) StepfunctionsStateMachineAlias
 ```
@@ -496,7 +496,7 @@ func ResetStateMachineArn()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.stepfunctionsStateMachineAlias.StepfunctionsStateMachineAlias.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsstatemachinealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsstatemachinealias"
 
 stepfunctionsstatemachinealias.StepfunctionsStateMachineAlias_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.stepfunctionsStateMachineAlias.StepfunctionsStateMachineAlias.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsstatemachinealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsstatemachinealias"
 
 stepfunctionsstatemachinealias.StepfunctionsStateMachineAlias_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ stepfunctionsstatemachinealias.StepfunctionsStateMachineAlias_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.stepfunctionsStateMachineAlias.StepfunctionsStateMachineAlias.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsstatemachinealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsstatemachinealias"
 
 stepfunctionsstatemachinealias.StepfunctionsStateMachineAlias_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ stepfunctionsstatemachinealias.StepfunctionsStateMachineAlias_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.stepfunctionsStateMachineAlias.StepfunctionsStateMachineAlias.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsstatemachinealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsstatemachinealias"
 
 stepfunctionsstatemachinealias.StepfunctionsStateMachineAlias_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -917,7 +917,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.stepfunctionsStateMachineAlias.StepfunctionsStateMachineAliasConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsstatemachinealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsstatemachinealias"
 
 &stepfunctionsstatemachinealias.StepfunctionsStateMachineAliasConfig {
 	Connection: interface{},
@@ -927,7 +927,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsstatem
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	DeploymentPreference: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.stepfunctionsStateMachineAlias.StepfunctionsStateMachineAliasDeploymentPreference,
+	DeploymentPreference: github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3.stepfunctionsStateMachineAlias.StepfunctionsStateMachineAliasDeploymentPreference,
 	Description: *string,
 	Name: *string,
 	RoutingConfiguration: interface{},
@@ -1099,7 +1099,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.stepfunctionsStateMachineAlias.StepfunctionsStateMachineAliasDeploymentPreference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsstatemachinealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsstatemachinealias"
 
 &stepfunctionsstatemachinealias.StepfunctionsStateMachineAliasDeploymentPreference {
 	Alarms: *[]*string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.stepfunctionsStateMachineAlias.StepfunctionsStateMachineAliasRoutingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsstatemachinealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsstatemachinealias"
 
 &stepfunctionsstatemachinealias.StepfunctionsStateMachineAliasRoutingConfiguration {
 	StateMachineVersionArn: *string,
@@ -1251,7 +1251,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.stepfunctionsStateMachineAlias.StepfunctionsStateMachineAliasDeploymentPreferenceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsstatemachinealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsstatemachinealias"
 
 stepfunctionsstatemachinealias.NewStepfunctionsStateMachineAliasDeploymentPreferenceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) StepfunctionsStateMachineAliasDeploymentPreferenceOutputReference
 ```
@@ -1645,7 +1645,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.stepfunctionsStateMachineAlias.StepfunctionsStateMachineAliasRoutingConfigurationList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsstatemachinealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsstatemachinealias"
 
 stepfunctionsstatemachinealias.NewStepfunctionsStateMachineAliasRoutingConfigurationList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) StepfunctionsStateMachineAliasRoutingConfigurationList
 ```
@@ -1805,7 +1805,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.stepfunctionsStateMachineAlias.StepfunctionsStateMachineAliasRoutingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/stepfunctionsstatemachinealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/stepfunctionsstatemachinealias"
 
 stepfunctionsstatemachinealias.NewStepfunctionsStateMachineAliasRoutingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) StepfunctionsStateMachineAliasRoutingConfigurationOutputReference
 ```

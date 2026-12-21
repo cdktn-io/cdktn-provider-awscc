@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemon.EcsDaemon.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsdaemon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsdaemon"
 
 ecsdaemon.NewEcsDaemon(scope Construct, id *string, config EcsDaemonConfig) EcsDaemon
 ```
@@ -531,7 +531,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ecsDaemon.EcsDaemon.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsdaemon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsdaemon"
 
 ecsdaemon.EcsDaemon_IsConstruct(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ecsDaemon.EcsDaemon.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsdaemon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsdaemon"
 
 ecsdaemon.EcsDaemon_IsTerraformElement(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ ecsdaemon.EcsDaemon_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ecsDaemon.EcsDaemon.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsdaemon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsdaemon"
 
 ecsdaemon.EcsDaemon_IsTerraformResource(x interface{}) *bool
 ```
@@ -591,7 +591,7 @@ ecsdaemon.EcsDaemon_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ecsDaemon.EcsDaemon.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsdaemon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsdaemon"
 
 ecsdaemon.EcsDaemon_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1106,7 +1106,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsDaemon.EcsDaemonConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsdaemon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsdaemon"
 
 &ecsdaemon.EcsDaemonConfig {
 	Connection: interface{},
@@ -1121,7 +1121,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsdaemon"
 	Critical: interface{},
 	DaemonName: *string,
 	DaemonTaskDefinitionArn: *string,
-	DeploymentConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsDaemon.EcsDaemonDeploymentConfiguration,
+	DeploymentConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsDaemon.EcsDaemonDeploymentConfiguration,
 	EnableEcsManagedTags: interface{},
 	EnableExecuteCommand: interface{},
 	PropagateTags: *string,
@@ -1366,10 +1366,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsDaemon.EcsDaemonDeploymentConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsdaemon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsdaemon"
 
 &ecsdaemon.EcsDaemonDeploymentConfiguration {
-	Alarms: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsDaemon.EcsDaemonDeploymentConfigurationAlarms,
+	Alarms: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsDaemon.EcsDaemonDeploymentConfigurationAlarms,
 	BakeTimeInMinutes: *f64,
 	DrainPercent: *f64,
 }
@@ -1436,7 +1436,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsDaemon.EcsDaemonDeploymentConfigurationAlarms.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsdaemon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsdaemon"
 
 &ecsdaemon.EcsDaemonDeploymentConfigurationAlarms {
 	AlarmNames: *[]*string,
@@ -1486,7 +1486,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsDaemon.EcsDaemonTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsdaemon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsdaemon"
 
 &ecsdaemon.EcsDaemonTags {
 	Key: *string,
@@ -1542,7 +1542,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemon.EcsDaemonDeploymentConfigurationAlarmsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsdaemon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsdaemon"
 
 ecsdaemon.NewEcsDaemonDeploymentConfigurationAlarmsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsDaemonDeploymentConfigurationAlarmsOutputReference
 ```
@@ -1849,7 +1849,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemon.EcsDaemonDeploymentConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsdaemon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsdaemon"
 
 ecsdaemon.NewEcsDaemonDeploymentConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsDaemonDeploymentConfigurationOutputReference
 ```
@@ -2198,7 +2198,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemon.EcsDaemonTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsdaemon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsdaemon"
 
 ecsdaemon.NewEcsDaemonTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsDaemonTagsList
 ```
@@ -2358,7 +2358,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemon.EcsDaemonTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsdaemon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsdaemon"
 
 ecsdaemon.NewEcsDaemonTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsDaemonTagsOutputReference
 ```

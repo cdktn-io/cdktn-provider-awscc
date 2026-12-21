@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmcontactsContactChannel.DataAwsccSsmcontactsContactChannel.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcontactscontactchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/dataawsccssmcontactscontactchannel"
 
 dataawsccssmcontactscontactchannel.NewDataAwsccSsmcontactsContactChannel(scope Construct, id *string, config DataAwsccSsmcontactsContactChannelConfig) DataAwsccSsmcontactsContactChannel
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSsmcontactsContactChannel.DataAwsccSsmcontactsContactChannel.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcontactscontactchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/dataawsccssmcontactscontactchannel"
 
 dataawsccssmcontactscontactchannel.DataAwsccSsmcontactsContactChannel_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSsmcontactsContactChannel.DataAwsccSsmcontactsContactChannel.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcontactscontactchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/dataawsccssmcontactscontactchannel"
 
 dataawsccssmcontactscontactchannel.DataAwsccSsmcontactsContactChannel_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccssmcontactscontactchannel.DataAwsccSsmcontactsContactChannel_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSsmcontactsContactChannel.DataAwsccSsmcontactsContactChannel.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcontactscontactchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/dataawsccssmcontactscontactchannel"
 
 dataawsccssmcontactscontactchannel.DataAwsccSsmcontactsContactChannel_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccssmcontactscontactchannel.DataAwsccSsmcontactsContactChannel_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSsmcontactsContactChannel.DataAwsccSsmcontactsContactChannel.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcontactscontactchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/dataawsccssmcontactscontactchannel"
 
 dataawsccssmcontactscontactchannel.DataAwsccSsmcontactsContactChannel_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmcontactsContactChannel.DataAwsccSsmcontactsContactChannelConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcontactscontactchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/dataawsccssmcontactscontactchannel"
 
 &dataawsccssmcontactscontactchannel.DataAwsccSsmcontactsContactChannelConfig {
 	Connection: interface{},

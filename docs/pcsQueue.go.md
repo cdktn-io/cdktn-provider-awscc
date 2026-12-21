@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsQueue.PcsQueue.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/pcsqueue"
 
 pcsqueue.NewPcsQueue(scope Construct, id *string, config PcsQueueConfig) PcsQueue
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.pcsQueue.PcsQueue.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/pcsqueue"
 
 pcsqueue.PcsQueue_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.pcsQueue.PcsQueue.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/pcsqueue"
 
 pcsqueue.PcsQueue_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ pcsqueue.PcsQueue_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.pcsQueue.PcsQueue.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/pcsqueue"
 
 pcsqueue.PcsQueue_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ pcsqueue.PcsQueue_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.pcsQueue.PcsQueue.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/pcsqueue"
 
 pcsqueue.PcsQueue_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -943,7 +943,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.pcsQueue.PcsQueueComputeNodeGroupConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/pcsqueue"
 
 &pcsqueue.PcsQueueComputeNodeGroupConfigurations {
 	ComputeNodeGroupId: *string,
@@ -977,7 +977,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.pcsQueue.PcsQueueConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/pcsqueue"
 
 &pcsqueue.PcsQueueConfig {
 	Connection: interface{},
@@ -990,7 +990,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcsqueue"
 	ClusterId: *string,
 	ComputeNodeGroupConfigurations: interface{},
 	Name: *string,
-	SlurmConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.pcsQueue.PcsQueueSlurmConfiguration,
+	SlurmConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3.pcsQueue.PcsQueueSlurmConfiguration,
 	Tags: *map[string]*string,
 }
 ```
@@ -1161,7 +1161,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.pcsQueue.PcsQueueErrorInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/pcsqueue"
 
 &pcsqueue.PcsQueueErrorInfo {
 
@@ -1174,7 +1174,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcsqueue"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.pcsQueue.PcsQueueSlurmConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/pcsqueue"
 
 &pcsqueue.PcsQueueSlurmConfiguration {
 	SlurmCustomSettings: interface{},
@@ -1208,7 +1208,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.pcsQueue.PcsQueueSlurmConfigurationSlurmCustomSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/pcsqueue"
 
 &pcsqueue.PcsQueueSlurmConfigurationSlurmCustomSettings {
 	ParameterName: *string,
@@ -1260,7 +1260,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsQueue.PcsQueueComputeNodeGroupConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/pcsqueue"
 
 pcsqueue.NewPcsQueueComputeNodeGroupConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) PcsQueueComputeNodeGroupConfigurationsList
 ```
@@ -1420,7 +1420,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsQueue.PcsQueueComputeNodeGroupConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/pcsqueue"
 
 pcsqueue.NewPcsQueueComputeNodeGroupConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) PcsQueueComputeNodeGroupConfigurationsOutputReference
 ```
@@ -1716,7 +1716,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsQueue.PcsQueueErrorInfoList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/pcsqueue"
 
 pcsqueue.NewPcsQueueErrorInfoList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) PcsQueueErrorInfoList
 ```
@@ -1865,7 +1865,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsQueue.PcsQueueErrorInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/pcsqueue"
 
 pcsqueue.NewPcsQueueErrorInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) PcsQueueErrorInfoOutputReference
 ```
@@ -2154,7 +2154,7 @@ func InternalValue() PcsQueueErrorInfo
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsQueue.PcsQueueSlurmConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/pcsqueue"
 
 pcsqueue.NewPcsQueueSlurmConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PcsQueueSlurmConfigurationOutputReference
 ```
@@ -2445,7 +2445,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsQueue.PcsQueueSlurmConfigurationSlurmCustomSettingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/pcsqueue"
 
 pcsqueue.NewPcsQueueSlurmConfigurationSlurmCustomSettingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) PcsQueueSlurmConfigurationSlurmCustomSettingsList
 ```
@@ -2605,7 +2605,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsQueue.PcsQueueSlurmConfigurationSlurmCustomSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/pcsqueue"
 
 pcsqueue.NewPcsQueueSlurmConfigurationSlurmCustomSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) PcsQueueSlurmConfigurationSlurmCustomSettingsOutputReference
 ```

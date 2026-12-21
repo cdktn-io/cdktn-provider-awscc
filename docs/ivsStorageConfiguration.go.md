@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsStorageConfiguration.IvsStorageConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstorageconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstorageconfiguration"
 
 ivsstorageconfiguration.NewIvsStorageConfiguration(scope Construct, id *string, config IvsStorageConfigurationConfig) IvsStorageConfiguration
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ivsStorageConfiguration.IvsStorageConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstorageconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstorageconfiguration"
 
 ivsstorageconfiguration.IvsStorageConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ivsStorageConfiguration.IvsStorageConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstorageconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstorageconfiguration"
 
 ivsstorageconfiguration.IvsStorageConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ ivsstorageconfiguration.IvsStorageConfiguration_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ivsStorageConfiguration.IvsStorageConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstorageconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstorageconfiguration"
 
 ivsstorageconfiguration.IvsStorageConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ ivsstorageconfiguration.IvsStorageConfiguration_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ivsStorageConfiguration.IvsStorageConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstorageconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstorageconfiguration"
 
 ivsstorageconfiguration.IvsStorageConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -852,7 +852,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsStorageConfiguration.IvsStorageConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstorageconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstorageconfiguration"
 
 &ivsstorageconfiguration.IvsStorageConfigurationConfig {
 	Connection: interface{},
@@ -862,7 +862,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstorageconfigura
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	S3: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ivsStorageConfiguration.IvsStorageConfigurationS3,
+	S3: github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3.ivsStorageConfiguration.IvsStorageConfigurationS3,
 	Name: *string,
 	Tags: interface{},
 }
@@ -1002,7 +1002,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsStorageConfiguration.IvsStorageConfigurationS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstorageconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstorageconfiguration"
 
 &ivsstorageconfiguration.IvsStorageConfigurationS3 {
 	BucketName: *string,
@@ -1038,7 +1038,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsStorageConfiguration.IvsStorageConfigurationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstorageconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstorageconfiguration"
 
 &ivsstorageconfiguration.IvsStorageConfigurationTags {
 	Key: *string,
@@ -1094,7 +1094,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsStorageConfiguration.IvsStorageConfigurationS3OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstorageconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstorageconfiguration"
 
 ivsstorageconfiguration.NewIvsStorageConfigurationS3OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IvsStorageConfigurationS3OutputReference
 ```
@@ -1365,7 +1365,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsStorageConfiguration.IvsStorageConfigurationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstorageconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstorageconfiguration"
 
 ivsstorageconfiguration.NewIvsStorageConfigurationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IvsStorageConfigurationTagsList
 ```
@@ -1525,7 +1525,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsStorageConfiguration.IvsStorageConfigurationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstorageconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstorageconfiguration"
 
 ivsstorageconfiguration.NewIvsStorageConfigurationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IvsStorageConfigurationTagsOutputReference
 ```

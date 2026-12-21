@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnecttransitgatewayattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnecttransitgatewayattachment"
 
 networkmanagersseconnecttransitgatewayattachment.NewNetworkmanagerSseConnectTransitGatewayAttachment(scope Construct, id *string, config NetworkmanagerSseConnectTransitGatewayAttachmentConfig) NetworkmanagerSseConnectTransitGatewayAttachment
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnecttransitgatewayattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnecttransitgatewayattachment"
 
 networkmanagersseconnecttransitgatewayattachment.NetworkmanagerSseConnectTransitGatewayAttachment_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnecttransitgatewayattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnecttransitgatewayattachment"
 
 networkmanagersseconnecttransitgatewayattachment.NetworkmanagerSseConnectTransitGatewayAttachment_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ networkmanagersseconnecttransitgatewayattachment.NetworkmanagerSseConnectTransit
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnecttransitgatewayattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnecttransitgatewayattachment"
 
 networkmanagersseconnecttransitgatewayattachment.NetworkmanagerSseConnectTransitGatewayAttachment_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ networkmanagersseconnecttransitgatewayattachment.NetworkmanagerSseConnectTransit
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnecttransitgatewayattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnecttransitgatewayattachment"
 
 networkmanagersseconnecttransitgatewayattachment.NetworkmanagerSseConnectTransitGatewayAttachment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -909,7 +909,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnecttransitgatewayattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnecttransitgatewayattachment"
 
 &networkmanagersseconnecttransitgatewayattachment.NetworkmanagerSseConnectTransitGatewayAttachmentConfig {
 	Connection: interface{},
@@ -1055,7 +1055,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachmentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnecttransitgatewayattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnecttransitgatewayattachment"
 
 &networkmanagersseconnecttransitgatewayattachment.NetworkmanagerSseConnectTransitGatewayAttachmentTags {
 	Key: *string,
@@ -1107,7 +1107,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachmentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnecttransitgatewayattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnecttransitgatewayattachment"
 
 networkmanagersseconnecttransitgatewayattachment.NewNetworkmanagerSseConnectTransitGatewayAttachmentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworkmanagerSseConnectTransitGatewayAttachmentTagsList
 ```
@@ -1267,7 +1267,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachmentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnecttransitgatewayattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnecttransitgatewayattachment"
 
 networkmanagersseconnecttransitgatewayattachment.NewNetworkmanagerSseConnectTransitGatewayAttachmentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworkmanagerSseConnectTransitGatewayAttachmentTagsOutputReference
 ```

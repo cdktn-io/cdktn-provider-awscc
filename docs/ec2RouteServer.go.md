@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2RouteServer.Ec2RouteServer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2routeserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2routeserver"
 
 ec2routeserver.NewEc2RouteServer(scope Construct, id *string, config Ec2RouteServerConfig) Ec2RouteServer
 ```
@@ -476,7 +476,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2RouteServer.Ec2RouteServer.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2routeserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2routeserver"
 
 ec2routeserver.Ec2RouteServer_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2RouteServer.Ec2RouteServer.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2routeserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2routeserver"
 
 ec2routeserver.Ec2RouteServer_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ ec2routeserver.Ec2RouteServer_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2RouteServer.Ec2RouteServer.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2routeserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2routeserver"
 
 ec2routeserver.Ec2RouteServer_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ ec2routeserver.Ec2RouteServer_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2RouteServer.Ec2RouteServer.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2routeserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2routeserver"
 
 ec2routeserver.Ec2RouteServer_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -908,7 +908,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2RouteServer.Ec2RouteServerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2routeserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2routeserver"
 
 &ec2routeserver.Ec2RouteServerConfig {
 	Connection: interface{},
@@ -1090,7 +1090,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2RouteServer.Ec2RouteServerTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2routeserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2routeserver"
 
 &ec2routeserver.Ec2RouteServerTags {
 	Key: *string,
@@ -1146,7 +1146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2RouteServer.Ec2RouteServerTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2routeserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2routeserver"
 
 ec2routeserver.NewEc2RouteServerTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2RouteServerTagsList
 ```
@@ -1306,7 +1306,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2RouteServer.Ec2RouteServerTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2routeserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2routeserver"
 
 ec2routeserver.NewEc2RouteServerTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2RouteServerTagsOutputReference
 ```

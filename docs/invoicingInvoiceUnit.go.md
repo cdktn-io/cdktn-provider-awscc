@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.invoicingInvoiceUnit.InvoicingInvoiceUnit.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicinginvoiceunit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicinginvoiceunit"
 
 invoicinginvoiceunit.NewInvoicingInvoiceUnit(scope Construct, id *string, config InvoicingInvoiceUnitConfig) InvoicingInvoiceUnit
 ```
@@ -482,7 +482,7 @@ func ResetTaxInheritanceDisabled()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.invoicingInvoiceUnit.InvoicingInvoiceUnit.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicinginvoiceunit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicinginvoiceunit"
 
 invoicinginvoiceunit.InvoicingInvoiceUnit_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.invoicingInvoiceUnit.InvoicingInvoiceUnit.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicinginvoiceunit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicinginvoiceunit"
 
 invoicinginvoiceunit.InvoicingInvoiceUnit_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ invoicinginvoiceunit.InvoicingInvoiceUnit_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.invoicingInvoiceUnit.InvoicingInvoiceUnit.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicinginvoiceunit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicinginvoiceunit"
 
 invoicinginvoiceunit.InvoicingInvoiceUnit_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ invoicinginvoiceunit.InvoicingInvoiceUnit_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.invoicingInvoiceUnit.InvoicingInvoiceUnit.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicinginvoiceunit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicinginvoiceunit"
 
 invoicinginvoiceunit.InvoicingInvoiceUnit_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -936,7 +936,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.invoicingInvoiceUnit.InvoicingInvoiceUnitConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicinginvoiceunit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicinginvoiceunit"
 
 &invoicinginvoiceunit.InvoicingInvoiceUnitConfig {
 	Connection: interface{},
@@ -948,7 +948,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicinginvoiceuni
 	Provisioners: *[]interface{},
 	InvoiceReceiver: *string,
 	Name: *string,
-	Rule: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.invoicingInvoiceUnit.InvoicingInvoiceUnitRule,
+	Rule: github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3.invoicingInvoiceUnit.InvoicingInvoiceUnitRule,
 	Description: *string,
 	ResourceTags: interface{},
 	TaxInheritanceDisabled: interface{},
@@ -1122,7 +1122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.invoicingInvoiceUnit.InvoicingInvoiceUnitResourceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicinginvoiceunit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicinginvoiceunit"
 
 &invoicinginvoiceunit.InvoicingInvoiceUnitResourceTags {
 	Key: *string,
@@ -1168,7 +1168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.invoicingInvoiceUnit.InvoicingInvoiceUnitRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicinginvoiceunit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicinginvoiceunit"
 
 &invoicinginvoiceunit.InvoicingInvoiceUnitRule {
 	LinkedAccounts: *[]*string,
@@ -1202,7 +1202,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.invoicingInvoiceUnit.InvoicingInvoiceUnitResourceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicinginvoiceunit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicinginvoiceunit"
 
 invoicinginvoiceunit.NewInvoicingInvoiceUnitResourceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) InvoicingInvoiceUnitResourceTagsList
 ```
@@ -1362,7 +1362,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.invoicingInvoiceUnit.InvoicingInvoiceUnitResourceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicinginvoiceunit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicinginvoiceunit"
 
 invoicinginvoiceunit.NewInvoicingInvoiceUnitResourceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) InvoicingInvoiceUnitResourceTagsOutputReference
 ```
@@ -1687,7 +1687,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.invoicingInvoiceUnit.InvoicingInvoiceUnitRuleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/invoicinginvoiceunit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/invoicinginvoiceunit"
 
 invoicinginvoiceunit.NewInvoicingInvoiceUnitRuleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) InvoicingInvoiceUnitRuleOutputReference
 ```

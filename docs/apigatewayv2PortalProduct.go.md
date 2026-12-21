@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayv2PortalProduct.Apigatewayv2PortalProduct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2portalproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2portalproduct"
 
 apigatewayv2portalproduct.NewApigatewayv2PortalProduct(scope Construct, id *string, config Apigatewayv2PortalProductConfig) Apigatewayv2PortalProduct
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apigatewayv2PortalProduct.Apigatewayv2PortalProduct.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2portalproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2portalproduct"
 
 apigatewayv2portalproduct.Apigatewayv2PortalProduct_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apigatewayv2PortalProduct.Apigatewayv2PortalProduct.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2portalproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2portalproduct"
 
 apigatewayv2portalproduct.Apigatewayv2PortalProduct_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ apigatewayv2portalproduct.Apigatewayv2PortalProduct_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apigatewayv2PortalProduct.Apigatewayv2PortalProduct.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2portalproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2portalproduct"
 
 apigatewayv2portalproduct.Apigatewayv2PortalProduct_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ apigatewayv2portalproduct.Apigatewayv2PortalProduct_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apigatewayv2PortalProduct.Apigatewayv2PortalProduct.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2portalproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2portalproduct"
 
 apigatewayv2portalproduct.Apigatewayv2PortalProduct_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -861,7 +861,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayv2PortalProduct.Apigatewayv2PortalProductConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2portalproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2portalproduct"
 
 &apigatewayv2portalproduct.Apigatewayv2PortalProductConfig {
 	Connection: interface{},
@@ -1011,7 +1011,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayv2PortalProduct.Apigatewayv2PortalProductTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2portalproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2portalproduct"
 
 &apigatewayv2portalproduct.Apigatewayv2PortalProductTags {
 	Key: *string,
@@ -1063,7 +1063,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayv2PortalProduct.Apigatewayv2PortalProductTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2portalproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2portalproduct"
 
 apigatewayv2portalproduct.NewApigatewayv2PortalProductTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Apigatewayv2PortalProductTagsList
 ```
@@ -1223,7 +1223,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayv2PortalProduct.Apigatewayv2PortalProductTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2portalproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2portalproduct"
 
 apigatewayv2portalproduct.NewApigatewayv2PortalProductTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Apigatewayv2PortalProductTagsOutputReference
 ```

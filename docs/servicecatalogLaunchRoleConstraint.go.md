@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicecatalogLaunchRoleConstraint.ServicecatalogLaunchRoleConstraint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecataloglaunchroleconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecataloglaunchroleconstraint"
 
 servicecataloglaunchroleconstraint.NewServicecatalogLaunchRoleConstraint(scope Construct, id *string, config ServicecatalogLaunchRoleConstraintConfig) ServicecatalogLaunchRoleConstraint
 ```
@@ -463,7 +463,7 @@ func ResetRoleArn()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.servicecatalogLaunchRoleConstraint.ServicecatalogLaunchRoleConstraint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecataloglaunchroleconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecataloglaunchroleconstraint"
 
 servicecataloglaunchroleconstraint.ServicecatalogLaunchRoleConstraint_IsConstruct(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.servicecatalogLaunchRoleConstraint.ServicecatalogLaunchRoleConstraint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecataloglaunchroleconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecataloglaunchroleconstraint"
 
 servicecataloglaunchroleconstraint.ServicecatalogLaunchRoleConstraint_IsTerraformElement(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ servicecataloglaunchroleconstraint.ServicecatalogLaunchRoleConstraint_IsTerrafor
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.servicecatalogLaunchRoleConstraint.ServicecatalogLaunchRoleConstraint.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecataloglaunchroleconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecataloglaunchroleconstraint"
 
 servicecataloglaunchroleconstraint.ServicecatalogLaunchRoleConstraint_IsTerraformResource(x interface{}) *bool
 ```
@@ -523,7 +523,7 @@ servicecataloglaunchroleconstraint.ServicecatalogLaunchRoleConstraint_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.servicecatalogLaunchRoleConstraint.ServicecatalogLaunchRoleConstraint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecataloglaunchroleconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecataloglaunchroleconstraint"
 
 servicecataloglaunchroleconstraint.ServicecatalogLaunchRoleConstraint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -906,7 +906,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicecatalogLaunchRoleConstraint.ServicecatalogLaunchRoleConstraintConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecataloglaunchroleconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecataloglaunchroleconstraint"
 
 &servicecataloglaunchroleconstraint.ServicecatalogLaunchRoleConstraintConfig {
 	Connection: interface{},

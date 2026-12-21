@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayUsagePlanKey.ApigatewayUsagePlanKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayusageplankey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayusageplankey"
 
 apigatewayusageplankey.NewApigatewayUsagePlanKey(scope Construct, id *string, config ApigatewayUsagePlanKeyConfig) ApigatewayUsagePlanKey
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apigatewayUsagePlanKey.ApigatewayUsagePlanKey.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayusageplankey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayusageplankey"
 
 apigatewayusageplankey.ApigatewayUsagePlanKey_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apigatewayUsagePlanKey.ApigatewayUsagePlanKey.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayusageplankey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayusageplankey"
 
 apigatewayusageplankey.ApigatewayUsagePlanKey_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ apigatewayusageplankey.ApigatewayUsagePlanKey_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apigatewayUsagePlanKey.ApigatewayUsagePlanKey.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayusageplankey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayusageplankey"
 
 apigatewayusageplankey.ApigatewayUsagePlanKey_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ apigatewayusageplankey.ApigatewayUsagePlanKey_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apigatewayUsagePlanKey.ApigatewayUsagePlanKey.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayusageplankey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayusageplankey"
 
 apigatewayusageplankey.ApigatewayUsagePlanKey_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -812,7 +812,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayUsagePlanKey.ApigatewayUsagePlanKeyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayusageplankey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayusageplankey"
 
 &apigatewayusageplankey.ApigatewayUsagePlanKeyConfig {
 	Connection: interface{},

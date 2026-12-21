@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.shieldProactiveEngagement.ShieldProactiveEngagement.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldproactiveengagement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldproactiveengagement"
 
 shieldproactiveengagement.NewShieldProactiveEngagement(scope Construct, id *string, config ShieldProactiveEngagementConfig) ShieldProactiveEngagement
 ```
@@ -448,7 +448,7 @@ func PutEmergencyContactList(value interface{})
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.shieldProactiveEngagement.ShieldProactiveEngagement.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldproactiveengagement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldproactiveengagement"
 
 shieldproactiveengagement.ShieldProactiveEngagement_IsConstruct(x interface{}) *bool
 ```
@@ -480,7 +480,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.shieldProactiveEngagement.ShieldProactiveEngagement.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldproactiveengagement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldproactiveengagement"
 
 shieldproactiveengagement.ShieldProactiveEngagement_IsTerraformElement(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ shieldproactiveengagement.ShieldProactiveEngagement_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.shieldProactiveEngagement.ShieldProactiveEngagement.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldproactiveengagement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldproactiveengagement"
 
 shieldproactiveengagement.ShieldProactiveEngagement_IsTerraformResource(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ shieldproactiveengagement.ShieldProactiveEngagement_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.shieldProactiveEngagement.ShieldProactiveEngagement.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldproactiveengagement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldproactiveengagement"
 
 shieldproactiveengagement.ShieldProactiveEngagement_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -803,7 +803,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.shieldProactiveEngagement.ShieldProactiveEngagementConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldproactiveengagement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldproactiveengagement"
 
 &shieldproactiveengagement.ShieldProactiveEngagementConfig {
 	Connection: interface{},
@@ -941,7 +941,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.shieldProactiveEngagement.ShieldProactiveEngagementEmergencyContactListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldproactiveengagement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldproactiveengagement"
 
 &shieldproactiveengagement.ShieldProactiveEngagementEmergencyContactListStruct {
 	EmailAddress: *string,
@@ -1009,7 +1009,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.shieldProactiveEngagement.ShieldProactiveEngagementEmergencyContactListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldproactiveengagement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldproactiveengagement"
 
 shieldproactiveengagement.NewShieldProactiveEngagementEmergencyContactListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ShieldProactiveEngagementEmergencyContactListStructList
 ```
@@ -1169,7 +1169,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.shieldProactiveEngagement.ShieldProactiveEngagementEmergencyContactListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldproactiveengagement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldproactiveengagement"
 
 shieldproactiveengagement.NewShieldProactiveEngagementEmergencyContactListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ShieldProactiveEngagementEmergencyContactListStructOutputReference
 ```

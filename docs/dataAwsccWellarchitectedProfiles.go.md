@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWellarchitectedProfiles.DataAwsccWellarchitectedProfiles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedprofiles"
 
 dataawsccwellarchitectedprofiles.NewDataAwsccWellarchitectedProfiles(scope Construct, id *string, config DataAwsccWellarchitectedProfilesConfig) DataAwsccWellarchitectedProfiles
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWellarchitectedProfiles.DataAwsccWellarchitectedProfiles.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedprofiles"
 
 dataawsccwellarchitectedprofiles.DataAwsccWellarchitectedProfiles_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWellarchitectedProfiles.DataAwsccWellarchitectedProfiles.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedprofiles"
 
 dataawsccwellarchitectedprofiles.DataAwsccWellarchitectedProfiles_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccwellarchitectedprofiles.DataAwsccWellarchitectedProfiles_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWellarchitectedProfiles.DataAwsccWellarchitectedProfiles.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedprofiles"
 
 dataawsccwellarchitectedprofiles.DataAwsccWellarchitectedProfiles_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccwellarchitectedprofiles.DataAwsccWellarchitectedProfiles_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWellarchitectedProfiles.DataAwsccWellarchitectedProfiles.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedprofiles"
 
 dataawsccwellarchitectedprofiles.DataAwsccWellarchitectedProfiles_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWellarchitectedProfiles.DataAwsccWellarchitectedProfilesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedprofiles"
 
 &dataawsccwellarchitectedprofiles.DataAwsccWellarchitectedProfilesConfig {
 	Connection: interface{},

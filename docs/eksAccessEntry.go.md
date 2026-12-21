@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntry.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaccessentry"
 
 eksaccessentry.NewEksAccessEntry(scope Construct, id *string, config EksAccessEntryConfig) EksAccessEntry
 ```
@@ -496,7 +496,7 @@ func ResetUsername()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntry.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaccessentry"
 
 eksaccessentry.EksAccessEntry_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntry.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaccessentry"
 
 eksaccessentry.EksAccessEntry_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ eksaccessentry.EksAccessEntry_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntry.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaccessentry"
 
 eksaccessentry.EksAccessEntry_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ eksaccessentry.EksAccessEntry_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntry.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaccessentry"
 
 eksaccessentry.EksAccessEntry_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -961,10 +961,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntryAccessPolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaccessentry"
 
 &eksaccessentry.EksAccessEntryAccessPolicies {
-	AccessScope: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.eksAccessEntry.EksAccessEntryAccessPoliciesAccessScope,
+	AccessScope: github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3.eksAccessEntry.EksAccessEntryAccessPoliciesAccessScope,
 	PolicyArn: *string,
 }
 ```
@@ -1011,7 +1011,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntryAccessPoliciesAccessScope.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaccessentry"
 
 &eksaccessentry.EksAccessEntryAccessPoliciesAccessScope {
 	Namespaces: *[]*string,
@@ -1061,7 +1061,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaccessentry"
 
 &eksaccessentry.EksAccessEntryConfig {
 	Connection: interface{},
@@ -1275,7 +1275,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntryTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaccessentry"
 
 &eksaccessentry.EksAccessEntryTags {
 	Key: *string,
@@ -1331,7 +1331,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntryAccessPoliciesAccessScopeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaccessentry"
 
 eksaccessentry.NewEksAccessEntryAccessPoliciesAccessScopeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EksAccessEntryAccessPoliciesAccessScopeOutputReference
 ```
@@ -1638,7 +1638,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntryAccessPoliciesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaccessentry"
 
 eksaccessentry.NewEksAccessEntryAccessPoliciesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EksAccessEntryAccessPoliciesList
 ```
@@ -1798,7 +1798,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntryAccessPoliciesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaccessentry"
 
 eksaccessentry.NewEksAccessEntryAccessPoliciesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EksAccessEntryAccessPoliciesOutputReference
 ```
@@ -2136,7 +2136,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntryTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaccessentry"
 
 eksaccessentry.NewEksAccessEntryTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EksAccessEntryTagsList
 ```
@@ -2296,7 +2296,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntryTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/eksaccessentry"
 
 eksaccessentry.NewEksAccessEntryTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EksAccessEntryTagsOutputReference
 ```

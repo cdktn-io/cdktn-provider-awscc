@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TrafficMirrorFilterRules.DataAwsccEc2TrafficMirrorFilterRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2trafficmirrorfilterrules"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2trafficmirrorfilterrules"
 
 dataawsccec2trafficmirrorfilterrules.NewDataAwsccEc2TrafficMirrorFilterRules(scope Construct, id *string, config DataAwsccEc2TrafficMirrorFilterRulesConfig) DataAwsccEc2TrafficMirrorFilterRules
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2TrafficMirrorFilterRules.DataAwsccEc2TrafficMirrorFilterRules.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2trafficmirrorfilterrules"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2trafficmirrorfilterrules"
 
 dataawsccec2trafficmirrorfilterrules.DataAwsccEc2TrafficMirrorFilterRules_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2TrafficMirrorFilterRules.DataAwsccEc2TrafficMirrorFilterRules.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2trafficmirrorfilterrules"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2trafficmirrorfilterrules"
 
 dataawsccec2trafficmirrorfilterrules.DataAwsccEc2TrafficMirrorFilterRules_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2trafficmirrorfilterrules.DataAwsccEc2TrafficMirrorFilterRules_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2TrafficMirrorFilterRules.DataAwsccEc2TrafficMirrorFilterRules.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2trafficmirrorfilterrules"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2trafficmirrorfilterrules"
 
 dataawsccec2trafficmirrorfilterrules.DataAwsccEc2TrafficMirrorFilterRules_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2trafficmirrorfilterrules.DataAwsccEc2TrafficMirrorFilterRules_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2TrafficMirrorFilterRules.DataAwsccEc2TrafficMirrorFilterRules.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2trafficmirrorfilterrules"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2trafficmirrorfilterrules"
 
 dataawsccec2trafficmirrorfilterrules.DataAwsccEc2TrafficMirrorFilterRules_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2TrafficMirrorFilterRules.DataAwsccEc2TrafficMirrorFilterRulesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2trafficmirrorfilterrules"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2trafficmirrorfilterrules"
 
 &dataawsccec2trafficmirrorfilterrules.DataAwsccEc2TrafficMirrorFilterRulesConfig {
 	Connection: interface{},

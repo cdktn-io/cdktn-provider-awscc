@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaLayerVersion.DataAwsccLambdaLayerVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdalayerversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdalayerversion"
 
 dataawscclambdalayerversion.NewDataAwsccLambdaLayerVersion(scope Construct, id *string, config DataAwsccLambdaLayerVersionConfig) DataAwsccLambdaLayerVersion
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLambdaLayerVersion.DataAwsccLambdaLayerVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdalayerversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdalayerversion"
 
 dataawscclambdalayerversion.DataAwsccLambdaLayerVersion_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLambdaLayerVersion.DataAwsccLambdaLayerVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdalayerversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdalayerversion"
 
 dataawscclambdalayerversion.DataAwsccLambdaLayerVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclambdalayerversion.DataAwsccLambdaLayerVersion_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLambdaLayerVersion.DataAwsccLambdaLayerVersion.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdalayerversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdalayerversion"
 
 dataawscclambdalayerversion.DataAwsccLambdaLayerVersion_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclambdalayerversion.DataAwsccLambdaLayerVersion_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLambdaLayerVersion.DataAwsccLambdaLayerVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdalayerversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdalayerversion"
 
 dataawscclambdalayerversion.DataAwsccLambdaLayerVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLambdaLayerVersion.DataAwsccLambdaLayerVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdalayerversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdalayerversion"
 
 &dataawscclambdalayerversion.DataAwsccLambdaLayerVersionConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLambdaLayerVersion.DataAwsccLambdaLayerVersionContent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdalayerversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdalayerversion"
 
 &dataawscclambdalayerversion.DataAwsccLambdaLayerVersionContent {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdalaye
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaLayerVersion.DataAwsccLambdaLayerVersionContentOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdalayerversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdalayerversion"
 
 dataawscclambdalayerversion.NewDataAwsccLambdaLayerVersionContentOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccLambdaLayerVersionContentOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueSchema.DataAwsccGlueSchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueschema"
 
 dataawsccglueschema.NewDataAwsccGlueSchema(scope Construct, id *string, config DataAwsccGlueSchemaConfig) DataAwsccGlueSchema
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGlueSchema.DataAwsccGlueSchema.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueschema"
 
 dataawsccglueschema.DataAwsccGlueSchema_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGlueSchema.DataAwsccGlueSchema.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueschema"
 
 dataawsccglueschema.DataAwsccGlueSchema_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccglueschema.DataAwsccGlueSchema_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGlueSchema.DataAwsccGlueSchema.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueschema"
 
 dataawsccglueschema.DataAwsccGlueSchema_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccglueschema.DataAwsccGlueSchema_IsTerraformDataSource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGlueSchema.DataAwsccGlueSchema.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueschema"
 
 dataawsccglueschema.DataAwsccGlueSchema_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueSchema.DataAwsccGlueSchemaCheckpointVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueschema"
 
 &dataawsccglueschema.DataAwsccGlueSchemaCheckpointVersion {
 
@@ -745,7 +745,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschema
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueSchema.DataAwsccGlueSchemaConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueschema"
 
 &dataawsccglueschema.DataAwsccGlueSchemaConfig {
 	Connection: interface{},
@@ -866,7 +866,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueSchema.DataAwsccGlueSchemaRegistry.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueschema"
 
 &dataawsccglueschema.DataAwsccGlueSchemaRegistry {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschema
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueSchema.DataAwsccGlueSchemaTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueschema"
 
 &dataawsccglueschema.DataAwsccGlueSchemaTags {
 
@@ -894,7 +894,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschema
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueSchema.DataAwsccGlueSchemaCheckpointVersionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueschema"
 
 dataawsccglueschema.NewDataAwsccGlueSchemaCheckpointVersionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueSchemaCheckpointVersionOutputReference
 ```
@@ -1165,7 +1165,7 @@ func InternalValue() DataAwsccGlueSchemaCheckpointVersion
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueSchema.DataAwsccGlueSchemaRegistryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueschema"
 
 dataawsccglueschema.NewDataAwsccGlueSchemaRegistryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueSchemaRegistryOutputReference
 ```
@@ -1436,7 +1436,7 @@ func InternalValue() DataAwsccGlueSchemaRegistry
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueSchema.DataAwsccGlueSchemaTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueschema"
 
 dataawsccglueschema.NewDataAwsccGlueSchemaTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccGlueSchemaTagsList
 ```
@@ -1585,7 +1585,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueSchema.DataAwsccGlueSchemaTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueschema"
 
 dataawsccglueschema.NewDataAwsccGlueSchemaTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccGlueSchemaTagsOutputReference
 ```

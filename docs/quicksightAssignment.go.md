@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightAssignment.QuicksightAssignment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightassignment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightassignment"
 
 quicksightassignment.NewQuicksightAssignment(scope Construct, id *string, config QuicksightAssignmentConfig) QuicksightAssignment
 ```
@@ -449,7 +449,7 @@ func ResetPolicyArn()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.quicksightAssignment.QuicksightAssignment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightassignment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightassignment"
 
 quicksightassignment.QuicksightAssignment_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.quicksightAssignment.QuicksightAssignment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightassignment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightassignment"
 
 quicksightassignment.QuicksightAssignment_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ quicksightassignment.QuicksightAssignment_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.quicksightAssignment.QuicksightAssignment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightassignment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightassignment"
 
 quicksightassignment.QuicksightAssignment_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ quicksightassignment.QuicksightAssignment_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.quicksightAssignment.QuicksightAssignment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightassignment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightassignment"
 
 quicksightassignment.QuicksightAssignment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -881,7 +881,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightAssignment.QuicksightAssignmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightassignment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightassignment"
 
 &quicksightassignment.QuicksightAssignmentConfig {
 	Connection: interface{},

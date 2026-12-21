@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transcribeVocabulary.TranscribeVocabulary.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribevocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribevocabulary"
 
 transcribevocabulary.NewTranscribeVocabulary(scope Construct, id *string, config TranscribeVocabularyConfig) TranscribeVocabulary
 ```
@@ -476,7 +476,7 @@ func ResetVocabularyFileUri()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.transcribeVocabulary.TranscribeVocabulary.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribevocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribevocabulary"
 
 transcribevocabulary.TranscribeVocabulary_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.transcribeVocabulary.TranscribeVocabulary.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribevocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribevocabulary"
 
 transcribevocabulary.TranscribeVocabulary_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ transcribevocabulary.TranscribeVocabulary_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.transcribeVocabulary.TranscribeVocabulary.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribevocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribevocabulary"
 
 transcribevocabulary.TranscribeVocabulary_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ transcribevocabulary.TranscribeVocabulary_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.transcribeVocabulary.TranscribeVocabulary.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribevocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribevocabulary"
 
 transcribevocabulary.TranscribeVocabulary_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -941,7 +941,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.transcribeVocabulary.TranscribeVocabularyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribevocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribevocabulary"
 
 &transcribevocabulary.TranscribeVocabularyConfig {
 	Connection: interface{},
@@ -1147,7 +1147,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.transcribeVocabulary.TranscribeVocabularyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribevocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribevocabulary"
 
 &transcribevocabulary.TranscribeVocabularyTags {
 	Key: *string,
@@ -1199,7 +1199,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transcribeVocabulary.TranscribeVocabularyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribevocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribevocabulary"
 
 transcribevocabulary.NewTranscribeVocabularyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) TranscribeVocabularyTagsList
 ```
@@ -1359,7 +1359,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transcribeVocabulary.TranscribeVocabularyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribevocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribevocabulary"
 
 transcribevocabulary.NewTranscribeVocabularyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) TranscribeVocabularyTagsOutputReference
 ```

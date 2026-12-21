@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudfrontFieldLevelEncryptionProfiles.DataAwsccCloudfrontFieldLevelEncryptionProfiles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontfieldlevelencryptionprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontfieldlevelencryptionprofiles"
 
 dataawscccloudfrontfieldlevelencryptionprofiles.NewDataAwsccCloudfrontFieldLevelEncryptionProfiles(scope Construct, id *string, config DataAwsccCloudfrontFieldLevelEncryptionProfilesConfig) DataAwsccCloudfrontFieldLevelEncryptionProfiles
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloudfrontFieldLevelEncryptionProfiles.DataAwsccCloudfrontFieldLevelEncryptionProfiles.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontfieldlevelencryptionprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontfieldlevelencryptionprofiles"
 
 dataawscccloudfrontfieldlevelencryptionprofiles.DataAwsccCloudfrontFieldLevelEncryptionProfiles_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloudfrontFieldLevelEncryptionProfiles.DataAwsccCloudfrontFieldLevelEncryptionProfiles.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontfieldlevelencryptionprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontfieldlevelencryptionprofiles"
 
 dataawscccloudfrontfieldlevelencryptionprofiles.DataAwsccCloudfrontFieldLevelEncryptionProfiles_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloudfrontfieldlevelencryptionprofiles.DataAwsccCloudfrontFieldLevelEnc
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloudfrontFieldLevelEncryptionProfiles.DataAwsccCloudfrontFieldLevelEncryptionProfiles.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontfieldlevelencryptionprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontfieldlevelencryptionprofiles"
 
 dataawscccloudfrontfieldlevelencryptionprofiles.DataAwsccCloudfrontFieldLevelEncryptionProfiles_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloudfrontfieldlevelencryptionprofiles.DataAwsccCloudfrontFieldLevelEnc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloudfrontFieldLevelEncryptionProfiles.DataAwsccCloudfrontFieldLevelEncryptionProfiles.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontfieldlevelencryptionprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontfieldlevelencryptionprofiles"
 
 dataawscccloudfrontfieldlevelencryptionprofiles.DataAwsccCloudfrontFieldLevelEncryptionProfiles_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudfrontFieldLevelEncryptionProfiles.DataAwsccCloudfrontFieldLevelEncryptionProfilesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontfieldlevelencryptionprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontfieldlevelencryptionprofiles"
 
 &dataawscccloudfrontfieldlevelencryptionprofiles.DataAwsccCloudfrontFieldLevelEncryptionProfilesConfig {
 	Connection: interface{},

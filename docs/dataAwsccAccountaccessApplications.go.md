@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAccountaccessApplications.DataAwsccAccountaccessApplications.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessapplications"
 
 dataawsccaccountaccessapplications.NewDataAwsccAccountaccessApplications(scope Construct, id *string, config DataAwsccAccountaccessApplicationsConfig) DataAwsccAccountaccessApplications
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAccountaccessApplications.DataAwsccAccountaccessApplications.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessapplications"
 
 dataawsccaccountaccessapplications.DataAwsccAccountaccessApplications_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAccountaccessApplications.DataAwsccAccountaccessApplications.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessapplications"
 
 dataawsccaccountaccessapplications.DataAwsccAccountaccessApplications_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccaccountaccessapplications.DataAwsccAccountaccessApplications_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAccountaccessApplications.DataAwsccAccountaccessApplications.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessapplications"
 
 dataawsccaccountaccessapplications.DataAwsccAccountaccessApplications_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccaccountaccessapplications.DataAwsccAccountaccessApplications_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAccountaccessApplications.DataAwsccAccountaccessApplications.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessapplications"
 
 dataawsccaccountaccessapplications.DataAwsccAccountaccessApplications_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAccountaccessApplications.DataAwsccAccountaccessApplicationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessapplications"
 
 &dataawsccaccountaccessapplications.DataAwsccAccountaccessApplicationsConfig {
 	Connection: interface{},

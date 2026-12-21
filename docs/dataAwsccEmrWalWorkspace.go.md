@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEmrWalWorkspace.DataAwsccEmrWalWorkspace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrwalworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrwalworkspace"
 
 dataawsccemrwalworkspace.NewDataAwsccEmrWalWorkspace(scope Construct, id *string, config DataAwsccEmrWalWorkspaceConfig) DataAwsccEmrWalWorkspace
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEmrWalWorkspace.DataAwsccEmrWalWorkspace.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrwalworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrwalworkspace"
 
 dataawsccemrwalworkspace.DataAwsccEmrWalWorkspace_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEmrWalWorkspace.DataAwsccEmrWalWorkspace.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrwalworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrwalworkspace"
 
 dataawsccemrwalworkspace.DataAwsccEmrWalWorkspace_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccemrwalworkspace.DataAwsccEmrWalWorkspace_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEmrWalWorkspace.DataAwsccEmrWalWorkspace.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrwalworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrwalworkspace"
 
 dataawsccemrwalworkspace.DataAwsccEmrWalWorkspace_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccemrwalworkspace.DataAwsccEmrWalWorkspace_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEmrWalWorkspace.DataAwsccEmrWalWorkspace.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrwalworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrwalworkspace"
 
 dataawsccemrwalworkspace.DataAwsccEmrWalWorkspace_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -644,7 +644,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEmrWalWorkspace.DataAwsccEmrWalWorkspaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrwalworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrwalworkspace"
 
 &dataawsccemrwalworkspace.DataAwsccEmrWalWorkspaceConfig {
 	Connection: interface{},
@@ -765,7 +765,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEmrWalWorkspace.DataAwsccEmrWalWorkspaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrwalworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrwalworkspace"
 
 &dataawsccemrwalworkspace.DataAwsccEmrWalWorkspaceTags {
 
@@ -780,7 +780,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrwalwork
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEmrWalWorkspace.DataAwsccEmrWalWorkspaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrwalworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrwalworkspace"
 
 dataawsccemrwalworkspace.NewDataAwsccEmrWalWorkspaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEmrWalWorkspaceTagsList
 ```
@@ -929,7 +929,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEmrWalWorkspace.DataAwsccEmrWalWorkspaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrwalworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrwalworkspace"
 
 dataawsccemrwalworkspace.NewDataAwsccEmrWalWorkspaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEmrWalWorkspaceTagsOutputReference
 ```

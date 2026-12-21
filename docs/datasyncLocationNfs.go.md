@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationNfs.DatasyncLocationNfs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationnfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationnfs"
 
 datasynclocationnfs.NewDatasyncLocationNfs(scope Construct, id *string, config DatasyncLocationNfsConfig) DatasyncLocationNfs
 ```
@@ -502,7 +502,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.datasyncLocationNfs.DatasyncLocationNfs.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationnfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationnfs"
 
 datasynclocationnfs.DatasyncLocationNfs_IsConstruct(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.datasyncLocationNfs.DatasyncLocationNfs.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationnfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationnfs"
 
 datasynclocationnfs.DatasyncLocationNfs_IsTerraformElement(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ datasynclocationnfs.DatasyncLocationNfs_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.datasyncLocationNfs.DatasyncLocationNfs.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationnfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationnfs"
 
 datasynclocationnfs.DatasyncLocationNfs_IsTerraformResource(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ datasynclocationnfs.DatasyncLocationNfs_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.datasyncLocationNfs.DatasyncLocationNfs.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationnfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationnfs"
 
 datasynclocationnfs.DatasyncLocationNfs_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -934,7 +934,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationNfs.DatasyncLocationNfsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationnfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationnfs"
 
 &datasynclocationnfs.DatasyncLocationNfsConfig {
 	Connection: interface{},
@@ -944,8 +944,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationnfs
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	OnPremConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datasyncLocationNfs.DatasyncLocationNfsOnPremConfig,
-	MountOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datasyncLocationNfs.DatasyncLocationNfsMountOptions,
+	OnPremConfig: github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3.datasyncLocationNfs.DatasyncLocationNfsOnPremConfig,
+	MountOptions: github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3.datasyncLocationNfs.DatasyncLocationNfsMountOptions,
 	ServerHostname: *string,
 	Subdirectory: *string,
 	Tags: interface{},
@@ -1116,7 +1116,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationNfs.DatasyncLocationNfsMountOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationnfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationnfs"
 
 &datasynclocationnfs.DatasyncLocationNfsMountOptions {
 	Version: *string,
@@ -1150,7 +1150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationNfs.DatasyncLocationNfsOnPremConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationnfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationnfs"
 
 &datasynclocationnfs.DatasyncLocationNfsOnPremConfig {
 	AgentArns: *[]*string,
@@ -1184,7 +1184,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationNfs.DatasyncLocationNfsTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationnfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationnfs"
 
 &datasynclocationnfs.DatasyncLocationNfsTags {
 	Key: *string,
@@ -1236,7 +1236,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationNfs.DatasyncLocationNfsMountOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationnfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationnfs"
 
 datasynclocationnfs.NewDatasyncLocationNfsMountOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatasyncLocationNfsMountOptionsOutputReference
 ```
@@ -1514,7 +1514,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationNfs.DatasyncLocationNfsOnPremConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationnfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationnfs"
 
 datasynclocationnfs.NewDatasyncLocationNfsOnPremConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatasyncLocationNfsOnPremConfigOutputReference
 ```
@@ -1785,7 +1785,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationNfs.DatasyncLocationNfsTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationnfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationnfs"
 
 datasynclocationnfs.NewDatasyncLocationNfsTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatasyncLocationNfsTagsList
 ```
@@ -1945,7 +1945,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationNfs.DatasyncLocationNfsTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationnfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationnfs"
 
 datasynclocationnfs.NewDatasyncLocationNfsTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatasyncLocationNfsTagsOutputReference
 ```

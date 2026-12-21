@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IpamScopes.DataAwsccEc2IpamScopes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamscopes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamscopes"
 
 dataawsccec2ipamscopes.NewDataAwsccEc2IpamScopes(scope Construct, id *string, config DataAwsccEc2IpamScopesConfig) DataAwsccEc2IpamScopes
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2IpamScopes.DataAwsccEc2IpamScopes.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamscopes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamscopes"
 
 dataawsccec2ipamscopes.DataAwsccEc2IpamScopes_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2IpamScopes.DataAwsccEc2IpamScopes.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamscopes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamscopes"
 
 dataawsccec2ipamscopes.DataAwsccEc2IpamScopes_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2ipamscopes.DataAwsccEc2IpamScopes_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2IpamScopes.DataAwsccEc2IpamScopes.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamscopes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamscopes"
 
 dataawsccec2ipamscopes.DataAwsccEc2IpamScopes_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2ipamscopes.DataAwsccEc2IpamScopes_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2IpamScopes.DataAwsccEc2IpamScopes.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamscopes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamscopes"
 
 dataawsccec2ipamscopes.DataAwsccEc2IpamScopes_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2IpamScopes.DataAwsccEc2IpamScopesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2ipamscopes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2ipamscopes"
 
 &dataawsccec2ipamscopes.DataAwsccEc2IpamScopesConfig {
 	Connection: interface{},

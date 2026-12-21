@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdate(scope Construct, id *string, config DataAwsccIotOtaUpdateConfig) DataAwsccIotOtaUpdate
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.DataAwsccIotOtaUpdate_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.DataAwsccIotOtaUpdate_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciototaupdate.DataAwsccIotOtaUpdate_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdate.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.DataAwsccIotOtaUpdate_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciototaupdate.DataAwsccIotOtaUpdate_IsTerraformDataSource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.DataAwsccIotOtaUpdate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -809,7 +809,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateAwsJobAbortConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateAwsJobAbortConfig {
 
@@ -822,7 +822,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateAwsJobAbortConfigAbortCriteriaListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateAwsJobAbortConfigAbortCriteriaListStruct {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateAwsJobExecutionsRolloutConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateAwsJobExecutionsRolloutConfig {
 
@@ -848,7 +848,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateAwsJobExecutionsRolloutConfigExponentialRate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateAwsJobExecutionsRolloutConfigExponentialRate {
 
@@ -861,7 +861,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateAwsJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteria.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateAwsJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteria {
 
@@ -874,7 +874,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateAwsJobPresignedUrlConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateAwsJobPresignedUrlConfig {
 
@@ -887,7 +887,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateAwsJobTimeoutConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateAwsJobTimeoutConfig {
 
@@ -900,7 +900,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateConfig {
 	Connection: interface{},
@@ -1021,7 +1021,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFiles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateFiles {
 
@@ -1034,7 +1034,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesCodeSigning.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateFilesCodeSigning {
 
@@ -1047,7 +1047,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesCodeSigningCustomCodeSigning.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateFilesCodeSigningCustomCodeSigning {
 
@@ -1060,7 +1060,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesCodeSigningCustomCodeSigningCertificateChain.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateFilesCodeSigningCustomCodeSigningCertificateChain {
 
@@ -1073,7 +1073,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesCodeSigningCustomCodeSigningSignature.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateFilesCodeSigningCustomCodeSigningSignature {
 
@@ -1086,7 +1086,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParameter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParameter {
 
@@ -1099,7 +1099,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParameterDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParameterDestination {
 
@@ -1112,7 +1112,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParameterDestinationS3Destination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParameterDestinationS3Destination {
 
@@ -1125,7 +1125,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParameterSigningProfileParameter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParameterSigningProfileParameter {
 
@@ -1138,7 +1138,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesFileLocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateFilesFileLocation {
 
@@ -1151,7 +1151,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesFileLocationS3Location.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateFilesFileLocationS3Location {
 
@@ -1164,7 +1164,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesFileLocationStream.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateFilesFileLocationStream {
 
@@ -1177,7 +1177,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 &dataawscciototaupdate.DataAwsccIotOtaUpdateTags {
 
@@ -1192,7 +1192,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupda
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateAwsJobAbortConfigAbortCriteriaListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateAwsJobAbortConfigAbortCriteriaListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotOtaUpdateAwsJobAbortConfigAbortCriteriaListStructList
 ```
@@ -1341,7 +1341,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateAwsJobAbortConfigAbortCriteriaListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateAwsJobAbortConfigAbortCriteriaListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotOtaUpdateAwsJobAbortConfigAbortCriteriaListStructOutputReference
 ```
@@ -1652,7 +1652,7 @@ func InternalValue() DataAwsccIotOtaUpdateAwsJobAbortConfigAbortCriteriaListStru
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateAwsJobAbortConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateAwsJobAbortConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotOtaUpdateAwsJobAbortConfigOutputReference
 ```
@@ -1912,7 +1912,7 @@ func InternalValue() DataAwsccIotOtaUpdateAwsJobAbortConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateAwsJobExecutionsRolloutConfigExponentialRateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateAwsJobExecutionsRolloutConfigExponentialRateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotOtaUpdateAwsJobExecutionsRolloutConfigExponentialRateOutputReference
 ```
@@ -2194,7 +2194,7 @@ func InternalValue() DataAwsccIotOtaUpdateAwsJobExecutionsRolloutConfigExponenti
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateAwsJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteriaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateAwsJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteriaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotOtaUpdateAwsJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteriaOutputReference
 ```
@@ -2465,7 +2465,7 @@ func InternalValue() DataAwsccIotOtaUpdateAwsJobExecutionsRolloutConfigExponenti
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateAwsJobExecutionsRolloutConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateAwsJobExecutionsRolloutConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotOtaUpdateAwsJobExecutionsRolloutConfigOutputReference
 ```
@@ -2736,7 +2736,7 @@ func InternalValue() DataAwsccIotOtaUpdateAwsJobExecutionsRolloutConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateAwsJobPresignedUrlConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateAwsJobPresignedUrlConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotOtaUpdateAwsJobPresignedUrlConfigOutputReference
 ```
@@ -2996,7 +2996,7 @@ func InternalValue() DataAwsccIotOtaUpdateAwsJobPresignedUrlConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateAwsJobTimeoutConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateAwsJobTimeoutConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotOtaUpdateAwsJobTimeoutConfigOutputReference
 ```
@@ -3256,7 +3256,7 @@ func InternalValue() DataAwsccIotOtaUpdateAwsJobTimeoutConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesCodeSigningCustomCodeSigningCertificateChainOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateFilesCodeSigningCustomCodeSigningCertificateChainOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotOtaUpdateFilesCodeSigningCustomCodeSigningCertificateChainOutputReference
 ```
@@ -3527,7 +3527,7 @@ func InternalValue() DataAwsccIotOtaUpdateFilesCodeSigningCustomCodeSigningCerti
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesCodeSigningCustomCodeSigningOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateFilesCodeSigningCustomCodeSigningOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotOtaUpdateFilesCodeSigningCustomCodeSigningOutputReference
 ```
@@ -3820,7 +3820,7 @@ func InternalValue() DataAwsccIotOtaUpdateFilesCodeSigningCustomCodeSigning
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesCodeSigningCustomCodeSigningSignatureOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateFilesCodeSigningCustomCodeSigningSignatureOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotOtaUpdateFilesCodeSigningCustomCodeSigningSignatureOutputReference
 ```
@@ -4080,7 +4080,7 @@ func InternalValue() DataAwsccIotOtaUpdateFilesCodeSigningCustomCodeSigningSigna
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesCodeSigningOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateFilesCodeSigningOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotOtaUpdateFilesCodeSigningOutputReference
 ```
@@ -4362,7 +4362,7 @@ func InternalValue() DataAwsccIotOtaUpdateFilesCodeSigning
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParameterDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParameterDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParameterDestinationOutputReference
 ```
@@ -4622,7 +4622,7 @@ func InternalValue() DataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParamet
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParameterDestinationS3DestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParameterDestinationS3DestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParameterDestinationS3DestinationOutputReference
 ```
@@ -4893,7 +4893,7 @@ func InternalValue() DataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParamet
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParameterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParameterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParameterOutputReference
 ```
@@ -5175,7 +5175,7 @@ func InternalValue() DataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParamet
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParameterSigningProfileParameterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParameterSigningProfileParameterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParameterSigningProfileParameterOutputReference
 ```
@@ -5457,7 +5457,7 @@ func InternalValue() DataAwsccIotOtaUpdateFilesCodeSigningStartSigningJobParamet
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesFileLocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateFilesFileLocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotOtaUpdateFilesFileLocationOutputReference
 ```
@@ -5728,7 +5728,7 @@ func InternalValue() DataAwsccIotOtaUpdateFilesFileLocation
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesFileLocationS3LocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateFilesFileLocationS3LocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotOtaUpdateFilesFileLocationS3LocationOutputReference
 ```
@@ -6010,7 +6010,7 @@ func InternalValue() DataAwsccIotOtaUpdateFilesFileLocationS3Location
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesFileLocationStreamOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateFilesFileLocationStreamOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotOtaUpdateFilesFileLocationStreamOutputReference
 ```
@@ -6281,7 +6281,7 @@ func InternalValue() DataAwsccIotOtaUpdateFilesFileLocationStream
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateFilesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotOtaUpdateFilesList
 ```
@@ -6430,7 +6430,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateFilesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateFilesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotOtaUpdateFilesOutputReference
 ```
@@ -6763,7 +6763,7 @@ func InternalValue() DataAwsccIotOtaUpdateFiles
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotOtaUpdateTagsList
 ```
@@ -6912,7 +6912,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotOtaUpdate.DataAwsccIotOtaUpdateTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciototaupdate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciototaupdate"
 
 dataawscciototaupdate.NewDataAwsccIotOtaUpdateTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotOtaUpdateTagsOutputReference
 ```

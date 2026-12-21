@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccArczonalshiftAutoshiftObserverNotificationStatuses.DataAwsccArczonalshiftAutoshiftObserverNotificationStatuses.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccarczonalshiftautoshiftobservernotificationstatuses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/arczonalshift/v3/dataawsccarczonalshiftautoshiftobservernotificationstatuses"
 
 dataawsccarczonalshiftautoshiftobservernotificationstatuses.NewDataAwsccArczonalshiftAutoshiftObserverNotificationStatuses(scope Construct, id *string, config DataAwsccArczonalshiftAutoshiftObserverNotificationStatusesConfig) DataAwsccArczonalshiftAutoshiftObserverNotificationStatuses
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccArczonalshiftAutoshiftObserverNotificationStatuses.DataAwsccArczonalshiftAutoshiftObserverNotificationStatuses.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccarczonalshiftautoshiftobservernotificationstatuses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/arczonalshift/v3/dataawsccarczonalshiftautoshiftobservernotificationstatuses"
 
 dataawsccarczonalshiftautoshiftobservernotificationstatuses.DataAwsccArczonalshiftAutoshiftObserverNotificationStatuses_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccArczonalshiftAutoshiftObserverNotificationStatuses.DataAwsccArczonalshiftAutoshiftObserverNotificationStatuses.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccarczonalshiftautoshiftobservernotificationstatuses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/arczonalshift/v3/dataawsccarczonalshiftautoshiftobservernotificationstatuses"
 
 dataawsccarczonalshiftautoshiftobservernotificationstatuses.DataAwsccArczonalshiftAutoshiftObserverNotificationStatuses_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccarczonalshiftautoshiftobservernotificationstatuses.DataAwsccArczonalshi
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccArczonalshiftAutoshiftObserverNotificationStatuses.DataAwsccArczonalshiftAutoshiftObserverNotificationStatuses.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccarczonalshiftautoshiftobservernotificationstatuses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/arczonalshift/v3/dataawsccarczonalshiftautoshiftobservernotificationstatuses"
 
 dataawsccarczonalshiftautoshiftobservernotificationstatuses.DataAwsccArczonalshiftAutoshiftObserverNotificationStatuses_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccarczonalshiftautoshiftobservernotificationstatuses.DataAwsccArczonalshi
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccArczonalshiftAutoshiftObserverNotificationStatuses.DataAwsccArczonalshiftAutoshiftObserverNotificationStatuses.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccarczonalshiftautoshiftobservernotificationstatuses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/arczonalshift/v3/dataawsccarczonalshiftautoshiftobservernotificationstatuses"
 
 dataawsccarczonalshiftautoshiftobservernotificationstatuses.DataAwsccArczonalshiftAutoshiftObserverNotificationStatuses_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccArczonalshiftAutoshiftObserverNotificationStatuses.DataAwsccArczonalshiftAutoshiftObserverNotificationStatusesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccarczonalshiftautoshiftobservernotificationstatuses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/arczonalshift/v3/dataawsccarczonalshiftautoshiftobservernotificationstatuses"
 
 &dataawsccarczonalshiftautoshiftobservernotificationstatuses.DataAwsccArczonalshiftAutoshiftObserverNotificationStatusesConfig {
 	Connection: interface{},

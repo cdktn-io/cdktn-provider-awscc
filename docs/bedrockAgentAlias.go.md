@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgentAlias.BedrockAgentAlias.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagentalias"
 
 bedrockagentalias.NewBedrockAgentAlias(scope Construct, id *string, config BedrockAgentAliasConfig) BedrockAgentAlias
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.bedrockAgentAlias.BedrockAgentAlias.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagentalias"
 
 bedrockagentalias.BedrockAgentAlias_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.bedrockAgentAlias.BedrockAgentAlias.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagentalias"
 
 bedrockagentalias.BedrockAgentAlias_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ bedrockagentalias.BedrockAgentAlias_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.bedrockAgentAlias.BedrockAgentAlias.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagentalias"
 
 bedrockagentalias.BedrockAgentAlias_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ bedrockagentalias.BedrockAgentAlias_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.bedrockAgentAlias.BedrockAgentAlias.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagentalias"
 
 bedrockagentalias.BedrockAgentAlias_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -945,7 +945,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgentAlias.BedrockAgentAliasAgentAliasHistoryEvents.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagentalias"
 
 &bedrockagentalias.BedrockAgentAliasAgentAliasHistoryEvents {
 
@@ -958,7 +958,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentalias"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgentAlias.BedrockAgentAliasAgentAliasHistoryEventsRoutingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagentalias"
 
 &bedrockagentalias.BedrockAgentAliasAgentAliasHistoryEventsRoutingConfiguration {
 
@@ -971,7 +971,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentalias"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgentAlias.BedrockAgentAliasConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagentalias"
 
 &bedrockagentalias.BedrockAgentAliasConfig {
 	Connection: interface{},
@@ -1153,7 +1153,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgentAlias.BedrockAgentAliasRoutingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagentalias"
 
 &bedrockagentalias.BedrockAgentAliasRoutingConfiguration {
 	AgentVersion: *string,
@@ -1189,7 +1189,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgentAlias.BedrockAgentAliasAgentAliasHistoryEventsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagentalias"
 
 bedrockagentalias.NewBedrockAgentAliasAgentAliasHistoryEventsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockAgentAliasAgentAliasHistoryEventsList
 ```
@@ -1338,7 +1338,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgentAlias.BedrockAgentAliasAgentAliasHistoryEventsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagentalias"
 
 bedrockagentalias.NewBedrockAgentAliasAgentAliasHistoryEventsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockAgentAliasAgentAliasHistoryEventsOutputReference
 ```
@@ -1638,7 +1638,7 @@ func InternalValue() BedrockAgentAliasAgentAliasHistoryEvents
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgentAlias.BedrockAgentAliasAgentAliasHistoryEventsRoutingConfigurationList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagentalias"
 
 bedrockagentalias.NewBedrockAgentAliasAgentAliasHistoryEventsRoutingConfigurationList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockAgentAliasAgentAliasHistoryEventsRoutingConfigurationList
 ```
@@ -1787,7 +1787,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgentAlias.BedrockAgentAliasAgentAliasHistoryEventsRoutingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagentalias"
 
 bedrockagentalias.NewBedrockAgentAliasAgentAliasHistoryEventsRoutingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockAgentAliasAgentAliasHistoryEventsRoutingConfigurationOutputReference
 ```
@@ -2065,7 +2065,7 @@ func InternalValue() BedrockAgentAliasAgentAliasHistoryEventsRoutingConfiguratio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgentAlias.BedrockAgentAliasRoutingConfigurationList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagentalias"
 
 bedrockagentalias.NewBedrockAgentAliasRoutingConfigurationList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockAgentAliasRoutingConfigurationList
 ```
@@ -2225,7 +2225,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgentAlias.BedrockAgentAliasRoutingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagentalias"
 
 bedrockagentalias.NewBedrockAgentAliasRoutingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockAgentAliasRoutingConfigurationOutputReference
 ```

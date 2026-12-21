@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53RecoverycontrolCluster.DataAwsccRoute53RecoverycontrolCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoverycontrolcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/dataawsccroute53recoverycontrolcluster"
 
 dataawsccroute53recoverycontrolcluster.NewDataAwsccRoute53RecoverycontrolCluster(scope Construct, id *string, config DataAwsccRoute53RecoverycontrolClusterConfig) DataAwsccRoute53RecoverycontrolCluster
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53RecoverycontrolCluster.DataAwsccRoute53RecoverycontrolCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoverycontrolcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/dataawsccroute53recoverycontrolcluster"
 
 dataawsccroute53recoverycontrolcluster.DataAwsccRoute53RecoverycontrolCluster_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53RecoverycontrolCluster.DataAwsccRoute53RecoverycontrolCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoverycontrolcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/dataawsccroute53recoverycontrolcluster"
 
 dataawsccroute53recoverycontrolcluster.DataAwsccRoute53RecoverycontrolCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53recoverycontrolcluster.DataAwsccRoute53RecoverycontrolCluster_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53RecoverycontrolCluster.DataAwsccRoute53RecoverycontrolCluster.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoverycontrolcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/dataawsccroute53recoverycontrolcluster"
 
 dataawsccroute53recoverycontrolcluster.DataAwsccRoute53RecoverycontrolCluster_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53recoverycontrolcluster.DataAwsccRoute53RecoverycontrolCluster_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53RecoverycontrolCluster.DataAwsccRoute53RecoverycontrolCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoverycontrolcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/dataawsccroute53recoverycontrolcluster"
 
 dataawsccroute53recoverycontrolcluster.DataAwsccRoute53RecoverycontrolCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53RecoverycontrolCluster.DataAwsccRoute53RecoverycontrolClusterClusterEndpoints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoverycontrolcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/dataawsccroute53recoverycontrolcluster"
 
 &dataawsccroute53recoverycontrolcluster.DataAwsccRoute53RecoverycontrolClusterClusterEndpoints {
 
@@ -701,7 +701,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53rec
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53RecoverycontrolCluster.DataAwsccRoute53RecoverycontrolClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoverycontrolcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/dataawsccroute53recoverycontrolcluster"
 
 &dataawsccroute53recoverycontrolcluster.DataAwsccRoute53RecoverycontrolClusterConfig {
 	Connection: interface{},
@@ -822,7 +822,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53RecoverycontrolCluster.DataAwsccRoute53RecoverycontrolClusterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoverycontrolcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/dataawsccroute53recoverycontrolcluster"
 
 &dataawsccroute53recoverycontrolcluster.DataAwsccRoute53RecoverycontrolClusterTags {
 
@@ -837,7 +837,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53rec
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53RecoverycontrolCluster.DataAwsccRoute53RecoverycontrolClusterClusterEndpointsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoverycontrolcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/dataawsccroute53recoverycontrolcluster"
 
 dataawsccroute53recoverycontrolcluster.NewDataAwsccRoute53RecoverycontrolClusterClusterEndpointsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRoute53RecoverycontrolClusterClusterEndpointsList
 ```
@@ -986,7 +986,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53RecoverycontrolCluster.DataAwsccRoute53RecoverycontrolClusterClusterEndpointsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoverycontrolcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/dataawsccroute53recoverycontrolcluster"
 
 dataawsccroute53recoverycontrolcluster.NewDataAwsccRoute53RecoverycontrolClusterClusterEndpointsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRoute53RecoverycontrolClusterClusterEndpointsOutputReference
 ```
@@ -1275,7 +1275,7 @@ func InternalValue() DataAwsccRoute53RecoverycontrolClusterClusterEndpoints
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53RecoverycontrolCluster.DataAwsccRoute53RecoverycontrolClusterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoverycontrolcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/dataawsccroute53recoverycontrolcluster"
 
 dataawsccroute53recoverycontrolcluster.NewDataAwsccRoute53RecoverycontrolClusterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRoute53RecoverycontrolClusterTagsList
 ```
@@ -1424,7 +1424,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53RecoverycontrolCluster.DataAwsccRoute53RecoverycontrolClusterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoverycontrolcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/dataawsccroute53recoverycontrolcluster"
 
 dataawsccroute53recoverycontrolcluster.NewDataAwsccRoute53RecoverycontrolClusterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRoute53RecoverycontrolClusterTagsOutputReference
 ```

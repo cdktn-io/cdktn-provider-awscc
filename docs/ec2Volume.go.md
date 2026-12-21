@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Volume.Ec2Volume.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2volume"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2volume"
 
 ec2volume.NewEc2Volume(scope Construct, id *string, config Ec2VolumeConfig) Ec2Volume
 ```
@@ -553,7 +553,7 @@ func ResetVolumeType()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2Volume.Ec2Volume.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2volume"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2volume"
 
 ec2volume.Ec2Volume_IsConstruct(x interface{}) *bool
 ```
@@ -585,7 +585,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2Volume.Ec2Volume.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2volume"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2volume"
 
 ec2volume.Ec2Volume_IsTerraformElement(x interface{}) *bool
 ```
@@ -599,7 +599,7 @@ ec2volume.Ec2Volume_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2Volume.Ec2Volume.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2volume"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2volume"
 
 ec2volume.Ec2Volume_IsTerraformResource(x interface{}) *bool
 ```
@@ -613,7 +613,7 @@ ec2volume.Ec2Volume_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2Volume.Ec2Volume.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2volume"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2volume"
 
 ec2volume.Ec2Volume_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1194,7 +1194,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2Volume.Ec2VolumeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2volume"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2volume"
 
 &ec2volume.Ec2VolumeConfig {
 	Connection: interface{},
@@ -1615,7 +1615,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2Volume.Ec2VolumeTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2volume"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2volume"
 
 &ec2volume.Ec2VolumeTags {
 	Key: *string,
@@ -1667,7 +1667,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Volume.Ec2VolumeTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2volume"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2volume"
 
 ec2volume.NewEc2VolumeTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2VolumeTagsList
 ```
@@ -1827,7 +1827,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Volume.Ec2VolumeTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2volume"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2volume"
 
 ec2volume.NewEc2VolumeTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2VolumeTagsOutputReference
 ```

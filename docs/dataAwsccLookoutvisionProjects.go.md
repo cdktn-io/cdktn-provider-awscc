@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLookoutvisionProjects.DataAwsccLookoutvisionProjects.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclookoutvisionprojects"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutvision/v3/dataawscclookoutvisionprojects"
 
 dataawscclookoutvisionprojects.NewDataAwsccLookoutvisionProjects(scope Construct, id *string, config DataAwsccLookoutvisionProjectsConfig) DataAwsccLookoutvisionProjects
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLookoutvisionProjects.DataAwsccLookoutvisionProjects.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclookoutvisionprojects"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutvision/v3/dataawscclookoutvisionprojects"
 
 dataawscclookoutvisionprojects.DataAwsccLookoutvisionProjects_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLookoutvisionProjects.DataAwsccLookoutvisionProjects.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclookoutvisionprojects"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutvision/v3/dataawscclookoutvisionprojects"
 
 dataawscclookoutvisionprojects.DataAwsccLookoutvisionProjects_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclookoutvisionprojects.DataAwsccLookoutvisionProjects_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLookoutvisionProjects.DataAwsccLookoutvisionProjects.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclookoutvisionprojects"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutvision/v3/dataawscclookoutvisionprojects"
 
 dataawscclookoutvisionprojects.DataAwsccLookoutvisionProjects_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclookoutvisionprojects.DataAwsccLookoutvisionProjects_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLookoutvisionProjects.DataAwsccLookoutvisionProjects.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclookoutvisionprojects"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutvision/v3/dataawscclookoutvisionprojects"
 
 dataawscclookoutvisionprojects.DataAwsccLookoutvisionProjects_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLookoutvisionProjects.DataAwsccLookoutvisionProjectsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclookoutvisionprojects"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutvision/v3/dataawscclookoutvisionprojects"
 
 &dataawscclookoutvisionprojects.DataAwsccLookoutvisionProjectsConfig {
 	Connection: interface{},

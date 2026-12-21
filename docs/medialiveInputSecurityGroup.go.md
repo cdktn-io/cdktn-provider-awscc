@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInputSecurityGroup.MedialiveInputSecurityGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialiveinputsecuritygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialiveinputsecuritygroup"
 
 medialiveinputsecuritygroup.NewMedialiveInputSecurityGroup(scope Construct, id *string, config MedialiveInputSecurityGroupConfig) MedialiveInputSecurityGroup
 ```
@@ -462,7 +462,7 @@ func ResetWhitelistRules()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.medialiveInputSecurityGroup.MedialiveInputSecurityGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialiveinputsecuritygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialiveinputsecuritygroup"
 
 medialiveinputsecuritygroup.MedialiveInputSecurityGroup_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.medialiveInputSecurityGroup.MedialiveInputSecurityGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialiveinputsecuritygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialiveinputsecuritygroup"
 
 medialiveinputsecuritygroup.MedialiveInputSecurityGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ medialiveinputsecuritygroup.MedialiveInputSecurityGroup_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.medialiveInputSecurityGroup.MedialiveInputSecurityGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialiveinputsecuritygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialiveinputsecuritygroup"
 
 medialiveinputsecuritygroup.MedialiveInputSecurityGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ medialiveinputsecuritygroup.MedialiveInputSecurityGroup_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.medialiveInputSecurityGroup.MedialiveInputSecurityGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialiveinputsecuritygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialiveinputsecuritygroup"
 
 medialiveinputsecuritygroup.MedialiveInputSecurityGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -839,7 +839,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.medialiveInputSecurityGroup.MedialiveInputSecurityGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialiveinputsecuritygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialiveinputsecuritygroup"
 
 &medialiveinputsecuritygroup.MedialiveInputSecurityGroupConfig {
 	Connection: interface{},
@@ -973,7 +973,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.medialiveInputSecurityGroup.MedialiveInputSecurityGroupWhitelistRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialiveinputsecuritygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialiveinputsecuritygroup"
 
 &medialiveinputsecuritygroup.MedialiveInputSecurityGroupWhitelistRules {
 	Cidr: *string,
@@ -1009,7 +1009,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInputSecurityGroup.MedialiveInputSecurityGroupWhitelistRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialiveinputsecuritygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialiveinputsecuritygroup"
 
 medialiveinputsecuritygroup.NewMedialiveInputSecurityGroupWhitelistRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MedialiveInputSecurityGroupWhitelistRulesList
 ```
@@ -1169,7 +1169,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInputSecurityGroup.MedialiveInputSecurityGroupWhitelistRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialiveinputsecuritygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialiveinputsecuritygroup"
 
 medialiveinputsecuritygroup.NewMedialiveInputSecurityGroupWhitelistRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MedialiveInputSecurityGroupWhitelistRulesOutputReference
 ```

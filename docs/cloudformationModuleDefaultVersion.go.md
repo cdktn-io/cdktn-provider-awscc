@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationModuleDefaultVersion.CloudformationModuleDefaultVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationmoduledefaultversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationmoduledefaultversion"
 
 cloudformationmoduledefaultversion.NewCloudformationModuleDefaultVersion(scope Construct, id *string, config CloudformationModuleDefaultVersionConfig) CloudformationModuleDefaultVersion
 ```
@@ -456,7 +456,7 @@ func ResetVersionId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cloudformationModuleDefaultVersion.CloudformationModuleDefaultVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationmoduledefaultversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationmoduledefaultversion"
 
 cloudformationmoduledefaultversion.CloudformationModuleDefaultVersion_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cloudformationModuleDefaultVersion.CloudformationModuleDefaultVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationmoduledefaultversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationmoduledefaultversion"
 
 cloudformationmoduledefaultversion.CloudformationModuleDefaultVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ cloudformationmoduledefaultversion.CloudformationModuleDefaultVersion_IsTerrafor
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cloudformationModuleDefaultVersion.CloudformationModuleDefaultVersion.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationmoduledefaultversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationmoduledefaultversion"
 
 cloudformationmoduledefaultversion.CloudformationModuleDefaultVersion_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ cloudformationmoduledefaultversion.CloudformationModuleDefaultVersion_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cloudformationModuleDefaultVersion.CloudformationModuleDefaultVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationmoduledefaultversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationmoduledefaultversion"
 
 cloudformationmoduledefaultversion.CloudformationModuleDefaultVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -822,7 +822,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudformationModuleDefaultVersion.CloudformationModuleDefaultVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationmoduledefaultversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationmoduledefaultversion"
 
 &cloudformationmoduledefaultversion.CloudformationModuleDefaultVersionConfig {
 	Connection: interface{},

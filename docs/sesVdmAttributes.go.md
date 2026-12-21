@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesVdmAttributes.SesVdmAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesvdmattributes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesvdmattributes"
 
 sesvdmattributes.NewSesVdmAttributes(scope Construct, id *string, config SesVdmAttributesConfig) SesVdmAttributes
 ```
@@ -475,7 +475,7 @@ func ResetGuardianAttributes()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sesVdmAttributes.SesVdmAttributes.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesvdmattributes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesvdmattributes"
 
 sesvdmattributes.SesVdmAttributes_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sesVdmAttributes.SesVdmAttributes.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesvdmattributes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesvdmattributes"
 
 sesvdmattributes.SesVdmAttributes_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ sesvdmattributes.SesVdmAttributes_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sesVdmAttributes.SesVdmAttributes.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesvdmattributes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesvdmattributes"
 
 sesvdmattributes.SesVdmAttributes_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ sesvdmattributes.SesVdmAttributes_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sesVdmAttributes.SesVdmAttributes.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesvdmattributes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesvdmattributes"
 
 sesvdmattributes.SesVdmAttributes_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -830,7 +830,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesVdmAttributes.SesVdmAttributesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesvdmattributes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesvdmattributes"
 
 &sesvdmattributes.SesVdmAttributesConfig {
 	Connection: interface{},
@@ -840,8 +840,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesvdmattributes"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	DashboardAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesVdmAttributes.SesVdmAttributesDashboardAttributes,
-	GuardianAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesVdmAttributes.SesVdmAttributesGuardianAttributes,
+	DashboardAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesVdmAttributes.SesVdmAttributesDashboardAttributes,
+	GuardianAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesVdmAttributes.SesVdmAttributesGuardianAttributes,
 }
 ```
 
@@ -964,7 +964,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesVdmAttributes.SesVdmAttributesDashboardAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesvdmattributes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesvdmattributes"
 
 &sesvdmattributes.SesVdmAttributesDashboardAttributes {
 	EngagementMetrics: *string,
@@ -998,7 +998,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesVdmAttributes.SesVdmAttributesGuardianAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesvdmattributes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesvdmattributes"
 
 &sesvdmattributes.SesVdmAttributesGuardianAttributes {
 	OptimizedSharedDelivery: *string,
@@ -1034,7 +1034,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesVdmAttributes.SesVdmAttributesDashboardAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesvdmattributes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesvdmattributes"
 
 sesvdmattributes.NewSesVdmAttributesDashboardAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesVdmAttributesDashboardAttributesOutputReference
 ```
@@ -1312,7 +1312,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesVdmAttributes.SesVdmAttributesGuardianAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesvdmattributes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesvdmattributes"
 
 sesvdmattributes.NewSesVdmAttributesGuardianAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesVdmAttributesGuardianAttributesOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppflowConnectorProfiles.DataAwsccAppflowConnectorProfiles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappflowconnectorprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appflow/v3/dataawsccappflowconnectorprofiles"
 
 dataawsccappflowconnectorprofiles.NewDataAwsccAppflowConnectorProfiles(scope Construct, id *string, config DataAwsccAppflowConnectorProfilesConfig) DataAwsccAppflowConnectorProfiles
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAppflowConnectorProfiles.DataAwsccAppflowConnectorProfiles.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappflowconnectorprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appflow/v3/dataawsccappflowconnectorprofiles"
 
 dataawsccappflowconnectorprofiles.DataAwsccAppflowConnectorProfiles_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAppflowConnectorProfiles.DataAwsccAppflowConnectorProfiles.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappflowconnectorprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appflow/v3/dataawsccappflowconnectorprofiles"
 
 dataawsccappflowconnectorprofiles.DataAwsccAppflowConnectorProfiles_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccappflowconnectorprofiles.DataAwsccAppflowConnectorProfiles_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAppflowConnectorProfiles.DataAwsccAppflowConnectorProfiles.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappflowconnectorprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appflow/v3/dataawsccappflowconnectorprofiles"
 
 dataawsccappflowconnectorprofiles.DataAwsccAppflowConnectorProfiles_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccappflowconnectorprofiles.DataAwsccAppflowConnectorProfiles_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAppflowConnectorProfiles.DataAwsccAppflowConnectorProfiles.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappflowconnectorprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appflow/v3/dataawsccappflowconnectorprofiles"
 
 dataawsccappflowconnectorprofiles.DataAwsccAppflowConnectorProfiles_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppflowConnectorProfiles.DataAwsccAppflowConnectorProfilesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappflowconnectorprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appflow/v3/dataawsccappflowconnectorprofiles"
 
 &dataawsccappflowconnectorprofiles.DataAwsccAppflowConnectorProfilesConfig {
 	Connection: interface{},

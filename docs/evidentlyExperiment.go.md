@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperiment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 evidentlyexperiment.NewEvidentlyExperiment(scope Construct, id *string, config EvidentlyExperimentConfig) EvidentlyExperiment
 ```
@@ -549,7 +549,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperiment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 evidentlyexperiment.EvidentlyExperiment_IsConstruct(x interface{}) *bool
 ```
@@ -581,7 +581,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperiment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 evidentlyexperiment.EvidentlyExperiment_IsTerraformElement(x interface{}) *bool
 ```
@@ -595,7 +595,7 @@ evidentlyexperiment.EvidentlyExperiment_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperiment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 evidentlyexperiment.EvidentlyExperiment_IsTerraformResource(x interface{}) *bool
 ```
@@ -609,7 +609,7 @@ evidentlyexperiment.EvidentlyExperiment_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperiment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 evidentlyexperiment.EvidentlyExperiment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1124,7 +1124,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperimentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 &evidentlyexperiment.EvidentlyExperimentConfig {
 	Connection: interface{},
@@ -1136,13 +1136,13 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment
 	Provisioners: *[]interface{},
 	MetricGoals: interface{},
 	Name: *string,
-	OnlineAbConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.evidentlyExperiment.EvidentlyExperimentOnlineAbConfig,
+	OnlineAbConfig: github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3.evidentlyExperiment.EvidentlyExperimentOnlineAbConfig,
 	Project: *string,
 	Treatments: interface{},
 	Description: *string,
 	RandomizationSalt: *string,
 	RemoveSegment: interface{},
-	RunningStatus: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.evidentlyExperiment.EvidentlyExperimentRunningStatus,
+	RunningStatus: github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3.evidentlyExperiment.EvidentlyExperimentRunningStatus,
 	SamplingRate: *f64,
 	Segment: *string,
 	Tags: interface{},
@@ -1398,7 +1398,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperimentMetricGoals.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 &evidentlyexperiment.EvidentlyExperimentMetricGoals {
 	DesiredChange: *string,
@@ -1508,7 +1508,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperimentOnlineAbConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 &evidentlyexperiment.EvidentlyExperimentOnlineAbConfig {
 	ControlTreatmentName: *string,
@@ -1554,7 +1554,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperimentOnlineAbConfigTreatmentWeights.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 &evidentlyexperiment.EvidentlyExperimentOnlineAbConfigTreatmentWeights {
 	SplitWeight: *f64,
@@ -1600,7 +1600,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperimentRunningStatus.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 &evidentlyexperiment.EvidentlyExperimentRunningStatus {
 	AnalysisCompleteTime: *string,
@@ -1682,7 +1682,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperimentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 &evidentlyexperiment.EvidentlyExperimentTags {
 	Key: *string,
@@ -1736,7 +1736,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperimentTreatments.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 &evidentlyexperiment.EvidentlyExperimentTreatments {
 	Feature: *string,
@@ -1812,7 +1812,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperimentMetricGoalsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 evidentlyexperiment.NewEvidentlyExperimentMetricGoalsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EvidentlyExperimentMetricGoalsList
 ```
@@ -1972,7 +1972,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperimentMetricGoalsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 evidentlyexperiment.NewEvidentlyExperimentMetricGoalsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EvidentlyExperimentMetricGoalsOutputReference
 ```
@@ -2385,7 +2385,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperimentOnlineAbConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 evidentlyexperiment.NewEvidentlyExperimentOnlineAbConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EvidentlyExperimentOnlineAbConfigOutputReference
 ```
@@ -2705,7 +2705,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperimentOnlineAbConfigTreatmentWeightsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 evidentlyexperiment.NewEvidentlyExperimentOnlineAbConfigTreatmentWeightsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EvidentlyExperimentOnlineAbConfigTreatmentWeightsList
 ```
@@ -2865,7 +2865,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperimentOnlineAbConfigTreatmentWeightsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 evidentlyexperiment.NewEvidentlyExperimentOnlineAbConfigTreatmentWeightsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EvidentlyExperimentOnlineAbConfigTreatmentWeightsOutputReference
 ```
@@ -3190,7 +3190,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperimentRunningStatusOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 evidentlyexperiment.NewEvidentlyExperimentRunningStatusOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EvidentlyExperimentRunningStatusOutputReference
 ```
@@ -3555,7 +3555,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperimentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 evidentlyexperiment.NewEvidentlyExperimentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EvidentlyExperimentTagsList
 ```
@@ -3715,7 +3715,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperimentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 evidentlyexperiment.NewEvidentlyExperimentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EvidentlyExperimentTagsOutputReference
 ```
@@ -4040,7 +4040,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperimentTreatmentsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 evidentlyexperiment.NewEvidentlyExperimentTreatmentsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EvidentlyExperimentTreatmentsList
 ```
@@ -4200,7 +4200,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyExperiment.EvidentlyExperimentTreatmentsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyexperiment"
 
 evidentlyexperiment.NewEvidentlyExperimentTreatmentsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EvidentlyExperimentTreatmentsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkapplication"
 
 elasticbeanstalkapplication.NewElasticbeanstalkApplication(scope Construct, id *string, config ElasticbeanstalkApplicationConfig) ElasticbeanstalkApplication
 ```
@@ -469,7 +469,7 @@ func ResetResourceLifecycleConfig()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplication.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkapplication"
 
 elasticbeanstalkapplication.ElasticbeanstalkApplication_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplication.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkapplication"
 
 elasticbeanstalkapplication.ElasticbeanstalkApplication_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ elasticbeanstalkapplication.ElasticbeanstalkApplication_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplication.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkapplication"
 
 elasticbeanstalkapplication.ElasticbeanstalkApplication_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ elasticbeanstalkapplication.ElasticbeanstalkApplication_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplication.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkapplication"
 
 elasticbeanstalkapplication.ElasticbeanstalkApplication_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -835,7 +835,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkapplication"
 
 &elasticbeanstalkapplication.ElasticbeanstalkApplicationConfig {
 	Connection: interface{},
@@ -847,7 +847,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkapp
 	Provisioners: *[]interface{},
 	ApplicationName: *string,
 	Description: *string,
-	ResourceLifecycleConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfig,
+	ResourceLifecycleConfig: github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfig,
 }
 ```
 
@@ -987,11 +987,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkapplication"
 
 &elasticbeanstalkapplication.ElasticbeanstalkApplicationResourceLifecycleConfig {
 	ServiceRole: *string,
-	VersionLifecycleConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfig,
+	VersionLifecycleConfig: github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfig,
 }
 ```
 
@@ -1039,11 +1039,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkapplication"
 
 &elasticbeanstalkapplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfig {
-	MaxAgeRule: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxAgeRule,
-	MaxCountRule: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxCountRule,
+	MaxAgeRule: github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxAgeRule,
+	MaxCountRule: github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxCountRule,
 }
 ```
 
@@ -1089,7 +1089,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxAgeRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkapplication"
 
 &elasticbeanstalkapplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxAgeRule {
 	DeleteSourceFromS3: interface{},
@@ -1155,7 +1155,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxCountRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkapplication"
 
 &elasticbeanstalkapplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxCountRule {
 	DeleteSourceFromS3: interface{},
@@ -1223,7 +1223,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkapplication"
 
 elasticbeanstalkapplication.NewElasticbeanstalkApplicationResourceLifecycleConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ElasticbeanstalkApplicationResourceLifecycleConfigOutputReference
 ```
@@ -1543,7 +1543,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxAgeRuleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkapplication"
 
 elasticbeanstalkapplication.NewElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxAgeRuleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxAgeRuleOutputReference
 ```
@@ -1879,7 +1879,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxCountRuleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkapplication"
 
 elasticbeanstalkapplication.NewElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxCountRuleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxCountRuleOutputReference
 ```
@@ -2215,7 +2215,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkapplication"
 
 elasticbeanstalkapplication.NewElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigOutputReference
 ```

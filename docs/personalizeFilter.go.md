@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeFilter.PersonalizeFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizefilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizefilter"
 
 personalizefilter.NewPersonalizeFilter(scope Construct, id *string, config PersonalizeFilterConfig) PersonalizeFilter
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.personalizeFilter.PersonalizeFilter.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizefilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizefilter"
 
 personalizefilter.PersonalizeFilter_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.personalizeFilter.PersonalizeFilter.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizefilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizefilter"
 
 personalizefilter.PersonalizeFilter_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ personalizefilter.PersonalizeFilter_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.personalizeFilter.PersonalizeFilter.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizefilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizefilter"
 
 personalizefilter.PersonalizeFilter_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ personalizefilter.PersonalizeFilter_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.personalizeFilter.PersonalizeFilter.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizefilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizefilter"
 
 personalizefilter.PersonalizeFilter_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -887,7 +887,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.personalizeFilter.PersonalizeFilterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizefilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizefilter"
 
 &personalizefilter.PersonalizeFilterConfig {
 	Connection: interface{},
@@ -1053,7 +1053,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.personalizeFilter.PersonalizeFilterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizefilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizefilter"
 
 &personalizefilter.PersonalizeFilterTags {
 	Key: *string,
@@ -1105,7 +1105,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeFilter.PersonalizeFilterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizefilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizefilter"
 
 personalizefilter.NewPersonalizeFilterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) PersonalizeFilterTagsList
 ```
@@ -1265,7 +1265,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeFilter.PersonalizeFilterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizefilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizefilter"
 
 personalizefilter.NewPersonalizeFilterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) PersonalizeFilterTagsOutputReference
 ```

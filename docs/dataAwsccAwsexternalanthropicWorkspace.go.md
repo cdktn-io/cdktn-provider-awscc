@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAwsexternalanthropicWorkspace.DataAwsccAwsexternalanthropicWorkspace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccawsexternalanthropicworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awsexternalanthropic/v3/dataawsccawsexternalanthropicworkspace"
 
 dataawsccawsexternalanthropicworkspace.NewDataAwsccAwsexternalanthropicWorkspace(scope Construct, id *string, config DataAwsccAwsexternalanthropicWorkspaceConfig) DataAwsccAwsexternalanthropicWorkspace
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAwsexternalanthropicWorkspace.DataAwsccAwsexternalanthropicWorkspace.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccawsexternalanthropicworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awsexternalanthropic/v3/dataawsccawsexternalanthropicworkspace"
 
 dataawsccawsexternalanthropicworkspace.DataAwsccAwsexternalanthropicWorkspace_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAwsexternalanthropicWorkspace.DataAwsccAwsexternalanthropicWorkspace.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccawsexternalanthropicworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awsexternalanthropic/v3/dataawsccawsexternalanthropicworkspace"
 
 dataawsccawsexternalanthropicworkspace.DataAwsccAwsexternalanthropicWorkspace_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccawsexternalanthropicworkspace.DataAwsccAwsexternalanthropicWorkspace_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAwsexternalanthropicWorkspace.DataAwsccAwsexternalanthropicWorkspace.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccawsexternalanthropicworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awsexternalanthropic/v3/dataawsccawsexternalanthropicworkspace"
 
 dataawsccawsexternalanthropicworkspace.DataAwsccAwsexternalanthropicWorkspace_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccawsexternalanthropicworkspace.DataAwsccAwsexternalanthropicWorkspace_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAwsexternalanthropicWorkspace.DataAwsccAwsexternalanthropicWorkspace.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccawsexternalanthropicworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awsexternalanthropic/v3/dataawsccawsexternalanthropicworkspace"
 
 dataawsccawsexternalanthropicworkspace.DataAwsccAwsexternalanthropicWorkspace_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAwsexternalanthropicWorkspace.DataAwsccAwsexternalanthropicWorkspaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccawsexternalanthropicworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awsexternalanthropic/v3/dataawsccawsexternalanthropicworkspace"
 
 &dataawsccawsexternalanthropicworkspace.DataAwsccAwsexternalanthropicWorkspaceConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAwsexternalanthropicWorkspace.DataAwsccAwsexternalanthropicWorkspaceDataResidency.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccawsexternalanthropicworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awsexternalanthropic/v3/dataawsccawsexternalanthropicworkspace"
 
 &dataawsccawsexternalanthropicworkspace.DataAwsccAwsexternalanthropicWorkspaceDataResidency {
 
@@ -822,7 +822,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccawsexterna
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAwsexternalanthropicWorkspace.DataAwsccAwsexternalanthropicWorkspaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccawsexternalanthropicworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awsexternalanthropic/v3/dataawsccawsexternalanthropicworkspace"
 
 &dataawsccawsexternalanthropicworkspace.DataAwsccAwsexternalanthropicWorkspaceTags {
 
@@ -837,7 +837,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccawsexterna
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAwsexternalanthropicWorkspace.DataAwsccAwsexternalanthropicWorkspaceDataResidencyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccawsexternalanthropicworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awsexternalanthropic/v3/dataawsccawsexternalanthropicworkspace"
 
 dataawsccawsexternalanthropicworkspace.NewDataAwsccAwsexternalanthropicWorkspaceDataResidencyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAwsexternalanthropicWorkspaceDataResidencyOutputReference
 ```
@@ -1119,7 +1119,7 @@ func InternalValue() DataAwsccAwsexternalanthropicWorkspaceDataResidency
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAwsexternalanthropicWorkspace.DataAwsccAwsexternalanthropicWorkspaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccawsexternalanthropicworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awsexternalanthropic/v3/dataawsccawsexternalanthropicworkspace"
 
 dataawsccawsexternalanthropicworkspace.NewDataAwsccAwsexternalanthropicWorkspaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAwsexternalanthropicWorkspaceTagsList
 ```
@@ -1268,7 +1268,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAwsexternalanthropicWorkspace.DataAwsccAwsexternalanthropicWorkspaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccawsexternalanthropicworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awsexternalanthropic/v3/dataawsccawsexternalanthropicworkspace"
 
 dataawsccawsexternalanthropicworkspace.NewDataAwsccAwsexternalanthropicWorkspaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAwsexternalanthropicWorkspaceTagsOutputReference
 ```

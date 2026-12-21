@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportappAccountAliases.DataAwsccSupportappAccountAliases.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportappaccountaliases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/dataawsccsupportappaccountaliases"
 
 dataawsccsupportappaccountaliases.NewDataAwsccSupportappAccountAliases(scope Construct, id *string, config DataAwsccSupportappAccountAliasesConfig) DataAwsccSupportappAccountAliases
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSupportappAccountAliases.DataAwsccSupportappAccountAliases.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportappaccountaliases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/dataawsccsupportappaccountaliases"
 
 dataawsccsupportappaccountaliases.DataAwsccSupportappAccountAliases_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSupportappAccountAliases.DataAwsccSupportappAccountAliases.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportappaccountaliases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/dataawsccsupportappaccountaliases"
 
 dataawsccsupportappaccountaliases.DataAwsccSupportappAccountAliases_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsupportappaccountaliases.DataAwsccSupportappAccountAliases_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSupportappAccountAliases.DataAwsccSupportappAccountAliases.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportappaccountaliases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/dataawsccsupportappaccountaliases"
 
 dataawsccsupportappaccountaliases.DataAwsccSupportappAccountAliases_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsupportappaccountaliases.DataAwsccSupportappAccountAliases_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSupportappAccountAliases.DataAwsccSupportappAccountAliases.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportappaccountaliases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/dataawsccsupportappaccountaliases"
 
 dataawsccsupportappaccountaliases.DataAwsccSupportappAccountAliases_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSupportappAccountAliases.DataAwsccSupportappAccountAliasesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportappaccountaliases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/dataawsccsupportappaccountaliases"
 
 &dataawsccsupportappaccountaliases.DataAwsccSupportappAccountAliasesConfig {
 	Connection: interface{},

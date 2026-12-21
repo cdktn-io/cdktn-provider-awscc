@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApprunnerVpcConnector.DataAwsccApprunnerVpcConnector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnervpcconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnervpcconnector"
 
 dataawsccapprunnervpcconnector.NewDataAwsccApprunnerVpcConnector(scope Construct, id *string, config DataAwsccApprunnerVpcConnectorConfig) DataAwsccApprunnerVpcConnector
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApprunnerVpcConnector.DataAwsccApprunnerVpcConnector.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnervpcconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnervpcconnector"
 
 dataawsccapprunnervpcconnector.DataAwsccApprunnerVpcConnector_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApprunnerVpcConnector.DataAwsccApprunnerVpcConnector.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnervpcconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnervpcconnector"
 
 dataawsccapprunnervpcconnector.DataAwsccApprunnerVpcConnector_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapprunnervpcconnector.DataAwsccApprunnerVpcConnector_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApprunnerVpcConnector.DataAwsccApprunnerVpcConnector.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnervpcconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnervpcconnector"
 
 dataawsccapprunnervpcconnector.DataAwsccApprunnerVpcConnector_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapprunnervpcconnector.DataAwsccApprunnerVpcConnector_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApprunnerVpcConnector.DataAwsccApprunnerVpcConnector.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnervpcconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnervpcconnector"
 
 dataawsccapprunnervpcconnector.DataAwsccApprunnerVpcConnector_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApprunnerVpcConnector.DataAwsccApprunnerVpcConnectorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnervpcconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnervpcconnector"
 
 &dataawsccapprunnervpcconnector.DataAwsccApprunnerVpcConnectorConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApprunnerVpcConnector.DataAwsccApprunnerVpcConnectorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnervpcconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnervpcconnector"
 
 &dataawsccapprunnervpcconnector.DataAwsccApprunnerVpcConnectorTags {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnerv
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApprunnerVpcConnector.DataAwsccApprunnerVpcConnectorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnervpcconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnervpcconnector"
 
 dataawsccapprunnervpcconnector.NewDataAwsccApprunnerVpcConnectorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccApprunnerVpcConnectorTagsList
 ```
@@ -973,7 +973,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApprunnerVpcConnector.DataAwsccApprunnerVpcConnectorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnervpcconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnervpcconnector"
 
 dataawsccapprunnervpcconnector.NewDataAwsccApprunnerVpcConnectorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccApprunnerVpcConnectorTagsOutputReference
 ```

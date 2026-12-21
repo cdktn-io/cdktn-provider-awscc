@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrStep.EmrStep.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstep"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrstep"
 
 emrstep.NewEmrStep(scope Construct, id *string, config EmrStepConfig) EmrStep
 ```
@@ -462,7 +462,7 @@ func ResetLogUri()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.emrStep.EmrStep.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstep"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrstep"
 
 emrstep.EmrStep_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.emrStep.EmrStep.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstep"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrstep"
 
 emrstep.EmrStep_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ emrstep.EmrStep_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.emrStep.EmrStep.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstep"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrstep"
 
 emrstep.EmrStep_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ emrstep.EmrStep_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.emrStep.EmrStep.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstep"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrstep"
 
 emrstep.EmrStep_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -905,7 +905,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.emrStep.EmrStepConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstep"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrstep"
 
 &emrstep.EmrStepConfig {
 	Connection: interface{},
@@ -916,7 +916,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstep"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	ActionOnFailure: *string,
-	HadoopJarStep: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.emrStep.EmrStepHadoopJarStep,
+	HadoopJarStep: github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3.emrStep.EmrStepHadoopJarStep,
 	JobFlowId: *string,
 	Name: *string,
 	EncryptionKeyArn: *string,
@@ -1107,7 +1107,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStep.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstep"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrstep"
 
 &emrstep.EmrStepHadoopJarStep {
 	Jar: *string,
@@ -1181,7 +1181,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStepStepProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstep"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrstep"
 
 &emrstep.EmrStepHadoopJarStepStepProperties {
 	Key: *string,
@@ -1229,7 +1229,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStepOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstep"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrstep"
 
 emrstep.NewEmrStepHadoopJarStepOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EmrStepHadoopJarStepOutputReference
 ```
@@ -1600,7 +1600,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStepStepPropertiesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstep"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrstep"
 
 emrstep.NewEmrStepHadoopJarStepStepPropertiesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EmrStepHadoopJarStepStepPropertiesList
 ```
@@ -1760,7 +1760,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStepStepPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstep"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrstep"
 
 emrstep.NewEmrStepHadoopJarStepStepPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EmrStepHadoopJarStepStepPropertiesOutputReference
 ```

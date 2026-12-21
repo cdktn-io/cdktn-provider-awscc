@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductManagedApiAssociation.DataAwsccApiportalProductManagedApiAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductmanagedapiassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductmanagedapiassociation"
 
 dataawsccapiportalproductmanagedapiassociation.NewDataAwsccApiportalProductManagedApiAssociation(scope Construct, id *string, config DataAwsccApiportalProductManagedApiAssociationConfig) DataAwsccApiportalProductManagedApiAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApiportalProductManagedApiAssociation.DataAwsccApiportalProductManagedApiAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductmanagedapiassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductmanagedapiassociation"
 
 dataawsccapiportalproductmanagedapiassociation.DataAwsccApiportalProductManagedApiAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApiportalProductManagedApiAssociation.DataAwsccApiportalProductManagedApiAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductmanagedapiassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductmanagedapiassociation"
 
 dataawsccapiportalproductmanagedapiassociation.DataAwsccApiportalProductManagedApiAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapiportalproductmanagedapiassociation.DataAwsccApiportalProductManagedA
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApiportalProductManagedApiAssociation.DataAwsccApiportalProductManagedApiAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductmanagedapiassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductmanagedapiassociation"
 
 dataawsccapiportalproductmanagedapiassociation.DataAwsccApiportalProductManagedApiAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapiportalproductmanagedapiassociation.DataAwsccApiportalProductManagedA
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApiportalProductManagedApiAssociation.DataAwsccApiportalProductManagedApiAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductmanagedapiassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductmanagedapiassociation"
 
 dataawsccapiportalproductmanagedapiassociation.DataAwsccApiportalProductManagedApiAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -644,7 +644,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalProductManagedApiAssociation.DataAwsccApiportalProductManagedApiAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductmanagedapiassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductmanagedapiassociation"
 
 &dataawsccapiportalproductmanagedapiassociation.DataAwsccApiportalProductManagedApiAssociationConfig {
 	Connection: interface{},

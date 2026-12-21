@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VpnConnectionRoute.Ec2VpnConnectionRoute.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpnconnectionroute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpnconnectionroute"
 
 ec2vpnconnectionroute.NewEc2VpnConnectionRoute(scope Construct, id *string, config Ec2VpnConnectionRouteConfig) Ec2VpnConnectionRoute
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2VpnConnectionRoute.Ec2VpnConnectionRoute.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpnconnectionroute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpnconnectionroute"
 
 ec2vpnconnectionroute.Ec2VpnConnectionRoute_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2VpnConnectionRoute.Ec2VpnConnectionRoute.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpnconnectionroute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpnconnectionroute"
 
 ec2vpnconnectionroute.Ec2VpnConnectionRoute_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ ec2vpnconnectionroute.Ec2VpnConnectionRoute_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2VpnConnectionRoute.Ec2VpnConnectionRoute.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpnconnectionroute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpnconnectionroute"
 
 ec2vpnconnectionroute.Ec2VpnConnectionRoute_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ ec2vpnconnectionroute.Ec2VpnConnectionRoute_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2VpnConnectionRoute.Ec2VpnConnectionRoute.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpnconnectionroute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpnconnectionroute"
 
 ec2vpnconnectionroute.Ec2VpnConnectionRoute_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -779,7 +779,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VpnConnectionRoute.Ec2VpnConnectionRouteConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpnconnectionroute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpnconnectionroute"
 
 &ec2vpnconnectionroute.Ec2VpnConnectionRouteConfig {
 	Connection: interface{},

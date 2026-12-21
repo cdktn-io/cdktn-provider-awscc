@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaNetworkConnector.DataAwsccLambdaNetworkConnector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdanetworkconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdanetworkconnector"
 
 dataawscclambdanetworkconnector.NewDataAwsccLambdaNetworkConnector(scope Construct, id *string, config DataAwsccLambdaNetworkConnectorConfig) DataAwsccLambdaNetworkConnector
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLambdaNetworkConnector.DataAwsccLambdaNetworkConnector.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdanetworkconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdanetworkconnector"
 
 dataawscclambdanetworkconnector.DataAwsccLambdaNetworkConnector_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLambdaNetworkConnector.DataAwsccLambdaNetworkConnector.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdanetworkconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdanetworkconnector"
 
 dataawscclambdanetworkconnector.DataAwsccLambdaNetworkConnector_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclambdanetworkconnector.DataAwsccLambdaNetworkConnector_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLambdaNetworkConnector.DataAwsccLambdaNetworkConnector.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdanetworkconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdanetworkconnector"
 
 dataawscclambdanetworkconnector.DataAwsccLambdaNetworkConnector_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclambdanetworkconnector.DataAwsccLambdaNetworkConnector_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLambdaNetworkConnector.DataAwsccLambdaNetworkConnector.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdanetworkconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdanetworkconnector"
 
 dataawscclambdanetworkconnector.DataAwsccLambdaNetworkConnector_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLambdaNetworkConnector.DataAwsccLambdaNetworkConnectorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdanetworkconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdanetworkconnector"
 
 &dataawscclambdanetworkconnector.DataAwsccLambdaNetworkConnectorConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLambdaNetworkConnector.DataAwsccLambdaNetworkConnectorConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdanetworkconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdanetworkconnector"
 
 &dataawscclambdanetworkconnector.DataAwsccLambdaNetworkConnectorConfiguration {
 
@@ -844,7 +844,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdanetw
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLambdaNetworkConnector.DataAwsccLambdaNetworkConnectorConfigurationVpcEgressConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdanetworkconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdanetworkconnector"
 
 &dataawscclambdanetworkconnector.DataAwsccLambdaNetworkConnectorConfigurationVpcEgressConfiguration {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdanetw
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLambdaNetworkConnector.DataAwsccLambdaNetworkConnectorConfigurationVpcEgressConfigurationElasticIpConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdanetworkconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdanetworkconnector"
 
 &dataawscclambdanetworkconnector.DataAwsccLambdaNetworkConnectorConfigurationVpcEgressConfigurationElasticIpConfiguration {
 
@@ -870,7 +870,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdanetw
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLambdaNetworkConnector.DataAwsccLambdaNetworkConnectorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdanetworkconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdanetworkconnector"
 
 &dataawscclambdanetworkconnector.DataAwsccLambdaNetworkConnectorTags {
 
@@ -885,7 +885,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdanetw
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaNetworkConnector.DataAwsccLambdaNetworkConnectorConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdanetworkconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdanetworkconnector"
 
 dataawscclambdanetworkconnector.NewDataAwsccLambdaNetworkConnectorConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccLambdaNetworkConnectorConfigurationOutputReference
 ```
@@ -1145,7 +1145,7 @@ func InternalValue() DataAwsccLambdaNetworkConnectorConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaNetworkConnector.DataAwsccLambdaNetworkConnectorConfigurationVpcEgressConfigurationElasticIpConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdanetworkconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdanetworkconnector"
 
 dataawscclambdanetworkconnector.NewDataAwsccLambdaNetworkConnectorConfigurationVpcEgressConfigurationElasticIpConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccLambdaNetworkConnectorConfigurationVpcEgressConfigurationElasticIpConfigurationOutputReference
 ```
@@ -1405,7 +1405,7 @@ func InternalValue() DataAwsccLambdaNetworkConnectorConfigurationVpcEgressConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaNetworkConnector.DataAwsccLambdaNetworkConnectorConfigurationVpcEgressConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdanetworkconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdanetworkconnector"
 
 dataawscclambdanetworkconnector.NewDataAwsccLambdaNetworkConnectorConfigurationVpcEgressConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccLambdaNetworkConnectorConfigurationVpcEgressConfigurationOutputReference
 ```
@@ -1709,7 +1709,7 @@ func InternalValue() DataAwsccLambdaNetworkConnectorConfigurationVpcEgressConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaNetworkConnector.DataAwsccLambdaNetworkConnectorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdanetworkconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdanetworkconnector"
 
 dataawscclambdanetworkconnector.NewDataAwsccLambdaNetworkConnectorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccLambdaNetworkConnectorTagsList
 ```
@@ -1858,7 +1858,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaNetworkConnector.DataAwsccLambdaNetworkConnectorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdanetworkconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdanetworkconnector"
 
 dataawscclambdanetworkconnector.NewDataAwsccLambdaNetworkConnectorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccLambdaNetworkConnectorTagsOutputReference
 ```

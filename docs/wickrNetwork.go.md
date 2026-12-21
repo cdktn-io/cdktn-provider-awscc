@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wickrNetwork.WickrNetwork.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wickrnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wickr/v3/wickrnetwork"
 
 wickrnetwork.NewWickrNetwork(scope Construct, id *string, config WickrNetworkConfig) WickrNetwork
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.wickrNetwork.WickrNetwork.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wickrnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wickr/v3/wickrnetwork"
 
 wickrnetwork.WickrNetwork_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.wickrNetwork.WickrNetwork.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wickrnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wickr/v3/wickrnetwork"
 
 wickrnetwork.WickrNetwork_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ wickrnetwork.WickrNetwork_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.wickrNetwork.WickrNetwork.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wickrnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wickr/v3/wickrnetwork"
 
 wickrnetwork.WickrNetwork_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ wickrnetwork.WickrNetwork_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.wickrNetwork.WickrNetwork.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wickrnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wickr/v3/wickrnetwork"
 
 wickrnetwork.WickrNetwork_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -834,7 +834,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wickrNetwork.WickrNetworkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wickrnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wickr/v3/wickrnetwork"
 
 &wickrnetwork.WickrNetworkConfig {
 	Connection: interface{},

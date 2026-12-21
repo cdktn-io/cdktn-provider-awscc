@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsStage.IvsStage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstage"
 
 ivsstage.NewIvsStage(scope Construct, id *string, config IvsStageConfig) IvsStage
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ivsStage.IvsStage.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstage"
 
 ivsstage.IvsStage_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ivsStage.IvsStage.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstage"
 
 ivsstage.IvsStage_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ ivsstage.IvsStage_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ivsStage.IvsStage.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstage"
 
 ivsstage.IvsStage_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ ivsstage.IvsStage_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ivsStage.IvsStage.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstage"
 
 ivsstage.IvsStage_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -870,14 +870,14 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsStage.IvsStageAutoParticipantRecordingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstage"
 
 &ivsstage.IvsStageAutoParticipantRecordingConfiguration {
-	HlsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ivsStage.IvsStageAutoParticipantRecordingConfigurationHlsConfiguration,
+	HlsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3.ivsStage.IvsStageAutoParticipantRecordingConfigurationHlsConfiguration,
 	MediaTypes: *[]*string,
 	RecordingReconnectWindowSeconds: *f64,
 	StorageConfigurationArn: *string,
-	ThumbnailConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ivsStage.IvsStageAutoParticipantRecordingConfigurationThumbnailConfiguration,
+	ThumbnailConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3.ivsStage.IvsStageAutoParticipantRecordingConfigurationThumbnailConfiguration,
 }
 ```
 
@@ -970,10 +970,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsStage.IvsStageAutoParticipantRecordingConfigurationHlsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstage"
 
 &ivsstage.IvsStageAutoParticipantRecordingConfigurationHlsConfiguration {
-	ParticipantRecordingHlsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ivsStage.IvsStageAutoParticipantRecordingConfigurationHlsConfigurationParticipantRecordingHlsConfiguration,
+	ParticipantRecordingHlsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3.ivsStage.IvsStageAutoParticipantRecordingConfigurationHlsConfigurationParticipantRecordingHlsConfiguration,
 }
 ```
 
@@ -1004,7 +1004,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsStage.IvsStageAutoParticipantRecordingConfigurationHlsConfigurationParticipantRecordingHlsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstage"
 
 &ivsstage.IvsStageAutoParticipantRecordingConfigurationHlsConfigurationParticipantRecordingHlsConfiguration {
 	TargetSegmentDurationSeconds: *f64,
@@ -1040,10 +1040,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsStage.IvsStageAutoParticipantRecordingConfigurationThumbnailConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstage"
 
 &ivsstage.IvsStageAutoParticipantRecordingConfigurationThumbnailConfiguration {
-	ParticipantThumbnailConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ivsStage.IvsStageAutoParticipantRecordingConfigurationThumbnailConfigurationParticipantThumbnailConfiguration,
+	ParticipantThumbnailConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3.ivsStage.IvsStageAutoParticipantRecordingConfigurationThumbnailConfigurationParticipantThumbnailConfiguration,
 }
 ```
 
@@ -1074,7 +1074,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsStage.IvsStageAutoParticipantRecordingConfigurationThumbnailConfigurationParticipantThumbnailConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstage"
 
 &ivsstage.IvsStageAutoParticipantRecordingConfigurationThumbnailConfigurationParticipantThumbnailConfiguration {
 	RecordingMode: *string,
@@ -1142,7 +1142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsStage.IvsStageConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstage"
 
 &ivsstage.IvsStageConfig {
 	Connection: interface{},
@@ -1152,7 +1152,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstage"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	AutoParticipantRecordingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ivsStage.IvsStageAutoParticipantRecordingConfiguration,
+	AutoParticipantRecordingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3.ivsStage.IvsStageAutoParticipantRecordingConfiguration,
 	Name: *string,
 	Tags: interface{},
 }
@@ -1292,7 +1292,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsStage.IvsStageTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstage"
 
 &ivsstage.IvsStageTags {
 	Key: *string,
@@ -1348,7 +1348,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsStage.IvsStageAutoParticipantRecordingConfigurationHlsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstage"
 
 ivsstage.NewIvsStageAutoParticipantRecordingConfigurationHlsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IvsStageAutoParticipantRecordingConfigurationHlsConfigurationOutputReference
 ```
@@ -1639,7 +1639,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsStage.IvsStageAutoParticipantRecordingConfigurationHlsConfigurationParticipantRecordingHlsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstage"
 
 ivsstage.NewIvsStageAutoParticipantRecordingConfigurationHlsConfigurationParticipantRecordingHlsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IvsStageAutoParticipantRecordingConfigurationHlsConfigurationParticipantRecordingHlsConfigurationOutputReference
 ```
@@ -1917,7 +1917,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsStage.IvsStageAutoParticipantRecordingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstage"
 
 ivsstage.NewIvsStageAutoParticipantRecordingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IvsStageAutoParticipantRecordingConfigurationOutputReference
 ```
@@ -2337,7 +2337,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsStage.IvsStageAutoParticipantRecordingConfigurationThumbnailConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstage"
 
 ivsstage.NewIvsStageAutoParticipantRecordingConfigurationThumbnailConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IvsStageAutoParticipantRecordingConfigurationThumbnailConfigurationOutputReference
 ```
@@ -2628,7 +2628,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsStage.IvsStageAutoParticipantRecordingConfigurationThumbnailConfigurationParticipantThumbnailConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstage"
 
 ivsstage.NewIvsStageAutoParticipantRecordingConfigurationThumbnailConfigurationParticipantThumbnailConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IvsStageAutoParticipantRecordingConfigurationThumbnailConfigurationParticipantThumbnailConfigurationOutputReference
 ```
@@ -2964,7 +2964,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsStage.IvsStageTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstage"
 
 ivsstage.NewIvsStageTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IvsStageTagsList
 ```
@@ -3124,7 +3124,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsStage.IvsStageTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsstage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsstage"
 
 ivsstage.NewIvsStageTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IvsStageTagsOutputReference
 ```

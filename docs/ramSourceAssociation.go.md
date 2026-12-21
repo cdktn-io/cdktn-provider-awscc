@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ramSourceAssociation.RamSourceAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ramsourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/ramsourceassociation"
 
 ramsourceassociation.NewRamSourceAssociation(scope Construct, id *string, config RamSourceAssociationConfig) RamSourceAssociation
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ramSourceAssociation.RamSourceAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ramsourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/ramsourceassociation"
 
 ramsourceassociation.RamSourceAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ramSourceAssociation.RamSourceAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ramsourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/ramsourceassociation"
 
 ramsourceassociation.RamSourceAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ ramsourceassociation.RamSourceAssociation_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ramSourceAssociation.RamSourceAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ramsourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/ramsourceassociation"
 
 ramsourceassociation.RamSourceAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ ramsourceassociation.RamSourceAssociation_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ramSourceAssociation.RamSourceAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ramsourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/ramsourceassociation"
 
 ramsourceassociation.RamSourceAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -823,7 +823,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ramSourceAssociation.RamSourceAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ramsourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/ramsourceassociation"
 
 &ramsourceassociation.RamSourceAssociationConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodebuildFleets.DataAwsccCodebuildFleets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleets"
 
 dataawscccodebuildfleets.NewDataAwsccCodebuildFleets(scope Construct, id *string, config DataAwsccCodebuildFleetsConfig) DataAwsccCodebuildFleets
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCodebuildFleets.DataAwsccCodebuildFleets.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleets"
 
 dataawscccodebuildfleets.DataAwsccCodebuildFleets_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCodebuildFleets.DataAwsccCodebuildFleets.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleets"
 
 dataawscccodebuildfleets.DataAwsccCodebuildFleets_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccodebuildfleets.DataAwsccCodebuildFleets_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCodebuildFleets.DataAwsccCodebuildFleets.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleets"
 
 dataawscccodebuildfleets.DataAwsccCodebuildFleets_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccodebuildfleets.DataAwsccCodebuildFleets_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCodebuildFleets.DataAwsccCodebuildFleets.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleets"
 
 dataawscccodebuildfleets.DataAwsccCodebuildFleets_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodebuildFleets.DataAwsccCodebuildFleetsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleets"
 
 &dataawscccodebuildfleets.DataAwsccCodebuildFleetsConfig {
 	Connection: interface{},

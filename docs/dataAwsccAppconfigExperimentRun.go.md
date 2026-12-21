@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppconfigExperimentRun.DataAwsccAppconfigExperimentRun.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigexperimentrun"
 
 dataawsccappconfigexperimentrun.NewDataAwsccAppconfigExperimentRun(scope Construct, id *string, config DataAwsccAppconfigExperimentRunConfig) DataAwsccAppconfigExperimentRun
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAppconfigExperimentRun.DataAwsccAppconfigExperimentRun.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigexperimentrun"
 
 dataawsccappconfigexperimentrun.DataAwsccAppconfigExperimentRun_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAppconfigExperimentRun.DataAwsccAppconfigExperimentRun.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigexperimentrun"
 
 dataawsccappconfigexperimentrun.DataAwsccAppconfigExperimentRun_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccappconfigexperimentrun.DataAwsccAppconfigExperimentRun_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAppconfigExperimentRun.DataAwsccAppconfigExperimentRun.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigexperimentrun"
 
 dataawsccappconfigexperimentrun.DataAwsccAppconfigExperimentRun_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccappconfigexperimentrun.DataAwsccAppconfigExperimentRun_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAppconfigExperimentRun.DataAwsccAppconfigExperimentRun.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigexperimentrun"
 
 dataawsccappconfigexperimentrun.DataAwsccAppconfigExperimentRun_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppconfigExperimentRun.DataAwsccAppconfigExperimentRunConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigexperimentrun"
 
 &dataawsccappconfigexperimentrun.DataAwsccAppconfigExperimentRunConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppconfigExperimentRun.DataAwsccAppconfigExperimentRunTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigexperimentrun"
 
 &dataawsccappconfigexperimentrun.DataAwsccAppconfigExperimentRunTags {
 
@@ -888,7 +888,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfige
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppconfigExperimentRun.DataAwsccAppconfigExperimentRunTreatmentOverrides.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigexperimentrun"
 
 &dataawsccappconfigexperimentrun.DataAwsccAppconfigExperimentRunTreatmentOverrides {
 
@@ -903,7 +903,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfige
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppconfigExperimentRun.DataAwsccAppconfigExperimentRunTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigexperimentrun"
 
 dataawsccappconfigexperimentrun.NewDataAwsccAppconfigExperimentRunTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAppconfigExperimentRunTagsList
 ```
@@ -1052,7 +1052,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppconfigExperimentRun.DataAwsccAppconfigExperimentRunTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigexperimentrun"
 
 dataawsccappconfigexperimentrun.NewDataAwsccAppconfigExperimentRunTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAppconfigExperimentRunTagsOutputReference
 ```
@@ -1341,7 +1341,7 @@ func InternalValue() DataAwsccAppconfigExperimentRunTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppconfigExperimentRun.DataAwsccAppconfigExperimentRunTreatmentOverridesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigexperimentrun"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigexperimentrun"
 
 dataawsccappconfigexperimentrun.NewDataAwsccAppconfigExperimentRunTreatmentOverridesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAppconfigExperimentRunTreatmentOverridesOutputReference
 ```

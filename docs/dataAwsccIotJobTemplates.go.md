@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotJobTemplates.DataAwsccIotJobTemplates.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotjobtemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotjobtemplates"
 
 dataawscciotjobtemplates.NewDataAwsccIotJobTemplates(scope Construct, id *string, config DataAwsccIotJobTemplatesConfig) DataAwsccIotJobTemplates
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotJobTemplates.DataAwsccIotJobTemplates.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotjobtemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotjobtemplates"
 
 dataawscciotjobtemplates.DataAwsccIotJobTemplates_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotJobTemplates.DataAwsccIotJobTemplates.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotjobtemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotjobtemplates"
 
 dataawscciotjobtemplates.DataAwsccIotJobTemplates_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotjobtemplates.DataAwsccIotJobTemplates_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotJobTemplates.DataAwsccIotJobTemplates.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotjobtemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotjobtemplates"
 
 dataawscciotjobtemplates.DataAwsccIotJobTemplates_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotjobtemplates.DataAwsccIotJobTemplates_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotJobTemplates.DataAwsccIotJobTemplates.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotjobtemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotjobtemplates"
 
 dataawscciotjobtemplates.DataAwsccIotJobTemplates_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotJobTemplates.DataAwsccIotJobTemplatesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotjobtemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotjobtemplates"
 
 &dataawscciotjobtemplates.DataAwsccIotJobTemplatesConfig {
 	Connection: interface{},

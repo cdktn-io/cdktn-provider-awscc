@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGuarddutyCustomDetectionRuleAssociations.DataAwsccGuarddutyCustomDetectionRuleAssociations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutycustomdetectionruleassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutycustomdetectionruleassociations"
 
 dataawsccguarddutycustomdetectionruleassociations.NewDataAwsccGuarddutyCustomDetectionRuleAssociations(scope Construct, id *string, config DataAwsccGuarddutyCustomDetectionRuleAssociationsConfig) DataAwsccGuarddutyCustomDetectionRuleAssociations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGuarddutyCustomDetectionRuleAssociations.DataAwsccGuarddutyCustomDetectionRuleAssociations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutycustomdetectionruleassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutycustomdetectionruleassociations"
 
 dataawsccguarddutycustomdetectionruleassociations.DataAwsccGuarddutyCustomDetectionRuleAssociations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGuarddutyCustomDetectionRuleAssociations.DataAwsccGuarddutyCustomDetectionRuleAssociations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutycustomdetectionruleassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutycustomdetectionruleassociations"
 
 dataawsccguarddutycustomdetectionruleassociations.DataAwsccGuarddutyCustomDetectionRuleAssociations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccguarddutycustomdetectionruleassociations.DataAwsccGuarddutyCustomDetect
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGuarddutyCustomDetectionRuleAssociations.DataAwsccGuarddutyCustomDetectionRuleAssociations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutycustomdetectionruleassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutycustomdetectionruleassociations"
 
 dataawsccguarddutycustomdetectionruleassociations.DataAwsccGuarddutyCustomDetectionRuleAssociations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccguarddutycustomdetectionruleassociations.DataAwsccGuarddutyCustomDetect
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGuarddutyCustomDetectionRuleAssociations.DataAwsccGuarddutyCustomDetectionRuleAssociations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutycustomdetectionruleassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutycustomdetectionruleassociations"
 
 dataawsccguarddutycustomdetectionruleassociations.DataAwsccGuarddutyCustomDetectionRuleAssociations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGuarddutyCustomDetectionRuleAssociations.DataAwsccGuarddutyCustomDetectionRuleAssociationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccguarddutycustomdetectionruleassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/dataawsccguarddutycustomdetectionruleassociations"
 
 &dataawsccguarddutycustomdetectionruleassociations.DataAwsccGuarddutyCustomDetectionRuleAssociationsConfig {
 	Connection: interface{},

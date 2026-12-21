@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ramResourceShare.RamResourceShare.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/ramresourceshare"
 
 ramresourceshare.NewRamResourceShare(scope Construct, id *string, config RamResourceShareConfig) RamResourceShare
 ```
@@ -510,7 +510,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ramResourceShare.RamResourceShare.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/ramresourceshare"
 
 ramresourceshare.RamResourceShare_IsConstruct(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ramResourceShare.RamResourceShare.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/ramresourceshare"
 
 ramresourceshare.RamResourceShare_IsTerraformElement(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ ramresourceshare.RamResourceShare_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ramResourceShare.RamResourceShare.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/ramresourceshare"
 
 ramresourceshare.RamResourceShare_IsTerraformResource(x interface{}) *bool
 ```
@@ -570,7 +570,7 @@ ramresourceshare.RamResourceShare_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ramResourceShare.RamResourceShare.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/ramresourceshare"
 
 ramresourceshare.RamResourceShare_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1052,7 +1052,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ramResourceShare.RamResourceShareConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/ramresourceshare"
 
 &ramresourceshare.RamResourceShareConfig {
 	Connection: interface{},
@@ -1067,7 +1067,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ramresourceshare"
 	PermissionArns: *[]*string,
 	Principals: *[]*string,
 	ResourceArns: *[]*string,
-	ResourceShareConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ramResourceShare.RamResourceShareResourceShareConfiguration,
+	ResourceShareConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3.ramResourceShare.RamResourceShareResourceShareConfiguration,
 	Sources: *[]*string,
 	Tags: interface{},
 }
@@ -1292,7 +1292,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ramResourceShare.RamResourceShareResourceShareConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/ramresourceshare"
 
 &ramresourceshare.RamResourceShareResourceShareConfiguration {
 	ExclusiveAccountAccess: interface{},
@@ -1342,7 +1342,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ramResourceShare.RamResourceShareTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/ramresourceshare"
 
 &ramresourceshare.RamResourceShareTags {
 	Key: *string,
@@ -1398,7 +1398,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ramResourceShare.RamResourceShareResourceShareConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/ramresourceshare"
 
 ramresourceshare.NewRamResourceShareResourceShareConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RamResourceShareResourceShareConfigurationOutputReference
 ```
@@ -1705,7 +1705,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ramResourceShare.RamResourceShareTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/ramresourceshare"
 
 ramresourceshare.NewRamResourceShareTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RamResourceShareTagsList
 ```
@@ -1865,7 +1865,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ramResourceShare.RamResourceShareTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ramresourceshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/ramresourceshare"
 
 ramresourceshare.NewRamResourceShareTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RamResourceShareTagsOutputReference
 ```

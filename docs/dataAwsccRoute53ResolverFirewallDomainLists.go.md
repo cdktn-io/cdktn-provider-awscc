@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverFirewallDomainLists.DataAwsccRoute53ResolverFirewallDomainLists.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverfirewalldomainlists"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverfirewalldomainlists"
 
 dataawsccroute53resolverfirewalldomainlists.NewDataAwsccRoute53ResolverFirewallDomainLists(scope Construct, id *string, config DataAwsccRoute53ResolverFirewallDomainListsConfig) DataAwsccRoute53ResolverFirewallDomainLists
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverFirewallDomainLists.DataAwsccRoute53ResolverFirewallDomainLists.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverfirewalldomainlists"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverfirewalldomainlists"
 
 dataawsccroute53resolverfirewalldomainlists.DataAwsccRoute53ResolverFirewallDomainLists_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverFirewallDomainLists.DataAwsccRoute53ResolverFirewallDomainLists.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverfirewalldomainlists"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverfirewalldomainlists"
 
 dataawsccroute53resolverfirewalldomainlists.DataAwsccRoute53ResolverFirewallDomainLists_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53resolverfirewalldomainlists.DataAwsccRoute53ResolverFirewallDoma
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverFirewallDomainLists.DataAwsccRoute53ResolverFirewallDomainLists.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverfirewalldomainlists"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverfirewalldomainlists"
 
 dataawsccroute53resolverfirewalldomainlists.DataAwsccRoute53ResolverFirewallDomainLists_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53resolverfirewalldomainlists.DataAwsccRoute53ResolverFirewallDoma
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverFirewallDomainLists.DataAwsccRoute53ResolverFirewallDomainLists.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverfirewalldomainlists"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverfirewalldomainlists"
 
 dataawsccroute53resolverfirewalldomainlists.DataAwsccRoute53ResolverFirewallDomainLists_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverFirewallDomainLists.DataAwsccRoute53ResolverFirewallDomainListsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverfirewalldomainlists"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverfirewalldomainlists"
 
 &dataawsccroute53resolverfirewalldomainlists.DataAwsccRoute53ResolverFirewallDomainListsConfig {
 	Connection: interface{},

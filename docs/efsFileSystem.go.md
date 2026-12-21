@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystem.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 efsfilesystem.NewEfsFileSystem(scope Construct, id *string, config EfsFileSystemConfig) EfsFileSystem
 ```
@@ -591,7 +591,7 @@ func ResetThroughputMode()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystem.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 efsfilesystem.EfsFileSystem_IsConstruct(x interface{}) *bool
 ```
@@ -623,7 +623,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystem.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 efsfilesystem.EfsFileSystem_IsTerraformElement(x interface{}) *bool
 ```
@@ -637,7 +637,7 @@ efsfilesystem.EfsFileSystem_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystem.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 efsfilesystem.EfsFileSystem_IsTerraformResource(x interface{}) *bool
 ```
@@ -651,7 +651,7 @@ efsfilesystem.EfsFileSystem_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystem.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 efsfilesystem.EfsFileSystem_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1199,7 +1199,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystemBackupPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 &efsfilesystem.EfsFileSystemBackupPolicy {
 	Status: *string,
@@ -1236,7 +1236,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystemConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 &efsfilesystem.EfsFileSystemConfig {
 	Connection: interface{},
@@ -1247,17 +1247,17 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	AvailabilityZoneName: *string,
-	BackupPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.efsFileSystem.EfsFileSystemBackupPolicy,
+	BackupPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3.efsFileSystem.EfsFileSystemBackupPolicy,
 	BypassPolicyLockoutSafetyCheck: interface{},
 	Encrypted: interface{},
 	FileSystemPolicy: *string,
-	FileSystemProtection: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.efsFileSystem.EfsFileSystemFileSystemProtection,
+	FileSystemProtection: github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3.efsFileSystem.EfsFileSystemFileSystemProtection,
 	FileSystemTags: interface{},
 	KmsKeyId: *string,
 	LifecyclePolicies: interface{},
 	PerformanceMode: *string,
 	ProvisionedThroughputInMibps: *f64,
-	ReplicationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.efsFileSystem.EfsFileSystemReplicationConfiguration,
+	ReplicationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3.efsFileSystem.EfsFileSystemReplicationConfiguration,
 	ThroughputMode: *string,
 }
 ```
@@ -1583,7 +1583,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystemFileSystemProtection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 &efsfilesystem.EfsFileSystemFileSystemProtection {
 	ReplicationOverwriteProtection: *string,
@@ -1623,7 +1623,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystemFileSystemTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 &efsfilesystem.EfsFileSystemFileSystemTags {
 	Key: *string,
@@ -1673,7 +1673,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystemLifecyclePolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 &efsfilesystem.EfsFileSystemLifecyclePolicies {
 	TransitionToArchive: *string,
@@ -1745,7 +1745,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystemReplicationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 &efsfilesystem.EfsFileSystemReplicationConfiguration {
 	Destinations: interface{},
@@ -1779,7 +1779,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystemReplicationConfigurationDestinations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 &efsfilesystem.EfsFileSystemReplicationConfigurationDestinations {
 	AvailabilityZoneName: *string,
@@ -1920,7 +1920,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystemBackupPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 efsfilesystem.NewEfsFileSystemBackupPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EfsFileSystemBackupPolicyOutputReference
 ```
@@ -2198,7 +2198,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystemFileSystemProtectionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 efsfilesystem.NewEfsFileSystemFileSystemProtectionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EfsFileSystemFileSystemProtectionOutputReference
 ```
@@ -2476,7 +2476,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystemFileSystemTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 efsfilesystem.NewEfsFileSystemFileSystemTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EfsFileSystemFileSystemTagsList
 ```
@@ -2636,7 +2636,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystemFileSystemTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 efsfilesystem.NewEfsFileSystemFileSystemTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EfsFileSystemFileSystemTagsOutputReference
 ```
@@ -2961,7 +2961,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystemLifecyclePoliciesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 efsfilesystem.NewEfsFileSystemLifecyclePoliciesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EfsFileSystemLifecyclePoliciesList
 ```
@@ -3121,7 +3121,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystemLifecyclePoliciesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 efsfilesystem.NewEfsFileSystemLifecyclePoliciesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EfsFileSystemLifecyclePoliciesOutputReference
 ```
@@ -3475,7 +3475,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystemReplicationConfigurationDestinationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 efsfilesystem.NewEfsFileSystemReplicationConfigurationDestinationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EfsFileSystemReplicationConfigurationDestinationsList
 ```
@@ -3635,7 +3635,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystemReplicationConfigurationDestinationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 efsfilesystem.NewEfsFileSystemReplicationConfigurationDestinationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EfsFileSystemReplicationConfigurationDestinationsOutputReference
 ```
@@ -4105,7 +4105,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.efsFileSystem.EfsFileSystemReplicationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/efsfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/efsfilesystem"
 
 efsfilesystem.NewEfsFileSystemReplicationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EfsFileSystemReplicationConfigurationOutputReference
 ```

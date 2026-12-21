@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 sesmailmanageringresspoint.NewSesMailManagerIngressPoint(scope Construct, id *string, config SesMailManagerIngressPointConfig) SesMailManagerIngressPoint
 ```
@@ -516,7 +516,7 @@ func ResetTlsPolicy()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 sesmailmanageringresspoint.SesMailManagerIngressPoint_IsConstruct(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 sesmailmanageringresspoint.SesMailManagerIngressPoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ sesmailmanageringresspoint.SesMailManagerIngressPoint_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPoint.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 sesmailmanageringresspoint.SesMailManagerIngressPoint_IsTerraformResource(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ sesmailmanageringresspoint.SesMailManagerIngressPoint_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 sesmailmanageringresspoint.SesMailManagerIngressPoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1058,7 +1058,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 &sesmailmanageringresspoint.SesMailManagerIngressPointConfig {
 	Connection: interface{},
@@ -1071,9 +1071,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringre
 	RuleSetId: *string,
 	TrafficPolicyId: *string,
 	Type: *string,
-	IngressPointConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesMailManagerIngressPoint.SesMailManagerIngressPointIngressPointConfiguration,
+	IngressPointConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesMailManagerIngressPoint.SesMailManagerIngressPointIngressPointConfiguration,
 	IngressPointName: *string,
-	NetworkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesMailManagerIngressPoint.SesMailManagerIngressPointNetworkConfiguration,
+	NetworkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesMailManagerIngressPoint.SesMailManagerIngressPointNetworkConfiguration,
 	StatusToUpdate: *string,
 	Tags: interface{},
 	TlsPolicy: *string,
@@ -1286,12 +1286,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPointIngressPointConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 &sesmailmanageringresspoint.SesMailManagerIngressPointIngressPointConfiguration {
 	SecretArn: *string,
 	SmtpPassword: *string,
-	TlsAuthConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesMailManagerIngressPoint.SesMailManagerIngressPointIngressPointConfigurationTlsAuthConfiguration,
+	TlsAuthConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesMailManagerIngressPoint.SesMailManagerIngressPointIngressPointConfigurationTlsAuthConfiguration,
 }
 ```
 
@@ -1346,10 +1346,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPointIngressPointConfigurationTlsAuthConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 &sesmailmanageringresspoint.SesMailManagerIngressPointIngressPointConfigurationTlsAuthConfiguration {
-	TrustStore: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesMailManagerIngressPoint.SesMailManagerIngressPointIngressPointConfigurationTlsAuthConfigurationTrustStore,
+	TrustStore: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesMailManagerIngressPoint.SesMailManagerIngressPointIngressPointConfigurationTlsAuthConfigurationTrustStore,
 }
 ```
 
@@ -1378,7 +1378,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPointIngressPointConfigurationTlsAuthConfigurationTrustStore.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 &sesmailmanageringresspoint.SesMailManagerIngressPointIngressPointConfigurationTlsAuthConfigurationTrustStore {
 	CaContent: *string,
@@ -1438,11 +1438,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPointNetworkConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 &sesmailmanageringresspoint.SesMailManagerIngressPointNetworkConfiguration {
-	PrivateNetworkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesMailManagerIngressPoint.SesMailManagerIngressPointNetworkConfigurationPrivateNetworkConfiguration,
-	PublicNetworkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesMailManagerIngressPoint.SesMailManagerIngressPointNetworkConfigurationPublicNetworkConfiguration,
+	PrivateNetworkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesMailManagerIngressPoint.SesMailManagerIngressPointNetworkConfigurationPrivateNetworkConfiguration,
+	PublicNetworkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesMailManagerIngressPoint.SesMailManagerIngressPointNetworkConfigurationPublicNetworkConfiguration,
 }
 ```
 
@@ -1484,7 +1484,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPointNetworkConfigurationPrivateNetworkConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 &sesmailmanageringresspoint.SesMailManagerIngressPointNetworkConfigurationPrivateNetworkConfiguration {
 	VpcEndpointId: *string,
@@ -1516,7 +1516,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPointNetworkConfigurationPublicNetworkConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 &sesmailmanageringresspoint.SesMailManagerIngressPointNetworkConfigurationPublicNetworkConfiguration {
 	IpType: *string,
@@ -1548,7 +1548,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPointTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 &sesmailmanageringresspoint.SesMailManagerIngressPointTags {
 	Key: *string,
@@ -1596,7 +1596,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPointIngressPointConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 sesmailmanageringresspoint.NewSesMailManagerIngressPointIngressPointConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesMailManagerIngressPointIngressPointConfigurationOutputReference
 ```
@@ -1945,7 +1945,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPointIngressPointConfigurationTlsAuthConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 sesmailmanageringresspoint.NewSesMailManagerIngressPointIngressPointConfigurationTlsAuthConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesMailManagerIngressPointIngressPointConfigurationTlsAuthConfigurationOutputReference
 ```
@@ -2236,7 +2236,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPointIngressPointConfigurationTlsAuthConfigurationTrustStoreOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 sesmailmanageringresspoint.NewSesMailManagerIngressPointIngressPointConfigurationTlsAuthConfigurationTrustStoreOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesMailManagerIngressPointIngressPointConfigurationTlsAuthConfigurationTrustStoreOutputReference
 ```
@@ -2572,7 +2572,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPointNetworkConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 sesmailmanageringresspoint.NewSesMailManagerIngressPointNetworkConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesMailManagerIngressPointNetworkConfigurationOutputReference
 ```
@@ -2905,7 +2905,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPointNetworkConfigurationPrivateNetworkConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 sesmailmanageringresspoint.NewSesMailManagerIngressPointNetworkConfigurationPrivateNetworkConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesMailManagerIngressPointNetworkConfigurationPrivateNetworkConfigurationOutputReference
 ```
@@ -3183,7 +3183,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPointNetworkConfigurationPublicNetworkConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 sesmailmanageringresspoint.NewSesMailManagerIngressPointNetworkConfigurationPublicNetworkConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesMailManagerIngressPointNetworkConfigurationPublicNetworkConfigurationOutputReference
 ```
@@ -3461,7 +3461,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPointTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 sesmailmanageringresspoint.NewSesMailManagerIngressPointTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SesMailManagerIngressPointTagsList
 ```
@@ -3621,7 +3621,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerIngressPoint.SesMailManagerIngressPointTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageringresspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageringresspoint"
 
 sesmailmanageringresspoint.NewSesMailManagerIngressPointTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SesMailManagerIngressPointTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebUserAccessLoggingSettings.DataAwsccWorkspaceswebUserAccessLoggingSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebuseraccessloggingsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebuseraccessloggingsettings"
 
 dataawsccworkspaceswebuseraccessloggingsettings.NewDataAwsccWorkspaceswebUserAccessLoggingSettings(scope Construct, id *string, config DataAwsccWorkspaceswebUserAccessLoggingSettingsConfig) DataAwsccWorkspaceswebUserAccessLoggingSettings
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebUserAccessLoggingSettings.DataAwsccWorkspaceswebUserAccessLoggingSettings.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebuseraccessloggingsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebuseraccessloggingsettings"
 
 dataawsccworkspaceswebuseraccessloggingsettings.DataAwsccWorkspaceswebUserAccessLoggingSettings_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebUserAccessLoggingSettings.DataAwsccWorkspaceswebUserAccessLoggingSettings.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebuseraccessloggingsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebuseraccessloggingsettings"
 
 dataawsccworkspaceswebuseraccessloggingsettings.DataAwsccWorkspaceswebUserAccessLoggingSettings_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccworkspaceswebuseraccessloggingsettings.DataAwsccWorkspaceswebUserAccess
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebUserAccessLoggingSettings.DataAwsccWorkspaceswebUserAccessLoggingSettings.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebuseraccessloggingsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebuseraccessloggingsettings"
 
 dataawsccworkspaceswebuseraccessloggingsettings.DataAwsccWorkspaceswebUserAccessLoggingSettings_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccworkspaceswebuseraccessloggingsettings.DataAwsccWorkspaceswebUserAccess
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebUserAccessLoggingSettings.DataAwsccWorkspaceswebUserAccessLoggingSettings.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebuseraccessloggingsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebuseraccessloggingsettings"
 
 dataawsccworkspaceswebuseraccessloggingsettings.DataAwsccWorkspaceswebUserAccessLoggingSettings_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebUserAccessLoggingSettings.DataAwsccWorkspaceswebUserAccessLoggingSettingsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebuseraccessloggingsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebuseraccessloggingsettings"
 
 &dataawsccworkspaceswebuseraccessloggingsettings.DataAwsccWorkspaceswebUserAccessLoggingSettingsConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebUserAccessLoggingSettings.DataAwsccWorkspaceswebUserAccessLoggingSettingsTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebuseraccessloggingsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebuseraccessloggingsettings"
 
 &dataawsccworkspaceswebuseraccessloggingsettings.DataAwsccWorkspaceswebUserAccessLoggingSettingsTags {
 
@@ -802,7 +802,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaces
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebUserAccessLoggingSettings.DataAwsccWorkspaceswebUserAccessLoggingSettingsTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebuseraccessloggingsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebuseraccessloggingsettings"
 
 dataawsccworkspaceswebuseraccessloggingsettings.NewDataAwsccWorkspaceswebUserAccessLoggingSettingsTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccWorkspaceswebUserAccessLoggingSettingsTagsList
 ```
@@ -951,7 +951,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebUserAccessLoggingSettings.DataAwsccWorkspaceswebUserAccessLoggingSettingsTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebuseraccessloggingsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebuseraccessloggingsettings"
 
 dataawsccworkspaceswebuseraccessloggingsettings.NewDataAwsccWorkspaceswebUserAccessLoggingSettingsTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccWorkspaceswebUserAccessLoggingSettingsTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeChannel.DataAwsccChimeChannel.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimechannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimechannel"
 
 dataawsccchimechannel.NewDataAwsccChimeChannel(scope Construct, id *string, config DataAwsccChimeChannelConfig) DataAwsccChimeChannel
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccChimeChannel.DataAwsccChimeChannel.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimechannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimechannel"
 
 dataawsccchimechannel.DataAwsccChimeChannel_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccChimeChannel.DataAwsccChimeChannel.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimechannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimechannel"
 
 dataawsccchimechannel.DataAwsccChimeChannel_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccchimechannel.DataAwsccChimeChannel_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccChimeChannel.DataAwsccChimeChannel.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimechannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimechannel"
 
 dataawsccchimechannel.DataAwsccChimeChannel_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccchimechannel.DataAwsccChimeChannel_IsTerraformDataSource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccChimeChannel.DataAwsccChimeChannel.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimechannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimechannel"
 
 dataawsccchimechannel.DataAwsccChimeChannel_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -820,7 +820,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccChimeChannel.DataAwsccChimeChannelConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimechannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimechannel"
 
 &dataawsccchimechannel.DataAwsccChimeChannelConfig {
 	Connection: interface{},
@@ -941,7 +941,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccChimeChannel.DataAwsccChimeChannelCreatedBy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimechannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimechannel"
 
 &dataawsccchimechannel.DataAwsccChimeChannelCreatedBy {
 
@@ -954,7 +954,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimechann
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccChimeChannel.DataAwsccChimeChannelElasticChannelConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimechannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimechannel"
 
 &dataawsccchimechannel.DataAwsccChimeChannelElasticChannelConfiguration {
 
@@ -967,7 +967,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimechann
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccChimeChannel.DataAwsccChimeChannelExpirationSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimechannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimechannel"
 
 &dataawsccchimechannel.DataAwsccChimeChannelExpirationSettings {
 
@@ -980,7 +980,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimechann
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccChimeChannel.DataAwsccChimeChannelTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimechannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimechannel"
 
 &dataawsccchimechannel.DataAwsccChimeChannelTags {
 
@@ -995,7 +995,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimechann
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeChannel.DataAwsccChimeChannelCreatedByOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimechannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimechannel"
 
 dataawsccchimechannel.NewDataAwsccChimeChannelCreatedByOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccChimeChannelCreatedByOutputReference
 ```
@@ -1266,7 +1266,7 @@ func InternalValue() DataAwsccChimeChannelCreatedBy
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeChannel.DataAwsccChimeChannelElasticChannelConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimechannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimechannel"
 
 dataawsccchimechannel.NewDataAwsccChimeChannelElasticChannelConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccChimeChannelElasticChannelConfigurationOutputReference
 ```
@@ -1548,7 +1548,7 @@ func InternalValue() DataAwsccChimeChannelElasticChannelConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeChannel.DataAwsccChimeChannelExpirationSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimechannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimechannel"
 
 dataawsccchimechannel.NewDataAwsccChimeChannelExpirationSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccChimeChannelExpirationSettingsOutputReference
 ```
@@ -1819,7 +1819,7 @@ func InternalValue() DataAwsccChimeChannelExpirationSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeChannel.DataAwsccChimeChannelTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimechannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimechannel"
 
 dataawsccchimechannel.NewDataAwsccChimeChannelTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccChimeChannelTagsList
 ```
@@ -1968,7 +1968,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeChannel.DataAwsccChimeChannelTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimechannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimechannel"
 
 dataawsccchimechannel.NewDataAwsccChimeChannelTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccChimeChannelTagsOutputReference
 ```

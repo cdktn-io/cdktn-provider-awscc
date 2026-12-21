@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectTestCase.ConnectTestCase.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connecttestcase"
 
 connecttestcase.NewConnectTestCase(scope Construct, id *string, config ConnectTestCaseConfig) ConnectTestCase
 ```
@@ -496,7 +496,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.connectTestCase.ConnectTestCase.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connecttestcase"
 
 connecttestcase.ConnectTestCase_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.connectTestCase.ConnectTestCase.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connecttestcase"
 
 connecttestcase.ConnectTestCase_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ connecttestcase.ConnectTestCase_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.connectTestCase.ConnectTestCase.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connecttestcase"
 
 connecttestcase.ConnectTestCase_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ connecttestcase.ConnectTestCase_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.connectTestCase.ConnectTestCase.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connecttestcase"
 
 connecttestcase.ConnectTestCase_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1005,7 +1005,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectTestCase.ConnectTestCaseConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connecttestcase"
 
 &connecttestcase.ConnectTestCaseConfig {
 	Connection: interface{},
@@ -1019,7 +1019,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connecttestcase"
 	InstanceArn: *string,
 	Name: *string,
 	Description: *string,
-	EntryPoint: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.connectTestCase.ConnectTestCaseEntryPoint,
+	EntryPoint: github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3.connectTestCase.ConnectTestCaseEntryPoint,
 	InitializationData: *string,
 	Status: *string,
 	Tags: interface{},
@@ -1235,12 +1235,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectTestCase.ConnectTestCaseEntryPoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connecttestcase"
 
 &connecttestcase.ConnectTestCaseEntryPoint {
-	ChatEntryPointParameters: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.connectTestCase.ConnectTestCaseEntryPointChatEntryPointParameters,
+	ChatEntryPointParameters: github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3.connectTestCase.ConnectTestCaseEntryPointChatEntryPointParameters,
 	Type: *string,
-	VoiceCallEntryPointParameters: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.connectTestCase.ConnectTestCaseEntryPointVoiceCallEntryPointParameters,
+	VoiceCallEntryPointParameters: github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3.connectTestCase.ConnectTestCaseEntryPointVoiceCallEntryPointParameters,
 }
 ```
 
@@ -1301,7 +1301,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectTestCase.ConnectTestCaseEntryPointChatEntryPointParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connecttestcase"
 
 &connecttestcase.ConnectTestCaseEntryPointChatEntryPointParameters {
 	FlowId: *string,
@@ -1335,7 +1335,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectTestCase.ConnectTestCaseEntryPointVoiceCallEntryPointParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connecttestcase"
 
 &connecttestcase.ConnectTestCaseEntryPointVoiceCallEntryPointParameters {
 	DestinationPhoneNumber: *string,
@@ -1401,7 +1401,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectTestCase.ConnectTestCaseTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connecttestcase"
 
 &connecttestcase.ConnectTestCaseTags {
 	Key: *string,
@@ -1457,7 +1457,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectTestCase.ConnectTestCaseEntryPointChatEntryPointParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connecttestcase"
 
 connecttestcase.NewConnectTestCaseEntryPointChatEntryPointParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConnectTestCaseEntryPointChatEntryPointParametersOutputReference
 ```
@@ -1735,7 +1735,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectTestCase.ConnectTestCaseEntryPointOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connecttestcase"
 
 connecttestcase.NewConnectTestCaseEntryPointOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConnectTestCaseEntryPointOutputReference
 ```
@@ -2097,7 +2097,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectTestCase.ConnectTestCaseEntryPointVoiceCallEntryPointParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connecttestcase"
 
 connecttestcase.NewConnectTestCaseEntryPointVoiceCallEntryPointParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConnectTestCaseEntryPointVoiceCallEntryPointParametersOutputReference
 ```
@@ -2433,7 +2433,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectTestCase.ConnectTestCaseTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connecttestcase"
 
 connecttestcase.NewConnectTestCaseTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ConnectTestCaseTagsList
 ```
@@ -2593,7 +2593,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectTestCase.ConnectTestCaseTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connecttestcase"
 
 connecttestcase.NewConnectTestCaseTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ConnectTestCaseTagsOutputReference
 ```

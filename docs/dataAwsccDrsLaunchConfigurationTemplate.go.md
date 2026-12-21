@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDrsLaunchConfigurationTemplate.DataAwsccDrsLaunchConfigurationTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrslaunchconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrslaunchconfigurationtemplate"
 
 dataawsccdrslaunchconfigurationtemplate.NewDataAwsccDrsLaunchConfigurationTemplate(scope Construct, id *string, config DataAwsccDrsLaunchConfigurationTemplateConfig) DataAwsccDrsLaunchConfigurationTemplate
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDrsLaunchConfigurationTemplate.DataAwsccDrsLaunchConfigurationTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrslaunchconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrslaunchconfigurationtemplate"
 
 dataawsccdrslaunchconfigurationtemplate.DataAwsccDrsLaunchConfigurationTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDrsLaunchConfigurationTemplate.DataAwsccDrsLaunchConfigurationTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrslaunchconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrslaunchconfigurationtemplate"
 
 dataawsccdrslaunchconfigurationtemplate.DataAwsccDrsLaunchConfigurationTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdrslaunchconfigurationtemplate.DataAwsccDrsLaunchConfigurationTemplate_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDrsLaunchConfigurationTemplate.DataAwsccDrsLaunchConfigurationTemplate.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrslaunchconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrslaunchconfigurationtemplate"
 
 dataawsccdrslaunchconfigurationtemplate.DataAwsccDrsLaunchConfigurationTemplate_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdrslaunchconfigurationtemplate.DataAwsccDrsLaunchConfigurationTemplate_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDrsLaunchConfigurationTemplate.DataAwsccDrsLaunchConfigurationTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrslaunchconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrslaunchconfigurationtemplate"
 
 dataawsccdrslaunchconfigurationtemplate.DataAwsccDrsLaunchConfigurationTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDrsLaunchConfigurationTemplate.DataAwsccDrsLaunchConfigurationTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrslaunchconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrslaunchconfigurationtemplate"
 
 &dataawsccdrslaunchconfigurationtemplate.DataAwsccDrsLaunchConfigurationTemplateConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDrsLaunchConfigurationTemplate.DataAwsccDrsLaunchConfigurationTemplateLicensing.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrslaunchconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrslaunchconfigurationtemplate"
 
 &dataawsccdrslaunchconfigurationtemplate.DataAwsccDrsLaunchConfigurationTemplateLicensing {
 
@@ -877,7 +877,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrslaunchc
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDrsLaunchConfigurationTemplate.DataAwsccDrsLaunchConfigurationTemplateTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrslaunchconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrslaunchconfigurationtemplate"
 
 &dataawsccdrslaunchconfigurationtemplate.DataAwsccDrsLaunchConfigurationTemplateTags {
 
@@ -892,7 +892,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrslaunchc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDrsLaunchConfigurationTemplate.DataAwsccDrsLaunchConfigurationTemplateLicensingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrslaunchconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrslaunchconfigurationtemplate"
 
 dataawsccdrslaunchconfigurationtemplate.NewDataAwsccDrsLaunchConfigurationTemplateLicensingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccDrsLaunchConfigurationTemplateLicensingOutputReference
 ```
@@ -1152,7 +1152,7 @@ func InternalValue() DataAwsccDrsLaunchConfigurationTemplateLicensing
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDrsLaunchConfigurationTemplate.DataAwsccDrsLaunchConfigurationTemplateTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrslaunchconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrslaunchconfigurationtemplate"
 
 dataawsccdrslaunchconfigurationtemplate.NewDataAwsccDrsLaunchConfigurationTemplateTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDrsLaunchConfigurationTemplateTagsList
 ```
@@ -1301,7 +1301,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDrsLaunchConfigurationTemplate.DataAwsccDrsLaunchConfigurationTemplateTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrslaunchconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrslaunchconfigurationtemplate"
 
 dataawsccdrslaunchconfigurationtemplate.NewDataAwsccDrsLaunchConfigurationTemplateTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDrsLaunchConfigurationTemplateTagsOutputReference
 ```

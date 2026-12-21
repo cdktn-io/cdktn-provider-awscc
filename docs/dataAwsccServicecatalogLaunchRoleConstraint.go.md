@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicecatalogLaunchRoleConstraint.DataAwsccServicecatalogLaunchRoleConstraint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecataloglaunchroleconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecataloglaunchroleconstraint"
 
 dataawsccservicecataloglaunchroleconstraint.NewDataAwsccServicecatalogLaunchRoleConstraint(scope Construct, id *string, config DataAwsccServicecatalogLaunchRoleConstraintConfig) DataAwsccServicecatalogLaunchRoleConstraint
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccServicecatalogLaunchRoleConstraint.DataAwsccServicecatalogLaunchRoleConstraint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecataloglaunchroleconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecataloglaunchroleconstraint"
 
 dataawsccservicecataloglaunchroleconstraint.DataAwsccServicecatalogLaunchRoleConstraint_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccServicecatalogLaunchRoleConstraint.DataAwsccServicecatalogLaunchRoleConstraint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecataloglaunchroleconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecataloglaunchroleconstraint"
 
 dataawsccservicecataloglaunchroleconstraint.DataAwsccServicecatalogLaunchRoleConstraint_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccservicecataloglaunchroleconstraint.DataAwsccServicecatalogLaunchRoleCon
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccServicecatalogLaunchRoleConstraint.DataAwsccServicecatalogLaunchRoleConstraint.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecataloglaunchroleconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecataloglaunchroleconstraint"
 
 dataawsccservicecataloglaunchroleconstraint.DataAwsccServicecatalogLaunchRoleConstraint_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccservicecataloglaunchroleconstraint.DataAwsccServicecatalogLaunchRoleCon
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccServicecatalogLaunchRoleConstraint.DataAwsccServicecatalogLaunchRoleConstraint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecataloglaunchroleconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecataloglaunchroleconstraint"
 
 dataawsccservicecataloglaunchroleconstraint.DataAwsccServicecatalogLaunchRoleConstraint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicecatalogLaunchRoleConstraint.DataAwsccServicecatalogLaunchRoleConstraintConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecataloglaunchroleconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecataloglaunchroleconstraint"
 
 &dataawsccservicecataloglaunchroleconstraint.DataAwsccServicecatalogLaunchRoleConstraintConfig {
 	Connection: interface{},

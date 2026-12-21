@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iamRole.IamRole.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamrole"
 
 iamrole.NewIamRole(scope Construct, id *string, config IamRoleConfig) IamRole
 ```
@@ -517,7 +517,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iamRole.IamRole.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamrole"
 
 iamrole.IamRole_IsConstruct(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iamRole.IamRole.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamrole"
 
 iamrole.IamRole_IsTerraformElement(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ iamrole.IamRole_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iamRole.IamRole.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamrole"
 
 iamrole.IamRole_IsTerraformResource(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ iamrole.IamRole_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iamRole.IamRole.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamrole"
 
 iamrole.IamRole_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1037,7 +1037,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iamRole.IamRoleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamrole"
 
 &iamrole.IamRoleConfig {
 	Connection: interface{},
@@ -1309,7 +1309,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iamRole.IamRolePolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamrole"
 
 &iamrole.IamRolePolicies {
 	PolicyDocument: *string,
@@ -1359,7 +1359,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iamRole.IamRoleTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamrole"
 
 &iamrole.IamRoleTags {
 	Key: *string,
@@ -1415,7 +1415,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iamRole.IamRolePoliciesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamrole"
 
 iamrole.NewIamRolePoliciesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IamRolePoliciesList
 ```
@@ -1575,7 +1575,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iamRole.IamRolePoliciesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamrole"
 
 iamrole.NewIamRolePoliciesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IamRolePoliciesOutputReference
 ```
@@ -1900,7 +1900,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iamRole.IamRoleTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamrole"
 
 iamrole.NewIamRoleTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IamRoleTagsList
 ```
@@ -2060,7 +2060,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iamRole.IamRoleTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamrole"
 
 iamrole.NewIamRoleTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IamRoleTagsOutputReference
 ```

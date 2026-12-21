@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2FlowLog.Ec2FlowLog.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2flowlog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2flowlog"
 
 ec2flowlog.NewEc2FlowLog(scope Construct, id *string, config Ec2FlowLogConfig) Ec2FlowLog
 ```
@@ -551,7 +551,7 @@ func ResetTrafficType()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2FlowLog.Ec2FlowLog.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2flowlog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2flowlog"
 
 ec2flowlog.Ec2FlowLog_IsConstruct(x interface{}) *bool
 ```
@@ -583,7 +583,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2FlowLog.Ec2FlowLog.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2flowlog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2flowlog"
 
 ec2flowlog.Ec2FlowLog_IsTerraformElement(x interface{}) *bool
 ```
@@ -597,7 +597,7 @@ ec2flowlog.Ec2FlowLog_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2FlowLog.Ec2FlowLog.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2flowlog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2flowlog"
 
 ec2flowlog.Ec2FlowLog_IsTerraformResource(x interface{}) *bool
 ```
@@ -611,7 +611,7 @@ ec2flowlog.Ec2FlowLog_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2FlowLog.Ec2FlowLog.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2flowlog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2flowlog"
 
 ec2flowlog.Ec2FlowLog_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1148,7 +1148,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2FlowLog.Ec2FlowLogConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2flowlog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2flowlog"
 
 &ec2flowlog.Ec2FlowLogConfig {
 	Connection: interface{},
@@ -1162,7 +1162,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2flowlog"
 	ResourceType: *string,
 	DeliverCrossAccountRole: *string,
 	DeliverLogsPermissionArn: *string,
-	DestinationOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ec2FlowLog.Ec2FlowLogDestinationOptions,
+	DestinationOptions: github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3.ec2FlowLog.Ec2FlowLogDestinationOptions,
 	LogDestination: *string,
 	LogDestinationType: *string,
 	LogFormat: *string,
@@ -1468,7 +1468,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2FlowLog.Ec2FlowLogDestinationOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2flowlog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2flowlog"
 
 &ec2flowlog.Ec2FlowLogDestinationOptions {
 	FileFormat: *string,
@@ -1528,7 +1528,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2FlowLog.Ec2FlowLogTagFieldSpecifications.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2flowlog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2flowlog"
 
 &ec2flowlog.Ec2FlowLogTagFieldSpecifications {
 	ResourceType: *string,
@@ -1574,7 +1574,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2FlowLog.Ec2FlowLogTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2flowlog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2flowlog"
 
 &ec2flowlog.Ec2FlowLogTags {
 	Key: *string,
@@ -1622,7 +1622,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2FlowLog.Ec2FlowLogDestinationOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2flowlog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2flowlog"
 
 ec2flowlog.NewEc2FlowLogDestinationOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2FlowLogDestinationOptionsOutputReference
 ```
@@ -1958,7 +1958,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2FlowLog.Ec2FlowLogTagFieldSpecificationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2flowlog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2flowlog"
 
 ec2flowlog.NewEc2FlowLogTagFieldSpecificationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2FlowLogTagFieldSpecificationsList
 ```
@@ -2118,7 +2118,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2FlowLog.Ec2FlowLogTagFieldSpecificationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2flowlog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2flowlog"
 
 ec2flowlog.NewEc2FlowLogTagFieldSpecificationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2FlowLogTagFieldSpecificationsOutputReference
 ```
@@ -2443,7 +2443,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2FlowLog.Ec2FlowLogTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2flowlog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2flowlog"
 
 ec2flowlog.NewEc2FlowLogTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2FlowLogTagsList
 ```
@@ -2603,7 +2603,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2FlowLog.Ec2FlowLogTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2flowlog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2flowlog"
 
 ec2flowlog.NewEc2FlowLogTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2FlowLogTagsOutputReference
 ```

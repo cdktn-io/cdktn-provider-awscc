@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnRoute.DataAwsccEc2ClientVpnRoute.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnroute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnroute"
 
 dataawsccec2clientvpnroute.NewDataAwsccEc2ClientVpnRoute(scope Construct, id *string, config DataAwsccEc2ClientVpnRouteConfig) DataAwsccEc2ClientVpnRoute
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnRoute.DataAwsccEc2ClientVpnRoute.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnroute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnroute"
 
 dataawsccec2clientvpnroute.DataAwsccEc2ClientVpnRoute_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnRoute.DataAwsccEc2ClientVpnRoute.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnroute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnroute"
 
 dataawsccec2clientvpnroute.DataAwsccEc2ClientVpnRoute_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2clientvpnroute.DataAwsccEc2ClientVpnRoute_IsTerraformElement(x inter
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnRoute.DataAwsccEc2ClientVpnRoute.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnroute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnroute"
 
 dataawsccec2clientvpnroute.DataAwsccEc2ClientVpnRoute_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2clientvpnroute.DataAwsccEc2ClientVpnRoute_IsTerraformDataSource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnRoute.DataAwsccEc2ClientVpnRoute.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnroute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnroute"
 
 dataawsccec2clientvpnroute.DataAwsccEc2ClientVpnRoute_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnRoute.DataAwsccEc2ClientVpnRouteConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnroute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnroute"
 
 &dataawsccec2clientvpnroute.DataAwsccEc2ClientVpnRouteConfig {
 	Connection: interface{},

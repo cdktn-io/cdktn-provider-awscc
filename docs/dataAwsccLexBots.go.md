@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBots.DataAwsccLexBots.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclexbots"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/dataawscclexbots"
 
 dataawscclexbots.NewDataAwsccLexBots(scope Construct, id *string, config DataAwsccLexBotsConfig) DataAwsccLexBots
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLexBots.DataAwsccLexBots.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclexbots"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/dataawscclexbots"
 
 dataawscclexbots.DataAwsccLexBots_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLexBots.DataAwsccLexBots.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclexbots"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/dataawscclexbots"
 
 dataawscclexbots.DataAwsccLexBots_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclexbots.DataAwsccLexBots_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLexBots.DataAwsccLexBots.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclexbots"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/dataawscclexbots"
 
 dataawscclexbots.DataAwsccLexBots_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclexbots.DataAwsccLexBots_IsTerraformDataSource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLexBots.DataAwsccLexBots.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclexbots"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/dataawscclexbots"
 
 dataawscclexbots.DataAwsccLexBots_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLexBots.DataAwsccLexBotsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclexbots"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/dataawscclexbots"
 
 &dataawscclexbots.DataAwsccLexBotsConfig {
 	Connection: interface{},

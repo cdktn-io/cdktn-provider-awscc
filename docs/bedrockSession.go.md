@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockSession.BedrockSession.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrocksession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrocksession"
 
 bedrocksession.NewBedrockSession(scope Construct, id *string, config BedrockSessionConfig) BedrockSession
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.bedrockSession.BedrockSession.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrocksession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrocksession"
 
 bedrocksession.BedrockSession_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.bedrockSession.BedrockSession.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrocksession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrocksession"
 
 bedrocksession.BedrockSession_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ bedrocksession.BedrockSession_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.bedrockSession.BedrockSession.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrocksession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrocksession"
 
 bedrocksession.BedrockSession_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ bedrocksession.BedrockSession_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.bedrockSession.BedrockSession.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrocksession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrocksession"
 
 bedrocksession.BedrockSession_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -890,7 +890,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockSession.BedrockSessionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrocksession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrocksession"
 
 &bedrocksession.BedrockSessionConfig {
 	Connection: interface{},
@@ -1040,7 +1040,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockSession.BedrockSessionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrocksession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrocksession"
 
 &bedrocksession.BedrockSessionTags {
 	Key: *string,
@@ -1092,7 +1092,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockSession.BedrockSessionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrocksession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrocksession"
 
 bedrocksession.NewBedrockSessionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockSessionTagsList
 ```
@@ -1252,7 +1252,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockSession.BedrockSessionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrocksession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrocksession"
 
 bedrocksession.NewBedrockSessionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockSessionTagsOutputReference
 ```

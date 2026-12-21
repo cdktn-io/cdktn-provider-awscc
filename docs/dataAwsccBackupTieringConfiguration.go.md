@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupTieringConfiguration.DataAwsccBackupTieringConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuptieringconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuptieringconfiguration"
 
 dataawsccbackuptieringconfiguration.NewDataAwsccBackupTieringConfiguration(scope Construct, id *string, config DataAwsccBackupTieringConfigurationConfig) DataAwsccBackupTieringConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBackupTieringConfiguration.DataAwsccBackupTieringConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuptieringconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuptieringconfiguration"
 
 dataawsccbackuptieringconfiguration.DataAwsccBackupTieringConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBackupTieringConfiguration.DataAwsccBackupTieringConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuptieringconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuptieringconfiguration"
 
 dataawsccbackuptieringconfiguration.DataAwsccBackupTieringConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbackuptieringconfiguration.DataAwsccBackupTieringConfiguration_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBackupTieringConfiguration.DataAwsccBackupTieringConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuptieringconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuptieringconfiguration"
 
 dataawsccbackuptieringconfiguration.DataAwsccBackupTieringConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbackuptieringconfiguration.DataAwsccBackupTieringConfiguration_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBackupTieringConfiguration.DataAwsccBackupTieringConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuptieringconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuptieringconfiguration"
 
 dataawsccbackuptieringconfiguration.DataAwsccBackupTieringConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBackupTieringConfiguration.DataAwsccBackupTieringConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuptieringconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuptieringconfiguration"
 
 &dataawsccbackuptieringconfiguration.DataAwsccBackupTieringConfigurationConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBackupTieringConfiguration.DataAwsccBackupTieringConfigurationResourceSelection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuptieringconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuptieringconfiguration"
 
 &dataawsccbackuptieringconfiguration.DataAwsccBackupTieringConfigurationResourceSelection {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuptier
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupTieringConfiguration.DataAwsccBackupTieringConfigurationResourceSelectionList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuptieringconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuptieringconfiguration"
 
 dataawsccbackuptieringconfiguration.NewDataAwsccBackupTieringConfigurationResourceSelectionList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccBackupTieringConfigurationResourceSelectionList
 ```
@@ -984,7 +984,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupTieringConfiguration.DataAwsccBackupTieringConfigurationResourceSelectionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuptieringconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuptieringconfiguration"
 
 dataawsccbackuptieringconfiguration.NewDataAwsccBackupTieringConfigurationResourceSelectionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccBackupTieringConfigurationResourceSelectionOutputReference
 ```

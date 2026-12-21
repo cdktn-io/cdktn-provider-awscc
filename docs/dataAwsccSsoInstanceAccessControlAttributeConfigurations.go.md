@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsoInstanceAccessControlAttributeConfigurations.DataAwsccSsoInstanceAccessControlAttributeConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssoinstanceaccesscontrolattributeconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssoinstanceaccesscontrolattributeconfigurations"
 
 dataawsccssoinstanceaccesscontrolattributeconfigurations.NewDataAwsccSsoInstanceAccessControlAttributeConfigurations(scope Construct, id *string, config DataAwsccSsoInstanceAccessControlAttributeConfigurationsConfig) DataAwsccSsoInstanceAccessControlAttributeConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSsoInstanceAccessControlAttributeConfigurations.DataAwsccSsoInstanceAccessControlAttributeConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssoinstanceaccesscontrolattributeconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssoinstanceaccesscontrolattributeconfigurations"
 
 dataawsccssoinstanceaccesscontrolattributeconfigurations.DataAwsccSsoInstanceAccessControlAttributeConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSsoInstanceAccessControlAttributeConfigurations.DataAwsccSsoInstanceAccessControlAttributeConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssoinstanceaccesscontrolattributeconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssoinstanceaccesscontrolattributeconfigurations"
 
 dataawsccssoinstanceaccesscontrolattributeconfigurations.DataAwsccSsoInstanceAccessControlAttributeConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccssoinstanceaccesscontrolattributeconfigurations.DataAwsccSsoInstanceAcc
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSsoInstanceAccessControlAttributeConfigurations.DataAwsccSsoInstanceAccessControlAttributeConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssoinstanceaccesscontrolattributeconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssoinstanceaccesscontrolattributeconfigurations"
 
 dataawsccssoinstanceaccesscontrolattributeconfigurations.DataAwsccSsoInstanceAccessControlAttributeConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccssoinstanceaccesscontrolattributeconfigurations.DataAwsccSsoInstanceAcc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSsoInstanceAccessControlAttributeConfigurations.DataAwsccSsoInstanceAccessControlAttributeConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssoinstanceaccesscontrolattributeconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssoinstanceaccesscontrolattributeconfigurations"
 
 dataawsccssoinstanceaccesscontrolattributeconfigurations.DataAwsccSsoInstanceAccessControlAttributeConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsoInstanceAccessControlAttributeConfigurations.DataAwsccSsoInstanceAccessControlAttributeConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssoinstanceaccesscontrolattributeconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssoinstanceaccesscontrolattributeconfigurations"
 
 &dataawsccssoinstanceaccesscontrolattributeconfigurations.DataAwsccSsoInstanceAccessControlAttributeConfigurationsConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceregistration"
 
 smsvoiceregistration.NewSmsvoiceRegistration(scope Construct, id *string, config SmsvoiceRegistrationConfig) SmsvoiceRegistration
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceregistration"
 
 smsvoiceregistration.SmsvoiceRegistration_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceregistration"
 
 smsvoiceregistration.SmsvoiceRegistration_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ smsvoiceregistration.SmsvoiceRegistration_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceregistration"
 
 smsvoiceregistration.SmsvoiceRegistration_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ smsvoiceregistration.SmsvoiceRegistration_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceregistration"
 
 smsvoiceregistration.SmsvoiceRegistration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -854,7 +854,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistrationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceregistration"
 
 &smsvoiceregistration.SmsvoiceRegistrationConfig {
 	Connection: interface{},
@@ -988,7 +988,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistrationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceregistration"
 
 &smsvoiceregistration.SmsvoiceRegistrationTags {
 	Key: *string,
@@ -1040,7 +1040,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistrationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceregistration"
 
 smsvoiceregistration.NewSmsvoiceRegistrationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SmsvoiceRegistrationTagsList
 ```
@@ -1200,7 +1200,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistrationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/smsvoiceregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/smsvoiceregistration"
 
 smsvoiceregistration.NewSmsvoiceRegistrationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SmsvoiceRegistrationTagsOutputReference
 ```

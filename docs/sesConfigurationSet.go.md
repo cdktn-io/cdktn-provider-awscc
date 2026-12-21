@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 sesconfigurationset.NewSesConfigurationSet(scope Construct, id *string, config SesConfigurationSetConfig) SesConfigurationSet
 ```
@@ -602,7 +602,7 @@ func ResetVdmOptions()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 sesconfigurationset.SesConfigurationSet_IsConstruct(x interface{}) *bool
 ```
@@ -634,7 +634,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 sesconfigurationset.SesConfigurationSet_IsTerraformElement(x interface{}) *bool
 ```
@@ -648,7 +648,7 @@ sesconfigurationset.SesConfigurationSet_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSet.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 sesconfigurationset.SesConfigurationSet_IsTerraformResource(x interface{}) *bool
 ```
@@ -662,7 +662,7 @@ sesconfigurationset.SesConfigurationSet_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 sesconfigurationset.SesConfigurationSet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1100,7 +1100,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetArchivingOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 &sesconfigurationset.SesConfigurationSetArchivingOptions {
 	ArchiveArn: *string,
@@ -1134,7 +1134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 &sesconfigurationset.SesConfigurationSetConfig {
 	Connection: interface{},
@@ -1144,15 +1144,15 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	ArchivingOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesConfigurationSet.SesConfigurationSetArchivingOptions,
-	DeliveryOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesConfigurationSet.SesConfigurationSetDeliveryOptions,
+	ArchivingOptions: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesConfigurationSet.SesConfigurationSetArchivingOptions,
+	DeliveryOptions: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesConfigurationSet.SesConfigurationSetDeliveryOptions,
 	Name: *string,
-	ReputationOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesConfigurationSet.SesConfigurationSetReputationOptions,
-	SendingOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesConfigurationSet.SesConfigurationSetSendingOptions,
-	SuppressionOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesConfigurationSet.SesConfigurationSetSuppressionOptions,
+	ReputationOptions: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesConfigurationSet.SesConfigurationSetReputationOptions,
+	SendingOptions: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesConfigurationSet.SesConfigurationSetSendingOptions,
+	SuppressionOptions: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesConfigurationSet.SesConfigurationSetSuppressionOptions,
 	Tags: interface{},
-	TrackingOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesConfigurationSet.SesConfigurationSetTrackingOptions,
-	VdmOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesConfigurationSet.SesConfigurationSetVdmOptions,
+	TrackingOptions: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesConfigurationSet.SesConfigurationSetTrackingOptions,
+	VdmOptions: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesConfigurationSet.SesConfigurationSetVdmOptions,
 }
 ```
 
@@ -1380,7 +1380,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetDeliveryOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 &sesconfigurationset.SesConfigurationSetDeliveryOptions {
 	MaxDeliverySeconds: *f64,
@@ -1448,7 +1448,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetReputationOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 &sesconfigurationset.SesConfigurationSetReputationOptions {
 	ReputationMetricsEnabled: interface{},
@@ -1484,7 +1484,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSendingOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 &sesconfigurationset.SesConfigurationSetSendingOptions {
 	SendingEnabled: interface{},
@@ -1516,11 +1516,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSuppressionOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 &sesconfigurationset.SesConfigurationSetSuppressionOptions {
 	SuppressedReasons: *[]*string,
-	ValidationOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesConfigurationSet.SesConfigurationSetSuppressionOptionsValidationOptions,
+	ValidationOptions: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesConfigurationSet.SesConfigurationSetSuppressionOptionsValidationOptions,
 }
 ```
 
@@ -1566,10 +1566,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSuppressionOptionsValidationOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 &sesconfigurationset.SesConfigurationSetSuppressionOptionsValidationOptions {
-	ConditionThreshold: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesConfigurationSet.SesConfigurationSetSuppressionOptionsValidationOptionsConditionThreshold,
+	ConditionThreshold: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesConfigurationSet.SesConfigurationSetSuppressionOptionsValidationOptionsConditionThreshold,
 }
 ```
 
@@ -1600,11 +1600,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSuppressionOptionsValidationOptionsConditionThreshold.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 &sesconfigurationset.SesConfigurationSetSuppressionOptionsValidationOptionsConditionThreshold {
 	ConditionThresholdEnabled: *string,
-	OverallConfidenceThreshold: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesConfigurationSet.SesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOverallConfidenceThreshold,
+	OverallConfidenceThreshold: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesConfigurationSet.SesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOverallConfidenceThreshold,
 }
 ```
 
@@ -1650,7 +1650,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOverallConfidenceThreshold.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 &sesconfigurationset.SesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOverallConfidenceThreshold {
 	ConfidenceVerdictThreshold: *string,
@@ -1684,7 +1684,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 &sesconfigurationset.SesConfigurationSetTags {
 	Key: *string,
@@ -1730,7 +1730,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetTrackingOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 &sesconfigurationset.SesConfigurationSetTrackingOptions {
 	CustomRedirectDomain: *string,
@@ -1780,11 +1780,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetVdmOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 &sesconfigurationset.SesConfigurationSetVdmOptions {
-	DashboardOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesConfigurationSet.SesConfigurationSetVdmOptionsDashboardOptions,
-	GuardianOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesConfigurationSet.SesConfigurationSetVdmOptionsGuardianOptions,
+	DashboardOptions: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesConfigurationSet.SesConfigurationSetVdmOptionsDashboardOptions,
+	GuardianOptions: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesConfigurationSet.SesConfigurationSetVdmOptionsGuardianOptions,
 }
 ```
 
@@ -1830,7 +1830,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetVdmOptionsDashboardOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 &sesconfigurationset.SesConfigurationSetVdmOptionsDashboardOptions {
 	EngagementMetrics: *string,
@@ -1864,7 +1864,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetVdmOptionsGuardianOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 &sesconfigurationset.SesConfigurationSetVdmOptionsGuardianOptions {
 	OptimizedSharedDelivery: *string,
@@ -1900,7 +1900,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetArchivingOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 sesconfigurationset.NewSesConfigurationSetArchivingOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesConfigurationSetArchivingOptionsOutputReference
 ```
@@ -2178,7 +2178,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetDeliveryOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 sesconfigurationset.NewSesConfigurationSetDeliveryOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesConfigurationSetDeliveryOptionsOutputReference
 ```
@@ -2514,7 +2514,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetReputationOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 sesconfigurationset.NewSesConfigurationSetReputationOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesConfigurationSetReputationOptionsOutputReference
 ```
@@ -2792,7 +2792,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSendingOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 sesconfigurationset.NewSesConfigurationSetSendingOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesConfigurationSetSendingOptionsOutputReference
 ```
@@ -3070,7 +3070,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSuppressionOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 sesconfigurationset.NewSesConfigurationSetSuppressionOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesConfigurationSetSuppressionOptionsOutputReference
 ```
@@ -3390,7 +3390,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 sesconfigurationset.NewSesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOutputReference
 ```
@@ -3710,7 +3710,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOverallConfidenceThresholdOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 sesconfigurationset.NewSesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOverallConfidenceThresholdOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOverallConfidenceThresholdOutputReference
 ```
@@ -3988,7 +3988,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSuppressionOptionsValidationOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 sesconfigurationset.NewSesConfigurationSetSuppressionOptionsValidationOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesConfigurationSetSuppressionOptionsValidationOptionsOutputReference
 ```
@@ -4279,7 +4279,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 sesconfigurationset.NewSesConfigurationSetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SesConfigurationSetTagsList
 ```
@@ -4439,7 +4439,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 sesconfigurationset.NewSesConfigurationSetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SesConfigurationSetTagsOutputReference
 ```
@@ -4764,7 +4764,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetTrackingOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 sesconfigurationset.NewSesConfigurationSetTrackingOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesConfigurationSetTrackingOptionsOutputReference
 ```
@@ -5071,7 +5071,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetVdmOptionsDashboardOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 sesconfigurationset.NewSesConfigurationSetVdmOptionsDashboardOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesConfigurationSetVdmOptionsDashboardOptionsOutputReference
 ```
@@ -5349,7 +5349,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetVdmOptionsGuardianOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 sesconfigurationset.NewSesConfigurationSetVdmOptionsGuardianOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesConfigurationSetVdmOptionsGuardianOptionsOutputReference
 ```
@@ -5627,7 +5627,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetVdmOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationset"
 
 sesconfigurationset.NewSesConfigurationSetVdmOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesConfigurationSetVdmOptionsOutputReference
 ```

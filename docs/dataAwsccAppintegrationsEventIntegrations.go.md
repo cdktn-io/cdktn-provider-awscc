@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppintegrationsEventIntegrations.DataAwsccAppintegrationsEventIntegrations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationseventintegrations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationseventintegrations"
 
 dataawsccappintegrationseventintegrations.NewDataAwsccAppintegrationsEventIntegrations(scope Construct, id *string, config DataAwsccAppintegrationsEventIntegrationsConfig) DataAwsccAppintegrationsEventIntegrations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAppintegrationsEventIntegrations.DataAwsccAppintegrationsEventIntegrations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationseventintegrations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationseventintegrations"
 
 dataawsccappintegrationseventintegrations.DataAwsccAppintegrationsEventIntegrations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAppintegrationsEventIntegrations.DataAwsccAppintegrationsEventIntegrations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationseventintegrations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationseventintegrations"
 
 dataawsccappintegrationseventintegrations.DataAwsccAppintegrationsEventIntegrations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccappintegrationseventintegrations.DataAwsccAppintegrationsEventIntegrati
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAppintegrationsEventIntegrations.DataAwsccAppintegrationsEventIntegrations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationseventintegrations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationseventintegrations"
 
 dataawsccappintegrationseventintegrations.DataAwsccAppintegrationsEventIntegrations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccappintegrationseventintegrations.DataAwsccAppintegrationsEventIntegrati
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAppintegrationsEventIntegrations.DataAwsccAppintegrationsEventIntegrations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationseventintegrations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationseventintegrations"
 
 dataawsccappintegrationseventintegrations.DataAwsccAppintegrationsEventIntegrations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppintegrationsEventIntegrations.DataAwsccAppintegrationsEventIntegrationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationseventintegrations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationseventintegrations"
 
 &dataawsccappintegrationseventintegrations.DataAwsccAppintegrationsEventIntegrationsConfig {
 	Connection: interface{},

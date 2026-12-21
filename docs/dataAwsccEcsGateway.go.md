@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGateway.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 dataawsccecsgateway.NewDataAwsccEcsGateway(scope Construct, id *string, config DataAwsccEcsGatewayConfig) DataAwsccEcsGateway
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGateway.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 dataawsccecsgateway.DataAwsccEcsGateway_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGateway.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 dataawsccecsgateway.DataAwsccEcsGateway_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccecsgateway.DataAwsccEcsGateway_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGateway.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 dataawsccecsgateway.DataAwsccEcsGateway_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccecsgateway.DataAwsccEcsGateway_IsTerraformDataSource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGateway.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 dataawsccecsgateway.DataAwsccEcsGateway_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGatewayConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 &dataawsccecsgateway.DataAwsccEcsGatewayConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGatewayConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 &dataawsccecsgateway.DataAwsccEcsGatewayConfiguration {
 
@@ -877,7 +877,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGatewayConfigurationHostSharedAlb.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 &dataawsccecsgateway.DataAwsccEcsGatewayConfigurationHostSharedAlb {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGatewayConfigurationHostSharedAlbAccessLogs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 &dataawsccecsgateway.DataAwsccEcsGatewayConfigurationHostSharedAlbAccessLogs {
 
@@ -903,7 +903,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGatewayConfigurationHostSharedAlbAccessLogsDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 &dataawsccecsgateway.DataAwsccEcsGatewayConfigurationHostSharedAlbAccessLogsDestination {
 
@@ -916,7 +916,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGatewayConfigurationHostSharedAlbAccessLogsDestinationS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 &dataawsccecsgateway.DataAwsccEcsGatewayConfigurationHostSharedAlbAccessLogsDestinationS3 {
 
@@ -929,7 +929,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGatewayConfigurationHostSharedAlbNetworkConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 &dataawsccecsgateway.DataAwsccEcsGatewayConfigurationHostSharedAlbNetworkConfiguration {
 
@@ -942,7 +942,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGatewayConfigurationHostSharedAlbTestTrafficRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 &dataawsccecsgateway.DataAwsccEcsGatewayConfigurationHostSharedAlbTestTrafficRules {
 
@@ -955,7 +955,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGatewayConfigurationHostSharedAlbTestTrafficRulesHeader.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 &dataawsccecsgateway.DataAwsccEcsGatewayConfigurationHostSharedAlbTestTrafficRulesHeader {
 
@@ -968,7 +968,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGatewayTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 &dataawsccecsgateway.DataAwsccEcsGatewayTags {
 
@@ -983,7 +983,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGatewayConfigurationHostSharedAlbAccessLogsDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 dataawsccecsgateway.NewDataAwsccEcsGatewayConfigurationHostSharedAlbAccessLogsDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEcsGatewayConfigurationHostSharedAlbAccessLogsDestinationOutputReference
 ```
@@ -1243,7 +1243,7 @@ func InternalValue() DataAwsccEcsGatewayConfigurationHostSharedAlbAccessLogsDest
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGatewayConfigurationHostSharedAlbAccessLogsDestinationS3OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 dataawsccecsgateway.NewDataAwsccEcsGatewayConfigurationHostSharedAlbAccessLogsDestinationS3OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEcsGatewayConfigurationHostSharedAlbAccessLogsDestinationS3OutputReference
 ```
@@ -1514,7 +1514,7 @@ func InternalValue() DataAwsccEcsGatewayConfigurationHostSharedAlbAccessLogsDest
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGatewayConfigurationHostSharedAlbAccessLogsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 dataawsccecsgateway.NewDataAwsccEcsGatewayConfigurationHostSharedAlbAccessLogsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEcsGatewayConfigurationHostSharedAlbAccessLogsOutputReference
 ```
@@ -1774,7 +1774,7 @@ func InternalValue() DataAwsccEcsGatewayConfigurationHostSharedAlbAccessLogs
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGatewayConfigurationHostSharedAlbNetworkConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 dataawsccecsgateway.NewDataAwsccEcsGatewayConfigurationHostSharedAlbNetworkConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEcsGatewayConfigurationHostSharedAlbNetworkConfigurationOutputReference
 ```
@@ -2056,7 +2056,7 @@ func InternalValue() DataAwsccEcsGatewayConfigurationHostSharedAlbNetworkConfigu
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGatewayConfigurationHostSharedAlbOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 dataawsccecsgateway.NewDataAwsccEcsGatewayConfigurationHostSharedAlbOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEcsGatewayConfigurationHostSharedAlbOutputReference
 ```
@@ -2415,7 +2415,7 @@ func InternalValue() DataAwsccEcsGatewayConfigurationHostSharedAlb
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGatewayConfigurationHostSharedAlbTestTrafficRulesHeaderOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 dataawsccecsgateway.NewDataAwsccEcsGatewayConfigurationHostSharedAlbTestTrafficRulesHeaderOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEcsGatewayConfigurationHostSharedAlbTestTrafficRulesHeaderOutputReference
 ```
@@ -2686,7 +2686,7 @@ func InternalValue() DataAwsccEcsGatewayConfigurationHostSharedAlbTestTrafficRul
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGatewayConfigurationHostSharedAlbTestTrafficRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 dataawsccecsgateway.NewDataAwsccEcsGatewayConfigurationHostSharedAlbTestTrafficRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEcsGatewayConfigurationHostSharedAlbTestTrafficRulesOutputReference
 ```
@@ -2946,7 +2946,7 @@ func InternalValue() DataAwsccEcsGatewayConfigurationHostSharedAlbTestTrafficRul
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGatewayConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 dataawsccecsgateway.NewDataAwsccEcsGatewayConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEcsGatewayConfigurationOutputReference
 ```
@@ -3206,7 +3206,7 @@ func InternalValue() DataAwsccEcsGatewayConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGatewayTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 dataawsccecsgateway.NewDataAwsccEcsGatewayTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEcsGatewayTagsList
 ```
@@ -3355,7 +3355,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsGateway.DataAwsccEcsGatewayTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgateway"
 
 dataawsccecsgateway.NewDataAwsccEcsGatewayTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEcsGatewayTagsOutputReference
 ```

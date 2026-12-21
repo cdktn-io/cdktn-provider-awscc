@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.guarddutyPublishingDestination.GuarddutyPublishingDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutypublishingdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutypublishingdestination"
 
 guarddutypublishingdestination.NewGuarddutyPublishingDestination(scope Construct, id *string, config GuarddutyPublishingDestinationConfig) GuarddutyPublishingDestination
 ```
@@ -468,7 +468,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.guarddutyPublishingDestination.GuarddutyPublishingDestination.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutypublishingdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutypublishingdestination"
 
 guarddutypublishingdestination.GuarddutyPublishingDestination_IsConstruct(x interface{}) *bool
 ```
@@ -500,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.guarddutyPublishingDestination.GuarddutyPublishingDestination.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutypublishingdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutypublishingdestination"
 
 guarddutypublishingdestination.GuarddutyPublishingDestination_IsTerraformElement(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ guarddutypublishingdestination.GuarddutyPublishingDestination_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.guarddutyPublishingDestination.GuarddutyPublishingDestination.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutypublishingdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutypublishingdestination"
 
 guarddutypublishingdestination.GuarddutyPublishingDestination_IsTerraformResource(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ guarddutypublishingdestination.GuarddutyPublishingDestination_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.guarddutyPublishingDestination.GuarddutyPublishingDestination.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutypublishingdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutypublishingdestination"
 
 guarddutypublishingdestination.GuarddutyPublishingDestination_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -889,7 +889,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.guarddutyPublishingDestination.GuarddutyPublishingDestinationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutypublishingdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutypublishingdestination"
 
 &guarddutypublishingdestination.GuarddutyPublishingDestinationConfig {
 	Connection: interface{},
@@ -899,7 +899,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutypublishing
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	DestinationProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.guarddutyPublishingDestination.GuarddutyPublishingDestinationDestinationProperties,
+	DestinationProperties: github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3.guarddutyPublishingDestination.GuarddutyPublishingDestinationDestinationProperties,
 	DestinationType: *string,
 	DetectorId: *string,
 	Tags: interface{},
@@ -1051,7 +1051,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.guarddutyPublishingDestination.GuarddutyPublishingDestinationDestinationProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutypublishingdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutypublishingdestination"
 
 &guarddutypublishingdestination.GuarddutyPublishingDestinationDestinationProperties {
 	DestinationArn: *string,
@@ -1101,7 +1101,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.guarddutyPublishingDestination.GuarddutyPublishingDestinationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutypublishingdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutypublishingdestination"
 
 &guarddutypublishingdestination.GuarddutyPublishingDestinationTags {
 	Key: *string,
@@ -1149,7 +1149,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.guarddutyPublishingDestination.GuarddutyPublishingDestinationDestinationPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutypublishingdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutypublishingdestination"
 
 guarddutypublishingdestination.NewGuarddutyPublishingDestinationDestinationPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GuarddutyPublishingDestinationDestinationPropertiesOutputReference
 ```
@@ -1456,7 +1456,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.guarddutyPublishingDestination.GuarddutyPublishingDestinationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutypublishingdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutypublishingdestination"
 
 guarddutypublishingdestination.NewGuarddutyPublishingDestinationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GuarddutyPublishingDestinationTagsList
 ```
@@ -1616,7 +1616,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.guarddutyPublishingDestination.GuarddutyPublishingDestinationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutypublishingdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutypublishingdestination"
 
 guarddutypublishingdestination.NewGuarddutyPublishingDestinationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GuarddutyPublishingDestinationTagsOutputReference
 ```

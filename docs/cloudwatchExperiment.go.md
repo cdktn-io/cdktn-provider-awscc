@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperiment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 cloudwatchexperiment.NewCloudwatchExperiment(scope Construct, id *string, config CloudwatchExperimentConfig) CloudwatchExperiment
 ```
@@ -495,7 +495,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperiment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 cloudwatchexperiment.CloudwatchExperiment_IsConstruct(x interface{}) *bool
 ```
@@ -527,7 +527,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperiment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 cloudwatchexperiment.CloudwatchExperiment_IsTerraformElement(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ cloudwatchexperiment.CloudwatchExperiment_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperiment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 cloudwatchexperiment.CloudwatchExperiment_IsTerraformResource(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ cloudwatchexperiment.CloudwatchExperiment_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperiment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 cloudwatchexperiment.CloudwatchExperiment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -971,7 +971,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperimentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 &cloudwatchexperiment.CloudwatchExperimentConfig {
 	Connection: interface{},
@@ -981,9 +981,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperimen
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	ExperimentConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudwatchExperiment.CloudwatchExperimentExperimentConfig,
+	ExperimentConfig: github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3.cloudwatchExperiment.CloudwatchExperimentExperimentConfig,
 	ExperimentType: *string,
-	Target: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudwatchExperiment.CloudwatchExperimentTarget,
+	Target: github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3.cloudwatchExperiment.CloudwatchExperimentTarget,
 	Description: *string,
 	Name: *string,
 	Tags: interface{},
@@ -1173,10 +1173,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperimentExperimentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 &cloudwatchexperiment.CloudwatchExperimentExperimentConfig {
-	Dataset: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudwatchExperiment.CloudwatchExperimentExperimentConfigDataset,
+	Dataset: github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3.cloudwatchExperiment.CloudwatchExperimentExperimentConfigDataset,
 }
 ```
 
@@ -1207,7 +1207,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperimentExperimentConfigDataset.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 &cloudwatchexperiment.CloudwatchExperimentExperimentConfigDataset {
 	ExecutionRoleArn: *string,
@@ -1295,7 +1295,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperimentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 &cloudwatchexperiment.CloudwatchExperimentTags {
 	Key: *string,
@@ -1345,10 +1345,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperimentTarget.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 &cloudwatchexperiment.CloudwatchExperimentTarget {
-	Definition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudwatchExperiment.CloudwatchExperimentTargetDefinition,
+	Definition: github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3.cloudwatchExperiment.CloudwatchExperimentTargetDefinition,
 	Environment: *string,
 	ServiceName: *string,
 	Name: *string,
@@ -1429,12 +1429,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperimentTargetDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 &cloudwatchexperiment.CloudwatchExperimentTargetDefinition {
-	AgentCoreRuntime: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudwatchExperiment.CloudwatchExperimentTargetDefinitionAgentCoreRuntime,
+	AgentCoreRuntime: github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3.cloudwatchExperiment.CloudwatchExperimentTargetDefinitionAgentCoreRuntime,
 	Custom: *string,
-	HttpsEndpoint: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudwatchExperiment.CloudwatchExperimentTargetDefinitionHttpsEndpoint,
+	HttpsEndpoint: github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3.cloudwatchExperiment.CloudwatchExperimentTargetDefinitionHttpsEndpoint,
 }
 ```
 
@@ -1497,7 +1497,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperimentTargetDefinitionAgentCoreRuntime.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 &cloudwatchexperiment.CloudwatchExperimentTargetDefinitionAgentCoreRuntime {
 	RuntimeArn: *string,
@@ -1531,7 +1531,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperimentTargetDefinitionHttpsEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 &cloudwatchexperiment.CloudwatchExperimentTargetDefinitionHttpsEndpoint {
 	BaseUrl: *string,
@@ -1567,7 +1567,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperimentExperimentConfigDatasetOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 cloudwatchexperiment.NewCloudwatchExperimentExperimentConfigDatasetOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudwatchExperimentExperimentConfigDatasetOutputReference
 ```
@@ -1918,7 +1918,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperimentExperimentConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 cloudwatchexperiment.NewCloudwatchExperimentExperimentConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudwatchExperimentExperimentConfigOutputReference
 ```
@@ -2202,7 +2202,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperimentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 cloudwatchexperiment.NewCloudwatchExperimentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CloudwatchExperimentTagsList
 ```
@@ -2362,7 +2362,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperimentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 cloudwatchexperiment.NewCloudwatchExperimentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CloudwatchExperimentTagsOutputReference
 ```
@@ -2687,7 +2687,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperimentTargetDefinitionAgentCoreRuntimeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 cloudwatchexperiment.NewCloudwatchExperimentTargetDefinitionAgentCoreRuntimeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudwatchExperimentTargetDefinitionAgentCoreRuntimeOutputReference
 ```
@@ -2965,7 +2965,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperimentTargetDefinitionHttpsEndpointOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 cloudwatchexperiment.NewCloudwatchExperimentTargetDefinitionHttpsEndpointOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudwatchExperimentTargetDefinitionHttpsEndpointOutputReference
 ```
@@ -3243,7 +3243,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperimentTargetDefinitionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 cloudwatchexperiment.NewCloudwatchExperimentTargetDefinitionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudwatchExperimentTargetDefinitionOutputReference
 ```
@@ -3605,7 +3605,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchExperiment.CloudwatchExperimentTargetOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchexperiment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchexperiment"
 
 cloudwatchexperiment.NewCloudwatchExperimentTargetOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudwatchExperimentTargetOutputReference
 ```

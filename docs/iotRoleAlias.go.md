@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotRoleAlias.IotRoleAlias.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotrolealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotrolealias"
 
 iotrolealias.NewIotRoleAlias(scope Construct, id *string, config IotRoleAliasConfig) IotRoleAlias
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotRoleAlias.IotRoleAlias.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotrolealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotrolealias"
 
 iotrolealias.IotRoleAlias_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotRoleAlias.IotRoleAlias.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotrolealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotrolealias"
 
 iotrolealias.IotRoleAlias_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ iotrolealias.IotRoleAlias_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotRoleAlias.IotRoleAlias.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotrolealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotrolealias"
 
 iotrolealias.IotRoleAlias_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ iotrolealias.IotRoleAlias_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotRoleAlias.IotRoleAlias.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotrolealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotrolealias"
 
 iotrolealias.IotRoleAlias_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -868,7 +868,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotRoleAlias.IotRoleAliasConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotrolealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotrolealias"
 
 &iotrolealias.IotRoleAliasConfig {
 	Connection: interface{},
@@ -1026,7 +1026,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotRoleAlias.IotRoleAliasTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotrolealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotrolealias"
 
 &iotrolealias.IotRoleAliasTags {
 	Key: *string,
@@ -1082,7 +1082,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotRoleAlias.IotRoleAliasTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotrolealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotrolealias"
 
 iotrolealias.NewIotRoleAliasTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotRoleAliasTagsList
 ```
@@ -1242,7 +1242,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotRoleAlias.IotRoleAliasTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotrolealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotrolealias"
 
 iotrolealias.NewIotRoleAliasTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotRoleAliasTagsOutputReference
 ```

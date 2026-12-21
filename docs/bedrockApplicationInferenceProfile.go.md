@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockApplicationInferenceProfile.BedrockApplicationInferenceProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockapplicationinferenceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockapplicationinferenceprofile"
 
 bedrockapplicationinferenceprofile.NewBedrockApplicationInferenceProfile(scope Construct, id *string, config BedrockApplicationInferenceProfileConfig) BedrockApplicationInferenceProfile
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.bedrockApplicationInferenceProfile.BedrockApplicationInferenceProfile.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockapplicationinferenceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockapplicationinferenceprofile"
 
 bedrockapplicationinferenceprofile.BedrockApplicationInferenceProfile_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.bedrockApplicationInferenceProfile.BedrockApplicationInferenceProfile.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockapplicationinferenceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockapplicationinferenceprofile"
 
 bedrockapplicationinferenceprofile.BedrockApplicationInferenceProfile_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ bedrockapplicationinferenceprofile.BedrockApplicationInferenceProfile_IsTerrafor
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.bedrockApplicationInferenceProfile.BedrockApplicationInferenceProfile.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockapplicationinferenceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockapplicationinferenceprofile"
 
 bedrockapplicationinferenceprofile.BedrockApplicationInferenceProfile_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ bedrockapplicationinferenceprofile.BedrockApplicationInferenceProfile_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.bedrockApplicationInferenceProfile.BedrockApplicationInferenceProfile.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockapplicationinferenceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockapplicationinferenceprofile"
 
 bedrockapplicationinferenceprofile.BedrockApplicationInferenceProfile_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -958,7 +958,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockApplicationInferenceProfile.BedrockApplicationInferenceProfileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockapplicationinferenceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockapplicationinferenceprofile"
 
 &bedrockapplicationinferenceprofile.BedrockApplicationInferenceProfileConfig {
 	Connection: interface{},
@@ -970,7 +970,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockapplicationi
 	Provisioners: *[]interface{},
 	InferenceProfileName: *string,
 	Description: *string,
-	ModelSource: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockApplicationInferenceProfile.BedrockApplicationInferenceProfileModelSource,
+	ModelSource: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockApplicationInferenceProfile.BedrockApplicationInferenceProfileModelSource,
 	Tags: interface{},
 }
 ```
@@ -1122,7 +1122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockApplicationInferenceProfile.BedrockApplicationInferenceProfileModels.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockapplicationinferenceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockapplicationinferenceprofile"
 
 &bedrockapplicationinferenceprofile.BedrockApplicationInferenceProfileModels {
 
@@ -1135,7 +1135,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockapplicationi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockApplicationInferenceProfile.BedrockApplicationInferenceProfileModelSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockapplicationinferenceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockapplicationinferenceprofile"
 
 &bedrockapplicationinferenceprofile.BedrockApplicationInferenceProfileModelSource {
 	CopyFrom: *string,
@@ -1172,7 +1172,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockApplicationInferenceProfile.BedrockApplicationInferenceProfileTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockapplicationinferenceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockapplicationinferenceprofile"
 
 &bedrockapplicationinferenceprofile.BedrockApplicationInferenceProfileTags {
 	Key: *string,
@@ -1224,7 +1224,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockApplicationInferenceProfile.BedrockApplicationInferenceProfileModelsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockapplicationinferenceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockapplicationinferenceprofile"
 
 bedrockapplicationinferenceprofile.NewBedrockApplicationInferenceProfileModelsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockApplicationInferenceProfileModelsList
 ```
@@ -1373,7 +1373,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockApplicationInferenceProfile.BedrockApplicationInferenceProfileModelSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockapplicationinferenceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockapplicationinferenceprofile"
 
 bedrockapplicationinferenceprofile.NewBedrockApplicationInferenceProfileModelSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockApplicationInferenceProfileModelSourceOutputReference
 ```
@@ -1651,7 +1651,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockApplicationInferenceProfile.BedrockApplicationInferenceProfileModelsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockapplicationinferenceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockapplicationinferenceprofile"
 
 bedrockapplicationinferenceprofile.NewBedrockApplicationInferenceProfileModelsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockApplicationInferenceProfileModelsOutputReference
 ```
@@ -1929,7 +1929,7 @@ func InternalValue() BedrockApplicationInferenceProfileModels
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockApplicationInferenceProfile.BedrockApplicationInferenceProfileTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockapplicationinferenceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockapplicationinferenceprofile"
 
 bedrockapplicationinferenceprofile.NewBedrockApplicationInferenceProfileTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockApplicationInferenceProfileTagsList
 ```
@@ -2089,7 +2089,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockApplicationInferenceProfile.BedrockApplicationInferenceProfileTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockapplicationinferenceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockapplicationinferenceprofile"
 
 bedrockapplicationinferenceprofile.NewBedrockApplicationInferenceProfileTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockApplicationInferenceProfileTagsOutputReference
 ```

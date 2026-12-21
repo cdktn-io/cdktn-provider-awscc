@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.logsLogAnomalyDetector.LogsLogAnomalyDetector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsloganomalydetector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsloganomalydetector"
 
 logsloganomalydetector.NewLogsLogAnomalyDetector(scope Construct, id *string, config LogsLogAnomalyDetectorConfig) LogsLogAnomalyDetector
 ```
@@ -484,7 +484,7 @@ func ResetLogGroupArnList()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.logsLogAnomalyDetector.LogsLogAnomalyDetector.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsloganomalydetector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsloganomalydetector"
 
 logsloganomalydetector.LogsLogAnomalyDetector_IsConstruct(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.logsLogAnomalyDetector.LogsLogAnomalyDetector.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsloganomalydetector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsloganomalydetector"
 
 logsloganomalydetector.LogsLogAnomalyDetector_IsTerraformElement(x interface{}) *bool
 ```
@@ -530,7 +530,7 @@ logsloganomalydetector.LogsLogAnomalyDetector_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.logsLogAnomalyDetector.LogsLogAnomalyDetector.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsloganomalydetector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsloganomalydetector"
 
 logsloganomalydetector.LogsLogAnomalyDetector_IsTerraformResource(x interface{}) *bool
 ```
@@ -544,7 +544,7 @@ logsloganomalydetector.LogsLogAnomalyDetector_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.logsLogAnomalyDetector.LogsLogAnomalyDetector.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsloganomalydetector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsloganomalydetector"
 
 logsloganomalydetector.LogsLogAnomalyDetector_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -982,7 +982,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.logsLogAnomalyDetector.LogsLogAnomalyDetectorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsloganomalydetector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsloganomalydetector"
 
 &logsloganomalydetector.LogsLogAnomalyDetectorConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverFirewallDomainLists.DataAwsccRoute53GlobalresolverFirewallDomainLists.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53globalresolverfirewalldomainlists"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/dataawsccroute53globalresolverfirewalldomainlists"
 
 dataawsccroute53globalresolverfirewalldomainlists.NewDataAwsccRoute53GlobalresolverFirewallDomainLists(scope Construct, id *string, config DataAwsccRoute53GlobalresolverFirewallDomainListsConfig) DataAwsccRoute53GlobalresolverFirewallDomainLists
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverFirewallDomainLists.DataAwsccRoute53GlobalresolverFirewallDomainLists.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53globalresolverfirewalldomainlists"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/dataawsccroute53globalresolverfirewalldomainlists"
 
 dataawsccroute53globalresolverfirewalldomainlists.DataAwsccRoute53GlobalresolverFirewallDomainLists_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverFirewallDomainLists.DataAwsccRoute53GlobalresolverFirewallDomainLists.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53globalresolverfirewalldomainlists"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/dataawsccroute53globalresolverfirewalldomainlists"
 
 dataawsccroute53globalresolverfirewalldomainlists.DataAwsccRoute53GlobalresolverFirewallDomainLists_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53globalresolverfirewalldomainlists.DataAwsccRoute53Globalresolver
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverFirewallDomainLists.DataAwsccRoute53GlobalresolverFirewallDomainLists.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53globalresolverfirewalldomainlists"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/dataawsccroute53globalresolverfirewalldomainlists"
 
 dataawsccroute53globalresolverfirewalldomainlists.DataAwsccRoute53GlobalresolverFirewallDomainLists_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53globalresolverfirewalldomainlists.DataAwsccRoute53Globalresolver
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverFirewallDomainLists.DataAwsccRoute53GlobalresolverFirewallDomainLists.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53globalresolverfirewalldomainlists"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/dataawsccroute53globalresolverfirewalldomainlists"
 
 dataawsccroute53globalresolverfirewalldomainlists.DataAwsccRoute53GlobalresolverFirewallDomainLists_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverFirewallDomainLists.DataAwsccRoute53GlobalresolverFirewallDomainListsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53globalresolverfirewalldomainlists"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/dataawsccroute53globalresolverfirewalldomainlists"
 
 &dataawsccroute53globalresolverfirewalldomainlists.DataAwsccRoute53GlobalresolverFirewallDomainListsConfig {
 	Connection: interface{},

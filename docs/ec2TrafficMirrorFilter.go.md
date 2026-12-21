@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TrafficMirrorFilter.Ec2TrafficMirrorFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2trafficmirrorfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2trafficmirrorfilter"
 
 ec2trafficmirrorfilter.NewEc2TrafficMirrorFilter(scope Construct, id *string, config Ec2TrafficMirrorFilterConfig) Ec2TrafficMirrorFilter
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2TrafficMirrorFilter.Ec2TrafficMirrorFilter.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2trafficmirrorfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2trafficmirrorfilter"
 
 ec2trafficmirrorfilter.Ec2TrafficMirrorFilter_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2TrafficMirrorFilter.Ec2TrafficMirrorFilter.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2trafficmirrorfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2trafficmirrorfilter"
 
 ec2trafficmirrorfilter.Ec2TrafficMirrorFilter_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ ec2trafficmirrorfilter.Ec2TrafficMirrorFilter_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2TrafficMirrorFilter.Ec2TrafficMirrorFilter.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2trafficmirrorfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2trafficmirrorfilter"
 
 ec2trafficmirrorfilter.Ec2TrafficMirrorFilter_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ ec2trafficmirrorfilter.Ec2TrafficMirrorFilter_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2TrafficMirrorFilter.Ec2TrafficMirrorFilter.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2trafficmirrorfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2trafficmirrorfilter"
 
 ec2trafficmirrorfilter.Ec2TrafficMirrorFilter_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -846,7 +846,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2TrafficMirrorFilter.Ec2TrafficMirrorFilterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2trafficmirrorfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2trafficmirrorfilter"
 
 &ec2trafficmirrorfilter.Ec2TrafficMirrorFilterConfig {
 	Connection: interface{},
@@ -996,7 +996,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2TrafficMirrorFilter.Ec2TrafficMirrorFilterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2trafficmirrorfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2trafficmirrorfilter"
 
 &ec2trafficmirrorfilter.Ec2TrafficMirrorFilterTags {
 	Key: *string,
@@ -1044,7 +1044,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TrafficMirrorFilter.Ec2TrafficMirrorFilterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2trafficmirrorfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2trafficmirrorfilter"
 
 ec2trafficmirrorfilter.NewEc2TrafficMirrorFilterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2TrafficMirrorFilterTagsList
 ```
@@ -1204,7 +1204,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TrafficMirrorFilter.Ec2TrafficMirrorFilterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2trafficmirrorfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2trafficmirrorfilter"
 
 ec2trafficmirrorfilter.NewEc2TrafficMirrorFilterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2TrafficMirrorFilterTagsOutputReference
 ```

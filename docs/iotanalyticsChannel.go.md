@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsChannel.IotanalyticsChannel.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticschannel"
 
 iotanalyticschannel.NewIotanalyticsChannel(scope Construct, id *string, config IotanalyticsChannelConfig) IotanalyticsChannel
 ```
@@ -502,7 +502,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotanalyticsChannel.IotanalyticsChannel.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticschannel"
 
 iotanalyticschannel.IotanalyticsChannel_IsConstruct(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotanalyticsChannel.IotanalyticsChannel.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticschannel"
 
 iotanalyticschannel.IotanalyticsChannel_IsTerraformElement(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ iotanalyticschannel.IotanalyticsChannel_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotanalyticsChannel.IotanalyticsChannel.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticschannel"
 
 iotanalyticschannel.IotanalyticsChannel_IsTerraformResource(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ iotanalyticschannel.IotanalyticsChannel_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotanalyticsChannel.IotanalyticsChannel.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticschannel"
 
 iotanalyticschannel.IotanalyticsChannel_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -901,10 +901,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotanalyticsChannel.IotanalyticsChannelChannelStorage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticschannel"
 
 &iotanalyticschannel.IotanalyticsChannelChannelStorage {
-	CustomerManagedS3: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotanalyticsChannel.IotanalyticsChannelChannelStorageCustomerManagedS3,
+	CustomerManagedS3: github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3.iotanalyticsChannel.IotanalyticsChannelChannelStorageCustomerManagedS3,
 	ServiceManagedS3: *string,
 }
 ```
@@ -947,7 +947,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotanalyticsChannel.IotanalyticsChannelChannelStorageCustomerManagedS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticschannel"
 
 &iotanalyticschannel.IotanalyticsChannelChannelStorageCustomerManagedS3 {
 	Bucket: *string,
@@ -1007,7 +1007,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotanalyticsChannel.IotanalyticsChannelConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticschannel"
 
 &iotanalyticschannel.IotanalyticsChannelConfig {
 	Connection: interface{},
@@ -1018,8 +1018,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticschannel
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	ChannelName: *string,
-	ChannelStorage: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotanalyticsChannel.IotanalyticsChannelChannelStorage,
-	RetentionPeriod: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotanalyticsChannel.IotanalyticsChannelRetentionPeriod,
+	ChannelStorage: github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3.iotanalyticsChannel.IotanalyticsChannelChannelStorage,
+	RetentionPeriod: github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3.iotanalyticsChannel.IotanalyticsChannelRetentionPeriod,
 	Tags: interface{},
 }
 ```
@@ -1165,7 +1165,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotanalyticsChannel.IotanalyticsChannelRetentionPeriod.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticschannel"
 
 &iotanalyticschannel.IotanalyticsChannelRetentionPeriod {
 	NumberOfDays: *f64,
@@ -1211,7 +1211,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotanalyticsChannel.IotanalyticsChannelTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticschannel"
 
 &iotanalyticschannel.IotanalyticsChannelTags {
 	Key: *string,
@@ -1259,7 +1259,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsChannel.IotanalyticsChannelChannelStorageCustomerManagedS3OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticschannel"
 
 iotanalyticschannel.NewIotanalyticsChannelChannelStorageCustomerManagedS3OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotanalyticsChannelChannelStorageCustomerManagedS3OutputReference
 ```
@@ -1595,7 +1595,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsChannel.IotanalyticsChannelChannelStorageOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticschannel"
 
 iotanalyticschannel.NewIotanalyticsChannelChannelStorageOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotanalyticsChannelChannelStorageOutputReference
 ```
@@ -1915,7 +1915,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsChannel.IotanalyticsChannelRetentionPeriodOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticschannel"
 
 iotanalyticschannel.NewIotanalyticsChannelRetentionPeriodOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotanalyticsChannelRetentionPeriodOutputReference
 ```
@@ -2222,7 +2222,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsChannel.IotanalyticsChannelTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticschannel"
 
 iotanalyticschannel.NewIotanalyticsChannelTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotanalyticsChannelTagsList
 ```
@@ -2382,7 +2382,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotanalyticsChannel.IotanalyticsChannelTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotanalyticschannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/iotanalyticschannel"
 
 iotanalyticschannel.NewIotanalyticsChannelTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotanalyticsChannelTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamDirectoryConfig.AppstreamDirectoryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamdirectoryconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamdirectoryconfig"
 
 appstreamdirectoryconfig.NewAppstreamDirectoryConfig(scope Construct, id *string, config AppstreamDirectoryConfigConfig) AppstreamDirectoryConfig
 ```
@@ -468,7 +468,7 @@ func ResetCertificateBasedAuthProperties()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.appstreamDirectoryConfig.AppstreamDirectoryConfig.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamdirectoryconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamdirectoryconfig"
 
 appstreamdirectoryconfig.AppstreamDirectoryConfig_IsConstruct(x interface{}) *bool
 ```
@@ -500,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.appstreamDirectoryConfig.AppstreamDirectoryConfig.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamdirectoryconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamdirectoryconfig"
 
 appstreamdirectoryconfig.AppstreamDirectoryConfig_IsTerraformElement(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ appstreamdirectoryconfig.AppstreamDirectoryConfig_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.appstreamDirectoryConfig.AppstreamDirectoryConfig.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamdirectoryconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamdirectoryconfig"
 
 appstreamdirectoryconfig.AppstreamDirectoryConfig_IsTerraformResource(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ appstreamdirectoryconfig.AppstreamDirectoryConfig_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.appstreamDirectoryConfig.AppstreamDirectoryConfig.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamdirectoryconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamdirectoryconfig"
 
 appstreamdirectoryconfig.AppstreamDirectoryConfig_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -856,7 +856,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamDirectoryConfig.AppstreamDirectoryConfigCertificateBasedAuthProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamdirectoryconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamdirectoryconfig"
 
 &appstreamdirectoryconfig.AppstreamDirectoryConfigCertificateBasedAuthProperties {
 	CertificateAuthorityArn: *string,
@@ -902,7 +902,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamDirectoryConfig.AppstreamDirectoryConfigConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamdirectoryconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamdirectoryconfig"
 
 &appstreamdirectoryconfig.AppstreamDirectoryConfigConfig {
 	Connection: interface{},
@@ -914,8 +914,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamdirectoryc
 	Provisioners: *[]interface{},
 	DirectoryName: *string,
 	OrganizationalUnitDistinguishedNames: *[]*string,
-	ServiceAccountCredentials: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appstreamDirectoryConfig.AppstreamDirectoryConfigServiceAccountCredentials,
-	CertificateBasedAuthProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appstreamDirectoryConfig.AppstreamDirectoryConfigCertificateBasedAuthProperties,
+	ServiceAccountCredentials: github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3.appstreamDirectoryConfig.AppstreamDirectoryConfigServiceAccountCredentials,
+	CertificateBasedAuthProperties: github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3.appstreamDirectoryConfig.AppstreamDirectoryConfigCertificateBasedAuthProperties,
 }
 ```
 
@@ -1060,7 +1060,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamDirectoryConfig.AppstreamDirectoryConfigServiceAccountCredentials.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamdirectoryconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamdirectoryconfig"
 
 &appstreamdirectoryconfig.AppstreamDirectoryConfigServiceAccountCredentials {
 	AccountName: *string,
@@ -1108,7 +1108,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamDirectoryConfig.AppstreamDirectoryConfigCertificateBasedAuthPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamdirectoryconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamdirectoryconfig"
 
 appstreamdirectoryconfig.NewAppstreamDirectoryConfigCertificateBasedAuthPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppstreamDirectoryConfigCertificateBasedAuthPropertiesOutputReference
 ```
@@ -1415,7 +1415,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamDirectoryConfig.AppstreamDirectoryConfigServiceAccountCredentialsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamdirectoryconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamdirectoryconfig"
 
 appstreamdirectoryconfig.NewAppstreamDirectoryConfigServiceAccountCredentialsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppstreamDirectoryConfigServiceAccountCredentialsOutputReference
 ```

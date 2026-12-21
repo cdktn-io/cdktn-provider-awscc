@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTable.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTable(scope Construct, id *string, config CleanroomsConfiguredTableConfig) CleanroomsConfiguredTable
 ```
@@ -502,7 +502,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTable.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.CleanroomsConfiguredTable_IsConstruct(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTable.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.CleanroomsConfiguredTable_IsTerraformElement(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ cleanroomsconfiguredtable.CleanroomsConfiguredTable_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTable.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.CleanroomsConfiguredTable_IsTerraformResource(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ cleanroomsconfiguredtable.CleanroomsConfiguredTable_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTable.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.CleanroomsConfiguredTable_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1000,10 +1000,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableAnalysisRules {
-	Policy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicy,
+	Policy: github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicy,
 	Type: *string,
 }
 ```
@@ -1046,10 +1046,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableAnalysisRulesPolicy {
-	V1: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1,
+	V1: github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1,
 }
 ```
 
@@ -1078,12 +1078,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableAnalysisRulesPolicyV1 {
-	Aggregation: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1Aggregation,
-	Custom: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1Custom,
-	List: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1ListStruct,
+	Aggregation: github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1Aggregation,
+	Custom: github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1Custom,
+	List: github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1ListStruct,
 }
 ```
 
@@ -1138,7 +1138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1Aggregation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableAnalysisRulesPolicyV1Aggregation {
 	AdditionalAnalyses: *string,
@@ -1268,7 +1268,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1AggregationAggregateColumns.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableAnalysisRulesPolicyV1AggregationAggregateColumns {
 	ColumnNames: *[]*string,
@@ -1314,7 +1314,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1AggregationOutputConstraints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableAnalysisRulesPolicyV1AggregationOutputConstraints {
 	ColumnName: *string,
@@ -1374,15 +1374,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1Custom.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableAnalysisRulesPolicyV1Custom {
 	AdditionalAnalyses: *string,
 	AggregationThresholds: interface{},
 	AllowedAnalyses: *[]*string,
 	AllowedAnalysisProviders: *[]*string,
-	ComparisonControls: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomComparisonControls,
-	DifferentialPrivacy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomDifferentialPrivacy,
+	ComparisonControls: github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomComparisonControls,
+	DifferentialPrivacy: github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomDifferentialPrivacy,
 	DisallowedOutputColumns: *[]*string,
 }
 ```
@@ -1490,7 +1490,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomAggregationThresholds.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomAggregationThresholds {
 	AllowedAggregateExpressionType: *string,
@@ -1578,7 +1578,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomAggregationThresholdsOutputColumnThresholds.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomAggregationThresholdsOutputColumnThresholds {
 	MinimumIdentityCount: *f64,
@@ -1624,7 +1624,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomComparisonControls.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomComparisonControls {
 	AllowedColumnComparisonColumns: *[]*string,
@@ -1670,7 +1670,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomDifferentialPrivacy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomDifferentialPrivacy {
 	Columns: interface{},
@@ -1702,7 +1702,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomDifferentialPrivacyColumns.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomDifferentialPrivacyColumns {
 	Name: *string,
@@ -1734,7 +1734,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1ListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableAnalysisRulesPolicyV1ListStruct {
 	AdditionalAnalyses: *string,
@@ -1808,7 +1808,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableConfig {
 	Connection: interface{},
@@ -1821,7 +1821,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfigure
 	AllowedColumns: *[]*string,
 	AnalysisMethod: *string,
 	Name: *string,
-	TableReference: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReference,
+	TableReference: github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReference,
 	AnalysisRules: interface{},
 	Description: *string,
 	SelectedAnalysisMethods: *[]*string,
@@ -2024,13 +2024,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableTableReference {
-	Athena: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceAthena,
-	Databricks: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceDatabricks,
-	Glue: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceGlue,
-	Snowflake: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceSnowflake,
+	Athena: github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceAthena,
+	Databricks: github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceDatabricks,
+	Glue: github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceGlue,
+	Snowflake: github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceSnowflake,
 }
 ```
 
@@ -2098,7 +2098,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceAthena.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableTableReferenceAthena {
 	CatalogName: *string,
@@ -2200,10 +2200,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceDatabricks.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableTableReferenceDatabricks {
-	ConnectionType: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceDatabricksConnectionType,
+	ConnectionType: github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceDatabricksConnectionType,
 	SchemaName: *string,
 	TableName: *string,
 	WorkspaceUrl: *string,
@@ -2274,10 +2274,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceDatabricksConnectionType.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableTableReferenceDatabricksConnectionType {
-	DeltaSharing: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceDatabricksConnectionTypeDeltaSharing,
+	DeltaSharing: github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceDatabricksConnectionTypeDeltaSharing,
 }
 ```
 
@@ -2306,7 +2306,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceDatabricksConnectionTypeDeltaSharing.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableTableReferenceDatabricksConnectionTypeDeltaSharing {
 	DeltaShareEndpoint: *string,
@@ -2352,7 +2352,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceGlue.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableTableReferenceGlue {
 	DatabaseName: *string,
@@ -2412,7 +2412,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceSnowflake.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableTableReferenceSnowflake {
 	AccountIdentifier: *string,
@@ -2420,7 +2420,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfigure
 	SchemaName: *string,
 	SecretArn: *string,
 	TableName: *string,
-	TableSchema: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceSnowflakeTableSchema,
+	TableSchema: github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceSnowflakeTableSchema,
 }
 ```
 
@@ -2514,7 +2514,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceSnowflakeTableSchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableTableReferenceSnowflakeTableSchema {
 	V1: interface{},
@@ -2546,7 +2546,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceSnowflakeTableSchemaV1.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableTableReferenceSnowflakeTableSchemaV1 {
 	ColumnName: *string,
@@ -2592,7 +2592,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 &cleanroomsconfiguredtable.CleanroomsConfiguredTableTags {
 	Key: *string,
@@ -2640,7 +2640,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableAnalysisRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CleanroomsConfiguredTableAnalysisRulesList
 ```
@@ -2800,7 +2800,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableAnalysisRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CleanroomsConfiguredTableAnalysisRulesOutputReference
 ```
@@ -3138,7 +3138,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableAnalysisRulesPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsConfiguredTableAnalysisRulesPolicyOutputReference
 ```
@@ -3429,7 +3429,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1AggregationAggregateColumnsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableAnalysisRulesPolicyV1AggregationAggregateColumnsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CleanroomsConfiguredTableAnalysisRulesPolicyV1AggregationAggregateColumnsList
 ```
@@ -3589,7 +3589,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1AggregationAggregateColumnsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableAnalysisRulesPolicyV1AggregationAggregateColumnsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CleanroomsConfiguredTableAnalysisRulesPolicyV1AggregationAggregateColumnsOutputReference
 ```
@@ -3914,7 +3914,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1AggregationOutputConstraintsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableAnalysisRulesPolicyV1AggregationOutputConstraintsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CleanroomsConfiguredTableAnalysisRulesPolicyV1AggregationOutputConstraintsList
 ```
@@ -4074,7 +4074,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1AggregationOutputConstraintsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableAnalysisRulesPolicyV1AggregationOutputConstraintsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CleanroomsConfiguredTableAnalysisRulesPolicyV1AggregationOutputConstraintsOutputReference
 ```
@@ -4428,7 +4428,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1AggregationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableAnalysisRulesPolicyV1AggregationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsConfiguredTableAnalysisRulesPolicyV1AggregationOutputReference
 ```
@@ -4935,7 +4935,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomAggregationThresholdsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableAnalysisRulesPolicyV1CustomAggregationThresholdsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomAggregationThresholdsList
 ```
@@ -5095,7 +5095,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomAggregationThresholdsOutputColumnThresholdsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableAnalysisRulesPolicyV1CustomAggregationThresholdsOutputColumnThresholdsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomAggregationThresholdsOutputColumnThresholdsList
 ```
@@ -5255,7 +5255,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomAggregationThresholdsOutputColumnThresholdsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableAnalysisRulesPolicyV1CustomAggregationThresholdsOutputColumnThresholdsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomAggregationThresholdsOutputColumnThresholdsOutputReference
 ```
@@ -5580,7 +5580,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomAggregationThresholdsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableAnalysisRulesPolicyV1CustomAggregationThresholdsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomAggregationThresholdsOutputReference
 ```
@@ -6005,7 +6005,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomComparisonControlsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableAnalysisRulesPolicyV1CustomComparisonControlsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomComparisonControlsOutputReference
 ```
@@ -6312,7 +6312,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomDifferentialPrivacyColumnsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableAnalysisRulesPolicyV1CustomDifferentialPrivacyColumnsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomDifferentialPrivacyColumnsList
 ```
@@ -6472,7 +6472,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomDifferentialPrivacyColumnsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableAnalysisRulesPolicyV1CustomDifferentialPrivacyColumnsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomDifferentialPrivacyColumnsOutputReference
 ```
@@ -6768,7 +6768,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomDifferentialPrivacyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableAnalysisRulesPolicyV1CustomDifferentialPrivacyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomDifferentialPrivacyOutputReference
 ```
@@ -7059,7 +7059,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableAnalysisRulesPolicyV1CustomOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsConfiguredTableAnalysisRulesPolicyV1CustomOutputReference
 ```
@@ -7550,7 +7550,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1ListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableAnalysisRulesPolicyV1ListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsConfiguredTableAnalysisRulesPolicyV1ListStructOutputReference
 ```
@@ -7915,7 +7915,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableAnalysisRulesPolicyV1OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableAnalysisRulesPolicyV1OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsConfiguredTableAnalysisRulesPolicyV1OutputReference
 ```
@@ -8290,7 +8290,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceAthenaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableTableReferenceAthenaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsConfiguredTableTableReferenceAthenaOutputReference
 ```
@@ -8713,7 +8713,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceDatabricksConnectionTypeDeltaSharingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableTableReferenceDatabricksConnectionTypeDeltaSharingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsConfiguredTableTableReferenceDatabricksConnectionTypeDeltaSharingOutputReference
 ```
@@ -9020,7 +9020,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceDatabricksConnectionTypeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableTableReferenceDatabricksConnectionTypeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsConfiguredTableTableReferenceDatabricksConnectionTypeOutputReference
 ```
@@ -9311,7 +9311,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceDatabricksOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableTableReferenceDatabricksOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsConfiguredTableTableReferenceDatabricksOutputReference
 ```
@@ -9689,7 +9689,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceGlueOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableTableReferenceGlueOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsConfiguredTableTableReferenceGlueOutputReference
 ```
@@ -10025,7 +10025,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableTableReferenceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsConfiguredTableTableReferenceOutputReference
 ```
@@ -10442,7 +10442,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceSnowflakeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableTableReferenceSnowflakeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsConfiguredTableTableReferenceSnowflakeOutputReference
 ```
@@ -10878,7 +10878,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceSnowflakeTableSchemaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableTableReferenceSnowflakeTableSchemaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsConfiguredTableTableReferenceSnowflakeTableSchemaOutputReference
 ```
@@ -11169,7 +11169,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceSnowflakeTableSchemaV1List.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableTableReferenceSnowflakeTableSchemaV1List(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CleanroomsConfiguredTableTableReferenceSnowflakeTableSchemaV1List
 ```
@@ -11329,7 +11329,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTableReferenceSnowflakeTableSchemaV1OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableTableReferenceSnowflakeTableSchemaV1OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CleanroomsConfiguredTableTableReferenceSnowflakeTableSchemaV1OutputReference
 ```
@@ -11654,7 +11654,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CleanroomsConfiguredTableTagsList
 ```
@@ -11814,7 +11814,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsConfiguredTable.CleanroomsConfiguredTableTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsconfiguredtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsconfiguredtable"
 
 cleanroomsconfiguredtable.NewCleanroomsConfiguredTableTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CleanroomsConfiguredTableTagsOutputReference
 ```

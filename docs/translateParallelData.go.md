@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.translateParallelData.TranslateParallelData.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateparalleldata"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateparalleldata"
 
 translateparalleldata.NewTranslateParallelData(scope Construct, id *string, config TranslateParallelDataConfig) TranslateParallelData
 ```
@@ -495,7 +495,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.translateParallelData.TranslateParallelData.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateparalleldata"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateparalleldata"
 
 translateparalleldata.TranslateParallelData_IsConstruct(x interface{}) *bool
 ```
@@ -527,7 +527,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.translateParallelData.TranslateParallelData.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateparalleldata"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateparalleldata"
 
 translateparalleldata.TranslateParallelData_IsTerraformElement(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ translateparalleldata.TranslateParallelData_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.translateParallelData.TranslateParallelData.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateparalleldata"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateparalleldata"
 
 translateparalleldata.TranslateParallelData_IsTerraformResource(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ translateparalleldata.TranslateParallelData_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.translateParallelData.TranslateParallelData.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateparalleldata"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateparalleldata"
 
 translateparalleldata.TranslateParallelData_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1015,7 +1015,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.translateParallelData.TranslateParallelDataConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateparalleldata"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateparalleldata"
 
 &translateparalleldata.TranslateParallelDataConfig {
 	Connection: interface{},
@@ -1026,9 +1026,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateparallelda
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Name: *string,
-	ParallelDataConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.translateParallelData.TranslateParallelDataParallelDataConfig,
+	ParallelDataConfig: github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3.translateParallelData.TranslateParallelDataParallelDataConfig,
 	Description: *string,
-	EncryptionKey: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.translateParallelData.TranslateParallelDataEncryptionKey,
+	EncryptionKey: github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3.translateParallelData.TranslateParallelDataEncryptionKey,
 	Tags: interface{},
 }
 ```
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.translateParallelData.TranslateParallelDataEncryptionKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateparalleldata"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateparalleldata"
 
 &translateparalleldata.TranslateParallelDataEncryptionKey {
 	Id: *string,
@@ -1250,7 +1250,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.translateParallelData.TranslateParallelDataParallelDataConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateparalleldata"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateparalleldata"
 
 &translateparalleldata.TranslateParallelDataParallelDataConfig {
 	Format: *string,
@@ -1300,7 +1300,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.translateParallelData.TranslateParallelDataTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateparalleldata"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateparalleldata"
 
 &translateparalleldata.TranslateParallelDataTags {
 	Key: *string,
@@ -1348,7 +1348,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.translateParallelData.TranslateParallelDataEncryptionKeyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateparalleldata"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateparalleldata"
 
 translateparalleldata.NewTranslateParallelDataEncryptionKeyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TranslateParallelDataEncryptionKeyOutputReference
 ```
@@ -1655,7 +1655,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.translateParallelData.TranslateParallelDataParallelDataConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateparalleldata"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateparalleldata"
 
 translateparalleldata.NewTranslateParallelDataParallelDataConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TranslateParallelDataParallelDataConfigOutputReference
 ```
@@ -1948,7 +1948,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.translateParallelData.TranslateParallelDataTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateparalleldata"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateparalleldata"
 
 translateparalleldata.NewTranslateParallelDataTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) TranslateParallelDataTagsList
 ```
@@ -2108,7 +2108,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.translateParallelData.TranslateParallelDataTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateparalleldata"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateparalleldata"
 
 translateparalleldata.NewTranslateParallelDataTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) TranslateParallelDataTagsOutputReference
 ```

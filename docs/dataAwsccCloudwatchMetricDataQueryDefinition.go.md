@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchMetricDataQueryDefinition.DataAwsccCloudwatchMetricDataQueryDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchmetricdataquerydefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchmetricdataquerydefinition"
 
 dataawscccloudwatchmetricdataquerydefinition.NewDataAwsccCloudwatchMetricDataQueryDefinition(scope Construct, id *string, config DataAwsccCloudwatchMetricDataQueryDefinitionConfig) DataAwsccCloudwatchMetricDataQueryDefinition
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloudwatchMetricDataQueryDefinition.DataAwsccCloudwatchMetricDataQueryDefinition.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchmetricdataquerydefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchmetricdataquerydefinition"
 
 dataawscccloudwatchmetricdataquerydefinition.DataAwsccCloudwatchMetricDataQueryDefinition_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloudwatchMetricDataQueryDefinition.DataAwsccCloudwatchMetricDataQueryDefinition.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchmetricdataquerydefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchmetricdataquerydefinition"
 
 dataawscccloudwatchmetricdataquerydefinition.DataAwsccCloudwatchMetricDataQueryDefinition_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloudwatchmetricdataquerydefinition.DataAwsccCloudwatchMetricDataQueryD
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloudwatchMetricDataQueryDefinition.DataAwsccCloudwatchMetricDataQueryDefinition.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchmetricdataquerydefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchmetricdataquerydefinition"
 
 dataawscccloudwatchmetricdataquerydefinition.DataAwsccCloudwatchMetricDataQueryDefinition_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloudwatchmetricdataquerydefinition.DataAwsccCloudwatchMetricDataQueryD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloudwatchMetricDataQueryDefinition.DataAwsccCloudwatchMetricDataQueryDefinition.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchmetricdataquerydefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchmetricdataquerydefinition"
 
 dataawscccloudwatchmetricdataquerydefinition.DataAwsccCloudwatchMetricDataQueryDefinition_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudwatchMetricDataQueryDefinition.DataAwsccCloudwatchMetricDataQueryDefinitionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchmetricdataquerydefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchmetricdataquerydefinition"
 
 &dataawscccloudwatchmetricdataquerydefinition.DataAwsccCloudwatchMetricDataQueryDefinitionConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudwatchMetricDataQueryDefinition.DataAwsccCloudwatchMetricDataQueryDefinitionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchmetricdataquerydefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchmetricdataquerydefinition"
 
 &dataawscccloudwatchmetricdataquerydefinition.DataAwsccCloudwatchMetricDataQueryDefinitionTags {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatch
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchMetricDataQueryDefinition.DataAwsccCloudwatchMetricDataQueryDefinitionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchmetricdataquerydefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchmetricdataquerydefinition"
 
 dataawscccloudwatchmetricdataquerydefinition.NewDataAwsccCloudwatchMetricDataQueryDefinitionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCloudwatchMetricDataQueryDefinitionTagsList
 ```
@@ -995,7 +995,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchMetricDataQueryDefinition.DataAwsccCloudwatchMetricDataQueryDefinitionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchmetricdataquerydefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchmetricdataquerydefinition"
 
 dataawscccloudwatchmetricdataquerydefinition.NewDataAwsccCloudwatchMetricDataQueryDefinitionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCloudwatchMetricDataQueryDefinitionTagsOutputReference
 ```

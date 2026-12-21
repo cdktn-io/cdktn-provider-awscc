@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsInstrumentationConfig.DataAwsccApplicationsignalsInstrumentationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsinstrumentationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsinstrumentationconfig"
 
 dataawsccapplicationsignalsinstrumentationconfig.NewDataAwsccApplicationsignalsInstrumentationConfig(scope Construct, id *string, config DataAwsccApplicationsignalsInstrumentationConfigConfig) DataAwsccApplicationsignalsInstrumentationConfig
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsInstrumentationConfig.DataAwsccApplicationsignalsInstrumentationConfig.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsinstrumentationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsinstrumentationconfig"
 
 dataawsccapplicationsignalsinstrumentationconfig.DataAwsccApplicationsignalsInstrumentationConfig_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsInstrumentationConfig.DataAwsccApplicationsignalsInstrumentationConfig.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsinstrumentationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsinstrumentationconfig"
 
 dataawsccapplicationsignalsinstrumentationconfig.DataAwsccApplicationsignalsInstrumentationConfig_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapplicationsignalsinstrumentationconfig.DataAwsccApplicationsignalsInst
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsInstrumentationConfig.DataAwsccApplicationsignalsInstrumentationConfig.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsinstrumentationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsinstrumentationconfig"
 
 dataawsccapplicationsignalsinstrumentationconfig.DataAwsccApplicationsignalsInstrumentationConfig_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapplicationsignalsinstrumentationconfig.DataAwsccApplicationsignalsInst
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsInstrumentationConfig.DataAwsccApplicationsignalsInstrumentationConfig.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsinstrumentationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsinstrumentationconfig"
 
 dataawsccapplicationsignalsinstrumentationconfig.DataAwsccApplicationsignalsInstrumentationConfig_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -765,7 +765,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsInstrumentationConfig.DataAwsccApplicationsignalsInstrumentationConfigCaptureConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsinstrumentationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsinstrumentationconfig"
 
 &dataawsccapplicationsignalsinstrumentationconfig.DataAwsccApplicationsignalsInstrumentationConfigCaptureConfiguration {
 
@@ -778,7 +778,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicatio
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsInstrumentationConfig.DataAwsccApplicationsignalsInstrumentationConfigCaptureConfigurationCodeCapture.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsinstrumentationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsinstrumentationconfig"
 
 &dataawsccapplicationsignalsinstrumentationconfig.DataAwsccApplicationsignalsInstrumentationConfigCaptureConfigurationCodeCapture {
 
@@ -791,7 +791,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicatio
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsInstrumentationConfig.DataAwsccApplicationsignalsInstrumentationConfigCaptureConfigurationCodeCaptureCaptureLimits.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsinstrumentationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsinstrumentationconfig"
 
 &dataawsccapplicationsignalsinstrumentationconfig.DataAwsccApplicationsignalsInstrumentationConfigCaptureConfigurationCodeCaptureCaptureLimits {
 
@@ -804,7 +804,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicatio
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsInstrumentationConfig.DataAwsccApplicationsignalsInstrumentationConfigConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsinstrumentationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsinstrumentationconfig"
 
 &dataawsccapplicationsignalsinstrumentationconfig.DataAwsccApplicationsignalsInstrumentationConfigConfig {
 	Connection: interface{},
@@ -925,7 +925,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsInstrumentationConfig.DataAwsccApplicationsignalsInstrumentationConfigLocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsinstrumentationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsinstrumentationconfig"
 
 &dataawsccapplicationsignalsinstrumentationconfig.DataAwsccApplicationsignalsInstrumentationConfigLocation {
 
@@ -938,7 +938,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicatio
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsInstrumentationConfig.DataAwsccApplicationsignalsInstrumentationConfigLocationCodeLocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsinstrumentationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsinstrumentationconfig"
 
 &dataawsccapplicationsignalsinstrumentationconfig.DataAwsccApplicationsignalsInstrumentationConfigLocationCodeLocation {
 
@@ -951,7 +951,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicatio
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsInstrumentationConfig.DataAwsccApplicationsignalsInstrumentationConfigTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsinstrumentationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsinstrumentationconfig"
 
 &dataawsccapplicationsignalsinstrumentationconfig.DataAwsccApplicationsignalsInstrumentationConfigTags {
 
@@ -966,7 +966,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicatio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsInstrumentationConfig.DataAwsccApplicationsignalsInstrumentationConfigCaptureConfigurationCodeCaptureCaptureLimitsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsinstrumentationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsinstrumentationconfig"
 
 dataawsccapplicationsignalsinstrumentationconfig.NewDataAwsccApplicationsignalsInstrumentationConfigCaptureConfigurationCodeCaptureCaptureLimitsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApplicationsignalsInstrumentationConfigCaptureConfigurationCodeCaptureCaptureLimitsOutputReference
 ```
@@ -1303,7 +1303,7 @@ func InternalValue() DataAwsccApplicationsignalsInstrumentationConfigCaptureConf
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsInstrumentationConfig.DataAwsccApplicationsignalsInstrumentationConfigCaptureConfigurationCodeCaptureOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsinstrumentationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsinstrumentationconfig"
 
 dataawsccapplicationsignalsinstrumentationconfig.NewDataAwsccApplicationsignalsInstrumentationConfigCaptureConfigurationCodeCaptureOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApplicationsignalsInstrumentationConfigCaptureConfigurationCodeCaptureOutputReference
 ```
@@ -1607,7 +1607,7 @@ func InternalValue() DataAwsccApplicationsignalsInstrumentationConfigCaptureConf
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsInstrumentationConfig.DataAwsccApplicationsignalsInstrumentationConfigCaptureConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsinstrumentationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsinstrumentationconfig"
 
 dataawsccapplicationsignalsinstrumentationconfig.NewDataAwsccApplicationsignalsInstrumentationConfigCaptureConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApplicationsignalsInstrumentationConfigCaptureConfigurationOutputReference
 ```
@@ -1867,7 +1867,7 @@ func InternalValue() DataAwsccApplicationsignalsInstrumentationConfigCaptureConf
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsInstrumentationConfig.DataAwsccApplicationsignalsInstrumentationConfigLocationCodeLocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsinstrumentationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsinstrumentationconfig"
 
 dataawsccapplicationsignalsinstrumentationconfig.NewDataAwsccApplicationsignalsInstrumentationConfigLocationCodeLocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApplicationsignalsInstrumentationConfigLocationCodeLocationOutputReference
 ```
@@ -2182,7 +2182,7 @@ func InternalValue() DataAwsccApplicationsignalsInstrumentationConfigLocationCod
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsInstrumentationConfig.DataAwsccApplicationsignalsInstrumentationConfigLocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsinstrumentationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsinstrumentationconfig"
 
 dataawsccapplicationsignalsinstrumentationconfig.NewDataAwsccApplicationsignalsInstrumentationConfigLocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApplicationsignalsInstrumentationConfigLocationOutputReference
 ```
@@ -2442,7 +2442,7 @@ func InternalValue() DataAwsccApplicationsignalsInstrumentationConfigLocation
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsInstrumentationConfig.DataAwsccApplicationsignalsInstrumentationConfigTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsinstrumentationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsinstrumentationconfig"
 
 dataawsccapplicationsignalsinstrumentationconfig.NewDataAwsccApplicationsignalsInstrumentationConfigTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccApplicationsignalsInstrumentationConfigTagsList
 ```
@@ -2591,7 +2591,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsInstrumentationConfig.DataAwsccApplicationsignalsInstrumentationConfigTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsinstrumentationconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsinstrumentationconfig"
 
 dataawsccapplicationsignalsinstrumentationconfig.NewDataAwsccApplicationsignalsInstrumentationConfigTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccApplicationsignalsInstrumentationConfigTagsOutputReference
 ```

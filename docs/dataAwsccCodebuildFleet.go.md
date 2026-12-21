@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 dataawscccodebuildfleet.NewDataAwsccCodebuildFleet(scope Construct, id *string, config DataAwsccCodebuildFleetConfig) DataAwsccCodebuildFleet
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 dataawscccodebuildfleet.DataAwsccCodebuildFleet_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 dataawscccodebuildfleet.DataAwsccCodebuildFleet_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccodebuildfleet.DataAwsccCodebuildFleet_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleet.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 dataawscccodebuildfleet.DataAwsccCodebuildFleet_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccodebuildfleet.DataAwsccCodebuildFleet_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 dataawscccodebuildfleet.DataAwsccCodebuildFleet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -765,7 +765,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleetComputeConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 &dataawscccodebuildfleet.DataAwsccCodebuildFleetComputeConfiguration {
 
@@ -778,7 +778,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 &dataawscccodebuildfleet.DataAwsccCodebuildFleetConfig {
 	Connection: interface{},
@@ -899,7 +899,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleetFleetProxyConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 &dataawscccodebuildfleet.DataAwsccCodebuildFleetFleetProxyConfiguration {
 
@@ -912,7 +912,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleetFleetProxyConfigurationOrderedProxyRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 &dataawscccodebuildfleet.DataAwsccCodebuildFleetFleetProxyConfigurationOrderedProxyRules {
 
@@ -925,7 +925,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleetFleetVpcConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 &dataawscccodebuildfleet.DataAwsccCodebuildFleetFleetVpcConfig {
 
@@ -938,7 +938,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleetScalingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 &dataawscccodebuildfleet.DataAwsccCodebuildFleetScalingConfiguration {
 
@@ -951,7 +951,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleetScalingConfigurationTargetTrackingScalingConfigs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 &dataawscccodebuildfleet.DataAwsccCodebuildFleetScalingConfigurationTargetTrackingScalingConfigs {
 
@@ -964,7 +964,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 &dataawscccodebuildfleet.DataAwsccCodebuildFleetTags {
 
@@ -979,7 +979,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildf
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleetComputeConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 dataawscccodebuildfleet.NewDataAwsccCodebuildFleetComputeConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCodebuildFleetComputeConfigurationOutputReference
 ```
@@ -1283,7 +1283,7 @@ func InternalValue() DataAwsccCodebuildFleetComputeConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleetFleetProxyConfigurationOrderedProxyRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 dataawscccodebuildfleet.NewDataAwsccCodebuildFleetFleetProxyConfigurationOrderedProxyRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCodebuildFleetFleetProxyConfigurationOrderedProxyRulesList
 ```
@@ -1432,7 +1432,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleetFleetProxyConfigurationOrderedProxyRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 dataawscccodebuildfleet.NewDataAwsccCodebuildFleetFleetProxyConfigurationOrderedProxyRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCodebuildFleetFleetProxyConfigurationOrderedProxyRulesOutputReference
 ```
@@ -1732,7 +1732,7 @@ func InternalValue() DataAwsccCodebuildFleetFleetProxyConfigurationOrderedProxyR
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleetFleetProxyConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 dataawscccodebuildfleet.NewDataAwsccCodebuildFleetFleetProxyConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCodebuildFleetFleetProxyConfigurationOutputReference
 ```
@@ -2003,7 +2003,7 @@ func InternalValue() DataAwsccCodebuildFleetFleetProxyConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleetFleetVpcConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 dataawscccodebuildfleet.NewDataAwsccCodebuildFleetFleetVpcConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCodebuildFleetFleetVpcConfigOutputReference
 ```
@@ -2285,7 +2285,7 @@ func InternalValue() DataAwsccCodebuildFleetFleetVpcConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleetScalingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 dataawscccodebuildfleet.NewDataAwsccCodebuildFleetScalingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCodebuildFleetScalingConfigurationOutputReference
 ```
@@ -2567,7 +2567,7 @@ func InternalValue() DataAwsccCodebuildFleetScalingConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleetScalingConfigurationTargetTrackingScalingConfigsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 dataawscccodebuildfleet.NewDataAwsccCodebuildFleetScalingConfigurationTargetTrackingScalingConfigsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCodebuildFleetScalingConfigurationTargetTrackingScalingConfigsList
 ```
@@ -2716,7 +2716,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleetScalingConfigurationTargetTrackingScalingConfigsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 dataawscccodebuildfleet.NewDataAwsccCodebuildFleetScalingConfigurationTargetTrackingScalingConfigsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCodebuildFleetScalingConfigurationTargetTrackingScalingConfigsOutputReference
 ```
@@ -3005,7 +3005,7 @@ func InternalValue() DataAwsccCodebuildFleetScalingConfigurationTargetTrackingSc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 dataawscccodebuildfleet.NewDataAwsccCodebuildFleetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCodebuildFleetTagsList
 ```
@@ -3154,7 +3154,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodebuildFleet.DataAwsccCodebuildFleetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodebuildfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/dataawscccodebuildfleet"
 
 dataawscccodebuildfleet.NewDataAwsccCodebuildFleetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCodebuildFleetTagsOutputReference
 ```

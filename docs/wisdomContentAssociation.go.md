@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomContentAssociation.WisdomContentAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontentassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontentassociation"
 
 wisdomcontentassociation.NewWisdomContentAssociation(scope Construct, id *string, config WisdomContentAssociationConfig) WisdomContentAssociation
 ```
@@ -468,7 +468,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.wisdomContentAssociation.WisdomContentAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontentassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontentassociation"
 
 wisdomcontentassociation.WisdomContentAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -500,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.wisdomContentAssociation.WisdomContentAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontentassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontentassociation"
 
 wisdomcontentassociation.WisdomContentAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ wisdomcontentassociation.WisdomContentAssociation_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.wisdomContentAssociation.WisdomContentAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontentassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontentassociation"
 
 wisdomcontentassociation.WisdomContentAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ wisdomcontentassociation.WisdomContentAssociation_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.wisdomContentAssociation.WisdomContentAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontentassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontentassociation"
 
 wisdomcontentassociation.WisdomContentAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -922,10 +922,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomContentAssociation.WisdomContentAssociationAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontentassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontentassociation"
 
 &wisdomcontentassociation.WisdomContentAssociationAssociation {
-	AmazonConnectGuideAssociation: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomContentAssociation.WisdomContentAssociationAssociationAmazonConnectGuideAssociation,
+	AmazonConnectGuideAssociation: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomContentAssociation.WisdomContentAssociationAssociationAmazonConnectGuideAssociation,
 }
 ```
 
@@ -954,7 +954,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomContentAssociation.WisdomContentAssociationAssociationAmazonConnectGuideAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontentassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontentassociation"
 
 &wisdomcontentassociation.WisdomContentAssociationAssociationAmazonConnectGuideAssociation {
 	FlowId: *string,
@@ -986,7 +986,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomContentAssociation.WisdomContentAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontentassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontentassociation"
 
 &wisdomcontentassociation.WisdomContentAssociationConfig {
 	Connection: interface{},
@@ -996,7 +996,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontentassoci
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Association: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomContentAssociation.WisdomContentAssociationAssociation,
+	Association: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomContentAssociation.WisdomContentAssociationAssociation,
 	AssociationType: *string,
 	ContentId: *string,
 	KnowledgeBaseId: *string,
@@ -1168,7 +1168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomContentAssociation.WisdomContentAssociationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontentassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontentassociation"
 
 &wisdomcontentassociation.WisdomContentAssociationTags {
 	Key: *string,
@@ -1216,7 +1216,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomContentAssociation.WisdomContentAssociationAssociationAmazonConnectGuideAssociationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontentassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontentassociation"
 
 wisdomcontentassociation.NewWisdomContentAssociationAssociationAmazonConnectGuideAssociationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomContentAssociationAssociationAmazonConnectGuideAssociationOutputReference
 ```
@@ -1494,7 +1494,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomContentAssociation.WisdomContentAssociationAssociationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontentassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontentassociation"
 
 wisdomcontentassociation.NewWisdomContentAssociationAssociationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomContentAssociationAssociationOutputReference
 ```
@@ -1778,7 +1778,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomContentAssociation.WisdomContentAssociationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontentassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontentassociation"
 
 wisdomcontentassociation.NewWisdomContentAssociationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WisdomContentAssociationTagsList
 ```
@@ -1938,7 +1938,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomContentAssociation.WisdomContentAssociationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontentassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontentassociation"
 
 wisdomcontentassociation.NewWisdomContentAssociationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WisdomContentAssociationTagsOutputReference
 ```

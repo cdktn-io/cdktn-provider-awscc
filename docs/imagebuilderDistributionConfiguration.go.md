@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 imagebuilderdistributionconfiguration.NewImagebuilderDistributionConfiguration(scope Construct, id *string, config ImagebuilderDistributionConfigurationConfig) ImagebuilderDistributionConfiguration
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 imagebuilderdistributionconfiguration.ImagebuilderDistributionConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 imagebuilderdistributionconfiguration.ImagebuilderDistributionConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ imagebuilderdistributionconfiguration.ImagebuilderDistributionConfiguration_IsTe
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 imagebuilderdistributionconfiguration.ImagebuilderDistributionConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ imagebuilderdistributionconfiguration.ImagebuilderDistributionConfiguration_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 imagebuilderdistributionconfiguration.ImagebuilderDistributionConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -861,7 +861,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 &imagebuilderdistributionconfiguration.ImagebuilderDistributionConfigurationConfig {
 	Connection: interface{},
@@ -1027,12 +1027,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 &imagebuilderdistributionconfiguration.ImagebuilderDistributionConfigurationDistributions {
 	Region: *string,
-	AmiDistributionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsAmiDistributionConfiguration,
-	ContainerDistributionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsContainerDistributionConfiguration,
+	AmiDistributionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsAmiDistributionConfiguration,
+	ContainerDistributionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsContainerDistributionConfiguration,
 	FastLaunchConfigurations: interface{},
 	LaunchTemplateConfigurations: interface{},
 	LicenseConfigurationArns: *[]*string,
@@ -1157,13 +1157,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsAmiDistributionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 &imagebuilderdistributionconfiguration.ImagebuilderDistributionConfigurationDistributionsAmiDistributionConfiguration {
 	AmiTags: *map[string]*string,
 	Description: *string,
 	KmsKeyId: *string,
-	LaunchPermissionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsAmiDistributionConfigurationLaunchPermissionConfiguration,
+	LaunchPermissionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsAmiDistributionConfigurationLaunchPermissionConfiguration,
 	Name: *string,
 	TargetAccountIds: *[]*string,
 }
@@ -1271,7 +1271,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsAmiDistributionConfigurationLaunchPermissionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 &imagebuilderdistributionconfiguration.ImagebuilderDistributionConfigurationDistributionsAmiDistributionConfigurationLaunchPermissionConfiguration {
 	OrganizationalUnitArns: *[]*string,
@@ -1353,12 +1353,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsContainerDistributionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 &imagebuilderdistributionconfiguration.ImagebuilderDistributionConfigurationDistributionsContainerDistributionConfiguration {
 	ContainerTags: *[]*string,
 	Description: *string,
-	TargetRepository: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsContainerDistributionConfigurationTargetRepository,
+	TargetRepository: github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsContainerDistributionConfigurationTargetRepository,
 }
 ```
 
@@ -1419,7 +1419,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsContainerDistributionConfigurationTargetRepository.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 &imagebuilderdistributionconfiguration.ImagebuilderDistributionConfigurationDistributionsContainerDistributionConfigurationTargetRepository {
 	RepositoryName: *string,
@@ -1469,14 +1469,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 &imagebuilderdistributionconfiguration.ImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurations {
 	AccountId: *string,
 	Enabled: interface{},
-	LaunchTemplate: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurationsLaunchTemplate,
+	LaunchTemplate: github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurationsLaunchTemplate,
 	MaxParallelLaunches: *f64,
-	SnapshotConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurationsSnapshotConfiguration,
+	SnapshotConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurationsSnapshotConfiguration,
 }
 ```
 
@@ -1569,7 +1569,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurationsLaunchTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 &imagebuilderdistributionconfiguration.ImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurationsLaunchTemplate {
 	LaunchTemplateId: *string,
@@ -1635,7 +1635,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurationsSnapshotConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 &imagebuilderdistributionconfiguration.ImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurationsSnapshotConfiguration {
 	TargetResourceCount: *f64,
@@ -1669,7 +1669,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsLaunchTemplateConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 &imagebuilderdistributionconfiguration.ImagebuilderDistributionConfigurationDistributionsLaunchTemplateConfigurations {
 	AccountId: *string,
@@ -1735,7 +1735,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsSsmParameterConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 &imagebuilderdistributionconfiguration.ImagebuilderDistributionConfigurationDistributionsSsmParameterConfigurations {
 	AmiAccountId: *string,
@@ -1803,7 +1803,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsAmiDistributionConfigurationLaunchPermissionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 imagebuilderdistributionconfiguration.NewImagebuilderDistributionConfigurationDistributionsAmiDistributionConfigurationLaunchPermissionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ImagebuilderDistributionConfigurationDistributionsAmiDistributionConfigurationLaunchPermissionConfigurationOutputReference
 ```
@@ -2168,7 +2168,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsAmiDistributionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 imagebuilderdistributionconfiguration.NewImagebuilderDistributionConfigurationDistributionsAmiDistributionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ImagebuilderDistributionConfigurationDistributionsAmiDistributionConfigurationOutputReference
 ```
@@ -2604,7 +2604,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsContainerDistributionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 imagebuilderdistributionconfiguration.NewImagebuilderDistributionConfigurationDistributionsContainerDistributionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ImagebuilderDistributionConfigurationDistributionsContainerDistributionConfigurationOutputReference
 ```
@@ -2953,7 +2953,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsContainerDistributionConfigurationTargetRepositoryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 imagebuilderdistributionconfiguration.NewImagebuilderDistributionConfigurationDistributionsContainerDistributionConfigurationTargetRepositoryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ImagebuilderDistributionConfigurationDistributionsContainerDistributionConfigurationTargetRepositoryOutputReference
 ```
@@ -3260,7 +3260,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurationsLaunchTemplateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 imagebuilderdistributionconfiguration.NewImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurationsLaunchTemplateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurationsLaunchTemplateOutputReference
 ```
@@ -3596,7 +3596,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 imagebuilderdistributionconfiguration.NewImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurationsList
 ```
@@ -3756,7 +3756,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 imagebuilderdistributionconfiguration.NewImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurationsOutputReference
 ```
@@ -4194,7 +4194,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurationsSnapshotConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 imagebuilderdistributionconfiguration.NewImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurationsSnapshotConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ImagebuilderDistributionConfigurationDistributionsFastLaunchConfigurationsSnapshotConfigurationOutputReference
 ```
@@ -4472,7 +4472,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsLaunchTemplateConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 imagebuilderdistributionconfiguration.NewImagebuilderDistributionConfigurationDistributionsLaunchTemplateConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ImagebuilderDistributionConfigurationDistributionsLaunchTemplateConfigurationsList
 ```
@@ -4632,7 +4632,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsLaunchTemplateConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 imagebuilderdistributionconfiguration.NewImagebuilderDistributionConfigurationDistributionsLaunchTemplateConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ImagebuilderDistributionConfigurationDistributionsLaunchTemplateConfigurationsOutputReference
 ```
@@ -4986,7 +4986,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 imagebuilderdistributionconfiguration.NewImagebuilderDistributionConfigurationDistributionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ImagebuilderDistributionConfigurationDistributionsList
 ```
@@ -5146,7 +5146,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 imagebuilderdistributionconfiguration.NewImagebuilderDistributionConfigurationDistributionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ImagebuilderDistributionConfigurationDistributionsOutputReference
 ```
@@ -5674,7 +5674,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsSsmParameterConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 imagebuilderdistributionconfiguration.NewImagebuilderDistributionConfigurationDistributionsSsmParameterConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ImagebuilderDistributionConfigurationDistributionsSsmParameterConfigurationsList
 ```
@@ -5834,7 +5834,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderDistributionConfiguration.ImagebuilderDistributionConfigurationDistributionsSsmParameterConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderdistributionconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderdistributionconfiguration"
 
 imagebuilderdistributionconfiguration.NewImagebuilderDistributionConfigurationDistributionsSsmParameterConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ImagebuilderDistributionConfigurationDistributionsSsmParameterConfigurationsOutputReference
 ```

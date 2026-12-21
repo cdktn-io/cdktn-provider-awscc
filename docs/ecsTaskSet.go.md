@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 ecstaskset.NewEcsTaskSet(scope Construct, id *string, config EcsTaskSetConfig) EcsTaskSet
 ```
@@ -576,7 +576,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 ecstaskset.EcsTaskSet_IsConstruct(x interface{}) *bool
 ```
@@ -608,7 +608,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 ecstaskset.EcsTaskSet_IsTerraformElement(x interface{}) *bool
 ```
@@ -622,7 +622,7 @@ ecstaskset.EcsTaskSet_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSet.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 ecstaskset.EcsTaskSet_IsTerraformResource(x interface{}) *bool
 ```
@@ -636,7 +636,7 @@ ecstaskset.EcsTaskSet_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 ecstaskset.EcsTaskSet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1151,7 +1151,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSetCapacityProviderStrategy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 &ecstaskset.EcsTaskSetCapacityProviderStrategy {
 	Base: *f64,
@@ -1211,7 +1211,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 &ecstaskset.EcsTaskSetConfig {
 	Connection: interface{},
@@ -1228,9 +1228,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
 	ExternalId: *string,
 	LaunchType: *string,
 	LoadBalancers: interface{},
-	NetworkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsTaskSet.EcsTaskSetNetworkConfiguration,
+	NetworkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsTaskSet.EcsTaskSetNetworkConfiguration,
 	PlatformVersion: *string,
-	Scale: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsTaskSet.EcsTaskSetScale,
+	Scale: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsTaskSet.EcsTaskSetScale,
 	ServiceRegistries: interface{},
 	Tags: interface{},
 }
@@ -1505,7 +1505,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSetLoadBalancers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 &ecstaskset.EcsTaskSetLoadBalancers {
 	ContainerName: *string,
@@ -1575,10 +1575,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSetNetworkConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 &ecstaskset.EcsTaskSetNetworkConfiguration {
-	AwsVpcConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsTaskSet.EcsTaskSetNetworkConfigurationAwsVpcConfiguration,
+	AwsVpcConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsTaskSet.EcsTaskSetNetworkConfigurationAwsVpcConfiguration,
 }
 ```
 
@@ -1611,7 +1611,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSetNetworkConfigurationAwsVpcConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 &ecstaskset.EcsTaskSetNetworkConfigurationAwsVpcConfiguration {
 	AssignPublicIp: *string,
@@ -1681,7 +1681,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSetScale.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 &ecstaskset.EcsTaskSetScale {
 	Unit: *string,
@@ -1733,7 +1733,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSetServiceRegistries.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 &ecstaskset.EcsTaskSetServiceRegistries {
 	ContainerName: *string,
@@ -1823,7 +1823,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 &ecstaskset.EcsTaskSetTags {
 	Key: *string,
@@ -1871,7 +1871,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSetCapacityProviderStrategyList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 ecstaskset.NewEcsTaskSetCapacityProviderStrategyList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsTaskSetCapacityProviderStrategyList
 ```
@@ -2031,7 +2031,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSetCapacityProviderStrategyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 ecstaskset.NewEcsTaskSetCapacityProviderStrategyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsTaskSetCapacityProviderStrategyOutputReference
 ```
@@ -2385,7 +2385,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSetLoadBalancersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 ecstaskset.NewEcsTaskSetLoadBalancersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsTaskSetLoadBalancersList
 ```
@@ -2545,7 +2545,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSetLoadBalancersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 ecstaskset.NewEcsTaskSetLoadBalancersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsTaskSetLoadBalancersOutputReference
 ```
@@ -2899,7 +2899,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSetNetworkConfigurationAwsVpcConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 ecstaskset.NewEcsTaskSetNetworkConfigurationAwsVpcConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsTaskSetNetworkConfigurationAwsVpcConfigurationOutputReference
 ```
@@ -3235,7 +3235,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSetNetworkConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 ecstaskset.NewEcsTaskSetNetworkConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsTaskSetNetworkConfigurationOutputReference
 ```
@@ -3526,7 +3526,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSetScaleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 ecstaskset.NewEcsTaskSetScaleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsTaskSetScaleOutputReference
 ```
@@ -3833,7 +3833,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSetServiceRegistriesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 ecstaskset.NewEcsTaskSetServiceRegistriesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsTaskSetServiceRegistriesList
 ```
@@ -3993,7 +3993,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSetServiceRegistriesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 ecstaskset.NewEcsTaskSetServiceRegistriesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsTaskSetServiceRegistriesOutputReference
 ```
@@ -4376,7 +4376,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 ecstaskset.NewEcsTaskSetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsTaskSetTagsList
 ```
@@ -4536,7 +4536,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsTaskSet.EcsTaskSetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecstaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecstaskset"
 
 ecstaskset.NewEcsTaskSetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsTaskSetTagsOutputReference
 ```

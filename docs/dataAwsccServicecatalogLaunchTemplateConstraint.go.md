@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicecatalogLaunchTemplateConstraint.DataAwsccServicecatalogLaunchTemplateConstraint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecataloglaunchtemplateconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecataloglaunchtemplateconstraint"
 
 dataawsccservicecataloglaunchtemplateconstraint.NewDataAwsccServicecatalogLaunchTemplateConstraint(scope Construct, id *string, config DataAwsccServicecatalogLaunchTemplateConstraintConfig) DataAwsccServicecatalogLaunchTemplateConstraint
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccServicecatalogLaunchTemplateConstraint.DataAwsccServicecatalogLaunchTemplateConstraint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecataloglaunchtemplateconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecataloglaunchtemplateconstraint"
 
 dataawsccservicecataloglaunchtemplateconstraint.DataAwsccServicecatalogLaunchTemplateConstraint_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccServicecatalogLaunchTemplateConstraint.DataAwsccServicecatalogLaunchTemplateConstraint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecataloglaunchtemplateconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecataloglaunchtemplateconstraint"
 
 dataawsccservicecataloglaunchtemplateconstraint.DataAwsccServicecatalogLaunchTemplateConstraint_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccservicecataloglaunchtemplateconstraint.DataAwsccServicecatalogLaunchTem
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccServicecatalogLaunchTemplateConstraint.DataAwsccServicecatalogLaunchTemplateConstraint.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecataloglaunchtemplateconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecataloglaunchtemplateconstraint"
 
 dataawsccservicecataloglaunchtemplateconstraint.DataAwsccServicecatalogLaunchTemplateConstraint_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccservicecataloglaunchtemplateconstraint.DataAwsccServicecatalogLaunchTem
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccServicecatalogLaunchTemplateConstraint.DataAwsccServicecatalogLaunchTemplateConstraint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecataloglaunchtemplateconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecataloglaunchtemplateconstraint"
 
 dataawsccservicecataloglaunchtemplateconstraint.DataAwsccServicecatalogLaunchTemplateConstraint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicecatalogLaunchTemplateConstraint.DataAwsccServicecatalogLaunchTemplateConstraintConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecataloglaunchtemplateconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecataloglaunchtemplateconstraint"
 
 &dataawsccservicecataloglaunchtemplateconstraint.DataAwsccServicecatalogLaunchTemplateConstraintConfig {
 	Connection: interface{},

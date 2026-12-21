@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectTrafficDistributionGroups.DataAwsccConnectTrafficDistributionGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttrafficdistributiongroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttrafficdistributiongroups"
 
 dataawsccconnecttrafficdistributiongroups.NewDataAwsccConnectTrafficDistributionGroups(scope Construct, id *string, config DataAwsccConnectTrafficDistributionGroupsConfig) DataAwsccConnectTrafficDistributionGroups
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConnectTrafficDistributionGroups.DataAwsccConnectTrafficDistributionGroups.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttrafficdistributiongroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttrafficdistributiongroups"
 
 dataawsccconnecttrafficdistributiongroups.DataAwsccConnectTrafficDistributionGroups_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConnectTrafficDistributionGroups.DataAwsccConnectTrafficDistributionGroups.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttrafficdistributiongroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttrafficdistributiongroups"
 
 dataawsccconnecttrafficdistributiongroups.DataAwsccConnectTrafficDistributionGroups_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconnecttrafficdistributiongroups.DataAwsccConnectTrafficDistributionGro
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConnectTrafficDistributionGroups.DataAwsccConnectTrafficDistributionGroups.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttrafficdistributiongroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttrafficdistributiongroups"
 
 dataawsccconnecttrafficdistributiongroups.DataAwsccConnectTrafficDistributionGroups_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconnecttrafficdistributiongroups.DataAwsccConnectTrafficDistributionGro
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConnectTrafficDistributionGroups.DataAwsccConnectTrafficDistributionGroups.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttrafficdistributiongroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttrafficdistributiongroups"
 
 dataawsccconnecttrafficdistributiongroups.DataAwsccConnectTrafficDistributionGroups_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectTrafficDistributionGroups.DataAwsccConnectTrafficDistributionGroupsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttrafficdistributiongroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttrafficdistributiongroups"
 
 &dataawsccconnecttrafficdistributiongroups.DataAwsccConnectTrafficDistributionGroupsConfig {
 	Connection: interface{},

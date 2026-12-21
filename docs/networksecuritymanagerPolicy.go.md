@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 networksecuritymanagerpolicy.NewNetworksecuritymanagerPolicy(scope Construct, id *string, config NetworksecuritymanagerPolicyConfig) NetworksecuritymanagerPolicy
 ```
@@ -495,7 +495,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 networksecuritymanagerpolicy.NetworksecuritymanagerPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -527,7 +527,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 networksecuritymanagerpolicy.NetworksecuritymanagerPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ networksecuritymanagerpolicy.NetworksecuritymanagerPolicy_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 networksecuritymanagerpolicy.NetworksecuritymanagerPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ networksecuritymanagerpolicy.NetworksecuritymanagerPolicy_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 networksecuritymanagerpolicy.NetworksecuritymanagerPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1004,7 +1004,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyAssociatedTemplateAndRuleListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 &networksecuritymanagerpolicy.NetworksecuritymanagerPolicyAssociatedTemplateAndRuleListStruct {
 	RuleArn: *string,
@@ -1054,7 +1054,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 &networksecuritymanagerpolicy.NetworksecuritymanagerPolicyConfig {
 	Connection: interface{},
@@ -1065,7 +1065,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymana
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	FirewallType: *string,
-	PolicyConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyPolicyConfiguration,
+	PolicyConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyPolicyConfiguration,
 	PolicyName: *string,
 	Priority: *f64,
 	AssociatedTemplateAndRuleList: interface{},
@@ -1268,13 +1268,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyPolicyConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 &networksecuritymanagerpolicy.NetworksecuritymanagerPolicyPolicyConfiguration {
-	IgwFirewallConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyPolicyConfigurationIgwFirewallConfig,
+	IgwFirewallConfig: github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyPolicyConfigurationIgwFirewallConfig,
 	RemediationEnabled: interface{},
 	ResourcesCleanUp: interface{},
-	WafConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyPolicyConfigurationWafConfig,
+	WafConfig: github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyPolicyConfigurationWafConfig,
 }
 ```
 
@@ -1350,7 +1350,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyPolicyConfigurationIgwFirewallConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 &networksecuritymanagerpolicy.NetworksecuritymanagerPolicyPolicyConfigurationIgwFirewallConfig {
 	DefaultSubnetConnectivity: *string,
@@ -1404,7 +1404,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyPolicyConfigurationIgwFirewallConfigSubnetConnectivityOverrides.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 &networksecuritymanagerpolicy.NetworksecuritymanagerPolicyPolicyConfigurationIgwFirewallConfigSubnetConnectivityOverrides {
 	ConnectivityType: *string,
@@ -1454,7 +1454,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyPolicyConfigurationWafConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 &networksecuritymanagerpolicy.NetworksecuritymanagerPolicyPolicyConfigurationWafConfig {
 	ConflictResolution: *string,
@@ -1504,7 +1504,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 &networksecuritymanagerpolicy.NetworksecuritymanagerPolicyTags {
 	Key: *string,
@@ -1552,7 +1552,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyAssociatedTemplateAndRuleListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 networksecuritymanagerpolicy.NewNetworksecuritymanagerPolicyAssociatedTemplateAndRuleListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworksecuritymanagerPolicyAssociatedTemplateAndRuleListStructList
 ```
@@ -1712,7 +1712,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyAssociatedTemplateAndRuleListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 networksecuritymanagerpolicy.NewNetworksecuritymanagerPolicyAssociatedTemplateAndRuleListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworksecuritymanagerPolicyAssociatedTemplateAndRuleListStructOutputReference
 ```
@@ -2037,7 +2037,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyPolicyConfigurationIgwFirewallConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 networksecuritymanagerpolicy.NewNetworksecuritymanagerPolicyPolicyConfigurationIgwFirewallConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworksecuritymanagerPolicyPolicyConfigurationIgwFirewallConfigOutputReference
 ```
@@ -2357,7 +2357,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyPolicyConfigurationIgwFirewallConfigSubnetConnectivityOverridesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 networksecuritymanagerpolicy.NewNetworksecuritymanagerPolicyPolicyConfigurationIgwFirewallConfigSubnetConnectivityOverridesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworksecuritymanagerPolicyPolicyConfigurationIgwFirewallConfigSubnetConnectivityOverridesList
 ```
@@ -2517,7 +2517,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyPolicyConfigurationIgwFirewallConfigSubnetConnectivityOverridesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 networksecuritymanagerpolicy.NewNetworksecuritymanagerPolicyPolicyConfigurationIgwFirewallConfigSubnetConnectivityOverridesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworksecuritymanagerPolicyPolicyConfigurationIgwFirewallConfigSubnetConnectivityOverridesOutputReference
 ```
@@ -2842,7 +2842,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyPolicyConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 networksecuritymanagerpolicy.NewNetworksecuritymanagerPolicyPolicyConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworksecuritymanagerPolicyPolicyConfigurationOutputReference
 ```
@@ -3233,7 +3233,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyPolicyConfigurationWafConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 networksecuritymanagerpolicy.NewNetworksecuritymanagerPolicyPolicyConfigurationWafConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworksecuritymanagerPolicyPolicyConfigurationWafConfigOutputReference
 ```
@@ -3540,7 +3540,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 networksecuritymanagerpolicy.NewNetworksecuritymanagerPolicyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworksecuritymanagerPolicyTagsList
 ```
@@ -3700,7 +3700,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networksecuritymanagerpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/networksecuritymanagerpolicy"
 
 networksecuritymanagerpolicy.NewNetworksecuritymanagerPolicyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworksecuritymanagerPolicyTagsOutputReference
 ```

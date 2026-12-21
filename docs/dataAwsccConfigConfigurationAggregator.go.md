@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationAggregator.DataAwsccConfigConfigurationAggregator.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationaggregator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationaggregator"
 
 dataawsccconfigconfigurationaggregator.NewDataAwsccConfigConfigurationAggregator(scope Construct, id *string, config DataAwsccConfigConfigurationAggregatorConfig) DataAwsccConfigConfigurationAggregator
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationAggregator.DataAwsccConfigConfigurationAggregator.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationaggregator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationaggregator"
 
 dataawsccconfigconfigurationaggregator.DataAwsccConfigConfigurationAggregator_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationAggregator.DataAwsccConfigConfigurationAggregator.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationaggregator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationaggregator"
 
 dataawsccconfigconfigurationaggregator.DataAwsccConfigConfigurationAggregator_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconfigconfigurationaggregator.DataAwsccConfigConfigurationAggregator_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationAggregator.DataAwsccConfigConfigurationAggregator.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationaggregator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationaggregator"
 
 dataawsccconfigconfigurationaggregator.DataAwsccConfigConfigurationAggregator_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconfigconfigurationaggregator.DataAwsccConfigConfigurationAggregator_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationAggregator.DataAwsccConfigConfigurationAggregator.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationaggregator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationaggregator"
 
 dataawsccconfigconfigurationaggregator.DataAwsccConfigConfigurationAggregator_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationAggregator.DataAwsccConfigConfigurationAggregatorAccountAggregationSources.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationaggregator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationaggregator"
 
 &dataawsccconfigconfigurationaggregator.DataAwsccConfigConfigurationAggregatorAccountAggregationSources {
 
@@ -690,7 +690,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationAggregator.DataAwsccConfigConfigurationAggregatorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationaggregator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationaggregator"
 
 &dataawsccconfigconfigurationaggregator.DataAwsccConfigConfigurationAggregatorConfig {
 	Connection: interface{},
@@ -811,7 +811,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationAggregator.DataAwsccConfigConfigurationAggregatorOrganizationAggregationSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationaggregator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationaggregator"
 
 &dataawsccconfigconfigurationaggregator.DataAwsccConfigConfigurationAggregatorOrganizationAggregationSource {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationAggregator.DataAwsccConfigConfigurationAggregatorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationaggregator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationaggregator"
 
 &dataawsccconfigconfigurationaggregator.DataAwsccConfigConfigurationAggregatorTags {
 
@@ -839,7 +839,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconf
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationAggregator.DataAwsccConfigConfigurationAggregatorAccountAggregationSourcesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationaggregator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationaggregator"
 
 dataawsccconfigconfigurationaggregator.NewDataAwsccConfigConfigurationAggregatorAccountAggregationSourcesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccConfigConfigurationAggregatorAccountAggregationSourcesList
 ```
@@ -988,7 +988,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationAggregator.DataAwsccConfigConfigurationAggregatorAccountAggregationSourcesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationaggregator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationaggregator"
 
 dataawsccconfigconfigurationaggregator.NewDataAwsccConfigConfigurationAggregatorAccountAggregationSourcesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccConfigConfigurationAggregatorAccountAggregationSourcesOutputReference
 ```
@@ -1288,7 +1288,7 @@ func InternalValue() DataAwsccConfigConfigurationAggregatorAccountAggregationSou
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationAggregator.DataAwsccConfigConfigurationAggregatorOrganizationAggregationSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationaggregator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationaggregator"
 
 dataawsccconfigconfigurationaggregator.NewDataAwsccConfigConfigurationAggregatorOrganizationAggregationSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConfigConfigurationAggregatorOrganizationAggregationSourceOutputReference
 ```
@@ -1570,7 +1570,7 @@ func InternalValue() DataAwsccConfigConfigurationAggregatorOrganizationAggregati
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationAggregator.DataAwsccConfigConfigurationAggregatorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationaggregator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationaggregator"
 
 dataawsccconfigconfigurationaggregator.NewDataAwsccConfigConfigurationAggregatorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccConfigConfigurationAggregatorTagsList
 ```
@@ -1719,7 +1719,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationAggregator.DataAwsccConfigConfigurationAggregatorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationaggregator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationaggregator"
 
 dataawsccconfigconfigurationaggregator.NewDataAwsccConfigConfigurationAggregatorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccConfigConfigurationAggregatorTagsOutputReference
 ```

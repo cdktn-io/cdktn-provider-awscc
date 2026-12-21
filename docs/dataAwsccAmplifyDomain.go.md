@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmplifyDomain.DataAwsccAmplifyDomain.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifydomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifydomain"
 
 dataawsccamplifydomain.NewDataAwsccAmplifyDomain(scope Construct, id *string, config DataAwsccAmplifyDomainConfig) DataAwsccAmplifyDomain
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAmplifyDomain.DataAwsccAmplifyDomain.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifydomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifydomain"
 
 dataawsccamplifydomain.DataAwsccAmplifyDomain_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAmplifyDomain.DataAwsccAmplifyDomain.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifydomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifydomain"
 
 dataawsccamplifydomain.DataAwsccAmplifyDomain_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccamplifydomain.DataAwsccAmplifyDomain_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAmplifyDomain.DataAwsccAmplifyDomain.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifydomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifydomain"
 
 dataawsccamplifydomain.DataAwsccAmplifyDomain_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccamplifydomain.DataAwsccAmplifyDomain_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAmplifyDomain.DataAwsccAmplifyDomain.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifydomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifydomain"
 
 dataawsccamplifydomain.DataAwsccAmplifyDomain_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -765,7 +765,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAmplifyDomain.DataAwsccAmplifyDomainCertificate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifydomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifydomain"
 
 &dataawsccamplifydomain.DataAwsccAmplifyDomainCertificate {
 
@@ -778,7 +778,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifydom
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAmplifyDomain.DataAwsccAmplifyDomainCertificateSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifydomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifydomain"
 
 &dataawsccamplifydomain.DataAwsccAmplifyDomainCertificateSettings {
 
@@ -791,7 +791,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifydom
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAmplifyDomain.DataAwsccAmplifyDomainConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifydomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifydomain"
 
 &dataawsccamplifydomain.DataAwsccAmplifyDomainConfig {
 	Connection: interface{},
@@ -912,7 +912,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAmplifyDomain.DataAwsccAmplifyDomainSubDomainSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifydomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifydomain"
 
 &dataawsccamplifydomain.DataAwsccAmplifyDomainSubDomainSettings {
 
@@ -927,7 +927,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifydom
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmplifyDomain.DataAwsccAmplifyDomainCertificateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifydomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifydomain"
 
 dataawsccamplifydomain.NewDataAwsccAmplifyDomainCertificateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAmplifyDomainCertificateOutputReference
 ```
@@ -1209,7 +1209,7 @@ func InternalValue() DataAwsccAmplifyDomainCertificate
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmplifyDomain.DataAwsccAmplifyDomainCertificateSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifydomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifydomain"
 
 dataawsccamplifydomain.NewDataAwsccAmplifyDomainCertificateSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAmplifyDomainCertificateSettingsOutputReference
 ```
@@ -1480,7 +1480,7 @@ func InternalValue() DataAwsccAmplifyDomainCertificateSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmplifyDomain.DataAwsccAmplifyDomainSubDomainSettingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifydomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifydomain"
 
 dataawsccamplifydomain.NewDataAwsccAmplifyDomainSubDomainSettingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAmplifyDomainSubDomainSettingsList
 ```
@@ -1629,7 +1629,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmplifyDomain.DataAwsccAmplifyDomainSubDomainSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamplifydomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/dataawsccamplifydomain"
 
 dataawsccamplifydomain.NewDataAwsccAmplifyDomainSubDomainSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAmplifyDomainSubDomainSettingsOutputReference
 ```

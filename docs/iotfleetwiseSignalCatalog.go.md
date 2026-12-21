@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalog.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 iotfleetwisesignalcatalog.NewIotfleetwiseSignalCatalog(scope Construct, id *string, config IotfleetwiseSignalCatalogConfig) IotfleetwiseSignalCatalog
 ```
@@ -509,7 +509,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalog.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 iotfleetwisesignalcatalog.IotfleetwiseSignalCatalog_IsConstruct(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalog.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 iotfleetwisesignalcatalog.IotfleetwiseSignalCatalog_IsTerraformElement(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ iotfleetwisesignalcatalog.IotfleetwiseSignalCatalog_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalog.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 iotfleetwisesignalcatalog.IotfleetwiseSignalCatalog_IsTerraformResource(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ iotfleetwisesignalcatalog.IotfleetwiseSignalCatalog_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalog.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 iotfleetwisesignalcatalog.IotfleetwiseSignalCatalog_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -952,7 +952,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 &iotfleetwisesignalcatalog.IotfleetwiseSignalCatalogConfig {
 	Connection: interface{},
@@ -964,7 +964,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalc
 	Provisioners: *[]interface{},
 	Description: *string,
 	Name: *string,
-	NodeCounts: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodeCounts,
+	NodeCounts: github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodeCounts,
 	Nodes: interface{},
 	Tags: interface{},
 }
@@ -1124,7 +1124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodeCounts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 &iotfleetwisesignalcatalog.IotfleetwiseSignalCatalogNodeCounts {
 
@@ -1137,13 +1137,13 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalc
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 &iotfleetwisesignalcatalog.IotfleetwiseSignalCatalogNodes {
-	Actuator: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodesActuator,
-	Attribute: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodesAttribute,
-	Branch: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodesBranch,
-	Sensor: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodesSensor,
+	Actuator: github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodesActuator,
+	Attribute: github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodesAttribute,
+	Branch: github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodesBranch,
+	Sensor: github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodesSensor,
 }
 ```
 
@@ -1211,7 +1211,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodesActuator.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 &iotfleetwisesignalcatalog.IotfleetwiseSignalCatalogNodesActuator {
 	AllowedValues: *[]*string,
@@ -1341,7 +1341,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodesAttribute.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 &iotfleetwisesignalcatalog.IotfleetwiseSignalCatalogNodesAttribute {
 	AllowedValues: *[]*string,
@@ -1485,7 +1485,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodesBranch.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 &iotfleetwisesignalcatalog.IotfleetwiseSignalCatalogNodesBranch {
 	Description: *string,
@@ -1531,7 +1531,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodesSensor.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 &iotfleetwisesignalcatalog.IotfleetwiseSignalCatalogNodesSensor {
 	AllowedValues: *[]*string,
@@ -1647,7 +1647,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 &iotfleetwisesignalcatalog.IotfleetwiseSignalCatalogTags {
 	Key: *string,
@@ -1695,7 +1695,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodeCountsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 iotfleetwisesignalcatalog.NewIotfleetwiseSignalCatalogNodeCountsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotfleetwiseSignalCatalogNodeCountsOutputReference
 ```
@@ -1999,7 +1999,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodesActuatorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 iotfleetwisesignalcatalog.NewIotfleetwiseSignalCatalogNodesActuatorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotfleetwiseSignalCatalogNodesActuatorOutputReference
 ```
@@ -2480,7 +2480,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodesAttributeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 iotfleetwisesignalcatalog.NewIotfleetwiseSignalCatalogNodesAttributeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotfleetwiseSignalCatalogNodesAttributeOutputReference
 ```
@@ -2990,7 +2990,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodesBranchOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 iotfleetwisesignalcatalog.NewIotfleetwiseSignalCatalogNodesBranchOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotfleetwiseSignalCatalogNodesBranchOutputReference
 ```
@@ -3297,7 +3297,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 iotfleetwisesignalcatalog.NewIotfleetwiseSignalCatalogNodesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotfleetwiseSignalCatalogNodesList
 ```
@@ -3457,7 +3457,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 iotfleetwisesignalcatalog.NewIotfleetwiseSignalCatalogNodesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotfleetwiseSignalCatalogNodesOutputReference
 ```
@@ -3892,7 +3892,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogNodesSensorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 iotfleetwisesignalcatalog.NewIotfleetwiseSignalCatalogNodesSensorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotfleetwiseSignalCatalogNodesSensorOutputReference
 ```
@@ -4344,7 +4344,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 iotfleetwisesignalcatalog.NewIotfleetwiseSignalCatalogTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotfleetwiseSignalCatalogTagsList
 ```
@@ -4504,7 +4504,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotfleetwiseSignalCatalog.IotfleetwiseSignalCatalogTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetwisesignalcatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleetwise/v3/iotfleetwisesignalcatalog"
 
 iotfleetwisesignalcatalog.NewIotfleetwiseSignalCatalogTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotfleetwiseSignalCatalogTagsOutputReference
 ```

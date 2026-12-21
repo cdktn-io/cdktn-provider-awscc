@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrStudio.EmrStudio.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrstudio"
 
 emrstudio.NewEmrStudio(scope Construct, id *string, config EmrStudioConfig) EmrStudio
 ```
@@ -511,7 +511,7 @@ func ResetUserRole()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.emrStudio.EmrStudio.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrstudio"
 
 emrstudio.EmrStudio_IsConstruct(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.emrStudio.EmrStudio.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrstudio"
 
 emrstudio.EmrStudio_IsTerraformElement(x interface{}) *bool
 ```
@@ -557,7 +557,7 @@ emrstudio.EmrStudio_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.emrStudio.EmrStudio.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrstudio"
 
 emrstudio.EmrStudio_IsTerraformResource(x interface{}) *bool
 ```
@@ -571,7 +571,7 @@ emrstudio.EmrStudio_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.emrStudio.EmrStudio.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrstudio"
 
 emrstudio.EmrStudio_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1218,7 +1218,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.emrStudio.EmrStudioConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrstudio"
 
 &emrstudio.EmrStudioConfig {
 	Connection: interface{},
@@ -1612,7 +1612,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.emrStudio.EmrStudioTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrstudio"
 
 &emrstudio.EmrStudioTags {
 	Key: *string,
@@ -1668,7 +1668,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrStudio.EmrStudioTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrstudio"
 
 emrstudio.NewEmrStudioTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EmrStudioTagsList
 ```
@@ -1828,7 +1828,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrStudio.EmrStudioTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrstudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrstudio"
 
 emrstudio.NewEmrStudioTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EmrStudioTagsOutputReference
 ```

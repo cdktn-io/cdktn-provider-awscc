@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationS3.DatasyncLocationS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocations3"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocations3"
 
 datasynclocations3.NewDatasyncLocationS3(scope Construct, id *string, config DatasyncLocationS3Config) DatasyncLocationS3
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.datasyncLocationS3.DatasyncLocationS3.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocations3"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocations3"
 
 datasynclocations3.DatasyncLocationS3_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.datasyncLocationS3.DatasyncLocationS3.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocations3"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocations3"
 
 datasynclocations3.DatasyncLocationS3_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ datasynclocations3.DatasyncLocationS3_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.datasyncLocationS3.DatasyncLocationS3.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocations3"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocations3"
 
 datasynclocations3.DatasyncLocationS3_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ datasynclocations3.DatasyncLocationS3_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.datasyncLocationS3.DatasyncLocationS3.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocations3"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocations3"
 
 datasynclocations3.DatasyncLocationS3_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -921,7 +921,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationS3.DatasyncLocationS3Config.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocations3"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocations3"
 
 &datasynclocations3.DatasyncLocationS3Config {
 	Connection: interface{},
@@ -931,7 +931,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocations3"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	S3Config: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datasyncLocationS3.DatasyncLocationS3S3Config,
+	S3Config: github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3.datasyncLocationS3.DatasyncLocationS3S3Config,
 	S3BucketArn: *string,
 	S3StorageClass: *string,
 	Subdirectory: *string,
@@ -1105,7 +1105,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationS3.DatasyncLocationS3S3Config.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocations3"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocations3"
 
 &datasynclocations3.DatasyncLocationS3S3Config {
 	BucketAccessRoleArn: *string,
@@ -1139,7 +1139,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationS3.DatasyncLocationS3Tags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocations3"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocations3"
 
 &datasynclocations3.DatasyncLocationS3Tags {
 	Key: *string,
@@ -1191,7 +1191,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationS3.DatasyncLocationS3S3ConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocations3"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocations3"
 
 datasynclocations3.NewDatasyncLocationS3S3ConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatasyncLocationS3S3ConfigOutputReference
 ```
@@ -1462,7 +1462,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationS3.DatasyncLocationS3TagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocations3"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocations3"
 
 datasynclocations3.NewDatasyncLocationS3TagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatasyncLocationS3TagsList
 ```
@@ -1622,7 +1622,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationS3.DatasyncLocationS3TagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocations3"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocations3"
 
 datasynclocations3.NewDatasyncLocationS3TagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatasyncLocationS3TagsOutputReference
 ```

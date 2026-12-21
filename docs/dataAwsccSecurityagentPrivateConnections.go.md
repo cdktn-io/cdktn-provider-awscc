@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnections.DataAwsccSecurityagentPrivateConnections.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnections"
 
 dataawsccsecurityagentprivateconnections.NewDataAwsccSecurityagentPrivateConnections(scope Construct, id *string, config DataAwsccSecurityagentPrivateConnectionsConfig) DataAwsccSecurityagentPrivateConnections
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnections.DataAwsccSecurityagentPrivateConnections.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnections"
 
 dataawsccsecurityagentprivateconnections.DataAwsccSecurityagentPrivateConnections_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnections.DataAwsccSecurityagentPrivateConnections.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnections"
 
 dataawsccsecurityagentprivateconnections.DataAwsccSecurityagentPrivateConnections_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsecurityagentprivateconnections.DataAwsccSecurityagentPrivateConnection
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnections.DataAwsccSecurityagentPrivateConnections.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnections"
 
 dataawsccsecurityagentprivateconnections.DataAwsccSecurityagentPrivateConnections_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsecurityagentprivateconnections.DataAwsccSecurityagentPrivateConnection
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnections.DataAwsccSecurityagentPrivateConnections.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnections"
 
 dataawsccsecurityagentprivateconnections.DataAwsccSecurityagentPrivateConnections_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnections.DataAwsccSecurityagentPrivateConnectionsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnections"
 
 &dataawsccsecurityagentprivateconnections.DataAwsccSecurityagentPrivateConnectionsConfig {
 	Connection: interface{},

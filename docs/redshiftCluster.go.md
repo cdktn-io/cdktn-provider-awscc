@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftCluster.RedshiftCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftcluster"
 
 redshiftcluster.NewRedshiftCluster(scope Construct, id *string, config RedshiftClusterConfig) RedshiftCluster
 ```
@@ -810,7 +810,7 @@ func ResetVpcSecurityGroupIds()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.redshiftCluster.RedshiftCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftcluster"
 
 redshiftcluster.RedshiftCluster_IsConstruct(x interface{}) *bool
 ```
@@ -842,7 +842,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.redshiftCluster.RedshiftCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftcluster"
 
 redshiftcluster.RedshiftCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -856,7 +856,7 @@ redshiftcluster.RedshiftCluster_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.redshiftCluster.RedshiftCluster.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftcluster"
 
 redshiftcluster.RedshiftCluster_IsTerraformResource(x interface{}) *bool
 ```
@@ -870,7 +870,7 @@ redshiftcluster.RedshiftCluster_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.redshiftCluster.RedshiftCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftcluster"
 
 redshiftcluster.RedshiftCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -2287,7 +2287,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftcluster"
 
 &redshiftcluster.RedshiftClusterConfig {
 	Connection: interface{},
@@ -2320,13 +2320,13 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftcluster"
 	DestinationRegion: *string,
 	ElasticIp: *string,
 	Encrypted: interface{},
-	Endpoint: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.redshiftCluster.RedshiftClusterEndpoint,
+	Endpoint: github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3.redshiftCluster.RedshiftClusterEndpoint,
 	EnhancedVpcRouting: interface{},
 	HsmClientCertificateIdentifier: *string,
 	HsmConfigurationIdentifier: *string,
 	IamRoles: *[]*string,
 	KmsKeyId: *string,
-	LoggingProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.redshiftCluster.RedshiftClusterLoggingProperties,
+	LoggingProperties: github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3.redshiftCluster.RedshiftClusterLoggingProperties,
 	MaintenanceTrackName: *string,
 	ManageMasterPassword: interface{},
 	ManualSnapshotRetentionPeriod: *f64,
@@ -3273,7 +3273,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftCluster.RedshiftClusterEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftcluster"
 
 &redshiftcluster.RedshiftClusterEndpoint {
 
@@ -3286,7 +3286,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftcluster"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftCluster.RedshiftClusterLoggingProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftcluster"
 
 &redshiftcluster.RedshiftClusterLoggingProperties {
 	BucketName: *string,
@@ -3360,7 +3360,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftCluster.RedshiftClusterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftcluster"
 
 &redshiftcluster.RedshiftClusterTags {
 	Key: *string,
@@ -3416,7 +3416,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftCluster.RedshiftClusterEndpointOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftcluster"
 
 redshiftcluster.NewRedshiftClusterEndpointOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RedshiftClusterEndpointOutputReference
 ```
@@ -3687,7 +3687,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftCluster.RedshiftClusterLoggingPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftcluster"
 
 redshiftcluster.NewRedshiftClusterLoggingPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RedshiftClusterLoggingPropertiesOutputReference
 ```
@@ -4052,7 +4052,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftCluster.RedshiftClusterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftcluster"
 
 redshiftcluster.NewRedshiftClusterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RedshiftClusterTagsList
 ```
@@ -4212,7 +4212,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftCluster.RedshiftClusterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftcluster"
 
 redshiftcluster.NewRedshiftClusterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RedshiftClusterTagsOutputReference
 ```

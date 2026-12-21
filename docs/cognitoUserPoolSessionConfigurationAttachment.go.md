@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cognitoUserPoolSessionConfigurationAttachment.CognitoUserPoolSessionConfigurationAttachment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolsessionconfigurationattachment"
 
 cognitouserpoolsessionconfigurationattachment.NewCognitoUserPoolSessionConfigurationAttachment(scope Construct, id *string, config CognitoUserPoolSessionConfigurationAttachmentConfig) CognitoUserPoolSessionConfigurationAttachment
 ```
@@ -448,7 +448,7 @@ func PutTokenSession(value CognitoUserPoolSessionConfigurationAttachmentTokenSes
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cognitoUserPoolSessionConfigurationAttachment.CognitoUserPoolSessionConfigurationAttachment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolsessionconfigurationattachment"
 
 cognitouserpoolsessionconfigurationattachment.CognitoUserPoolSessionConfigurationAttachment_IsConstruct(x interface{}) *bool
 ```
@@ -480,7 +480,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cognitoUserPoolSessionConfigurationAttachment.CognitoUserPoolSessionConfigurationAttachment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolsessionconfigurationattachment"
 
 cognitouserpoolsessionconfigurationattachment.CognitoUserPoolSessionConfigurationAttachment_IsTerraformElement(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ cognitouserpoolsessionconfigurationattachment.CognitoUserPoolSessionConfiguratio
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cognitoUserPoolSessionConfigurationAttachment.CognitoUserPoolSessionConfigurationAttachment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolsessionconfigurationattachment"
 
 cognitouserpoolsessionconfigurationattachment.CognitoUserPoolSessionConfigurationAttachment_IsTerraformResource(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ cognitouserpoolsessionconfigurationattachment.CognitoUserPoolSessionConfiguratio
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cognitoUserPoolSessionConfigurationAttachment.CognitoUserPoolSessionConfigurationAttachment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolsessionconfigurationattachment"
 
 cognitouserpoolsessionconfigurationattachment.CognitoUserPoolSessionConfigurationAttachment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -814,7 +814,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cognitoUserPoolSessionConfigurationAttachment.CognitoUserPoolSessionConfigurationAttachmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolsessionconfigurationattachment"
 
 &cognitouserpoolsessionconfigurationattachment.CognitoUserPoolSessionConfigurationAttachmentConfig {
 	Connection: interface{},
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolsess
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	TokenSession: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cognitoUserPoolSessionConfigurationAttachment.CognitoUserPoolSessionConfigurationAttachmentTokenSession,
+	TokenSession: github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3.cognitoUserPoolSessionConfigurationAttachment.CognitoUserPoolSessionConfigurationAttachmentTokenSession,
 	UserPoolId: *string,
 	UserSessionTracking: *string,
 }
@@ -964,7 +964,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cognitoUserPoolSessionConfigurationAttachment.CognitoUserPoolSessionConfigurationAttachmentTokenSession.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolsessionconfigurationattachment"
 
 &cognitouserpoolsessionconfigurationattachment.CognitoUserPoolSessionConfigurationAttachmentTokenSession {
 	MaxPerUser: *f64,
@@ -1002,7 +1002,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cognitoUserPoolSessionConfigurationAttachment.CognitoUserPoolSessionConfigurationAttachmentTokenSessionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolsessionconfigurationattachment"
 
 cognitouserpoolsessionconfigurationattachment.NewCognitoUserPoolSessionConfigurationAttachmentTokenSessionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CognitoUserPoolSessionConfigurationAttachmentTokenSessionOutputReference
 ```

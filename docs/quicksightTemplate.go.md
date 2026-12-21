@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplate(scope Construct, id *string, config QuicksightTemplateConfig) QuicksightTemplate
 ```
@@ -502,7 +502,7 @@ func ResetVersionDescription()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.QuicksightTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.QuicksightTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ quicksighttemplate.QuicksightTemplate_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplate.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.QuicksightTemplate_IsTerraformResource(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ quicksighttemplate.QuicksightTemplate_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.QuicksightTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1000,7 +1000,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 &quicksighttemplate.QuicksightTemplateConfig {
 	Connection: interface{},
@@ -1011,7 +1011,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	AwsAccountId: *string,
-	SourceEntity: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightTemplate.QuicksightTemplateSourceEntity,
+	SourceEntity: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightTemplate.QuicksightTemplateSourceEntity,
 	TemplateId: *string,
 	Name: *string,
 	Permissions: interface{},
@@ -1215,7 +1215,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplatePermissions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 &quicksighttemplate.QuicksightTemplatePermissions {
 	Actions: *[]*string,
@@ -1281,11 +1281,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateSourceEntity.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 &quicksighttemplate.QuicksightTemplateSourceEntity {
-	SourceAnalysis: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightTemplate.QuicksightTemplateSourceEntitySourceAnalysis,
-	SourceTemplate: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightTemplate.QuicksightTemplateSourceEntitySourceTemplate,
+	SourceAnalysis: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightTemplate.QuicksightTemplateSourceEntitySourceAnalysis,
+	SourceTemplate: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightTemplate.QuicksightTemplateSourceEntitySourceTemplate,
 }
 ```
 
@@ -1331,7 +1331,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateSourceEntitySourceAnalysis.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 &quicksighttemplate.QuicksightTemplateSourceEntitySourceAnalysis {
 	Arn: *string,
@@ -1381,7 +1381,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateSourceEntitySourceAnalysisDataSetReferences.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 &quicksighttemplate.QuicksightTemplateSourceEntitySourceAnalysisDataSetReferences {
 	DataSetArn: *string,
@@ -1431,7 +1431,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateSourceEntitySourceTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 &quicksighttemplate.QuicksightTemplateSourceEntitySourceTemplate {
 	Arn: *string,
@@ -1465,7 +1465,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 &quicksighttemplate.QuicksightTemplateTags {
 	Key: *string,
@@ -1515,7 +1515,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 &quicksighttemplate.QuicksightTemplateVersion {
 
@@ -1528,7 +1528,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionDataSetConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 &quicksighttemplate.QuicksightTemplateVersionDataSetConfigurations {
 
@@ -1541,7 +1541,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionDataSetConfigurationsColumnGroupSchemaListColumnGroupColumnSchemaListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 &quicksighttemplate.QuicksightTemplateVersionDataSetConfigurationsColumnGroupSchemaListColumnGroupColumnSchemaListStruct {
 
@@ -1554,7 +1554,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionDataSetConfigurationsColumnGroupSchemaListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 &quicksighttemplate.QuicksightTemplateVersionDataSetConfigurationsColumnGroupSchemaListStruct {
 
@@ -1567,7 +1567,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionDataSetConfigurationsDataSetSchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 &quicksighttemplate.QuicksightTemplateVersionDataSetConfigurationsDataSetSchema {
 
@@ -1580,7 +1580,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionDataSetConfigurationsDataSetSchemaColumnSchemaListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 &quicksighttemplate.QuicksightTemplateVersionDataSetConfigurationsDataSetSchemaColumnSchemaListStruct {
 
@@ -1593,7 +1593,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionErrors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 &quicksighttemplate.QuicksightTemplateVersionErrors {
 
@@ -1606,7 +1606,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionSheets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 &quicksighttemplate.QuicksightTemplateVersionSheets {
 
@@ -1621,7 +1621,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplatePermissionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplatePermissionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightTemplatePermissionsList
 ```
@@ -1781,7 +1781,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplatePermissionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplatePermissionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightTemplatePermissionsOutputReference
 ```
@@ -2106,7 +2106,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateSourceEntityOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateSourceEntityOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightTemplateSourceEntityOutputReference
 ```
@@ -2439,7 +2439,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateSourceEntitySourceAnalysisDataSetReferencesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateSourceEntitySourceAnalysisDataSetReferencesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightTemplateSourceEntitySourceAnalysisDataSetReferencesList
 ```
@@ -2599,7 +2599,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateSourceEntitySourceAnalysisDataSetReferencesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateSourceEntitySourceAnalysisDataSetReferencesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightTemplateSourceEntitySourceAnalysisDataSetReferencesOutputReference
 ```
@@ -2924,7 +2924,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateSourceEntitySourceAnalysisOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateSourceEntitySourceAnalysisOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightTemplateSourceEntitySourceAnalysisOutputReference
 ```
@@ -3244,7 +3244,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateSourceEntitySourceTemplateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateSourceEntitySourceTemplateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightTemplateSourceEntitySourceTemplateOutputReference
 ```
@@ -3522,7 +3522,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightTemplateTagsList
 ```
@@ -3682,7 +3682,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightTemplateTagsOutputReference
 ```
@@ -4007,7 +4007,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionDataSetConfigurationsColumnGroupSchemaListColumnGroupColumnSchemaListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateVersionDataSetConfigurationsColumnGroupSchemaListColumnGroupColumnSchemaListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightTemplateVersionDataSetConfigurationsColumnGroupSchemaListColumnGroupColumnSchemaListStructList
 ```
@@ -4156,7 +4156,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionDataSetConfigurationsColumnGroupSchemaListColumnGroupColumnSchemaListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateVersionDataSetConfigurationsColumnGroupSchemaListColumnGroupColumnSchemaListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightTemplateVersionDataSetConfigurationsColumnGroupSchemaListColumnGroupColumnSchemaListStructOutputReference
 ```
@@ -4434,7 +4434,7 @@ func InternalValue() QuicksightTemplateVersionDataSetConfigurationsColumnGroupSc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionDataSetConfigurationsColumnGroupSchemaListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateVersionDataSetConfigurationsColumnGroupSchemaListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightTemplateVersionDataSetConfigurationsColumnGroupSchemaListStructList
 ```
@@ -4583,7 +4583,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionDataSetConfigurationsColumnGroupSchemaListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateVersionDataSetConfigurationsColumnGroupSchemaListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightTemplateVersionDataSetConfigurationsColumnGroupSchemaListStructOutputReference
 ```
@@ -4872,7 +4872,7 @@ func InternalValue() QuicksightTemplateVersionDataSetConfigurationsColumnGroupSc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionDataSetConfigurationsDataSetSchemaColumnSchemaListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateVersionDataSetConfigurationsDataSetSchemaColumnSchemaListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightTemplateVersionDataSetConfigurationsDataSetSchemaColumnSchemaListStructList
 ```
@@ -5021,7 +5021,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionDataSetConfigurationsDataSetSchemaColumnSchemaListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateVersionDataSetConfigurationsDataSetSchemaColumnSchemaListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightTemplateVersionDataSetConfigurationsDataSetSchemaColumnSchemaListStructOutputReference
 ```
@@ -5321,7 +5321,7 @@ func InternalValue() QuicksightTemplateVersionDataSetConfigurationsDataSetSchema
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionDataSetConfigurationsDataSetSchemaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateVersionDataSetConfigurationsDataSetSchemaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightTemplateVersionDataSetConfigurationsDataSetSchemaOutputReference
 ```
@@ -5581,7 +5581,7 @@ func InternalValue() QuicksightTemplateVersionDataSetConfigurationsDataSetSchema
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionDataSetConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateVersionDataSetConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightTemplateVersionDataSetConfigurationsList
 ```
@@ -5730,7 +5730,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionDataSetConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateVersionDataSetConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightTemplateVersionDataSetConfigurationsOutputReference
 ```
@@ -6030,7 +6030,7 @@ func InternalValue() QuicksightTemplateVersionDataSetConfigurations
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionErrorsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateVersionErrorsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightTemplateVersionErrorsList
 ```
@@ -6179,7 +6179,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionErrorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateVersionErrorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightTemplateVersionErrorsOutputReference
 ```
@@ -6468,7 +6468,7 @@ func InternalValue() QuicksightTemplateVersionErrors
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateVersionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightTemplateVersionOutputReference
 ```
@@ -6816,7 +6816,7 @@ func InternalValue() QuicksightTemplateVersion
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionSheetsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateVersionSheetsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightTemplateVersionSheetsList
 ```
@@ -6965,7 +6965,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightTemplate.QuicksightTemplateVersionSheetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksighttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksighttemplate"
 
 quicksighttemplate.NewQuicksightTemplateVersionSheetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightTemplateVersionSheetsOutputReference
 ```

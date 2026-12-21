@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteam.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkteam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkteam"
 
 sagemakerworkteam.NewSagemakerWorkteam(scope Construct, id *string, config SagemakerWorkteamConfig) SagemakerWorkteam
 ```
@@ -502,7 +502,7 @@ func ResetWorkteamName()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteam.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkteam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkteam"
 
 sagemakerworkteam.SagemakerWorkteam_IsConstruct(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteam.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkteam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkteam"
 
 sagemakerworkteam.SagemakerWorkteam_IsTerraformElement(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ sagemakerworkteam.SagemakerWorkteam_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteam.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkteam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkteam"
 
 sagemakerworkteam.SagemakerWorkteam_IsTerraformResource(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ sagemakerworkteam.SagemakerWorkteam_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteam.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkteam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkteam"
 
 sagemakerworkteam.SagemakerWorkteam_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -945,7 +945,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkteam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkteam"
 
 &sagemakerworkteam.SagemakerWorkteamConfig {
 	Connection: interface{},
@@ -957,7 +957,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkteam"
 	Provisioners: *[]interface{},
 	Description: *string,
 	MemberDefinitions: interface{},
-	NotificationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerWorkteam.SagemakerWorkteamNotificationConfiguration,
+	NotificationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerWorkteam.SagemakerWorkteamNotificationConfiguration,
 	Tags: interface{},
 	WorkforceName: *string,
 	WorkteamName: *string,
@@ -1143,11 +1143,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamMemberDefinitions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkteam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkteam"
 
 &sagemakerworkteam.SagemakerWorkteamMemberDefinitions {
-	CognitoMemberDefinition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerWorkteam.SagemakerWorkteamMemberDefinitionsCognitoMemberDefinition,
-	OidcMemberDefinition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerWorkteam.SagemakerWorkteamMemberDefinitionsOidcMemberDefinition,
+	CognitoMemberDefinition: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerWorkteam.SagemakerWorkteamMemberDefinitionsCognitoMemberDefinition,
+	OidcMemberDefinition: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerWorkteam.SagemakerWorkteamMemberDefinitionsOidcMemberDefinition,
 }
 ```
 
@@ -1193,7 +1193,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamMemberDefinitionsCognitoMemberDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkteam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkteam"
 
 &sagemakerworkteam.SagemakerWorkteamMemberDefinitionsCognitoMemberDefinition {
 	CognitoClientId: *string,
@@ -1261,7 +1261,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamMemberDefinitionsOidcMemberDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkteam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkteam"
 
 &sagemakerworkteam.SagemakerWorkteamMemberDefinitionsOidcMemberDefinition {
 	OidcGroups: *[]*string,
@@ -1295,7 +1295,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamNotificationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkteam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkteam"
 
 &sagemakerworkteam.SagemakerWorkteamNotificationConfiguration {
 	NotificationTopicArn: *string,
@@ -1329,7 +1329,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkteam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkteam"
 
 &sagemakerworkteam.SagemakerWorkteamTags {
 	Key: *string,
@@ -1381,7 +1381,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamMemberDefinitionsCognitoMemberDefinitionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkteam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkteam"
 
 sagemakerworkteam.NewSagemakerWorkteamMemberDefinitionsCognitoMemberDefinitionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerWorkteamMemberDefinitionsCognitoMemberDefinitionOutputReference
 ```
@@ -1717,7 +1717,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamMemberDefinitionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkteam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkteam"
 
 sagemakerworkteam.NewSagemakerWorkteamMemberDefinitionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerWorkteamMemberDefinitionsList
 ```
@@ -1877,7 +1877,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamMemberDefinitionsOidcMemberDefinitionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkteam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkteam"
 
 sagemakerworkteam.NewSagemakerWorkteamMemberDefinitionsOidcMemberDefinitionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerWorkteamMemberDefinitionsOidcMemberDefinitionOutputReference
 ```
@@ -2155,7 +2155,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamMemberDefinitionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkteam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkteam"
 
 sagemakerworkteam.NewSagemakerWorkteamMemberDefinitionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerWorkteamMemberDefinitionsOutputReference
 ```
@@ -2506,7 +2506,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamNotificationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkteam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkteam"
 
 sagemakerworkteam.NewSagemakerWorkteamNotificationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerWorkteamNotificationConfigurationOutputReference
 ```
@@ -2784,7 +2784,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkteam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkteam"
 
 sagemakerworkteam.NewSagemakerWorkteamTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerWorkteamTagsList
 ```
@@ -2944,7 +2944,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkteam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkteam"
 
 sagemakerworkteam.NewSagemakerWorkteamTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerWorkteamTagsOutputReference
 ```

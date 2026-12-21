@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VpcEndpointService.Ec2VpcEndpointService.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcendpointservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcendpointservice"
 
 ec2vpcendpointservice.NewEc2VpcEndpointService(scope Construct, id *string, config Ec2VpcEndpointServiceConfig) Ec2VpcEndpointService
 ```
@@ -531,7 +531,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2VpcEndpointService.Ec2VpcEndpointService.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcendpointservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcendpointservice"
 
 ec2vpcendpointservice.Ec2VpcEndpointService_IsConstruct(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2VpcEndpointService.Ec2VpcEndpointService.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcendpointservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcendpointservice"
 
 ec2vpcendpointservice.Ec2VpcEndpointService_IsTerraformElement(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ ec2vpcendpointservice.Ec2VpcEndpointService_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2VpcEndpointService.Ec2VpcEndpointService.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcendpointservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcendpointservice"
 
 ec2vpcendpointservice.Ec2VpcEndpointService_IsTerraformResource(x interface{}) *bool
 ```
@@ -591,7 +591,7 @@ ec2vpcendpointservice.Ec2VpcEndpointService_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2VpcEndpointService.Ec2VpcEndpointService.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcendpointservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcendpointservice"
 
 ec2vpcendpointservice.Ec2VpcEndpointService_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1062,7 +1062,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VpcEndpointService.Ec2VpcEndpointServiceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcendpointservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcendpointservice"
 
 &ec2vpcendpointservice.Ec2VpcEndpointServiceConfig {
 	Connection: interface{},
@@ -1078,7 +1078,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcendpointservi
 	NetworkLoadBalancerArns: *[]*string,
 	PayerResponsibility: *string,
 	PrivateDnsName: *string,
-	PrivateDnsNameConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ec2VpcEndpointService.Ec2VpcEndpointServicePrivateDnsNameConfiguration,
+	PrivateDnsNameConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3.ec2VpcEndpointService.Ec2VpcEndpointServicePrivateDnsNameConfiguration,
 	SupportedIpAddressTypes: *[]*string,
 	SupportedRegions: *[]*string,
 	Tags: interface{},
@@ -1310,7 +1310,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VpcEndpointService.Ec2VpcEndpointServicePrivateDnsNameConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcendpointservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcendpointservice"
 
 &ec2vpcendpointservice.Ec2VpcEndpointServicePrivateDnsNameConfiguration {
 
@@ -1323,7 +1323,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcendpointservi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VpcEndpointService.Ec2VpcEndpointServiceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcendpointservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcendpointservice"
 
 &ec2vpcendpointservice.Ec2VpcEndpointServiceTags {
 	Key: *string,
@@ -1371,7 +1371,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VpcEndpointService.Ec2VpcEndpointServicePrivateDnsNameConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcendpointservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcendpointservice"
 
 ec2vpcendpointservice.NewEc2VpcEndpointServicePrivateDnsNameConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2VpcEndpointServicePrivateDnsNameConfigurationOutputReference
 ```
@@ -1664,7 +1664,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VpcEndpointService.Ec2VpcEndpointServiceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcendpointservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcendpointservice"
 
 ec2vpcendpointservice.NewEc2VpcEndpointServiceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2VpcEndpointServiceTagsList
 ```
@@ -1824,7 +1824,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VpcEndpointService.Ec2VpcEndpointServiceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcendpointservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcendpointservice"
 
 ec2vpcendpointservice.NewEc2VpcEndpointServiceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2VpcEndpointServiceTagsOutputReference
 ```

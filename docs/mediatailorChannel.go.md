@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannel.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 mediatailorchannel.NewMediatailorChannel(scope Construct, id *string, config MediatailorChannelConfig) MediatailorChannel
 ```
@@ -542,7 +542,7 @@ func ResetTimeShiftConfiguration()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannel.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 mediatailorchannel.MediatailorChannel_IsConstruct(x interface{}) *bool
 ```
@@ -574,7 +574,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannel.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 mediatailorchannel.MediatailorChannel_IsTerraformElement(x interface{}) *bool
 ```
@@ -588,7 +588,7 @@ mediatailorchannel.MediatailorChannel_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannel.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 mediatailorchannel.MediatailorChannel_IsTerraformResource(x interface{}) *bool
 ```
@@ -602,7 +602,7 @@ mediatailorchannel.MediatailorChannel_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannel.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 mediatailorchannel.MediatailorChannel_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1051,7 +1051,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannelConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 &mediatailorchannel.MediatailorChannelConfig {
 	Connection: interface{},
@@ -1065,11 +1065,11 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
 	Outputs: interface{},
 	PlaybackMode: *string,
 	Audiences: *[]*string,
-	FillerSlate: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediatailorChannel.MediatailorChannelFillerSlate,
-	LogConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediatailorChannel.MediatailorChannelLogConfiguration,
+	FillerSlate: github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3.mediatailorChannel.MediatailorChannelFillerSlate,
+	LogConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3.mediatailorChannel.MediatailorChannelLogConfiguration,
 	Tags: interface{},
 	Tier: *string,
-	TimeShiftConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediatailorChannel.MediatailorChannelTimeShiftConfiguration,
+	TimeShiftConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3.mediatailorChannel.MediatailorChannelTimeShiftConfiguration,
 }
 ```
 
@@ -1291,7 +1291,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannelFillerSlate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 &mediatailorchannel.MediatailorChannelFillerSlate {
 	SourceLocationName: *string,
@@ -1343,7 +1343,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannelLogConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 &mediatailorchannel.MediatailorChannelLogConfiguration {
 	LogTypes: *[]*string,
@@ -1377,13 +1377,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannelOutputs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 &mediatailorchannel.MediatailorChannelOutputs {
 	ManifestName: *string,
 	SourceGroup: *string,
-	DashPlaylistSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediatailorChannel.MediatailorChannelOutputsDashPlaylistSettings,
-	HlsPlaylistSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediatailorChannel.MediatailorChannelOutputsHlsPlaylistSettings,
+	DashPlaylistSettings: github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3.mediatailorChannel.MediatailorChannelOutputsDashPlaylistSettings,
+	HlsPlaylistSettings: github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3.mediatailorChannel.MediatailorChannelOutputsHlsPlaylistSettings,
 }
 ```
 
@@ -1459,7 +1459,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannelOutputsDashPlaylistSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 &mediatailorchannel.MediatailorChannelOutputsDashPlaylistSettings {
 	ManifestWindowSeconds: *f64,
@@ -1547,7 +1547,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannelOutputsHlsPlaylistSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 &mediatailorchannel.MediatailorChannelOutputsHlsPlaylistSettings {
 	AdMarkupType: *[]*string,
@@ -1599,7 +1599,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannelTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 &mediatailorchannel.MediatailorChannelTags {
 	Key: *string,
@@ -1645,7 +1645,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannelTimeShiftConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 &mediatailorchannel.MediatailorChannelTimeShiftConfiguration {
 	MaxTimeDelaySeconds: *f64,
@@ -1683,7 +1683,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannelFillerSlateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 mediatailorchannel.NewMediatailorChannelFillerSlateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediatailorChannelFillerSlateOutputReference
 ```
@@ -1990,7 +1990,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannelLogConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 mediatailorchannel.NewMediatailorChannelLogConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediatailorChannelLogConfigurationOutputReference
 ```
@@ -2268,7 +2268,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannelOutputsDashPlaylistSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 mediatailorchannel.NewMediatailorChannelOutputsDashPlaylistSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediatailorChannelOutputsDashPlaylistSettingsOutputReference
 ```
@@ -2633,7 +2633,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannelOutputsHlsPlaylistSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 mediatailorchannel.NewMediatailorChannelOutputsHlsPlaylistSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediatailorChannelOutputsHlsPlaylistSettingsOutputReference
 ```
@@ -2940,7 +2940,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannelOutputsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 mediatailorchannel.NewMediatailorChannelOutputsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MediatailorChannelOutputsList
 ```
@@ -3100,7 +3100,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannelOutputsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 mediatailorchannel.NewMediatailorChannelOutputsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MediatailorChannelOutputsOutputReference
 ```
@@ -3495,7 +3495,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannelTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 mediatailorchannel.NewMediatailorChannelTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MediatailorChannelTagsList
 ```
@@ -3655,7 +3655,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannelTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 mediatailorchannel.NewMediatailorChannelTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MediatailorChannelTagsOutputReference
 ```
@@ -3980,7 +3980,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorChannel.MediatailorChannelTimeShiftConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannel"
 
 mediatailorchannel.NewMediatailorChannelTimeShiftConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediatailorChannelTimeShiftConfigurationOutputReference
 ```

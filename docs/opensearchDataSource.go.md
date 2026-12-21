@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchDataSource.OpensearchDataSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchdatasource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearch/v3/opensearchdatasource"
 
 opensearchdatasource.NewOpensearchDataSource(scope Construct, id *string, config OpensearchDataSourceConfig) OpensearchDataSource
 ```
@@ -455,7 +455,7 @@ func ResetDescription()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.opensearchDataSource.OpensearchDataSource.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchdatasource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearch/v3/opensearchdatasource"
 
 opensearchdatasource.OpensearchDataSource_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.opensearchDataSource.OpensearchDataSource.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchdatasource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearch/v3/opensearchdatasource"
 
 opensearchdatasource.OpensearchDataSource_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ opensearchdatasource.OpensearchDataSource_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.opensearchDataSource.OpensearchDataSource.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchdatasource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearch/v3/opensearchdatasource"
 
 opensearchdatasource.OpensearchDataSource_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ opensearchdatasource.OpensearchDataSource_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.opensearchDataSource.OpensearchDataSource.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchdatasource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearch/v3/opensearchdatasource"
 
 opensearchdatasource.OpensearchDataSource_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -865,7 +865,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.opensearchDataSource.OpensearchDataSourceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchdatasource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearch/v3/opensearchdatasource"
 
 &opensearchdatasource.OpensearchDataSourceConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchdatasourc
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	DataSourceType: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.opensearchDataSource.OpensearchDataSourceDataSourceType,
+	DataSourceType: github.com/cdktn-io/cdktn-provider-awscc-go/opensearch/v3.opensearchDataSource.OpensearchDataSourceDataSourceType,
 	DomainName: *string,
 	Name: *string,
 	Description: *string,
@@ -1031,10 +1031,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.opensearchDataSource.OpensearchDataSourceDataSourceType.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchdatasource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearch/v3/opensearchdatasource"
 
 &opensearchdatasource.OpensearchDataSourceDataSourceType {
-	S3GlueDataCatalog: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.opensearchDataSource.OpensearchDataSourceDataSourceTypeS3GlueDataCatalog,
+	S3GlueDataCatalog: github.com/cdktn-io/cdktn-provider-awscc-go/opensearch/v3.opensearchDataSource.OpensearchDataSourceDataSourceTypeS3GlueDataCatalog,
 }
 ```
 
@@ -1065,7 +1065,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.opensearchDataSource.OpensearchDataSourceDataSourceTypeS3GlueDataCatalog.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchdatasource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearch/v3/opensearchdatasource"
 
 &opensearchdatasource.OpensearchDataSourceDataSourceTypeS3GlueDataCatalog {
 	RoleArn: *string,
@@ -1101,7 +1101,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchDataSource.OpensearchDataSourceDataSourceTypeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchdatasource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearch/v3/opensearchdatasource"
 
 opensearchdatasource.NewOpensearchDataSourceDataSourceTypeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OpensearchDataSourceDataSourceTypeOutputReference
 ```
@@ -1392,7 +1392,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchDataSource.OpensearchDataSourceDataSourceTypeS3GlueDataCatalogOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchdatasource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearch/v3/opensearchdatasource"
 
 opensearchdatasource.NewOpensearchDataSourceDataSourceTypeS3GlueDataCatalogOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OpensearchDataSourceDataSourceTypeS3GlueDataCatalogOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Snapshot.DataAwsccEc2Snapshot.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2snapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2snapshot"
 
 dataawsccec2snapshot.NewDataAwsccEc2Snapshot(scope Construct, id *string, config DataAwsccEc2SnapshotConfig) DataAwsccEc2Snapshot
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2Snapshot.DataAwsccEc2Snapshot.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2snapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2snapshot"
 
 dataawsccec2snapshot.DataAwsccEc2Snapshot_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2Snapshot.DataAwsccEc2Snapshot.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2snapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2snapshot"
 
 dataawsccec2snapshot.DataAwsccEc2Snapshot_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2snapshot.DataAwsccEc2Snapshot_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2Snapshot.DataAwsccEc2Snapshot.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2snapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2snapshot"
 
 dataawsccec2snapshot.DataAwsccEc2Snapshot_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2snapshot.DataAwsccEc2Snapshot_IsTerraformDataSource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2Snapshot.DataAwsccEc2Snapshot.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2snapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2snapshot"
 
 dataawsccec2snapshot.DataAwsccEc2Snapshot_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -765,7 +765,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2Snapshot.DataAwsccEc2SnapshotConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2snapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2snapshot"
 
 &dataawsccec2snapshot.DataAwsccEc2SnapshotConfig {
 	Connection: interface{},
@@ -886,7 +886,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2Snapshot.DataAwsccEc2SnapshotTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2snapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2snapshot"
 
 &dataawsccec2snapshot.DataAwsccEc2SnapshotTags {
 
@@ -901,7 +901,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2snapsho
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Snapshot.DataAwsccEc2SnapshotTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2snapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2snapshot"
 
 dataawsccec2snapshot.NewDataAwsccEc2SnapshotTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2SnapshotTagsList
 ```
@@ -1050,7 +1050,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Snapshot.DataAwsccEc2SnapshotTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2snapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2snapshot"
 
 dataawsccec2snapshot.NewDataAwsccEc2SnapshotTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2SnapshotTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccObservabilityadminS3TableIntegrations.DataAwsccObservabilityadminS3TableIntegrations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmins3tableintegrations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmins3tableintegrations"
 
 dataawsccobservabilityadmins3tableintegrations.NewDataAwsccObservabilityadminS3TableIntegrations(scope Construct, id *string, config DataAwsccObservabilityadminS3TableIntegrationsConfig) DataAwsccObservabilityadminS3TableIntegrations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccObservabilityadminS3TableIntegrations.DataAwsccObservabilityadminS3TableIntegrations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmins3tableintegrations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmins3tableintegrations"
 
 dataawsccobservabilityadmins3tableintegrations.DataAwsccObservabilityadminS3TableIntegrations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccObservabilityadminS3TableIntegrations.DataAwsccObservabilityadminS3TableIntegrations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmins3tableintegrations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmins3tableintegrations"
 
 dataawsccobservabilityadmins3tableintegrations.DataAwsccObservabilityadminS3TableIntegrations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccobservabilityadmins3tableintegrations.DataAwsccObservabilityadminS3Tabl
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccObservabilityadminS3TableIntegrations.DataAwsccObservabilityadminS3TableIntegrations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmins3tableintegrations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmins3tableintegrations"
 
 dataawsccobservabilityadmins3tableintegrations.DataAwsccObservabilityadminS3TableIntegrations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccobservabilityadmins3tableintegrations.DataAwsccObservabilityadminS3Tabl
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccObservabilityadminS3TableIntegrations.DataAwsccObservabilityadminS3TableIntegrations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmins3tableintegrations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmins3tableintegrations"
 
 dataawsccobservabilityadmins3tableintegrations.DataAwsccObservabilityadminS3TableIntegrations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccObservabilityadminS3TableIntegrations.DataAwsccObservabilityadminS3TableIntegrationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmins3tableintegrations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmins3tableintegrations"
 
 &dataawsccobservabilityadmins3tableintegrations.DataAwsccObservabilityadminS3TableIntegrationsConfig {
 	Connection: interface{},

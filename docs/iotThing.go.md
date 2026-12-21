@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotThing.IotThing.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotthing"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotthing"
 
 iotthing.NewIotThing(scope Construct, id *string, config IotThingConfig) IotThing
 ```
@@ -462,7 +462,7 @@ func ResetThingName()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotThing.IotThing.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotthing"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotthing"
 
 iotthing.IotThing_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotThing.IotThing.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotthing"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotthing"
 
 iotthing.IotThing_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ iotthing.IotThing_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotThing.IotThing.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotthing"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotthing"
 
 iotthing.IotThing_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ iotthing.IotThing_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotThing.IotThing.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotthing"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotthing"
 
 iotthing.IotThing_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -828,7 +828,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotThing.IotThingAttributePayload.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotthing"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotthing"
 
 &iotthing.IotThingAttributePayload {
 	Attributes: *map[string]*string,
@@ -860,7 +860,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotThing.IotThingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotthing"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotthing"
 
 &iotthing.IotThingConfig {
 	Connection: interface{},
@@ -870,7 +870,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotthing"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	AttributePayload: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotThing.IotThingAttributePayload,
+	AttributePayload: github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3.iotThing.IotThingAttributePayload,
 	ThingName: *string,
 }
 ```
@@ -992,7 +992,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotThing.IotThingAttributePayloadOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotthing"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotthing"
 
 iotthing.NewIotThingAttributePayloadOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotThingAttributePayloadOutputReference
 ```

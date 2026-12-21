@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.notificationsNotificationConfiguration.NotificationsNotificationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationsnotificationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationsnotificationconfiguration"
 
 notificationsnotificationconfiguration.NewNotificationsNotificationConfiguration(scope Construct, id *string, config NotificationsNotificationConfigurationConfig) NotificationsNotificationConfiguration
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.notificationsNotificationConfiguration.NotificationsNotificationConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationsnotificationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationsnotificationconfiguration"
 
 notificationsnotificationconfiguration.NotificationsNotificationConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.notificationsNotificationConfiguration.NotificationsNotificationConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationsnotificationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationsnotificationconfiguration"
 
 notificationsnotificationconfiguration.NotificationsNotificationConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ notificationsnotificationconfiguration.NotificationsNotificationConfiguration_Is
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.notificationsNotificationConfiguration.NotificationsNotificationConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationsnotificationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationsnotificationconfiguration"
 
 notificationsnotificationconfiguration.NotificationsNotificationConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ notificationsnotificationconfiguration.NotificationsNotificationConfiguration_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.notificationsNotificationConfiguration.NotificationsNotificationConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationsnotificationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationsnotificationconfiguration"
 
 notificationsnotificationconfiguration.NotificationsNotificationConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -883,7 +883,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.notificationsNotificationConfiguration.NotificationsNotificationConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationsnotificationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationsnotificationconfiguration"
 
 &notificationsnotificationconfiguration.NotificationsNotificationConfigurationConfig {
 	Connection: interface{},
@@ -1043,7 +1043,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.notificationsNotificationConfiguration.NotificationsNotificationConfigurationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationsnotificationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationsnotificationconfiguration"
 
 &notificationsnotificationconfiguration.NotificationsNotificationConfigurationTags {
 	Key: *string,
@@ -1091,7 +1091,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.notificationsNotificationConfiguration.NotificationsNotificationConfigurationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationsnotificationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationsnotificationconfiguration"
 
 notificationsnotificationconfiguration.NewNotificationsNotificationConfigurationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NotificationsNotificationConfigurationTagsList
 ```
@@ -1251,7 +1251,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.notificationsNotificationConfiguration.NotificationsNotificationConfigurationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationsnotificationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationsnotificationconfiguration"
 
 notificationsnotificationconfiguration.NewNotificationsNotificationConfigurationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NotificationsNotificationConfigurationTagsOutputReference
 ```

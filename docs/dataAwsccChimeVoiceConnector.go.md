@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeVoiceConnector.DataAwsccChimeVoiceConnector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimevoiceconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimevoiceconnector"
 
 dataawsccchimevoiceconnector.NewDataAwsccChimeVoiceConnector(scope Construct, id *string, config DataAwsccChimeVoiceConnectorConfig) DataAwsccChimeVoiceConnector
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccChimeVoiceConnector.DataAwsccChimeVoiceConnector.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimevoiceconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimevoiceconnector"
 
 dataawsccchimevoiceconnector.DataAwsccChimeVoiceConnector_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccChimeVoiceConnector.DataAwsccChimeVoiceConnector.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimevoiceconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimevoiceconnector"
 
 dataawsccchimevoiceconnector.DataAwsccChimeVoiceConnector_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccchimevoiceconnector.DataAwsccChimeVoiceConnector_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccChimeVoiceConnector.DataAwsccChimeVoiceConnector.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimevoiceconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimevoiceconnector"
 
 dataawsccchimevoiceconnector.DataAwsccChimeVoiceConnector_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccchimevoiceconnector.DataAwsccChimeVoiceConnector_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccChimeVoiceConnector.DataAwsccChimeVoiceConnector.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimevoiceconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimevoiceconnector"
 
 dataawsccchimevoiceconnector.DataAwsccChimeVoiceConnector_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccChimeVoiceConnector.DataAwsccChimeVoiceConnectorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimevoiceconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimevoiceconnector"
 
 &dataawsccchimevoiceconnector.DataAwsccChimeVoiceConnectorConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccChimeVoiceConnector.DataAwsccChimeVoiceConnectorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimevoiceconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimevoiceconnector"
 
 &dataawsccchimevoiceconnector.DataAwsccChimeVoiceConnectorTags {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimevoice
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeVoiceConnector.DataAwsccChimeVoiceConnectorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimevoiceconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimevoiceconnector"
 
 dataawsccchimevoiceconnector.NewDataAwsccChimeVoiceConnectorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccChimeVoiceConnectorTagsList
 ```
@@ -1017,7 +1017,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeVoiceConnector.DataAwsccChimeVoiceConnectorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimevoiceconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimevoiceconnector"
 
 dataawsccchimevoiceconnector.NewDataAwsccChimeVoiceConnectorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccChimeVoiceConnectorTagsOutputReference
 ```

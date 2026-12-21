@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradDirectoryRegistrations.DataAwsccPcaconnectoradDirectoryRegistrations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoraddirectoryregistrations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoraddirectoryregistrations"
 
 dataawsccpcaconnectoraddirectoryregistrations.NewDataAwsccPcaconnectoradDirectoryRegistrations(scope Construct, id *string, config DataAwsccPcaconnectoradDirectoryRegistrationsConfig) DataAwsccPcaconnectoradDirectoryRegistrations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradDirectoryRegistrations.DataAwsccPcaconnectoradDirectoryRegistrations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoraddirectoryregistrations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoraddirectoryregistrations"
 
 dataawsccpcaconnectoraddirectoryregistrations.DataAwsccPcaconnectoradDirectoryRegistrations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradDirectoryRegistrations.DataAwsccPcaconnectoradDirectoryRegistrations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoraddirectoryregistrations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoraddirectoryregistrations"
 
 dataawsccpcaconnectoraddirectoryregistrations.DataAwsccPcaconnectoradDirectoryRegistrations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccpcaconnectoraddirectoryregistrations.DataAwsccPcaconnectoradDirectoryRe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradDirectoryRegistrations.DataAwsccPcaconnectoradDirectoryRegistrations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoraddirectoryregistrations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoraddirectoryregistrations"
 
 dataawsccpcaconnectoraddirectoryregistrations.DataAwsccPcaconnectoradDirectoryRegistrations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccpcaconnectoraddirectoryregistrations.DataAwsccPcaconnectoradDirectoryRe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradDirectoryRegistrations.DataAwsccPcaconnectoradDirectoryRegistrations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoraddirectoryregistrations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoraddirectoryregistrations"
 
 dataawsccpcaconnectoraddirectoryregistrations.DataAwsccPcaconnectoradDirectoryRegistrations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradDirectoryRegistrations.DataAwsccPcaconnectoradDirectoryRegistrationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoraddirectoryregistrations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoraddirectoryregistrations"
 
 &dataawsccpcaconnectoraddirectoryregistrations.DataAwsccPcaconnectoradDirectoryRegistrationsConfig {
 	Connection: interface{},

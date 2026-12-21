@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicecatalogAcceptedPortfolioShares.DataAwsccServicecatalogAcceptedPortfolioShares.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogacceptedportfolioshares"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogacceptedportfolioshares"
 
 dataawsccservicecatalogacceptedportfolioshares.NewDataAwsccServicecatalogAcceptedPortfolioShares(scope Construct, id *string, config DataAwsccServicecatalogAcceptedPortfolioSharesConfig) DataAwsccServicecatalogAcceptedPortfolioShares
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccServicecatalogAcceptedPortfolioShares.DataAwsccServicecatalogAcceptedPortfolioShares.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogacceptedportfolioshares"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogacceptedportfolioshares"
 
 dataawsccservicecatalogacceptedportfolioshares.DataAwsccServicecatalogAcceptedPortfolioShares_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccServicecatalogAcceptedPortfolioShares.DataAwsccServicecatalogAcceptedPortfolioShares.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogacceptedportfolioshares"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogacceptedportfolioshares"
 
 dataawsccservicecatalogacceptedportfolioshares.DataAwsccServicecatalogAcceptedPortfolioShares_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccservicecatalogacceptedportfolioshares.DataAwsccServicecatalogAcceptedPo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccServicecatalogAcceptedPortfolioShares.DataAwsccServicecatalogAcceptedPortfolioShares.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogacceptedportfolioshares"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogacceptedportfolioshares"
 
 dataawsccservicecatalogacceptedportfolioshares.DataAwsccServicecatalogAcceptedPortfolioShares_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccservicecatalogacceptedportfolioshares.DataAwsccServicecatalogAcceptedPo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccServicecatalogAcceptedPortfolioShares.DataAwsccServicecatalogAcceptedPortfolioShares.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogacceptedportfolioshares"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogacceptedportfolioshares"
 
 dataawsccservicecatalogacceptedportfolioshares.DataAwsccServicecatalogAcceptedPortfolioShares_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicecatalogAcceptedPortfolioShares.DataAwsccServicecatalogAcceptedPortfolioSharesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogacceptedportfolioshares"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogacceptedportfolioshares"
 
 &dataawsccservicecatalogacceptedportfolioshares.DataAwsccServicecatalogAcceptedPortfolioSharesConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchConsumableResource.DataAwsccBatchConsumableResource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchconsumableresource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchconsumableresource"
 
 dataawsccbatchconsumableresource.NewDataAwsccBatchConsumableResource(scope Construct, id *string, config DataAwsccBatchConsumableResourceConfig) DataAwsccBatchConsumableResource
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBatchConsumableResource.DataAwsccBatchConsumableResource.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchconsumableresource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchconsumableresource"
 
 dataawsccbatchconsumableresource.DataAwsccBatchConsumableResource_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBatchConsumableResource.DataAwsccBatchConsumableResource.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchconsumableresource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchconsumableresource"
 
 dataawsccbatchconsumableresource.DataAwsccBatchConsumableResource_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbatchconsumableresource.DataAwsccBatchConsumableResource_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBatchConsumableResource.DataAwsccBatchConsumableResource.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchconsumableresource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchconsumableresource"
 
 dataawsccbatchconsumableresource.DataAwsccBatchConsumableResource_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbatchconsumableresource.DataAwsccBatchConsumableResource_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBatchConsumableResource.DataAwsccBatchConsumableResource.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchconsumableresource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchconsumableresource"
 
 dataawsccbatchconsumableresource.DataAwsccBatchConsumableResource_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBatchConsumableResource.DataAwsccBatchConsumableResourceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchconsumableresource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchconsumableresource"
 
 &dataawsccbatchconsumableresource.DataAwsccBatchConsumableResourceConfig {
 	Connection: interface{},

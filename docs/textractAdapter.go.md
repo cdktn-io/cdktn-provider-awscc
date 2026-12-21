@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.textractAdapter.TextractAdapter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/textractadapter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/textract/v3/textractadapter"
 
 textractadapter.NewTextractAdapter(scope Construct, id *string, config TextractAdapterConfig) TextractAdapter
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.textractAdapter.TextractAdapter.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/textractadapter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/textract/v3/textractadapter"
 
 textractadapter.TextractAdapter_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.textractAdapter.TextractAdapter.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/textractadapter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/textract/v3/textractadapter"
 
 textractadapter.TextractAdapter_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ textractadapter.TextractAdapter_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.textractAdapter.TextractAdapter.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/textractadapter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/textract/v3/textractadapter"
 
 textractadapter.TextractAdapter_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ textractadapter.TextractAdapter_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.textractAdapter.TextractAdapter.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/textractadapter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/textract/v3/textractadapter"
 
 textractadapter.TextractAdapter_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -912,7 +912,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.textractAdapter.TextractAdapterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/textractadapter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/textract/v3/textractadapter"
 
 &textractadapter.TextractAdapterConfig {
 	Connection: interface{},
@@ -1094,7 +1094,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.textractAdapter.TextractAdapterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/textractadapter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/textract/v3/textractadapter"
 
 &textractadapter.TextractAdapterTags {
 	Key: *string,
@@ -1146,7 +1146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.textractAdapter.TextractAdapterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/textractadapter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/textract/v3/textractadapter"
 
 textractadapter.NewTextractAdapterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) TextractAdapterTagsList
 ```
@@ -1306,7 +1306,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.textractAdapter.TextractAdapterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/textractadapter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/textract/v3/textractadapter"
 
 textractadapter.NewTextractAdapterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) TextractAdapterTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPool.DataAwsccCredentialbrokerCredentialProviderPool.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpool"
 
 dataawscccredentialbrokercredentialproviderpool.NewDataAwsccCredentialbrokerCredentialProviderPool(scope Construct, id *string, config DataAwsccCredentialbrokerCredentialProviderPoolConfig) DataAwsccCredentialbrokerCredentialProviderPool
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPool.DataAwsccCredentialbrokerCredentialProviderPool.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpool"
 
 dataawscccredentialbrokercredentialproviderpool.DataAwsccCredentialbrokerCredentialProviderPool_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPool.DataAwsccCredentialbrokerCredentialProviderPool.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpool"
 
 dataawscccredentialbrokercredentialproviderpool.DataAwsccCredentialbrokerCredentialProviderPool_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccredentialbrokercredentialproviderpool.DataAwsccCredentialbrokerCredent
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPool.DataAwsccCredentialbrokerCredentialProviderPool.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpool"
 
 dataawscccredentialbrokercredentialproviderpool.DataAwsccCredentialbrokerCredentialProviderPool_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccredentialbrokercredentialproviderpool.DataAwsccCredentialbrokerCredent
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPool.DataAwsccCredentialbrokerCredentialProviderPool.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpool"
 
 dataawscccredentialbrokercredentialproviderpool.DataAwsccCredentialbrokerCredentialProviderPool_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPool.DataAwsccCredentialbrokerCredentialProviderPoolConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpool"
 
 &dataawscccredentialbrokercredentialproviderpool.DataAwsccCredentialbrokerCredentialProviderPoolConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPool.DataAwsccCredentialbrokerCredentialProviderPoolEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpool"
 
 &dataawscccredentialbrokercredentialproviderpool.DataAwsccCredentialbrokerCredentialProviderPoolEncryptionConfiguration {
 
@@ -866,7 +866,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredential
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPool.DataAwsccCredentialbrokerCredentialProviderPoolEncryptionConfigurationCustomerManaged.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpool"
 
 &dataawscccredentialbrokercredentialproviderpool.DataAwsccCredentialbrokerCredentialProviderPoolEncryptionConfigurationCustomerManaged {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredential
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPool.DataAwsccCredentialbrokerCredentialProviderPoolIdentityCenterConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpool"
 
 &dataawscccredentialbrokercredentialproviderpool.DataAwsccCredentialbrokerCredentialProviderPoolIdentityCenterConfiguration {
 
@@ -892,7 +892,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredential
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPool.DataAwsccCredentialbrokerCredentialProviderPoolTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpool"
 
 &dataawscccredentialbrokercredentialproviderpool.DataAwsccCredentialbrokerCredentialProviderPoolTags {
 
@@ -907,7 +907,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredential
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPool.DataAwsccCredentialbrokerCredentialProviderPoolEncryptionConfigurationCustomerManagedOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpool"
 
 dataawscccredentialbrokercredentialproviderpool.NewDataAwsccCredentialbrokerCredentialProviderPoolEncryptionConfigurationCustomerManagedOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCredentialbrokerCredentialProviderPoolEncryptionConfigurationCustomerManagedOutputReference
 ```
@@ -1167,7 +1167,7 @@ func InternalValue() DataAwsccCredentialbrokerCredentialProviderPoolEncryptionCo
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPool.DataAwsccCredentialbrokerCredentialProviderPoolEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpool"
 
 dataawscccredentialbrokercredentialproviderpool.NewDataAwsccCredentialbrokerCredentialProviderPoolEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCredentialbrokerCredentialProviderPoolEncryptionConfigurationOutputReference
 ```
@@ -1438,7 +1438,7 @@ func InternalValue() DataAwsccCredentialbrokerCredentialProviderPoolEncryptionCo
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPool.DataAwsccCredentialbrokerCredentialProviderPoolIdentityCenterConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpool"
 
 dataawscccredentialbrokercredentialproviderpool.NewDataAwsccCredentialbrokerCredentialProviderPoolIdentityCenterConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCredentialbrokerCredentialProviderPoolIdentityCenterConfigurationOutputReference
 ```
@@ -1698,7 +1698,7 @@ func InternalValue() DataAwsccCredentialbrokerCredentialProviderPoolIdentityCent
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPool.DataAwsccCredentialbrokerCredentialProviderPoolTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpool"
 
 dataawscccredentialbrokercredentialproviderpool.NewDataAwsccCredentialbrokerCredentialProviderPoolTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCredentialbrokerCredentialProviderPoolTagsList
 ```
@@ -1847,7 +1847,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPool.DataAwsccCredentialbrokerCredentialProviderPoolTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpool"
 
 dataawscccredentialbrokercredentialproviderpool.NewDataAwsccCredentialbrokerCredentialProviderPoolTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCredentialbrokerCredentialProviderPoolTagsOutputReference
 ```

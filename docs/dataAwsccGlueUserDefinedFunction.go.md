@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueUserDefinedFunction.DataAwsccGlueUserDefinedFunction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueuserdefinedfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueuserdefinedfunction"
 
 dataawsccglueuserdefinedfunction.NewDataAwsccGlueUserDefinedFunction(scope Construct, id *string, config DataAwsccGlueUserDefinedFunctionConfig) DataAwsccGlueUserDefinedFunction
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGlueUserDefinedFunction.DataAwsccGlueUserDefinedFunction.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueuserdefinedfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueuserdefinedfunction"
 
 dataawsccglueuserdefinedfunction.DataAwsccGlueUserDefinedFunction_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGlueUserDefinedFunction.DataAwsccGlueUserDefinedFunction.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueuserdefinedfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueuserdefinedfunction"
 
 dataawsccglueuserdefinedfunction.DataAwsccGlueUserDefinedFunction_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccglueuserdefinedfunction.DataAwsccGlueUserDefinedFunction_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGlueUserDefinedFunction.DataAwsccGlueUserDefinedFunction.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueuserdefinedfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueuserdefinedfunction"
 
 dataawsccglueuserdefinedfunction.DataAwsccGlueUserDefinedFunction_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccglueuserdefinedfunction.DataAwsccGlueUserDefinedFunction_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGlueUserDefinedFunction.DataAwsccGlueUserDefinedFunction.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueuserdefinedfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueuserdefinedfunction"
 
 dataawsccglueuserdefinedfunction.DataAwsccGlueUserDefinedFunction_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueUserDefinedFunction.DataAwsccGlueUserDefinedFunctionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueuserdefinedfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueuserdefinedfunction"
 
 &dataawsccglueuserdefinedfunction.DataAwsccGlueUserDefinedFunctionConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueUserDefinedFunction.DataAwsccGlueUserDefinedFunctionResourceUris.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueuserdefinedfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueuserdefinedfunction"
 
 &dataawsccglueuserdefinedfunction.DataAwsccGlueUserDefinedFunctionResourceUris {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueuserde
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueUserDefinedFunction.DataAwsccGlueUserDefinedFunctionResourceUrisList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueuserdefinedfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueuserdefinedfunction"
 
 dataawsccglueuserdefinedfunction.NewDataAwsccGlueUserDefinedFunctionResourceUrisList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccGlueUserDefinedFunctionResourceUrisList
 ```
@@ -1017,7 +1017,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueUserDefinedFunction.DataAwsccGlueUserDefinedFunctionResourceUrisOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueuserdefinedfunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueuserdefinedfunction"
 
 dataawsccglueuserdefinedfunction.NewDataAwsccGlueUserDefinedFunctionResourceUrisOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccGlueUserDefinedFunctionResourceUrisOutputReference
 ```

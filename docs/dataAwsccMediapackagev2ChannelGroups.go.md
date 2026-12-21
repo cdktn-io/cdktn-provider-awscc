@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediapackagev2ChannelGroups.DataAwsccMediapackagev2ChannelGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channelgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channelgroups"
 
 dataawsccmediapackagev2channelgroups.NewDataAwsccMediapackagev2ChannelGroups(scope Construct, id *string, config DataAwsccMediapackagev2ChannelGroupsConfig) DataAwsccMediapackagev2ChannelGroups
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMediapackagev2ChannelGroups.DataAwsccMediapackagev2ChannelGroups.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channelgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channelgroups"
 
 dataawsccmediapackagev2channelgroups.DataAwsccMediapackagev2ChannelGroups_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMediapackagev2ChannelGroups.DataAwsccMediapackagev2ChannelGroups.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channelgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channelgroups"
 
 dataawsccmediapackagev2channelgroups.DataAwsccMediapackagev2ChannelGroups_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmediapackagev2channelgroups.DataAwsccMediapackagev2ChannelGroups_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMediapackagev2ChannelGroups.DataAwsccMediapackagev2ChannelGroups.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channelgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channelgroups"
 
 dataawsccmediapackagev2channelgroups.DataAwsccMediapackagev2ChannelGroups_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmediapackagev2channelgroups.DataAwsccMediapackagev2ChannelGroups_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMediapackagev2ChannelGroups.DataAwsccMediapackagev2ChannelGroups.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channelgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channelgroups"
 
 dataawsccmediapackagev2channelgroups.DataAwsccMediapackagev2ChannelGroups_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediapackagev2ChannelGroups.DataAwsccMediapackagev2ChannelGroupsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagev2channelgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/dataawsccmediapackagev2channelgroups"
 
 &dataawsccmediapackagev2channelgroups.DataAwsccMediapackagev2ChannelGroupsConfig {
 	Connection: interface{},

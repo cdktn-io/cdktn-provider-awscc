@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configOrganizationConfigRule.ConfigOrganizationConfigRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configorganizationconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configorganizationconfigrule"
 
 configorganizationconfigrule.NewConfigOrganizationConfigRule(scope Construct, id *string, config ConfigOrganizationConfigRuleConfig) ConfigOrganizationConfigRule
 ```
@@ -502,7 +502,7 @@ func ResetOrganizationManagedRuleMetadata()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.configOrganizationConfigRule.ConfigOrganizationConfigRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configorganizationconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configorganizationconfigrule"
 
 configorganizationconfigrule.ConfigOrganizationConfigRule_IsConstruct(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.configOrganizationConfigRule.ConfigOrganizationConfigRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configorganizationconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configorganizationconfigrule"
 
 configorganizationconfigrule.ConfigOrganizationConfigRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ configorganizationconfigrule.ConfigOrganizationConfigRule_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.configOrganizationConfigRule.ConfigOrganizationConfigRule.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configorganizationconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configorganizationconfigrule"
 
 configorganizationconfigrule.ConfigOrganizationConfigRule_IsTerraformResource(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ configorganizationconfigrule.ConfigOrganizationConfigRule_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.configOrganizationConfigRule.ConfigOrganizationConfigRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configorganizationconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configorganizationconfigrule"
 
 configorganizationconfigrule.ConfigOrganizationConfigRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -923,7 +923,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configOrganizationConfigRule.ConfigOrganizationConfigRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configorganizationconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configorganizationconfigrule"
 
 &configorganizationconfigrule.ConfigOrganizationConfigRuleConfig {
 	Connection: interface{},
@@ -935,9 +935,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configorganizationc
 	Provisioners: *[]interface{},
 	OrganizationConfigRuleName: *string,
 	ExcludedAccounts: *[]*string,
-	OrganizationCustomPolicyRuleMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.configOrganizationConfigRule.ConfigOrganizationConfigRuleOrganizationCustomPolicyRuleMetadata,
-	OrganizationCustomRuleMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.configOrganizationConfigRule.ConfigOrganizationConfigRuleOrganizationCustomRuleMetadata,
-	OrganizationManagedRuleMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.configOrganizationConfigRule.ConfigOrganizationConfigRuleOrganizationManagedRuleMetadata,
+	OrganizationCustomPolicyRuleMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/config/v3.configOrganizationConfigRule.ConfigOrganizationConfigRuleOrganizationCustomPolicyRuleMetadata,
+	OrganizationCustomRuleMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/config/v3.configOrganizationConfigRule.ConfigOrganizationConfigRuleOrganizationCustomRuleMetadata,
+	OrganizationManagedRuleMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/config/v3.configOrganizationConfigRule.ConfigOrganizationConfigRuleOrganizationManagedRuleMetadata,
 }
 ```
 
@@ -1105,7 +1105,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configOrganizationConfigRule.ConfigOrganizationConfigRuleOrganizationCustomPolicyRuleMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configorganizationconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configorganizationconfigrule"
 
 &configorganizationconfigrule.ConfigOrganizationConfigRuleOrganizationCustomPolicyRuleMetadata {
 	DebugLogDeliveryAccounts: *[]*string,
@@ -1287,7 +1287,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configOrganizationConfigRule.ConfigOrganizationConfigRuleOrganizationCustomRuleMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configorganizationconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configorganizationconfigrule"
 
 &configorganizationconfigrule.ConfigOrganizationConfigRuleOrganizationCustomRuleMetadata {
 	Description: *string,
@@ -1455,7 +1455,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configOrganizationConfigRule.ConfigOrganizationConfigRuleOrganizationManagedRuleMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configorganizationconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configorganizationconfigrule"
 
 &configorganizationconfigrule.ConfigOrganizationConfigRuleOrganizationManagedRuleMetadata {
 	Description: *string,
@@ -1611,7 +1611,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configOrganizationConfigRule.ConfigOrganizationConfigRuleOrganizationCustomPolicyRuleMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configorganizationconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configorganizationconfigrule"
 
 configorganizationconfigrule.NewConfigOrganizationConfigRuleOrganizationCustomPolicyRuleMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConfigOrganizationConfigRuleOrganizationCustomPolicyRuleMetadataOutputReference
 ```
@@ -2150,7 +2150,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configOrganizationConfigRule.ConfigOrganizationConfigRuleOrganizationCustomRuleMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configorganizationconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configorganizationconfigrule"
 
 configorganizationconfigrule.NewConfigOrganizationConfigRuleOrganizationCustomRuleMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConfigOrganizationConfigRuleOrganizationCustomRuleMetadataOutputReference
 ```
@@ -2660,7 +2660,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configOrganizationConfigRule.ConfigOrganizationConfigRuleOrganizationManagedRuleMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configorganizationconfigrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configorganizationconfigrule"
 
 configorganizationconfigrule.NewConfigOrganizationConfigRuleOrganizationManagedRuleMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConfigOrganizationConfigRuleOrganizationManagedRuleMetadataOutputReference
 ```

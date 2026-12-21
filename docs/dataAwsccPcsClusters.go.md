@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPcsClusters.DataAwsccPcsClusters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcsclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/dataawsccpcsclusters"
 
 dataawsccpcsclusters.NewDataAwsccPcsClusters(scope Construct, id *string, config DataAwsccPcsClustersConfig) DataAwsccPcsClusters
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccPcsClusters.DataAwsccPcsClusters.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcsclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/dataawsccpcsclusters"
 
 dataawsccpcsclusters.DataAwsccPcsClusters_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccPcsClusters.DataAwsccPcsClusters.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcsclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/dataawsccpcsclusters"
 
 dataawsccpcsclusters.DataAwsccPcsClusters_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccpcsclusters.DataAwsccPcsClusters_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccPcsClusters.DataAwsccPcsClusters.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcsclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/dataawsccpcsclusters"
 
 dataawsccpcsclusters.DataAwsccPcsClusters_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccpcsclusters.DataAwsccPcsClusters_IsTerraformDataSource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccPcsClusters.DataAwsccPcsClusters.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcsclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/dataawsccpcsclusters"
 
 dataawsccpcsclusters.DataAwsccPcsClusters_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccPcsClusters.DataAwsccPcsClustersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcsclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcs/v3/dataawsccpcsclusters"
 
 &dataawsccpcsclusters.DataAwsccPcsClustersConfig {
 	Connection: interface{},

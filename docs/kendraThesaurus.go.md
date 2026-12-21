@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraThesaurus.KendraThesaurus.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrathesaurus"
 
 kendrathesaurus.NewKendraThesaurus(scope Construct, id *string, config KendraThesaurusConfig) KendraThesaurus
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.kendraThesaurus.KendraThesaurus.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrathesaurus"
 
 kendrathesaurus.KendraThesaurus_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.kendraThesaurus.KendraThesaurus.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrathesaurus"
 
 kendrathesaurus.KendraThesaurus_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ kendrathesaurus.KendraThesaurus_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.kendraThesaurus.KendraThesaurus.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrathesaurus"
 
 kendrathesaurus.KendraThesaurus_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ kendrathesaurus.KendraThesaurus_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.kendraThesaurus.KendraThesaurus.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrathesaurus"
 
 kendrathesaurus.KendraThesaurus_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -929,7 +929,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kendraThesaurus.KendraThesaurusConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrathesaurus"
 
 &kendrathesaurus.KendraThesaurusConfig {
 	Connection: interface{},
@@ -942,7 +942,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrathesaurus"
 	IndexId: *string,
 	Name: *string,
 	RoleArn: *string,
-	SourceS3Path: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kendraThesaurus.KendraThesaurusSourceS3Path,
+	SourceS3Path: github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3.kendraThesaurus.KendraThesaurusSourceS3Path,
 	Description: *string,
 	Tags: interface{},
 }
@@ -1127,7 +1127,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kendraThesaurus.KendraThesaurusSourceS3Path.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrathesaurus"
 
 &kendrathesaurus.KendraThesaurusSourceS3Path {
 	Bucket: *string,
@@ -1177,7 +1177,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kendraThesaurus.KendraThesaurusTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrathesaurus"
 
 &kendrathesaurus.KendraThesaurusTags {
 	Key: *string,
@@ -1229,7 +1229,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraThesaurus.KendraThesaurusSourceS3PathOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrathesaurus"
 
 kendrathesaurus.NewKendraThesaurusSourceS3PathOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KendraThesaurusSourceS3PathOutputReference
 ```
@@ -1522,7 +1522,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraThesaurus.KendraThesaurusTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrathesaurus"
 
 kendrathesaurus.NewKendraThesaurusTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) KendraThesaurusTagsList
 ```
@@ -1682,7 +1682,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraThesaurus.KendraThesaurusTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/kendrathesaurus"
 
 kendrathesaurus.NewKendraThesaurusTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) KendraThesaurusTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRefactorspacesEnvironment.DataAwsccRefactorspacesEnvironment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrefactorspacesenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3/dataawsccrefactorspacesenvironment"
 
 dataawsccrefactorspacesenvironment.NewDataAwsccRefactorspacesEnvironment(scope Construct, id *string, config DataAwsccRefactorspacesEnvironmentConfig) DataAwsccRefactorspacesEnvironment
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRefactorspacesEnvironment.DataAwsccRefactorspacesEnvironment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrefactorspacesenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3/dataawsccrefactorspacesenvironment"
 
 dataawsccrefactorspacesenvironment.DataAwsccRefactorspacesEnvironment_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRefactorspacesEnvironment.DataAwsccRefactorspacesEnvironment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrefactorspacesenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3/dataawsccrefactorspacesenvironment"
 
 dataawsccrefactorspacesenvironment.DataAwsccRefactorspacesEnvironment_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccrefactorspacesenvironment.DataAwsccRefactorspacesEnvironment_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRefactorspacesEnvironment.DataAwsccRefactorspacesEnvironment.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrefactorspacesenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3/dataawsccrefactorspacesenvironment"
 
 dataawsccrefactorspacesenvironment.DataAwsccRefactorspacesEnvironment_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccrefactorspacesenvironment.DataAwsccRefactorspacesEnvironment_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRefactorspacesEnvironment.DataAwsccRefactorspacesEnvironment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrefactorspacesenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3/dataawsccrefactorspacesenvironment"
 
 dataawsccrefactorspacesenvironment.DataAwsccRefactorspacesEnvironment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRefactorspacesEnvironment.DataAwsccRefactorspacesEnvironmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrefactorspacesenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3/dataawsccrefactorspacesenvironment"
 
 &dataawsccrefactorspacesenvironment.DataAwsccRefactorspacesEnvironmentConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRefactorspacesEnvironment.DataAwsccRefactorspacesEnvironmentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrefactorspacesenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3/dataawsccrefactorspacesenvironment"
 
 &dataawsccrefactorspacesenvironment.DataAwsccRefactorspacesEnvironmentTags {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrefactorsp
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRefactorspacesEnvironment.DataAwsccRefactorspacesEnvironmentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrefactorspacesenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3/dataawsccrefactorspacesenvironment"
 
 dataawsccrefactorspacesenvironment.NewDataAwsccRefactorspacesEnvironmentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRefactorspacesEnvironmentTagsList
 ```
@@ -984,7 +984,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRefactorspacesEnvironment.DataAwsccRefactorspacesEnvironmentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrefactorspacesenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3/dataawsccrefactorspacesenvironment"
 
 dataawsccrefactorspacesenvironment.NewDataAwsccRefactorspacesEnvironmentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRefactorspacesEnvironmentTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRobomakerRobotApplication.DataAwsccRobomakerRobotApplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrobomakerrobotapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/dataawsccrobomakerrobotapplication"
 
 dataawsccrobomakerrobotapplication.NewDataAwsccRobomakerRobotApplication(scope Construct, id *string, config DataAwsccRobomakerRobotApplicationConfig) DataAwsccRobomakerRobotApplication
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRobomakerRobotApplication.DataAwsccRobomakerRobotApplication.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrobomakerrobotapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/dataawsccrobomakerrobotapplication"
 
 dataawsccrobomakerrobotapplication.DataAwsccRobomakerRobotApplication_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRobomakerRobotApplication.DataAwsccRobomakerRobotApplication.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrobomakerrobotapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/dataawsccrobomakerrobotapplication"
 
 dataawsccrobomakerrobotapplication.DataAwsccRobomakerRobotApplication_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccrobomakerrobotapplication.DataAwsccRobomakerRobotApplication_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRobomakerRobotApplication.DataAwsccRobomakerRobotApplication.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrobomakerrobotapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/dataawsccrobomakerrobotapplication"
 
 dataawsccrobomakerrobotapplication.DataAwsccRobomakerRobotApplication_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccrobomakerrobotapplication.DataAwsccRobomakerRobotApplication_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRobomakerRobotApplication.DataAwsccRobomakerRobotApplication.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrobomakerrobotapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/dataawsccrobomakerrobotapplication"
 
 dataawsccrobomakerrobotapplication.DataAwsccRobomakerRobotApplication_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRobomakerRobotApplication.DataAwsccRobomakerRobotApplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrobomakerrobotapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/dataawsccrobomakerrobotapplication"
 
 &dataawsccrobomakerrobotapplication.DataAwsccRobomakerRobotApplicationConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRobomakerRobotApplication.DataAwsccRobomakerRobotApplicationRobotSoftwareSuite.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrobomakerrobotapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/dataawsccrobomakerrobotapplication"
 
 &dataawsccrobomakerrobotapplication.DataAwsccRobomakerRobotApplicationRobotSoftwareSuite {
 
@@ -833,7 +833,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrobomakerr
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRobomakerRobotApplication.DataAwsccRobomakerRobotApplicationSources.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrobomakerrobotapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/dataawsccrobomakerrobotapplication"
 
 &dataawsccrobomakerrobotapplication.DataAwsccRobomakerRobotApplicationSources {
 
@@ -848,7 +848,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrobomakerr
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRobomakerRobotApplication.DataAwsccRobomakerRobotApplicationRobotSoftwareSuiteOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrobomakerrobotapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/dataawsccrobomakerrobotapplication"
 
 dataawsccrobomakerrobotapplication.NewDataAwsccRobomakerRobotApplicationRobotSoftwareSuiteOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRobomakerRobotApplicationRobotSoftwareSuiteOutputReference
 ```
@@ -1119,7 +1119,7 @@ func InternalValue() DataAwsccRobomakerRobotApplicationRobotSoftwareSuite
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRobomakerRobotApplication.DataAwsccRobomakerRobotApplicationSourcesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrobomakerrobotapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/dataawsccrobomakerrobotapplication"
 
 dataawsccrobomakerrobotapplication.NewDataAwsccRobomakerRobotApplicationSourcesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRobomakerRobotApplicationSourcesList
 ```
@@ -1268,7 +1268,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRobomakerRobotApplication.DataAwsccRobomakerRobotApplicationSourcesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrobomakerrobotapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/dataawsccrobomakerrobotapplication"
 
 dataawsccrobomakerrobotapplication.NewDataAwsccRobomakerRobotApplicationSourcesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRobomakerRobotApplicationSourcesOutputReference
 ```

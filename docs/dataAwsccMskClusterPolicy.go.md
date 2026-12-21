@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMskClusterPolicy.DataAwsccMskClusterPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskclusterpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskclusterpolicy"
 
 dataawsccmskclusterpolicy.NewDataAwsccMskClusterPolicy(scope Construct, id *string, config DataAwsccMskClusterPolicyConfig) DataAwsccMskClusterPolicy
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMskClusterPolicy.DataAwsccMskClusterPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskclusterpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskclusterpolicy"
 
 dataawsccmskclusterpolicy.DataAwsccMskClusterPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMskClusterPolicy.DataAwsccMskClusterPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskclusterpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskclusterpolicy"
 
 dataawsccmskclusterpolicy.DataAwsccMskClusterPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmskclusterpolicy.DataAwsccMskClusterPolicy_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMskClusterPolicy.DataAwsccMskClusterPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskclusterpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskclusterpolicy"
 
 dataawsccmskclusterpolicy.DataAwsccMskClusterPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmskclusterpolicy.DataAwsccMskClusterPolicy_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMskClusterPolicy.DataAwsccMskClusterPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskclusterpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskclusterpolicy"
 
 dataawsccmskclusterpolicy.DataAwsccMskClusterPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMskClusterPolicy.DataAwsccMskClusterPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskclusterpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskclusterpolicy"
 
 &dataawsccmskclusterpolicy.DataAwsccMskClusterPolicyConfig {
 	Connection: interface{},

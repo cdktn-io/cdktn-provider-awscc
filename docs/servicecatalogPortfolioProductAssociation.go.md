@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicecatalogPortfolioProductAssociation.ServicecatalogPortfolioProductAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogportfolioproductassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogportfolioproductassociation"
 
 servicecatalogportfolioproductassociation.NewServicecatalogPortfolioProductAssociation(scope Construct, id *string, config ServicecatalogPortfolioProductAssociationConfig) ServicecatalogPortfolioProductAssociation
 ```
@@ -463,7 +463,7 @@ func ResetSourcePortfolioId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.servicecatalogPortfolioProductAssociation.ServicecatalogPortfolioProductAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogportfolioproductassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogportfolioproductassociation"
 
 servicecatalogportfolioproductassociation.ServicecatalogPortfolioProductAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.servicecatalogPortfolioProductAssociation.ServicecatalogPortfolioProductAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogportfolioproductassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogportfolioproductassociation"
 
 servicecatalogportfolioproductassociation.ServicecatalogPortfolioProductAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ servicecatalogportfolioproductassociation.ServicecatalogPortfolioProductAssociat
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.servicecatalogPortfolioProductAssociation.ServicecatalogPortfolioProductAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogportfolioproductassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogportfolioproductassociation"
 
 servicecatalogportfolioproductassociation.ServicecatalogPortfolioProductAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -523,7 +523,7 @@ servicecatalogportfolioproductassociation.ServicecatalogPortfolioProductAssociat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.servicecatalogPortfolioProductAssociation.ServicecatalogPortfolioProductAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogportfolioproductassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogportfolioproductassociation"
 
 servicecatalogportfolioproductassociation.ServicecatalogPortfolioProductAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -851,7 +851,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicecatalogPortfolioProductAssociation.ServicecatalogPortfolioProductAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogportfolioproductassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogportfolioproductassociation"
 
 &servicecatalogportfolioproductassociation.ServicecatalogPortfolioProductAssociationConfig {
 	Connection: interface{},

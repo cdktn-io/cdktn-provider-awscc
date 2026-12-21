@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instances.DataAwsccEc2Instances.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2instances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2instances"
 
 dataawsccec2instances.NewDataAwsccEc2Instances(scope Construct, id *string, config DataAwsccEc2InstancesConfig) DataAwsccEc2Instances
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2Instances.DataAwsccEc2Instances.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2instances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2instances"
 
 dataawsccec2instances.DataAwsccEc2Instances_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2Instances.DataAwsccEc2Instances.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2instances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2instances"
 
 dataawsccec2instances.DataAwsccEc2Instances_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2instances.DataAwsccEc2Instances_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2Instances.DataAwsccEc2Instances.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2instances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2instances"
 
 dataawsccec2instances.DataAwsccEc2Instances_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2instances.DataAwsccEc2Instances_IsTerraformDataSource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2Instances.DataAwsccEc2Instances.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2instances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2instances"
 
 dataawsccec2instances.DataAwsccEc2Instances_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2Instances.DataAwsccEc2InstancesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2instances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2instances"
 
 &dataawsccec2instances.DataAwsccEc2InstancesConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.organizationsResourcePolicy.OrganizationsResourcePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/organizationsresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/organizations/v3/organizationsresourcepolicy"
 
 organizationsresourcepolicy.NewOrganizationsResourcePolicy(scope Construct, id *string, config OrganizationsResourcePolicyConfig) OrganizationsResourcePolicy
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.organizationsResourcePolicy.OrganizationsResourcePolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/organizationsresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/organizations/v3/organizationsresourcepolicy"
 
 organizationsresourcepolicy.OrganizationsResourcePolicy_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.organizationsResourcePolicy.OrganizationsResourcePolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/organizationsresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/organizations/v3/organizationsresourcepolicy"
 
 organizationsresourcepolicy.OrganizationsResourcePolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ organizationsresourcepolicy.OrganizationsResourcePolicy_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.organizationsResourcePolicy.OrganizationsResourcePolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/organizationsresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/organizations/v3/organizationsresourcepolicy"
 
 organizationsresourcepolicy.OrganizationsResourcePolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ organizationsresourcepolicy.OrganizationsResourcePolicy_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.organizationsResourcePolicy.OrganizationsResourcePolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/organizationsresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/organizations/v3/organizationsresourcepolicy"
 
 organizationsresourcepolicy.OrganizationsResourcePolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -821,7 +821,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.organizationsResourcePolicy.OrganizationsResourcePolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/organizationsresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/organizations/v3/organizationsresourcepolicy"
 
 &organizationsresourcepolicy.OrganizationsResourcePolicyConfig {
 	Connection: interface{},
@@ -957,7 +957,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.organizationsResourcePolicy.OrganizationsResourcePolicyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/organizationsresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/organizations/v3/organizationsresourcepolicy"
 
 &organizationsresourcepolicy.OrganizationsResourcePolicyTags {
 	Key: *string,
@@ -1011,7 +1011,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.organizationsResourcePolicy.OrganizationsResourcePolicyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/organizationsresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/organizations/v3/organizationsresourcepolicy"
 
 organizationsresourcepolicy.NewOrganizationsResourcePolicyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) OrganizationsResourcePolicyTagsList
 ```
@@ -1171,7 +1171,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.organizationsResourcePolicy.OrganizationsResourcePolicyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/organizationsresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/organizations/v3/organizationsresourcepolicy"
 
 organizationsresourcepolicy.NewOrganizationsResourcePolicyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) OrganizationsResourcePolicyTagsOutputReference
 ```

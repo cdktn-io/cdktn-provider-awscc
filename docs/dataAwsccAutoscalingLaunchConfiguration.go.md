@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAutoscalingLaunchConfiguration.DataAwsccAutoscalingLaunchConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/dataawsccautoscalinglaunchconfiguration"
 
 dataawsccautoscalinglaunchconfiguration.NewDataAwsccAutoscalingLaunchConfiguration(scope Construct, id *string, config DataAwsccAutoscalingLaunchConfigurationConfig) DataAwsccAutoscalingLaunchConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAutoscalingLaunchConfiguration.DataAwsccAutoscalingLaunchConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/dataawsccautoscalinglaunchconfiguration"
 
 dataawsccautoscalinglaunchconfiguration.DataAwsccAutoscalingLaunchConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAutoscalingLaunchConfiguration.DataAwsccAutoscalingLaunchConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/dataawsccautoscalinglaunchconfiguration"
 
 dataawsccautoscalinglaunchconfiguration.DataAwsccAutoscalingLaunchConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccautoscalinglaunchconfiguration.DataAwsccAutoscalingLaunchConfiguration_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAutoscalingLaunchConfiguration.DataAwsccAutoscalingLaunchConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/dataawsccautoscalinglaunchconfiguration"
 
 dataawsccautoscalinglaunchconfiguration.DataAwsccAutoscalingLaunchConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccautoscalinglaunchconfiguration.DataAwsccAutoscalingLaunchConfiguration_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAutoscalingLaunchConfiguration.DataAwsccAutoscalingLaunchConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/dataawsccautoscalinglaunchconfiguration"
 
 dataawsccautoscalinglaunchconfiguration.DataAwsccAutoscalingLaunchConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -831,7 +831,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAutoscalingLaunchConfiguration.DataAwsccAutoscalingLaunchConfigurationBlockDeviceMappings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/dataawsccautoscalinglaunchconfiguration"
 
 &dataawsccautoscalinglaunchconfiguration.DataAwsccAutoscalingLaunchConfigurationBlockDeviceMappings {
 
@@ -844,7 +844,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalin
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAutoscalingLaunchConfiguration.DataAwsccAutoscalingLaunchConfigurationBlockDeviceMappingsEbs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/dataawsccautoscalinglaunchconfiguration"
 
 &dataawsccautoscalinglaunchconfiguration.DataAwsccAutoscalingLaunchConfigurationBlockDeviceMappingsEbs {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalin
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAutoscalingLaunchConfiguration.DataAwsccAutoscalingLaunchConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/dataawsccautoscalinglaunchconfiguration"
 
 &dataawsccautoscalinglaunchconfiguration.DataAwsccAutoscalingLaunchConfigurationConfig {
 	Connection: interface{},
@@ -978,7 +978,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAutoscalingLaunchConfiguration.DataAwsccAutoscalingLaunchConfigurationMetadataOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/dataawsccautoscalinglaunchconfiguration"
 
 &dataawsccautoscalinglaunchconfiguration.DataAwsccAutoscalingLaunchConfigurationMetadataOptions {
 
@@ -993,7 +993,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalin
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAutoscalingLaunchConfiguration.DataAwsccAutoscalingLaunchConfigurationBlockDeviceMappingsEbsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/dataawsccautoscalinglaunchconfiguration"
 
 dataawsccautoscalinglaunchconfiguration.NewDataAwsccAutoscalingLaunchConfigurationBlockDeviceMappingsEbsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAutoscalingLaunchConfigurationBlockDeviceMappingsEbsOutputReference
 ```
@@ -1319,7 +1319,7 @@ func InternalValue() DataAwsccAutoscalingLaunchConfigurationBlockDeviceMappingsE
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAutoscalingLaunchConfiguration.DataAwsccAutoscalingLaunchConfigurationBlockDeviceMappingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/dataawsccautoscalinglaunchconfiguration"
 
 dataawsccautoscalinglaunchconfiguration.NewDataAwsccAutoscalingLaunchConfigurationBlockDeviceMappingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAutoscalingLaunchConfigurationBlockDeviceMappingsList
 ```
@@ -1468,7 +1468,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAutoscalingLaunchConfiguration.DataAwsccAutoscalingLaunchConfigurationBlockDeviceMappingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/dataawsccautoscalinglaunchconfiguration"
 
 dataawsccautoscalinglaunchconfiguration.NewDataAwsccAutoscalingLaunchConfigurationBlockDeviceMappingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAutoscalingLaunchConfigurationBlockDeviceMappingsOutputReference
 ```
@@ -1779,7 +1779,7 @@ func InternalValue() DataAwsccAutoscalingLaunchConfigurationBlockDeviceMappings
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAutoscalingLaunchConfiguration.DataAwsccAutoscalingLaunchConfigurationMetadataOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/dataawsccautoscalinglaunchconfiguration"
 
 dataawsccautoscalinglaunchconfiguration.NewDataAwsccAutoscalingLaunchConfigurationMetadataOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAutoscalingLaunchConfigurationMetadataOptionsOutputReference
 ```

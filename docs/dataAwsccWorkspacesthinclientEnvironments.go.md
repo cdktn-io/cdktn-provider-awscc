@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspacesthinclientEnvironments.DataAwsccWorkspacesthinclientEnvironments.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesthinclientenvironments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesthinclient/v3/dataawsccworkspacesthinclientenvironments"
 
 dataawsccworkspacesthinclientenvironments.NewDataAwsccWorkspacesthinclientEnvironments(scope Construct, id *string, config DataAwsccWorkspacesthinclientEnvironmentsConfig) DataAwsccWorkspacesthinclientEnvironments
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWorkspacesthinclientEnvironments.DataAwsccWorkspacesthinclientEnvironments.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesthinclientenvironments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesthinclient/v3/dataawsccworkspacesthinclientenvironments"
 
 dataawsccworkspacesthinclientenvironments.DataAwsccWorkspacesthinclientEnvironments_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWorkspacesthinclientEnvironments.DataAwsccWorkspacesthinclientEnvironments.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesthinclientenvironments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesthinclient/v3/dataawsccworkspacesthinclientenvironments"
 
 dataawsccworkspacesthinclientenvironments.DataAwsccWorkspacesthinclientEnvironments_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccworkspacesthinclientenvironments.DataAwsccWorkspacesthinclientEnvironme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWorkspacesthinclientEnvironments.DataAwsccWorkspacesthinclientEnvironments.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesthinclientenvironments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesthinclient/v3/dataawsccworkspacesthinclientenvironments"
 
 dataawsccworkspacesthinclientenvironments.DataAwsccWorkspacesthinclientEnvironments_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccworkspacesthinclientenvironments.DataAwsccWorkspacesthinclientEnvironme
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWorkspacesthinclientEnvironments.DataAwsccWorkspacesthinclientEnvironments.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesthinclientenvironments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesthinclient/v3/dataawsccworkspacesthinclientenvironments"
 
 dataawsccworkspacesthinclientenvironments.DataAwsccWorkspacesthinclientEnvironments_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspacesthinclientEnvironments.DataAwsccWorkspacesthinclientEnvironmentsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesthinclientenvironments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesthinclient/v3/dataawsccworkspacesthinclientenvironments"
 
 &dataawsccworkspacesthinclientenvironments.DataAwsccWorkspacesthinclientEnvironmentsConfig {
 	Connection: interface{},

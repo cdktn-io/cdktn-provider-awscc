@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailAlarm.LightsailAlarm.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailalarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailalarm"
 
 lightsailalarm.NewLightsailAlarm(scope Construct, id *string, config LightsailAlarmConfig) LightsailAlarm
 ```
@@ -470,7 +470,7 @@ func ResetTreatMissingData()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lightsailAlarm.LightsailAlarm.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailalarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailalarm"
 
 lightsailalarm.LightsailAlarm_IsConstruct(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lightsailAlarm.LightsailAlarm.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailalarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailalarm"
 
 lightsailalarm.LightsailAlarm_IsTerraformElement(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ lightsailalarm.LightsailAlarm_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lightsailAlarm.LightsailAlarm.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailalarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailalarm"
 
 lightsailalarm.LightsailAlarm_IsTerraformResource(x interface{}) *bool
 ```
@@ -530,7 +530,7 @@ lightsailalarm.LightsailAlarm_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lightsailAlarm.LightsailAlarm.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailalarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailalarm"
 
 lightsailalarm.LightsailAlarm_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1034,7 +1034,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailAlarm.LightsailAlarmConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailalarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailalarm"
 
 &lightsailalarm.LightsailAlarmConfig {
 	Connection: interface{},

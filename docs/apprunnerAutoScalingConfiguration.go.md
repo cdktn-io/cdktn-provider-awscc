@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apprunnerAutoScalingConfiguration.ApprunnerAutoScalingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apprunnerautoscalingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/apprunnerautoscalingconfiguration"
 
 apprunnerautoscalingconfiguration.NewApprunnerAutoScalingConfiguration(scope Construct, id *string, config ApprunnerAutoScalingConfigurationConfig) ApprunnerAutoScalingConfiguration
 ```
@@ -483,7 +483,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apprunnerAutoScalingConfiguration.ApprunnerAutoScalingConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apprunnerautoscalingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/apprunnerautoscalingconfiguration"
 
 apprunnerautoscalingconfiguration.ApprunnerAutoScalingConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apprunnerAutoScalingConfiguration.ApprunnerAutoScalingConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apprunnerautoscalingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/apprunnerautoscalingconfiguration"
 
 apprunnerautoscalingconfiguration.ApprunnerAutoScalingConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ apprunnerautoscalingconfiguration.ApprunnerAutoScalingConfiguration_IsTerraformE
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apprunnerAutoScalingConfiguration.ApprunnerAutoScalingConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apprunnerautoscalingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/apprunnerautoscalingconfiguration"
 
 apprunnerautoscalingconfiguration.ApprunnerAutoScalingConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ apprunnerautoscalingconfiguration.ApprunnerAutoScalingConfiguration_IsTerraformR
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apprunnerAutoScalingConfiguration.ApprunnerAutoScalingConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apprunnerautoscalingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/apprunnerautoscalingconfiguration"
 
 apprunnerautoscalingconfiguration.ApprunnerAutoScalingConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -926,7 +926,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apprunnerAutoScalingConfiguration.ApprunnerAutoScalingConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apprunnerautoscalingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/apprunnerautoscalingconfiguration"
 
 &apprunnerautoscalingconfiguration.ApprunnerAutoScalingConfigurationConfig {
 	Connection: interface{},
@@ -1118,7 +1118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apprunnerAutoScalingConfiguration.ApprunnerAutoScalingConfigurationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apprunnerautoscalingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/apprunnerautoscalingconfiguration"
 
 &apprunnerautoscalingconfiguration.ApprunnerAutoScalingConfigurationTags {
 	Key: *string,
@@ -1166,7 +1166,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apprunnerAutoScalingConfiguration.ApprunnerAutoScalingConfigurationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apprunnerautoscalingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/apprunnerautoscalingconfiguration"
 
 apprunnerautoscalingconfiguration.NewApprunnerAutoScalingConfigurationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApprunnerAutoScalingConfigurationTagsList
 ```
@@ -1326,7 +1326,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apprunnerAutoScalingConfiguration.ApprunnerAutoScalingConfigurationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apprunnerautoscalingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/apprunnerautoscalingconfiguration"
 
 apprunnerautoscalingconfiguration.NewApprunnerAutoScalingConfigurationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApprunnerAutoScalingConfigurationTagsOutputReference
 ```

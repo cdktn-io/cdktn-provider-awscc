@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinition(scope Construct, id *string, config SagemakerModelBiasJobDefinitionConfig) SagemakerModelBiasJobDefinition
 ```
@@ -581,7 +581,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinition.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinition_IsConstruct(x interface{}) *bool
 ```
@@ -613,7 +613,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinition.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinition_IsTerraformElement(x interface{}) *bool
 ```
@@ -627,7 +627,7 @@ sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinition_IsTerraformEleme
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinition.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinition_IsTerraformResource(x interface{}) *bool
 ```
@@ -641,7 +641,7 @@ sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinition_IsTerraformResou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinition.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinition_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1145,7 +1145,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 &sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinitionConfig {
 	Connection: interface{},
@@ -1155,16 +1155,16 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasj
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	JobResources: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionJobResources,
-	ModelBiasAppSpecification: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasAppSpecification,
-	ModelBiasJobInput: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInput,
-	ModelBiasJobOutputConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobOutputConfig,
+	JobResources: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionJobResources,
+	ModelBiasAppSpecification: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasAppSpecification,
+	ModelBiasJobInput: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInput,
+	ModelBiasJobOutputConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobOutputConfig,
 	RoleArn: *string,
 	EndpointName: *string,
 	JobDefinitionName: *string,
-	ModelBiasBaselineConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasBaselineConfig,
-	NetworkConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionNetworkConfig,
-	StoppingCondition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionStoppingCondition,
+	ModelBiasBaselineConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasBaselineConfig,
+	NetworkConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionNetworkConfig,
+	StoppingCondition: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionStoppingCondition,
 	Tags: interface{},
 }
 ```
@@ -1423,10 +1423,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionJobResources.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 &sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinitionJobResources {
-	ClusterConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionJobResourcesClusterConfig,
+	ClusterConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionJobResourcesClusterConfig,
 }
 ```
 
@@ -1457,7 +1457,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionJobResourcesClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 &sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinitionJobResourcesClusterConfig {
 	InstanceCount: *f64,
@@ -1543,7 +1543,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasAppSpecification.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 &sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinitionModelBiasAppSpecification {
 	ConfigUri: *string,
@@ -1609,11 +1609,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasBaselineConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 &sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinitionModelBiasBaselineConfig {
 	BaseliningJobName: *string,
-	ConstraintsResource: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasBaselineConfigConstraintsResource,
+	ConstraintsResource: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasBaselineConfigConstraintsResource,
 }
 ```
 
@@ -1659,7 +1659,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasBaselineConfigConstraintsResource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 &sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinitionModelBiasBaselineConfigConstraintsResource {
 	S3Uri: *string,
@@ -1693,12 +1693,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInput.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 &sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinitionModelBiasJobInput {
-	GroundTruthS3Input: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputGroundTruthS3Input,
-	BatchTransformInput: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInput,
-	EndpointInput: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputEndpointInput,
+	GroundTruthS3Input: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputGroundTruthS3Input,
+	BatchTransformInput: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInput,
+	EndpointInput: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputEndpointInput,
 }
 ```
 
@@ -1759,11 +1759,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInput.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 &sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInput {
 	DataCapturedDestinationS3Uri: *string,
-	DatasetFormat: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormat,
+	DatasetFormat: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormat,
 	EndTimeOffset: *string,
 	FeaturesAttribute: *string,
 	InferenceAttribute: *string,
@@ -1953,11 +1953,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormat.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 &sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormat {
-	Csv: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormatCsv,
-	Json: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormatJson,
+	Csv: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormatCsv,
+	Json: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormatJson,
 	Parquet: interface{},
 }
 ```
@@ -2019,7 +2019,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormatCsv.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 &sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormatCsv {
 	Header: interface{},
@@ -2053,7 +2053,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormatJson.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 &sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormatJson {
 	Line: interface{},
@@ -2087,7 +2087,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputEndpointInput.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 &sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputEndpointInput {
 	EndpointName: *string,
@@ -2265,7 +2265,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputGroundTruthS3Input.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 &sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputGroundTruthS3Input {
 	S3Uri: *string,
@@ -2299,7 +2299,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobOutputConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 &sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinitionModelBiasJobOutputConfig {
 	MonitoringOutputs: interface{},
@@ -2349,10 +2349,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobOutputConfigMonitoringOutputs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 &sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinitionModelBiasJobOutputConfigMonitoringOutputs {
-	S3Output: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobOutputConfigMonitoringOutputsS3Output,
+	S3Output: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobOutputConfigMonitoringOutputsS3Output,
 }
 ```
 
@@ -2383,7 +2383,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobOutputConfigMonitoringOutputsS3Output.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 &sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinitionModelBiasJobOutputConfigMonitoringOutputsS3Output {
 	LocalPath: *string,
@@ -2451,12 +2451,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionNetworkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 &sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinitionNetworkConfig {
 	EnableInterContainerTrafficEncryption: interface{},
 	EnableNetworkIsolation: interface{},
-	VpcConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionNetworkConfigVpcConfig,
+	VpcConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionNetworkConfigVpcConfig,
 }
 ```
 
@@ -2521,7 +2521,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionNetworkConfigVpcConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 &sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinitionNetworkConfigVpcConfig {
 	SecurityGroupIds: *[]*string,
@@ -2573,7 +2573,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionStoppingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 &sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinitionStoppingCondition {
 	MaxRuntimeInSeconds: *f64,
@@ -2607,7 +2607,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 &sagemakermodelbiasjobdefinition.SagemakerModelBiasJobDefinitionTags {
 	Key: *string,
@@ -2663,7 +2663,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionJobResourcesClusterConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionJobResourcesClusterConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerModelBiasJobDefinitionJobResourcesClusterConfigOutputReference
 ```
@@ -3007,7 +3007,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionJobResourcesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionJobResourcesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerModelBiasJobDefinitionJobResourcesOutputReference
 ```
@@ -3291,7 +3291,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasAppSpecificationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionModelBiasAppSpecificationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerModelBiasJobDefinitionModelBiasAppSpecificationOutputReference
 ```
@@ -3613,7 +3613,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasBaselineConfigConstraintsResourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionModelBiasBaselineConfigConstraintsResourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerModelBiasJobDefinitionModelBiasBaselineConfigConstraintsResourceOutputReference
 ```
@@ -3891,7 +3891,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasBaselineConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionModelBiasBaselineConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerModelBiasJobDefinitionModelBiasBaselineConfigOutputReference
 ```
@@ -4211,7 +4211,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormatCsvOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormatCsvOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormatCsvOutputReference
 ```
@@ -4489,7 +4489,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormatJsonOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormatJsonOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormatJsonOutputReference
 ```
@@ -4767,7 +4767,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormatOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormatOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputDatasetFormatOutputReference
 ```
@@ -5129,7 +5129,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerModelBiasJobDefinitionModelBiasJobInputBatchTransformInputOutputReference
 ```
@@ -5710,7 +5710,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputEndpointInputOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionModelBiasJobInputEndpointInputOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerModelBiasJobDefinitionModelBiasJobInputEndpointInputOutputReference
 ```
@@ -6249,7 +6249,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputGroundTruthS3InputOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionModelBiasJobInputGroundTruthS3InputOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerModelBiasJobDefinitionModelBiasJobInputGroundTruthS3InputOutputReference
 ```
@@ -6520,7 +6520,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobInputOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionModelBiasJobInputOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerModelBiasJobDefinitionModelBiasJobInputOutputReference
 ```
@@ -6888,7 +6888,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobOutputConfigMonitoringOutputsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionModelBiasJobOutputConfigMonitoringOutputsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerModelBiasJobDefinitionModelBiasJobOutputConfigMonitoringOutputsList
 ```
@@ -7048,7 +7048,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobOutputConfigMonitoringOutputsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionModelBiasJobOutputConfigMonitoringOutputsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerModelBiasJobDefinitionModelBiasJobOutputConfigMonitoringOutputsOutputReference
 ```
@@ -7350,7 +7350,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobOutputConfigMonitoringOutputsS3OutputOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionModelBiasJobOutputConfigMonitoringOutputsS3OutputOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerModelBiasJobDefinitionModelBiasJobOutputConfigMonitoringOutputsS3OutputOutputReference
 ```
@@ -7672,7 +7672,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionModelBiasJobOutputConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionModelBiasJobOutputConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerModelBiasJobDefinitionModelBiasJobOutputConfigOutputReference
 ```
@@ -7985,7 +7985,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionNetworkConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionNetworkConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerModelBiasJobDefinitionNetworkConfigOutputReference
 ```
@@ -8334,7 +8334,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionNetworkConfigVpcConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionNetworkConfigVpcConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerModelBiasJobDefinitionNetworkConfigVpcConfigOutputReference
 ```
@@ -8641,7 +8641,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionStoppingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionStoppingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerModelBiasJobDefinitionStoppingConditionOutputReference
 ```
@@ -8919,7 +8919,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerModelBiasJobDefinitionTagsList
 ```
@@ -9079,7 +9079,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelBiasJobDefinition.SagemakerModelBiasJobDefinitionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelbiasjobdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelbiasjobdefinition"
 
 sagemakermodelbiasjobdefinition.NewSagemakerModelBiasJobDefinitionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerModelBiasJobDefinitionTagsOutputReference
 ```

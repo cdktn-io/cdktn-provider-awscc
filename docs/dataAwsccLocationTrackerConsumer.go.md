@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLocationTrackerConsumer.DataAwsccLocationTrackerConsumer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationtrackerconsumer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationtrackerconsumer"
 
 dataawscclocationtrackerconsumer.NewDataAwsccLocationTrackerConsumer(scope Construct, id *string, config DataAwsccLocationTrackerConsumerConfig) DataAwsccLocationTrackerConsumer
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLocationTrackerConsumer.DataAwsccLocationTrackerConsumer.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationtrackerconsumer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationtrackerconsumer"
 
 dataawscclocationtrackerconsumer.DataAwsccLocationTrackerConsumer_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLocationTrackerConsumer.DataAwsccLocationTrackerConsumer.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationtrackerconsumer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationtrackerconsumer"
 
 dataawscclocationtrackerconsumer.DataAwsccLocationTrackerConsumer_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclocationtrackerconsumer.DataAwsccLocationTrackerConsumer_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLocationTrackerConsumer.DataAwsccLocationTrackerConsumer.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationtrackerconsumer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationtrackerconsumer"
 
 dataawscclocationtrackerconsumer.DataAwsccLocationTrackerConsumer_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclocationtrackerconsumer.DataAwsccLocationTrackerConsumer_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLocationTrackerConsumer.DataAwsccLocationTrackerConsumer.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationtrackerconsumer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationtrackerconsumer"
 
 dataawscclocationtrackerconsumer.DataAwsccLocationTrackerConsumer_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -644,7 +644,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLocationTrackerConsumer.DataAwsccLocationTrackerConsumerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationtrackerconsumer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationtrackerconsumer"
 
 &dataawscclocationtrackerconsumer.DataAwsccLocationTrackerConsumerConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueCustomEntityType.DataAwsccGlueCustomEntityType.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluecustomentitytype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluecustomentitytype"
 
 dataawsccgluecustomentitytype.NewDataAwsccGlueCustomEntityType(scope Construct, id *string, config DataAwsccGlueCustomEntityTypeConfig) DataAwsccGlueCustomEntityType
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGlueCustomEntityType.DataAwsccGlueCustomEntityType.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluecustomentitytype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluecustomentitytype"
 
 dataawsccgluecustomentitytype.DataAwsccGlueCustomEntityType_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGlueCustomEntityType.DataAwsccGlueCustomEntityType.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluecustomentitytype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluecustomentitytype"
 
 dataawsccgluecustomentitytype.DataAwsccGlueCustomEntityType_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccgluecustomentitytype.DataAwsccGlueCustomEntityType_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGlueCustomEntityType.DataAwsccGlueCustomEntityType.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluecustomentitytype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluecustomentitytype"
 
 dataawsccgluecustomentitytype.DataAwsccGlueCustomEntityType_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccgluecustomentitytype.DataAwsccGlueCustomEntityType_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGlueCustomEntityType.DataAwsccGlueCustomEntityType.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluecustomentitytype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluecustomentitytype"
 
 dataawsccgluecustomentitytype.DataAwsccGlueCustomEntityType_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueCustomEntityType.DataAwsccGlueCustomEntityTypeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluecustomentitytype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluecustomentitytype"
 
 &dataawsccgluecustomentitytype.DataAwsccGlueCustomEntityTypeConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.curReportDefinition.CurReportDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/curreportdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cur/v3/curreportdefinition"
 
 curreportdefinition.NewCurReportDefinition(scope Construct, id *string, config CurReportDefinitionConfig) CurReportDefinition
 ```
@@ -476,7 +476,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.curReportDefinition.CurReportDefinition.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/curreportdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cur/v3/curreportdefinition"
 
 curreportdefinition.CurReportDefinition_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.curReportDefinition.CurReportDefinition.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/curreportdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cur/v3/curreportdefinition"
 
 curreportdefinition.CurReportDefinition_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ curreportdefinition.CurReportDefinition_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.curReportDefinition.CurReportDefinition.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/curreportdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cur/v3/curreportdefinition"
 
 curreportdefinition.CurReportDefinition_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ curreportdefinition.CurReportDefinition_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.curReportDefinition.CurReportDefinition.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/curreportdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cur/v3/curreportdefinition"
 
 curreportdefinition.CurReportDefinition_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1062,7 +1062,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.curReportDefinition.CurReportDefinitionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/curreportdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cur/v3/curreportdefinition"
 
 &curreportdefinition.CurReportDefinitionConfig {
 	Connection: interface{},
@@ -1376,7 +1376,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.curReportDefinition.CurReportDefinitionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/curreportdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cur/v3/curreportdefinition"
 
 &curreportdefinition.CurReportDefinitionTags {
 	Key: *string,
@@ -1424,7 +1424,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.curReportDefinition.CurReportDefinitionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/curreportdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cur/v3/curreportdefinition"
 
 curreportdefinition.NewCurReportDefinitionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CurReportDefinitionTagsList
 ```
@@ -1584,7 +1584,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.curReportDefinition.CurReportDefinitionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/curreportdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cur/v3/curreportdefinition"
 
 curreportdefinition.NewCurReportDefinitionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CurReportDefinitionTagsOutputReference
 ```

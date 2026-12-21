@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCurReportDefinition.DataAwsccCurReportDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccurreportdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cur/v3/dataawscccurreportdefinition"
 
 dataawscccurreportdefinition.NewDataAwsccCurReportDefinition(scope Construct, id *string, config DataAwsccCurReportDefinitionConfig) DataAwsccCurReportDefinition
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCurReportDefinition.DataAwsccCurReportDefinition.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccurreportdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cur/v3/dataawscccurreportdefinition"
 
 dataawscccurreportdefinition.DataAwsccCurReportDefinition_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCurReportDefinition.DataAwsccCurReportDefinition.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccurreportdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cur/v3/dataawscccurreportdefinition"
 
 dataawscccurreportdefinition.DataAwsccCurReportDefinition_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccurreportdefinition.DataAwsccCurReportDefinition_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCurReportDefinition.DataAwsccCurReportDefinition.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccurreportdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cur/v3/dataawscccurreportdefinition"
 
 dataawscccurreportdefinition.DataAwsccCurReportDefinition_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccurreportdefinition.DataAwsccCurReportDefinition_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCurReportDefinition.DataAwsccCurReportDefinition.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccurreportdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cur/v3/dataawscccurreportdefinition"
 
 dataawscccurreportdefinition.DataAwsccCurReportDefinition_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -765,7 +765,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCurReportDefinition.DataAwsccCurReportDefinitionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccurreportdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cur/v3/dataawscccurreportdefinition"
 
 &dataawscccurreportdefinition.DataAwsccCurReportDefinitionConfig {
 	Connection: interface{},
@@ -886,7 +886,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCurReportDefinition.DataAwsccCurReportDefinitionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccurreportdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cur/v3/dataawscccurreportdefinition"
 
 &dataawscccurreportdefinition.DataAwsccCurReportDefinitionTags {
 
@@ -901,7 +901,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccurreportd
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCurReportDefinition.DataAwsccCurReportDefinitionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccurreportdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cur/v3/dataawscccurreportdefinition"
 
 dataawscccurreportdefinition.NewDataAwsccCurReportDefinitionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCurReportDefinitionTagsList
 ```
@@ -1050,7 +1050,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCurReportDefinition.DataAwsccCurReportDefinitionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccurreportdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cur/v3/dataawscccurreportdefinition"
 
 dataawscccurreportdefinition.NewDataAwsccCurReportDefinitionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCurReportDefinitionTagsOutputReference
 ```

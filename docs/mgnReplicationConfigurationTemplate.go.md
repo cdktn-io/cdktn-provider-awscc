@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnReplicationConfigurationTemplate.MgnReplicationConfigurationTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnreplicationconfigurationtemplate"
 
 mgnreplicationconfigurationtemplate.NewMgnReplicationConfigurationTemplate(scope Construct, id *string, config MgnReplicationConfigurationTemplateConfig) MgnReplicationConfigurationTemplate
 ```
@@ -483,7 +483,7 @@ func ResetUseFipsEndpoint()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mgnReplicationConfigurationTemplate.MgnReplicationConfigurationTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnreplicationconfigurationtemplate"
 
 mgnreplicationconfigurationtemplate.MgnReplicationConfigurationTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mgnReplicationConfigurationTemplate.MgnReplicationConfigurationTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnreplicationconfigurationtemplate"
 
 mgnreplicationconfigurationtemplate.MgnReplicationConfigurationTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ mgnreplicationconfigurationtemplate.MgnReplicationConfigurationTemplate_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mgnReplicationConfigurationTemplate.MgnReplicationConfigurationTemplate.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnreplicationconfigurationtemplate"
 
 mgnreplicationconfigurationtemplate.MgnReplicationConfigurationTemplate_IsTerraformResource(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ mgnreplicationconfigurationtemplate.MgnReplicationConfigurationTemplate_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mgnReplicationConfigurationTemplate.MgnReplicationConfigurationTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnreplicationconfigurationtemplate"
 
 mgnreplicationconfigurationtemplate.MgnReplicationConfigurationTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1157,7 +1157,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mgnReplicationConfigurationTemplate.MgnReplicationConfigurationTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnreplicationconfigurationtemplate"
 
 &mgnreplicationconfigurationtemplate.MgnReplicationConfigurationTemplateConfig {
 	Connection: interface{},
@@ -1515,7 +1515,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mgnReplicationConfigurationTemplate.MgnReplicationConfigurationTemplateTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnreplicationconfigurationtemplate"
 
 &mgnreplicationconfigurationtemplate.MgnReplicationConfigurationTemplateTags {
 	Key: *string,
@@ -1567,7 +1567,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnReplicationConfigurationTemplate.MgnReplicationConfigurationTemplateTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnreplicationconfigurationtemplate"
 
 mgnreplicationconfigurationtemplate.NewMgnReplicationConfigurationTemplateTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MgnReplicationConfigurationTemplateTagsList
 ```
@@ -1727,7 +1727,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnReplicationConfigurationTemplate.MgnReplicationConfigurationTemplateTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnreplicationconfigurationtemplate"
 
 mgnreplicationconfigurationtemplate.NewMgnReplicationConfigurationTemplateTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MgnReplicationConfigurationTemplateTagsOutputReference
 ```

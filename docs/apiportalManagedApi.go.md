@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApi.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalmanagedapi"
 
 apiportalmanagedapi.NewApiportalManagedApi(scope Construct, id *string, config ApiportalManagedApiConfig) ApiportalManagedApi
 ```
@@ -468,7 +468,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApi.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalmanagedapi"
 
 apiportalmanagedapi.ApiportalManagedApi_IsConstruct(x interface{}) *bool
 ```
@@ -500,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApi.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalmanagedapi"
 
 apiportalmanagedapi.ApiportalManagedApi_IsTerraformElement(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ apiportalmanagedapi.ApiportalManagedApi_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApi.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalmanagedapi"
 
 apiportalmanagedapi.ApiportalManagedApi_IsTerraformResource(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ apiportalmanagedapi.ApiportalManagedApi_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApi.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalmanagedapi"
 
 apiportalmanagedapi.ApiportalManagedApi_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -856,7 +856,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApiApiSignature.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalmanagedapi"
 
 &apiportalmanagedapi.ApiportalManagedApiApiSignature {
 	Hostname: *string,
@@ -954,7 +954,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApiConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalmanagedapi"
 
 &apiportalmanagedapi.ApiportalManagedApiConfig {
 	Connection: interface{},
@@ -964,7 +964,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalmanagedapi
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	ApiSignature: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apiportalManagedApi.ApiportalManagedApiApiSignature,
+	ApiSignature: github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3.apiportalManagedApi.ApiportalManagedApiApiSignature,
 	Tags: interface{},
 }
 ```
@@ -1088,7 +1088,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApiTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalmanagedapi"
 
 &apiportalmanagedapi.ApiportalManagedApiTags {
 	Key: *string,
@@ -1136,7 +1136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApiApiSignatureOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalmanagedapi"
 
 apiportalmanagedapi.NewApiportalManagedApiApiSignatureOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApiportalManagedApiApiSignatureOutputReference
 ```
@@ -1495,7 +1495,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApiTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalmanagedapi"
 
 apiportalmanagedapi.NewApiportalManagedApiTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApiportalManagedApiTagsList
 ```
@@ -1655,7 +1655,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApiTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalmanagedapi"
 
 apiportalmanagedapi.NewApiportalManagedApiTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApiportalManagedApiTagsOutputReference
 ```

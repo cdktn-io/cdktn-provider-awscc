@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayAuthorizer.ApigatewayAuthorizer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayauthorizer"
 
 apigatewayauthorizer.NewApigatewayAuthorizer(scope Construct, id *string, config ApigatewayAuthorizerConfig) ApigatewayAuthorizer
 ```
@@ -504,7 +504,7 @@ func ResetProviderArNs()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apigatewayAuthorizer.ApigatewayAuthorizer.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayauthorizer"
 
 apigatewayauthorizer.ApigatewayAuthorizer_IsConstruct(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apigatewayAuthorizer.ApigatewayAuthorizer.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayauthorizer"
 
 apigatewayauthorizer.ApigatewayAuthorizer_IsTerraformElement(x interface{}) *bool
 ```
@@ -550,7 +550,7 @@ apigatewayauthorizer.ApigatewayAuthorizer_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apigatewayAuthorizer.ApigatewayAuthorizer.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayauthorizer"
 
 apigatewayauthorizer.ApigatewayAuthorizer_IsTerraformResource(x interface{}) *bool
 ```
@@ -564,7 +564,7 @@ apigatewayauthorizer.ApigatewayAuthorizer_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apigatewayAuthorizer.ApigatewayAuthorizer.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayauthorizer"
 
 apigatewayauthorizer.ApigatewayAuthorizer_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1057,7 +1057,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayAuthorizer.ApigatewayAuthorizerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayauthorizer"
 
 &apigatewayauthorizer.ApigatewayAuthorizerConfig {
 	Connection: interface{},
@@ -1076,7 +1076,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayauthorize
 	AuthType: *string,
 	IdentitySource: *string,
 	IdentityValidationExpression: *string,
-	JwtConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apigatewayAuthorizer.ApigatewayAuthorizerJwtConfiguration,
+	JwtConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3.apigatewayAuthorizer.ApigatewayAuthorizerJwtConfiguration,
 	ProviderArNs: *[]*string,
 }
 ```
@@ -1313,7 +1313,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayAuthorizer.ApigatewayAuthorizerJwtConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayauthorizer"
 
 &apigatewayauthorizer.ApigatewayAuthorizerJwtConfiguration {
 	DefaultAlgorithms: *[]*string,
@@ -1363,7 +1363,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayAuthorizer.ApigatewayAuthorizerJwtConfigurationIssuers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayauthorizer"
 
 &apigatewayauthorizer.ApigatewayAuthorizerJwtConfigurationIssuers {
 	AdditionalClaims: interface{},
@@ -1429,7 +1429,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayAuthorizer.ApigatewayAuthorizerJwtConfigurationIssuersAdditionalClaims.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayauthorizer"
 
 &apigatewayauthorizer.ApigatewayAuthorizerJwtConfigurationIssuersAdditionalClaims {
 	ClaimName: *string,
@@ -1513,7 +1513,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayAuthorizer.ApigatewayAuthorizerJwtConfigurationIssuersAdditionalClaimsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayauthorizer"
 
 apigatewayauthorizer.NewApigatewayAuthorizerJwtConfigurationIssuersAdditionalClaimsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApigatewayAuthorizerJwtConfigurationIssuersAdditionalClaimsList
 ```
@@ -1673,7 +1673,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayAuthorizer.ApigatewayAuthorizerJwtConfigurationIssuersAdditionalClaimsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayauthorizer"
 
 apigatewayauthorizer.NewApigatewayAuthorizerJwtConfigurationIssuersAdditionalClaimsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApigatewayAuthorizerJwtConfigurationIssuersAdditionalClaimsOutputReference
 ```
@@ -2056,7 +2056,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayAuthorizer.ApigatewayAuthorizerJwtConfigurationIssuersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayauthorizer"
 
 apigatewayauthorizer.NewApigatewayAuthorizerJwtConfigurationIssuersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApigatewayAuthorizerJwtConfigurationIssuersList
 ```
@@ -2216,7 +2216,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayAuthorizer.ApigatewayAuthorizerJwtConfigurationIssuersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayauthorizer"
 
 apigatewayauthorizer.NewApigatewayAuthorizerJwtConfigurationIssuersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApigatewayAuthorizerJwtConfigurationIssuersOutputReference
 ```
@@ -2583,7 +2583,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayAuthorizer.ApigatewayAuthorizerJwtConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayauthorizer"
 
 apigatewayauthorizer.NewApigatewayAuthorizerJwtConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApigatewayAuthorizerJwtConfigurationOutputReference
 ```

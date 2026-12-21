@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2SubnetCidrReservation.DataAwsccEc2SubnetCidrReservation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2subnetcidrreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2subnetcidrreservation"
 
 dataawsccec2subnetcidrreservation.NewDataAwsccEc2SubnetCidrReservation(scope Construct, id *string, config DataAwsccEc2SubnetCidrReservationConfig) DataAwsccEc2SubnetCidrReservation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2SubnetCidrReservation.DataAwsccEc2SubnetCidrReservation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2subnetcidrreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2subnetcidrreservation"
 
 dataawsccec2subnetcidrreservation.DataAwsccEc2SubnetCidrReservation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2SubnetCidrReservation.DataAwsccEc2SubnetCidrReservation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2subnetcidrreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2subnetcidrreservation"
 
 dataawsccec2subnetcidrreservation.DataAwsccEc2SubnetCidrReservation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2subnetcidrreservation.DataAwsccEc2SubnetCidrReservation_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2SubnetCidrReservation.DataAwsccEc2SubnetCidrReservation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2subnetcidrreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2subnetcidrreservation"
 
 dataawsccec2subnetcidrreservation.DataAwsccEc2SubnetCidrReservation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2subnetcidrreservation.DataAwsccEc2SubnetCidrReservation_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2SubnetCidrReservation.DataAwsccEc2SubnetCidrReservation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2subnetcidrreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2subnetcidrreservation"
 
 dataawsccec2subnetcidrreservation.DataAwsccEc2SubnetCidrReservation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2SubnetCidrReservation.DataAwsccEc2SubnetCidrReservationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2subnetcidrreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2subnetcidrreservation"
 
 &dataawsccec2subnetcidrreservation.DataAwsccEc2SubnetCidrReservationConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2SubnetCidrReservation.DataAwsccEc2SubnetCidrReservationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2subnetcidrreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2subnetcidrreservation"
 
 &dataawsccec2subnetcidrreservation.DataAwsccEc2SubnetCidrReservationTags {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2subnetc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2SubnetCidrReservation.DataAwsccEc2SubnetCidrReservationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2subnetcidrreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2subnetcidrreservation"
 
 dataawsccec2subnetcidrreservation.NewDataAwsccEc2SubnetCidrReservationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2SubnetCidrReservationTagsList
 ```
@@ -995,7 +995,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2SubnetCidrReservation.DataAwsccEc2SubnetCidrReservationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2subnetcidrreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2subnetcidrreservation"
 
 dataawsccec2subnetcidrreservation.NewDataAwsccEc2SubnetCidrReservationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2SubnetCidrReservationTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesDedicatedIpPool.DataAwsccSesDedicatedIpPool.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesdedicatedippool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesdedicatedippool"
 
 dataawsccsesdedicatedippool.NewDataAwsccSesDedicatedIpPool(scope Construct, id *string, config DataAwsccSesDedicatedIpPoolConfig) DataAwsccSesDedicatedIpPool
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSesDedicatedIpPool.DataAwsccSesDedicatedIpPool.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesdedicatedippool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesdedicatedippool"
 
 dataawsccsesdedicatedippool.DataAwsccSesDedicatedIpPool_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSesDedicatedIpPool.DataAwsccSesDedicatedIpPool.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesdedicatedippool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesdedicatedippool"
 
 dataawsccsesdedicatedippool.DataAwsccSesDedicatedIpPool_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsesdedicatedippool.DataAwsccSesDedicatedIpPool_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSesDedicatedIpPool.DataAwsccSesDedicatedIpPool.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesdedicatedippool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesdedicatedippool"
 
 dataawsccsesdedicatedippool.DataAwsccSesDedicatedIpPool_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsesdedicatedippool.DataAwsccSesDedicatedIpPool_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSesDedicatedIpPool.DataAwsccSesDedicatedIpPool.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesdedicatedippool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesdedicatedippool"
 
 dataawsccsesdedicatedippool.DataAwsccSesDedicatedIpPool_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesDedicatedIpPool.DataAwsccSesDedicatedIpPoolConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesdedicatedippool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesdedicatedippool"
 
 &dataawsccsesdedicatedippool.DataAwsccSesDedicatedIpPoolConfig {
 	Connection: interface{},
@@ -776,7 +776,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesDedicatedIpPool.DataAwsccSesDedicatedIpPoolTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesdedicatedippool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesdedicatedippool"
 
 &dataawsccsesdedicatedippool.DataAwsccSesDedicatedIpPoolTags {
 
@@ -791,7 +791,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesdedicat
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesDedicatedIpPool.DataAwsccSesDedicatedIpPoolTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesdedicatedippool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesdedicatedippool"
 
 dataawsccsesdedicatedippool.NewDataAwsccSesDedicatedIpPoolTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSesDedicatedIpPoolTagsList
 ```
@@ -940,7 +940,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesDedicatedIpPool.DataAwsccSesDedicatedIpPoolTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesdedicatedippool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesdedicatedippool"
 
 dataawsccsesdedicatedippool.NewDataAwsccSesDedicatedIpPoolTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSesDedicatedIpPoolTagsOutputReference
 ```

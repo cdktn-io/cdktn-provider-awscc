@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53KeySigningKeys.DataAwsccRoute53KeySigningKeys.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53keysigningkeys"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53keysigningkeys"
 
 dataawsccroute53keysigningkeys.NewDataAwsccRoute53KeySigningKeys(scope Construct, id *string, config DataAwsccRoute53KeySigningKeysConfig) DataAwsccRoute53KeySigningKeys
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53KeySigningKeys.DataAwsccRoute53KeySigningKeys.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53keysigningkeys"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53keysigningkeys"
 
 dataawsccroute53keysigningkeys.DataAwsccRoute53KeySigningKeys_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53KeySigningKeys.DataAwsccRoute53KeySigningKeys.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53keysigningkeys"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53keysigningkeys"
 
 dataawsccroute53keysigningkeys.DataAwsccRoute53KeySigningKeys_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53keysigningkeys.DataAwsccRoute53KeySigningKeys_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53KeySigningKeys.DataAwsccRoute53KeySigningKeys.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53keysigningkeys"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53keysigningkeys"
 
 dataawsccroute53keysigningkeys.DataAwsccRoute53KeySigningKeys_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53keysigningkeys.DataAwsccRoute53KeySigningKeys_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53KeySigningKeys.DataAwsccRoute53KeySigningKeys.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53keysigningkeys"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53keysigningkeys"
 
 dataawsccroute53keysigningkeys.DataAwsccRoute53KeySigningKeys_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53KeySigningKeys.DataAwsccRoute53KeySigningKeysConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53keysigningkeys"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53keysigningkeys"
 
 &dataawsccroute53keysigningkeys.DataAwsccRoute53KeySigningKeysConfig {
 	Connection: interface{},

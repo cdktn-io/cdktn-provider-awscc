@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 dataawsccappintegrationsapplication.NewDataAwsccAppintegrationsApplication(scope Construct, id *string, config DataAwsccAppintegrationsApplicationConfig) DataAwsccAppintegrationsApplication
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplication.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 dataawsccappintegrationsapplication.DataAwsccAppintegrationsApplication_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplication.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 dataawsccappintegrationsapplication.DataAwsccAppintegrationsApplication_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccappintegrationsapplication.DataAwsccAppintegrationsApplication_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplication.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 dataawsccappintegrationsapplication.DataAwsccAppintegrationsApplication_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccappintegrationsapplication.DataAwsccAppintegrationsApplication_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplication.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 dataawsccappintegrationsapplication.DataAwsccAppintegrationsApplication_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -798,7 +798,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplicationApplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 &dataawsccappintegrationsapplication.DataAwsccAppintegrationsApplicationApplicationConfig {
 
@@ -811,7 +811,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegra
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplicationApplicationConfigContactHandling.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 &dataawsccappintegrationsapplication.DataAwsccAppintegrationsApplicationApplicationConfigContactHandling {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegra
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplicationApplicationSourceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 &dataawsccappintegrationsapplication.DataAwsccAppintegrationsApplicationApplicationSourceConfig {
 
@@ -837,7 +837,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegra
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplicationApplicationSourceConfigExternalUrlConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 &dataawsccappintegrationsapplication.DataAwsccAppintegrationsApplicationApplicationSourceConfigExternalUrlConfig {
 
@@ -850,7 +850,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegra
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplicationAuthConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 &dataawsccappintegrationsapplication.DataAwsccAppintegrationsApplicationAuthConfig {
 
@@ -863,7 +863,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegra
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 &dataawsccappintegrationsapplication.DataAwsccAppintegrationsApplicationConfig {
 	Connection: interface{},
@@ -984,7 +984,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplicationIframeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 &dataawsccappintegrationsapplication.DataAwsccAppintegrationsApplicationIframeConfig {
 
@@ -997,7 +997,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegra
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplicationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 &dataawsccappintegrationsapplication.DataAwsccAppintegrationsApplicationTags {
 
@@ -1012,7 +1012,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegra
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplicationApplicationConfigContactHandlingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 dataawsccappintegrationsapplication.NewDataAwsccAppintegrationsApplicationApplicationConfigContactHandlingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAppintegrationsApplicationApplicationConfigContactHandlingOutputReference
 ```
@@ -1272,7 +1272,7 @@ func InternalValue() DataAwsccAppintegrationsApplicationApplicationConfigContact
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplicationApplicationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 dataawsccappintegrationsapplication.NewDataAwsccAppintegrationsApplicationApplicationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAppintegrationsApplicationApplicationConfigOutputReference
 ```
@@ -1532,7 +1532,7 @@ func InternalValue() DataAwsccAppintegrationsApplicationApplicationConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplicationApplicationSourceConfigExternalUrlConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 dataawsccappintegrationsapplication.NewDataAwsccAppintegrationsApplicationApplicationSourceConfigExternalUrlConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAppintegrationsApplicationApplicationSourceConfigExternalUrlConfigOutputReference
 ```
@@ -1803,7 +1803,7 @@ func InternalValue() DataAwsccAppintegrationsApplicationApplicationSourceConfigE
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplicationApplicationSourceConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 dataawsccappintegrationsapplication.NewDataAwsccAppintegrationsApplicationApplicationSourceConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAppintegrationsApplicationApplicationSourceConfigOutputReference
 ```
@@ -2063,7 +2063,7 @@ func InternalValue() DataAwsccAppintegrationsApplicationApplicationSourceConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplicationAuthConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 dataawsccappintegrationsapplication.NewDataAwsccAppintegrationsApplicationAuthConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAppintegrationsApplicationAuthConfigOutputReference
 ```
@@ -2345,7 +2345,7 @@ func InternalValue() DataAwsccAppintegrationsApplicationAuthConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplicationIframeConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 dataawsccappintegrationsapplication.NewDataAwsccAppintegrationsApplicationIframeConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAppintegrationsApplicationIframeConfigOutputReference
 ```
@@ -2616,7 +2616,7 @@ func InternalValue() DataAwsccAppintegrationsApplicationIframeConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplicationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 dataawsccappintegrationsapplication.NewDataAwsccAppintegrationsApplicationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAppintegrationsApplicationTagsList
 ```
@@ -2765,7 +2765,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppintegrationsApplication.DataAwsccAppintegrationsApplicationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappintegrationsapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/dataawsccappintegrationsapplication"
 
 dataawsccappintegrationsapplication.NewDataAwsccAppintegrationsApplicationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAppintegrationsApplicationTagsOutputReference
 ```

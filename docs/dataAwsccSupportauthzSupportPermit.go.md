@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermit.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermit"
 
 dataawsccsupportauthzsupportpermit.NewDataAwsccSupportauthzSupportPermit(scope Construct, id *string, config DataAwsccSupportauthzSupportPermitConfig) DataAwsccSupportauthzSupportPermit
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermit.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermit"
 
 dataawsccsupportauthzsupportpermit.DataAwsccSupportauthzSupportPermit_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermit.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermit"
 
 dataawsccsupportauthzsupportpermit.DataAwsccSupportauthzSupportPermit_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsupportauthzsupportpermit.DataAwsccSupportauthzSupportPermit_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermit.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermit"
 
 dataawsccsupportauthzsupportpermit.DataAwsccSupportauthzSupportPermit_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsupportauthzsupportpermit.DataAwsccSupportauthzSupportPermit_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermit.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermit"
 
 dataawsccsupportauthzsupportpermit.DataAwsccSupportauthzSupportPermit_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermit"
 
 &dataawsccsupportauthzsupportpermit.DataAwsccSupportauthzSupportPermitConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitPermit.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermit"
 
 &dataawsccsupportauthzsupportpermit.DataAwsccSupportauthzSupportPermitPermit {
 
@@ -866,7 +866,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportaut
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitPermitActions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermit"
 
 &dataawsccsupportauthzsupportpermit.DataAwsccSupportauthzSupportPermitPermitActions {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportaut
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitPermitConditions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermit"
 
 &dataawsccsupportauthzsupportpermit.DataAwsccSupportauthzSupportPermitPermitConditions {
 
@@ -892,7 +892,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportaut
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitPermitResources.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermit"
 
 &dataawsccsupportauthzsupportpermit.DataAwsccSupportauthzSupportPermitPermitResources {
 
@@ -905,7 +905,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportaut
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitSigningKeyInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermit"
 
 &dataawsccsupportauthzsupportpermit.DataAwsccSupportauthzSupportPermitSigningKeyInfo {
 
@@ -918,7 +918,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportaut
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermit"
 
 &dataawsccsupportauthzsupportpermit.DataAwsccSupportauthzSupportPermitTags {
 
@@ -933,7 +933,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportaut
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitPermitActionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermit"
 
 dataawsccsupportauthzsupportpermit.NewDataAwsccSupportauthzSupportPermitPermitActionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSupportauthzSupportPermitPermitActionsOutputReference
 ```
@@ -1204,7 +1204,7 @@ func InternalValue() DataAwsccSupportauthzSupportPermitPermitActions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitPermitConditionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermit"
 
 dataawsccsupportauthzsupportpermit.NewDataAwsccSupportauthzSupportPermitPermitConditionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSupportauthzSupportPermitPermitConditionsList
 ```
@@ -1353,7 +1353,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitPermitConditionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermit"
 
 dataawsccsupportauthzsupportpermit.NewDataAwsccSupportauthzSupportPermitPermitConditionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSupportauthzSupportPermitPermitConditionsOutputReference
 ```
@@ -1642,7 +1642,7 @@ func InternalValue() DataAwsccSupportauthzSupportPermitPermitConditions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitPermitOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermit"
 
 dataawsccsupportauthzsupportpermit.NewDataAwsccSupportauthzSupportPermitPermitOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSupportauthzSupportPermitPermitOutputReference
 ```
@@ -1924,7 +1924,7 @@ func InternalValue() DataAwsccSupportauthzSupportPermitPermit
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitPermitResourcesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermit"
 
 dataawsccsupportauthzsupportpermit.NewDataAwsccSupportauthzSupportPermitPermitResourcesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSupportauthzSupportPermitPermitResourcesOutputReference
 ```
@@ -2195,7 +2195,7 @@ func InternalValue() DataAwsccSupportauthzSupportPermitPermitResources
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitSigningKeyInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermit"
 
 dataawsccsupportauthzsupportpermit.NewDataAwsccSupportauthzSupportPermitSigningKeyInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSupportauthzSupportPermitSigningKeyInfoOutputReference
 ```
@@ -2455,7 +2455,7 @@ func InternalValue() DataAwsccSupportauthzSupportPermitSigningKeyInfo
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermit"
 
 dataawsccsupportauthzsupportpermit.NewDataAwsccSupportauthzSupportPermitTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSupportauthzSupportPermitTagsList
 ```
@@ -2604,7 +2604,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermit"
 
 dataawsccsupportauthzsupportpermit.NewDataAwsccSupportauthzSupportPermitTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSupportauthzSupportPermitTagsOutputReference
 ```

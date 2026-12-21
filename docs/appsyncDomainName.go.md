@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncDomainName.AppsyncDomainName.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncdomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncdomainname"
 
 appsyncdomainname.NewAppsyncDomainName(scope Construct, id *string, config AppsyncDomainNameConfig) AppsyncDomainName
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.appsyncDomainName.AppsyncDomainName.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncdomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncdomainname"
 
 appsyncdomainname.AppsyncDomainName_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.appsyncDomainName.AppsyncDomainName.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncdomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncdomainname"
 
 appsyncdomainname.AppsyncDomainName_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ appsyncdomainname.AppsyncDomainName_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.appsyncDomainName.AppsyncDomainName.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncdomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncdomainname"
 
 appsyncdomainname.AppsyncDomainName_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ appsyncdomainname.AppsyncDomainName_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.appsyncDomainName.AppsyncDomainName.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncdomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncdomainname"
 
 appsyncdomainname.AppsyncDomainName_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -883,7 +883,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appsyncDomainName.AppsyncDomainNameConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncdomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncdomainname"
 
 &appsyncdomainname.AppsyncDomainNameConfig {
 	Connection: interface{},
@@ -1043,7 +1043,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appsyncDomainName.AppsyncDomainNameTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncdomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncdomainname"
 
 &appsyncdomainname.AppsyncDomainNameTags {
 	Key: *string,
@@ -1099,7 +1099,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncDomainName.AppsyncDomainNameTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncdomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncdomainname"
 
 appsyncdomainname.NewAppsyncDomainNameTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AppsyncDomainNameTagsList
 ```
@@ -1259,7 +1259,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncDomainName.AppsyncDomainNameTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncdomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncdomainname"
 
 appsyncdomainname.NewAppsyncDomainNameTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AppsyncDomainNameTagsOutputReference
 ```

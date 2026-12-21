@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.paymentcryptographyAlias.PaymentcryptographyAlias.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographyalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographyalias"
 
 paymentcryptographyalias.NewPaymentcryptographyAlias(scope Construct, id *string, config PaymentcryptographyAliasConfig) PaymentcryptographyAlias
 ```
@@ -442,7 +442,7 @@ func ResetKeyArn()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.paymentcryptographyAlias.PaymentcryptographyAlias.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographyalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographyalias"
 
 paymentcryptographyalias.PaymentcryptographyAlias_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.paymentcryptographyAlias.PaymentcryptographyAlias.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographyalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographyalias"
 
 paymentcryptographyalias.PaymentcryptographyAlias_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ paymentcryptographyalias.PaymentcryptographyAlias_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.paymentcryptographyAlias.PaymentcryptographyAlias.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographyalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographyalias"
 
 paymentcryptographyalias.PaymentcryptographyAlias_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ paymentcryptographyalias.PaymentcryptographyAlias_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.paymentcryptographyAlias.PaymentcryptographyAlias.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographyalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographyalias"
 
 paymentcryptographyalias.PaymentcryptographyAlias_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -786,7 +786,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.paymentcryptographyAlias.PaymentcryptographyAliasConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/paymentcryptographyalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/paymentcryptography/v3/paymentcryptographyalias"
 
 &paymentcryptographyalias.PaymentcryptographyAliasConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDirectoryserviceSimpleAd.DataAwsccDirectoryserviceSimpleAd.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/dataawsccdirectoryservicesimplead"
 
 dataawsccdirectoryservicesimplead.NewDataAwsccDirectoryserviceSimpleAd(scope Construct, id *string, config DataAwsccDirectoryserviceSimpleAdConfig) DataAwsccDirectoryserviceSimpleAd
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDirectoryserviceSimpleAd.DataAwsccDirectoryserviceSimpleAd.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/dataawsccdirectoryservicesimplead"
 
 dataawsccdirectoryservicesimplead.DataAwsccDirectoryserviceSimpleAd_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDirectoryserviceSimpleAd.DataAwsccDirectoryserviceSimpleAd.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/dataawsccdirectoryservicesimplead"
 
 dataawsccdirectoryservicesimplead.DataAwsccDirectoryserviceSimpleAd_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdirectoryservicesimplead.DataAwsccDirectoryserviceSimpleAd_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDirectoryserviceSimpleAd.DataAwsccDirectoryserviceSimpleAd.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/dataawsccdirectoryservicesimplead"
 
 dataawsccdirectoryservicesimplead.DataAwsccDirectoryserviceSimpleAd_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdirectoryservicesimplead.DataAwsccDirectoryserviceSimpleAd_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDirectoryserviceSimpleAd.DataAwsccDirectoryserviceSimpleAd.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/dataawsccdirectoryservicesimplead"
 
 dataawsccdirectoryservicesimplead.DataAwsccDirectoryserviceSimpleAd_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDirectoryserviceSimpleAd.DataAwsccDirectoryserviceSimpleAdConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/dataawsccdirectoryservicesimplead"
 
 &dataawsccdirectoryservicesimplead.DataAwsccDirectoryserviceSimpleAdConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDirectoryserviceSimpleAd.DataAwsccDirectoryserviceSimpleAdTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/dataawsccdirectoryservicesimplead"
 
 &dataawsccdirectoryservicesimplead.DataAwsccDirectoryserviceSimpleAdTags {
 
@@ -888,7 +888,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectorys
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDirectoryserviceSimpleAd.DataAwsccDirectoryserviceSimpleAdVpcSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/dataawsccdirectoryservicesimplead"
 
 &dataawsccdirectoryservicesimplead.DataAwsccDirectoryserviceSimpleAdVpcSettings {
 
@@ -903,7 +903,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectorys
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDirectoryserviceSimpleAd.DataAwsccDirectoryserviceSimpleAdTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/dataawsccdirectoryservicesimplead"
 
 dataawsccdirectoryservicesimplead.NewDataAwsccDirectoryserviceSimpleAdTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDirectoryserviceSimpleAdTagsList
 ```
@@ -1052,7 +1052,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDirectoryserviceSimpleAd.DataAwsccDirectoryserviceSimpleAdTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/dataawsccdirectoryservicesimplead"
 
 dataawsccdirectoryservicesimplead.NewDataAwsccDirectoryserviceSimpleAdTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDirectoryserviceSimpleAdTagsOutputReference
 ```
@@ -1341,7 +1341,7 @@ func InternalValue() DataAwsccDirectoryserviceSimpleAdTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDirectoryserviceSimpleAd.DataAwsccDirectoryserviceSimpleAdVpcSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectoryservicesimplead"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directoryservice/v3/dataawsccdirectoryservicesimplead"
 
 dataawsccdirectoryservicesimplead.NewDataAwsccDirectoryserviceSimpleAdVpcSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccDirectoryserviceSimpleAdVpcSettingsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.logsDelivery.LogsDelivery.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsdelivery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsdelivery"
 
 logsdelivery.NewLogsDelivery(scope Construct, id *string, config LogsDeliveryConfig) LogsDelivery
 ```
@@ -483,7 +483,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.logsDelivery.LogsDelivery.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsdelivery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsdelivery"
 
 logsdelivery.LogsDelivery_IsConstruct(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.logsDelivery.LogsDelivery.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsdelivery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsdelivery"
 
 logsdelivery.LogsDelivery_IsTerraformElement(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ logsdelivery.LogsDelivery_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.logsDelivery.LogsDelivery.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsdelivery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsdelivery"
 
 logsdelivery.LogsDelivery_IsTerraformResource(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ logsdelivery.LogsDelivery_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.logsDelivery.LogsDelivery.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsdelivery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsdelivery"
 
 logsdelivery.LogsDelivery_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -970,7 +970,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.logsDelivery.LogsDeliveryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsdelivery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsdelivery"
 
 &logsdelivery.LogsDeliveryConfig {
 	Connection: interface{},
@@ -1188,7 +1188,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.logsDelivery.LogsDeliveryTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsdelivery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsdelivery"
 
 &logsdelivery.LogsDeliveryTags {
 	Key: *string,
@@ -1240,7 +1240,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.logsDelivery.LogsDeliveryTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsdelivery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsdelivery"
 
 logsdelivery.NewLogsDeliveryTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LogsDeliveryTagsList
 ```
@@ -1400,7 +1400,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.logsDelivery.LogsDeliveryTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsdelivery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsdelivery"
 
 logsdelivery.NewLogsDeliveryTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LogsDeliveryTagsOutputReference
 ```

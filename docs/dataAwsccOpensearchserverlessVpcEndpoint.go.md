@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessVpcEndpoint.DataAwsccOpensearchserverlessVpcEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlessvpcendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlessvpcendpoint"
 
 dataawsccopensearchserverlessvpcendpoint.NewDataAwsccOpensearchserverlessVpcEndpoint(scope Construct, id *string, config DataAwsccOpensearchserverlessVpcEndpointConfig) DataAwsccOpensearchserverlessVpcEndpoint
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessVpcEndpoint.DataAwsccOpensearchserverlessVpcEndpoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlessvpcendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlessvpcendpoint"
 
 dataawsccopensearchserverlessvpcendpoint.DataAwsccOpensearchserverlessVpcEndpoint_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessVpcEndpoint.DataAwsccOpensearchserverlessVpcEndpoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlessvpcendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlessvpcendpoint"
 
 dataawsccopensearchserverlessvpcendpoint.DataAwsccOpensearchserverlessVpcEndpoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccopensearchserverlessvpcendpoint.DataAwsccOpensearchserverlessVpcEndpoin
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessVpcEndpoint.DataAwsccOpensearchserverlessVpcEndpoint.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlessvpcendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlessvpcendpoint"
 
 dataawsccopensearchserverlessvpcendpoint.DataAwsccOpensearchserverlessVpcEndpoint_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccopensearchserverlessvpcendpoint.DataAwsccOpensearchserverlessVpcEndpoin
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessVpcEndpoint.DataAwsccOpensearchserverlessVpcEndpoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlessvpcendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlessvpcendpoint"
 
 dataawsccopensearchserverlessvpcendpoint.DataAwsccOpensearchserverlessVpcEndpoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessVpcEndpoint.DataAwsccOpensearchserverlessVpcEndpointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlessvpcendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlessvpcendpoint"
 
 &dataawsccopensearchserverlessvpcendpoint.DataAwsccOpensearchserverlessVpcEndpointConfig {
 	Connection: interface{},

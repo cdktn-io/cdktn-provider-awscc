@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicecatalogappregistryApplication.ServicecatalogappregistryApplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogappregistryapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/servicecatalogappregistryapplication"
 
 servicecatalogappregistryapplication.NewServicecatalogappregistryApplication(scope Construct, id *string, config ServicecatalogappregistryApplicationConfig) ServicecatalogappregistryApplication
 ```
@@ -449,7 +449,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.servicecatalogappregistryApplication.ServicecatalogappregistryApplication.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogappregistryapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/servicecatalogappregistryapplication"
 
 servicecatalogappregistryapplication.ServicecatalogappregistryApplication_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.servicecatalogappregistryApplication.ServicecatalogappregistryApplication.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogappregistryapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/servicecatalogappregistryapplication"
 
 servicecatalogappregistryapplication.ServicecatalogappregistryApplication_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ servicecatalogappregistryapplication.ServicecatalogappregistryApplication_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.servicecatalogappregistryApplication.ServicecatalogappregistryApplication.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogappregistryapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/servicecatalogappregistryapplication"
 
 servicecatalogappregistryapplication.ServicecatalogappregistryApplication_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ servicecatalogappregistryapplication.ServicecatalogappregistryApplication_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.servicecatalogappregistryApplication.ServicecatalogappregistryApplication.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogappregistryapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/servicecatalogappregistryapplication"
 
 servicecatalogappregistryapplication.ServicecatalogappregistryApplication_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -870,7 +870,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicecatalogappregistryApplication.ServicecatalogappregistryApplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogappregistryapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/servicecatalogappregistryapplication"
 
 &servicecatalogappregistryapplication.ServicecatalogappregistryApplicationConfig {
 	Connection: interface{},

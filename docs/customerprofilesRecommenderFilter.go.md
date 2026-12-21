@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesRecommenderFilter.CustomerprofilesRecommenderFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommenderfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommenderfilter"
 
 customerprofilesrecommenderfilter.NewCustomerprofilesRecommenderFilter(scope Construct, id *string, config CustomerprofilesRecommenderFilterConfig) CustomerprofilesRecommenderFilter
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.customerprofilesRecommenderFilter.CustomerprofilesRecommenderFilter.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommenderfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommenderfilter"
 
 customerprofilesrecommenderfilter.CustomerprofilesRecommenderFilter_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.customerprofilesRecommenderFilter.CustomerprofilesRecommenderFilter.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommenderfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommenderfilter"
 
 customerprofilesrecommenderfilter.CustomerprofilesRecommenderFilter_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ customerprofilesrecommenderfilter.CustomerprofilesRecommenderFilter_IsTerraformE
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.customerprofilesRecommenderFilter.CustomerprofilesRecommenderFilter.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommenderfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommenderfilter"
 
 customerprofilesrecommenderfilter.CustomerprofilesRecommenderFilter_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ customerprofilesrecommenderfilter.CustomerprofilesRecommenderFilter_IsTerraformR
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.customerprofilesRecommenderFilter.CustomerprofilesRecommenderFilter.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommenderfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommenderfilter"
 
 customerprofilesrecommenderfilter.CustomerprofilesRecommenderFilter_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -934,7 +934,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesRecommenderFilter.CustomerprofilesRecommenderFilterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommenderfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommenderfilter"
 
 &customerprofilesrecommenderfilter.CustomerprofilesRecommenderFilterConfig {
 	Connection: interface{},
@@ -1134,7 +1134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesRecommenderFilter.CustomerprofilesRecommenderFilterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommenderfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommenderfilter"
 
 &customerprofilesrecommenderfilter.CustomerprofilesRecommenderFilterTags {
 	Key: *string,
@@ -1182,7 +1182,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesRecommenderFilter.CustomerprofilesRecommenderFilterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommenderfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommenderfilter"
 
 customerprofilesrecommenderfilter.NewCustomerprofilesRecommenderFilterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CustomerprofilesRecommenderFilterTagsList
 ```
@@ -1342,7 +1342,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesRecommenderFilter.CustomerprofilesRecommenderFilterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilesrecommenderfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilesrecommenderfilter"
 
 customerprofilesrecommenderfilter.NewCustomerprofilesRecommenderFilterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CustomerprofilesRecommenderFilterTagsOutputReference
 ```

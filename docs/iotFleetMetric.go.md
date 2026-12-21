@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotFleetMetric.IotFleetMetric.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotfleetmetric"
 
 iotfleetmetric.NewIotFleetMetric(scope Construct, id *string, config IotFleetMetricConfig) IotFleetMetric
 ```
@@ -524,7 +524,7 @@ func ResetUnit()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotFleetMetric.IotFleetMetric.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotfleetmetric"
 
 iotfleetmetric.IotFleetMetric_IsConstruct(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotFleetMetric.IotFleetMetric.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotfleetmetric"
 
 iotfleetmetric.IotFleetMetric_IsTerraformElement(x interface{}) *bool
 ```
@@ -570,7 +570,7 @@ iotfleetmetric.IotFleetMetric_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotFleetMetric.IotFleetMetric.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotfleetmetric"
 
 iotfleetmetric.IotFleetMetric_IsTerraformResource(x interface{}) *bool
 ```
@@ -584,7 +584,7 @@ iotfleetmetric.IotFleetMetric_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotFleetMetric.IotFleetMetric.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotfleetmetric"
 
 iotfleetmetric.IotFleetMetric_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1088,7 +1088,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotFleetMetric.IotFleetMetricAggregationType.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotfleetmetric"
 
 &iotfleetmetric.IotFleetMetricAggregationType {
 	Name: *string,
@@ -1138,7 +1138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotFleetMetric.IotFleetMetricConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotfleetmetric"
 
 &iotfleetmetric.IotFleetMetricConfig {
 	Connection: interface{},
@@ -1150,7 +1150,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetmetric"
 	Provisioners: *[]interface{},
 	MetricName: *string,
 	AggregationField: *string,
-	AggregationType: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotFleetMetric.IotFleetMetricAggregationType,
+	AggregationType: github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3.iotFleetMetric.IotFleetMetricAggregationType,
 	Description: *string,
 	IndexName: *string,
 	Period: *f64,
@@ -1400,7 +1400,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotFleetMetric.IotFleetMetricTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotfleetmetric"
 
 &iotfleetmetric.IotFleetMetricTags {
 	Key: *string,
@@ -1452,7 +1452,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotFleetMetric.IotFleetMetricAggregationTypeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotfleetmetric"
 
 iotfleetmetric.NewIotFleetMetricAggregationTypeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotFleetMetricAggregationTypeOutputReference
 ```
@@ -1759,7 +1759,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotFleetMetric.IotFleetMetricTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotfleetmetric"
 
 iotfleetmetric.NewIotFleetMetricTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotFleetMetricTagsList
 ```
@@ -1919,7 +1919,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotFleetMetric.IotFleetMetricTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotfleetmetric"
 
 iotfleetmetric.NewIotFleetMetricTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotFleetMetricTagsOutputReference
 ```

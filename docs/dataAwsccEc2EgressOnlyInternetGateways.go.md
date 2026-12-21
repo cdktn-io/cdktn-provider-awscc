@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2EgressOnlyInternetGateways.DataAwsccEc2EgressOnlyInternetGateways.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2egressonlyinternetgateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2egressonlyinternetgateways"
 
 dataawsccec2egressonlyinternetgateways.NewDataAwsccEc2EgressOnlyInternetGateways(scope Construct, id *string, config DataAwsccEc2EgressOnlyInternetGatewaysConfig) DataAwsccEc2EgressOnlyInternetGateways
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2EgressOnlyInternetGateways.DataAwsccEc2EgressOnlyInternetGateways.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2egressonlyinternetgateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2egressonlyinternetgateways"
 
 dataawsccec2egressonlyinternetgateways.DataAwsccEc2EgressOnlyInternetGateways_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2EgressOnlyInternetGateways.DataAwsccEc2EgressOnlyInternetGateways.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2egressonlyinternetgateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2egressonlyinternetgateways"
 
 dataawsccec2egressonlyinternetgateways.DataAwsccEc2EgressOnlyInternetGateways_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2egressonlyinternetgateways.DataAwsccEc2EgressOnlyInternetGateways_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2EgressOnlyInternetGateways.DataAwsccEc2EgressOnlyInternetGateways.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2egressonlyinternetgateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2egressonlyinternetgateways"
 
 dataawsccec2egressonlyinternetgateways.DataAwsccEc2EgressOnlyInternetGateways_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2egressonlyinternetgateways.DataAwsccEc2EgressOnlyInternetGateways_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2EgressOnlyInternetGateways.DataAwsccEc2EgressOnlyInternetGateways.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2egressonlyinternetgateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2egressonlyinternetgateways"
 
 dataawsccec2egressonlyinternetgateways.DataAwsccEc2EgressOnlyInternetGateways_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2EgressOnlyInternetGateways.DataAwsccEc2EgressOnlyInternetGatewaysConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2egressonlyinternetgateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2egressonlyinternetgateways"
 
 &dataawsccec2egressonlyinternetgateways.DataAwsccEc2EgressOnlyInternetGatewaysConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3AccessGrantsLocation.S3AccessGrantsLocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3accessgrantslocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3accessgrantslocation"
 
 s3accessgrantslocation.NewS3AccessGrantsLocation(scope Construct, id *string, config S3AccessGrantsLocationConfig) S3AccessGrantsLocation
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.s3AccessGrantsLocation.S3AccessGrantsLocation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3accessgrantslocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3accessgrantslocation"
 
 s3accessgrantslocation.S3AccessGrantsLocation_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.s3AccessGrantsLocation.S3AccessGrantsLocation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3accessgrantslocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3accessgrantslocation"
 
 s3accessgrantslocation.S3AccessGrantsLocation_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ s3accessgrantslocation.S3AccessGrantsLocation_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.s3AccessGrantsLocation.S3AccessGrantsLocation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3accessgrantslocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3accessgrantslocation"
 
 s3accessgrantslocation.S3AccessGrantsLocation_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ s3accessgrantslocation.S3AccessGrantsLocation_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.s3AccessGrantsLocation.S3AccessGrantsLocation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3accessgrantslocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3accessgrantslocation"
 
 s3accessgrantslocation.S3AccessGrantsLocation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -843,7 +843,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3AccessGrantsLocation.S3AccessGrantsLocationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3accessgrantslocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3accessgrantslocation"
 
 &s3accessgrantslocation.S3AccessGrantsLocationConfig {
 	Connection: interface{},
@@ -991,7 +991,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3AccessGrantsLocation.S3AccessGrantsLocationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3accessgrantslocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3accessgrantslocation"
 
 &s3accessgrantslocation.S3AccessGrantsLocationTags {
 	Key: *string,
@@ -1039,7 +1039,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3AccessGrantsLocation.S3AccessGrantsLocationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3accessgrantslocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3accessgrantslocation"
 
 s3accessgrantslocation.NewS3AccessGrantsLocationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3AccessGrantsLocationTagsList
 ```
@@ -1199,7 +1199,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3AccessGrantsLocation.S3AccessGrantsLocationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3accessgrantslocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3accessgrantslocation"
 
 s3accessgrantslocation.NewS3AccessGrantsLocationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3AccessGrantsLocationTagsOutputReference
 ```

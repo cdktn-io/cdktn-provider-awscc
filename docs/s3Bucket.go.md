@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3Bucket.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3Bucket(scope Construct, id *string, config S3BucketConfig) S3Bucket
 ```
@@ -864,7 +864,7 @@ func ResetWebsiteConfiguration()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.s3Bucket.S3Bucket.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.S3Bucket_IsConstruct(x interface{}) *bool
 ```
@@ -896,7 +896,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.s3Bucket.S3Bucket.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.S3Bucket_IsTerraformElement(x interface{}) *bool
 ```
@@ -910,7 +910,7 @@ s3bucket.S3Bucket_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.s3Bucket.S3Bucket.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.S3Bucket_IsTerraformResource(x interface{}) *bool
 ```
@@ -924,7 +924,7 @@ s3bucket.S3Bucket_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.s3Bucket.S3Bucket.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.S3Bucket_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1791,7 +1791,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketAccelerateConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketAccelerateConfiguration {
 	AccelerationStatus: *string,
@@ -1825,12 +1825,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketAnalyticsConfigurations {
 	Id: *string,
 	Prefix: *string,
-	StorageClassAnalysis: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysis,
+	StorageClassAnalysis: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysis,
 	TagFilters: interface{},
 }
 ```
@@ -1912,10 +1912,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysis.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysis {
-	DataExport: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExport,
+	DataExport: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExport,
 }
 ```
 
@@ -1946,10 +1946,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExport.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExport {
-	Destination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestination,
+	Destination: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestination,
 	OutputSchemaVersion: *string,
 }
 ```
@@ -1996,7 +1996,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestination {
 	BucketAccountId: *string,
@@ -2081,7 +2081,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketAnalyticsConfigurationsTagFilters {
 	Key: *string,
@@ -2131,7 +2131,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketBucketEncryption.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketBucketEncryption {
 	ServerSideEncryptionConfiguration: interface{},
@@ -2165,12 +2165,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketBucketEncryptionServerSideEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketBucketEncryptionServerSideEncryptionConfiguration {
-	BlockedEncryptionTypes: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketBucketEncryptionServerSideEncryptionConfigurationBlockedEncryptionTypes,
+	BlockedEncryptionTypes: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketBucketEncryptionServerSideEncryptionConfigurationBlockedEncryptionTypes,
 	BucketKeyEnabled: interface{},
-	ServerSideEncryptionByDefault: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefault,
+	ServerSideEncryptionByDefault: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefault,
 }
 ```
 
@@ -2239,7 +2239,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketBucketEncryptionServerSideEncryptionConfigurationBlockedEncryptionTypes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketBucketEncryptionServerSideEncryptionConfigurationBlockedEncryptionTypes {
 	EncryptionType: *[]*string,
@@ -2275,7 +2275,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefault.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefault {
 	KmsMasterKeyId: *string,
@@ -2343,7 +2343,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketConfig {
 	Connection: interface{},
@@ -2354,31 +2354,31 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	AbacStatus: *string,
-	AccelerateConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketAccelerateConfiguration,
+	AccelerateConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketAccelerateConfiguration,
 	AccessControl: *string,
 	AnalyticsConfigurations: interface{},
-	BucketEncryption: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketBucketEncryption,
+	BucketEncryption: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketBucketEncryption,
 	BucketName: *string,
 	BucketNamePrefix: *string,
 	BucketNamespace: *string,
-	CorsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketCorsConfiguration,
+	CorsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketCorsConfiguration,
 	DefaultStorageClass: *string,
 	IntelligentTieringConfigurations: interface{},
 	InventoryConfigurations: interface{},
-	LifecycleConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketLifecycleConfiguration,
-	LoggingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketLoggingConfiguration,
-	MetadataConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketMetadataConfiguration,
-	MetadataTableConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketMetadataTableConfiguration,
+	LifecycleConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketLifecycleConfiguration,
+	LoggingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketLoggingConfiguration,
+	MetadataConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketMetadataConfiguration,
+	MetadataTableConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketMetadataTableConfiguration,
 	MetricsConfigurations: interface{},
-	NotificationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketNotificationConfiguration,
-	ObjectLockConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketObjectLockConfiguration,
+	NotificationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketNotificationConfiguration,
+	ObjectLockConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketObjectLockConfiguration,
 	ObjectLockEnabled: interface{},
-	OwnershipControls: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketOwnershipControls,
-	PublicAccessBlockConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketPublicAccessBlockConfiguration,
-	ReplicationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketReplicationConfiguration,
+	OwnershipControls: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketOwnershipControls,
+	PublicAccessBlockConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketPublicAccessBlockConfiguration,
+	ReplicationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketReplicationConfiguration,
 	Tags: interface{},
-	VersioningConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketVersioningConfiguration,
-	WebsiteConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketWebsiteConfiguration,
+	VersioningConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketVersioningConfiguration,
+	WebsiteConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketWebsiteConfiguration,
 }
 ```
 
@@ -2891,7 +2891,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketCorsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketCorsConfiguration {
 	CorsRules: interface{},
@@ -2927,7 +2927,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketCorsConfigurationCorsRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketCorsConfigurationCorsRules {
 	AllowedHeaders: *[]*string,
@@ -3048,7 +3048,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketIntelligentTieringConfigurations {
 	Id: *string,
@@ -3152,7 +3152,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketIntelligentTieringConfigurationsTagFilters {
 	Key: *string,
@@ -3202,7 +3202,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTierings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketIntelligentTieringConfigurationsTierings {
 	AccessTier: *string,
@@ -3256,10 +3256,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketInventoryConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketInventoryConfigurations {
-	Destination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketInventoryConfigurationsDestination,
+	Destination: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketInventoryConfigurationsDestination,
 	Enabled: interface{},
 	Id: *string,
 	IncludedObjectVersions: *string,
@@ -3393,7 +3393,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketInventoryConfigurationsDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketInventoryConfigurationsDestination {
 	BucketAccountId: *string,
@@ -3478,7 +3478,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketLifecycleConfiguration {
 	Rules: interface{},
@@ -3535,24 +3535,24 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketLifecycleConfigurationRules {
-	AbortIncompleteMultipartUpload: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketLifecycleConfigurationRulesAbortIncompleteMultipartUpload,
+	AbortIncompleteMultipartUpload: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketLifecycleConfigurationRulesAbortIncompleteMultipartUpload,
 	ExpirationDate: *string,
 	ExpirationInDays: *f64,
 	ExpiredObjectDeleteMarker: interface{},
 	Id: *string,
-	NoncurrentVersionExpiration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketLifecycleConfigurationRulesNoncurrentVersionExpiration,
+	NoncurrentVersionExpiration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketLifecycleConfigurationRulesNoncurrentVersionExpiration,
 	NoncurrentVersionExpirationInDays: *f64,
-	NoncurrentVersionTransition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketLifecycleConfigurationRulesNoncurrentVersionTransition,
+	NoncurrentVersionTransition: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketLifecycleConfigurationRulesNoncurrentVersionTransition,
 	NoncurrentVersionTransitions: interface{},
 	ObjectSizeGreaterThan: *string,
 	ObjectSizeLessThan: *string,
 	Prefix: *string,
 	Status: *string,
 	TagFilters: interface{},
-	Transition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketLifecycleConfigurationRulesTransition,
+	Transition: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketLifecycleConfigurationRulesTransition,
 	Transitions: interface{},
 }
 ```
@@ -3830,7 +3830,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesAbortIncompleteMultipartUpload.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketLifecycleConfigurationRulesAbortIncompleteMultipartUpload {
 	DaysAfterInitiation: *f64,
@@ -3864,7 +3864,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesNoncurrentVersionExpiration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketLifecycleConfigurationRulesNoncurrentVersionExpiration {
 	NewerNoncurrentVersions: *f64,
@@ -3918,7 +3918,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesNoncurrentVersionTransition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketLifecycleConfigurationRulesNoncurrentVersionTransition {
 	NewerNoncurrentVersions: *f64,
@@ -3988,7 +3988,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesNoncurrentVersionTransitions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketLifecycleConfigurationRulesNoncurrentVersionTransitions {
 	NewerNoncurrentVersions: *f64,
@@ -4058,7 +4058,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketLifecycleConfigurationRulesTagFilters {
 	Key: *string,
@@ -4108,7 +4108,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTransition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketLifecycleConfigurationRulesTransition {
 	StorageClass: *string,
@@ -4178,7 +4178,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTransitions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketLifecycleConfigurationRulesTransitions {
 	StorageClass: *string,
@@ -4248,12 +4248,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketLoggingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketLoggingConfiguration {
 	DestinationBucketName: *string,
 	LogFilePrefix: *string,
-	TargetObjectKeyFormat: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketLoggingConfigurationTargetObjectKeyFormat,
+	TargetObjectKeyFormat: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketLoggingConfigurationTargetObjectKeyFormat,
 }
 ```
 
@@ -4318,10 +4318,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketLoggingConfigurationTargetObjectKeyFormat.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketLoggingConfigurationTargetObjectKeyFormat {
-	PartitionedPrefix: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketLoggingConfigurationTargetObjectKeyFormatPartitionedPrefix,
+	PartitionedPrefix: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketLoggingConfigurationTargetObjectKeyFormatPartitionedPrefix,
 	SimplePrefix: *string,
 }
 ```
@@ -4368,7 +4368,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketLoggingConfigurationTargetObjectKeyFormatPartitionedPrefix.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketLoggingConfigurationTargetObjectKeyFormatPartitionedPrefix {
 	PartitionDateSource: *string,
@@ -4406,12 +4406,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketMetadataConfiguration {
-	AnnotationTableConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfiguration,
-	InventoryTableConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfiguration,
-	JournalTableConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketMetadataConfigurationJournalTableConfiguration,
+	AnnotationTableConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfiguration,
+	InventoryTableConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfiguration,
+	JournalTableConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketMetadataConfigurationJournalTableConfiguration,
 }
 ```
 
@@ -4472,11 +4472,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketMetadataConfigurationAnnotationTableConfiguration {
 	ConfigurationState: *string,
-	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfiguration,
+	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfiguration,
 	Role: *string,
 }
 ```
@@ -4540,7 +4540,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfiguration {
 	KmsKeyArn: *string,
@@ -4594,7 +4594,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketMetadataConfigurationDestination {
 
@@ -4607,11 +4607,11 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketMetadataConfigurationInventoryTableConfiguration {
 	ConfigurationState: *string,
-	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfiguration,
+	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfiguration,
 }
 ```
 
@@ -4657,7 +4657,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfiguration {
 	KmsKeyArn: *string,
@@ -4711,11 +4711,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationJournalTableConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketMetadataConfigurationJournalTableConfiguration {
-	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfiguration,
-	RecordExpiration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketMetadataConfigurationJournalTableConfigurationRecordExpiration,
+	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfiguration,
+	RecordExpiration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketMetadataConfigurationJournalTableConfigurationRecordExpiration,
 }
 ```
 
@@ -4761,7 +4761,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfiguration {
 	KmsKeyArn: *string,
@@ -4815,7 +4815,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationJournalTableConfigurationRecordExpiration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketMetadataConfigurationJournalTableConfigurationRecordExpiration {
 	Days: *f64,
@@ -4867,10 +4867,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataTableConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketMetadataTableConfiguration {
-	S3TablesDestination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketMetadataTableConfigurationS3TablesDestination,
+	S3TablesDestination: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketMetadataTableConfigurationS3TablesDestination,
 }
 ```
 
@@ -4903,7 +4903,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataTableConfigurationS3TablesDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketMetadataTableConfigurationS3TablesDestination {
 	TableBucketArn: *string,
@@ -4957,7 +4957,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketMetricsConfigurations {
 	AccessPointArn: *string,
@@ -5048,7 +5048,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketMetricsConfigurationsTagFilters {
 	Key: *string,
@@ -5098,10 +5098,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketNotificationConfiguration {
-	EventBridgeConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketNotificationConfigurationEventBridgeConfiguration,
+	EventBridgeConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketNotificationConfigurationEventBridgeConfiguration,
 	LambdaConfigurations: interface{},
 	QueueConfigurations: interface{},
 	TopicConfigurations: interface{},
@@ -5180,7 +5180,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationEventBridgeConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketNotificationConfigurationEventBridgeConfiguration {
 	EventBridgeEnabled: interface{},
@@ -5214,11 +5214,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketNotificationConfigurationLambdaConfigurations {
 	Event: *string,
-	Filter: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilter,
+	Filter: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilter,
 	Function: *string,
 }
 ```
@@ -5284,10 +5284,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilter {
-	S3Key: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3Key,
+	S3Key: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3Key,
 }
 ```
 
@@ -5318,7 +5318,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3Key.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3Key {
 	Rules: interface{},
@@ -5352,7 +5352,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRules {
 	Name: *string,
@@ -5404,11 +5404,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationQueueConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketNotificationConfigurationQueueConfigurations {
 	Event: *string,
-	Filter: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketNotificationConfigurationQueueConfigurationsFilter,
+	Filter: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketNotificationConfigurationQueueConfigurationsFilter,
 	Queue: *string,
 }
 ```
@@ -5476,10 +5476,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationQueueConfigurationsFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketNotificationConfigurationQueueConfigurationsFilter {
-	S3Key: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketNotificationConfigurationQueueConfigurationsFilterS3Key,
+	S3Key: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketNotificationConfigurationQueueConfigurationsFilterS3Key,
 }
 ```
 
@@ -5510,7 +5510,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationQueueConfigurationsFilterS3Key.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketNotificationConfigurationQueueConfigurationsFilterS3Key {
 	Rules: interface{},
@@ -5544,7 +5544,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRules {
 	Name: *string,
@@ -5596,11 +5596,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketNotificationConfigurationTopicConfigurations {
 	Event: *string,
-	Filter: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilter,
+	Filter: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilter,
 	Topic: *string,
 }
 ```
@@ -5666,10 +5666,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketNotificationConfigurationTopicConfigurationsFilter {
-	S3Key: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3Key,
+	S3Key: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3Key,
 }
 ```
 
@@ -5700,7 +5700,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3Key.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3Key {
 	Rules: interface{},
@@ -5734,7 +5734,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRules {
 	Name: *string,
@@ -5786,11 +5786,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketObjectLockConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketObjectLockConfiguration {
 	ObjectLockEnabled: *string,
-	Rule: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketObjectLockConfigurationRule,
+	Rule: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketObjectLockConfigurationRule,
 }
 ```
 
@@ -5838,10 +5838,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketObjectLockConfigurationRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketObjectLockConfigurationRule {
-	DefaultRetention: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketObjectLockConfigurationRuleDefaultRetention,
+	DefaultRetention: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketObjectLockConfigurationRuleDefaultRetention,
 }
 ```
 
@@ -5874,11 +5874,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketObjectLockConfigurationRuleDefaultRetention.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketObjectLockConfigurationRuleDefaultRetention {
 	Days: *f64,
-	DefaultEventHold: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketObjectLockConfigurationRuleDefaultRetentionDefaultEventHold,
+	DefaultEventHold: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketObjectLockConfigurationRuleDefaultRetentionDefaultEventHold,
 	Mode: *string,
 	Years: *f64,
 }
@@ -5965,7 +5965,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketObjectLockConfigurationRuleDefaultRetentionDefaultEventHold.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketObjectLockConfigurationRuleDefaultRetentionDefaultEventHold {
 	Days: *f64,
@@ -6019,7 +6019,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketOwnershipControls.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketOwnershipControls {
 	Rules: interface{},
@@ -6053,7 +6053,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketOwnershipControlsRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketOwnershipControlsRules {
 	ObjectOwnership: *string,
@@ -6087,7 +6087,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketPublicAccessBlockConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketPublicAccessBlockConfiguration {
 	BlockPublicAcls: interface{},
@@ -6186,7 +6186,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketReplicationConfiguration {
 	Role: *string,
@@ -6240,16 +6240,16 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketReplicationConfigurationRules {
-	DeleteMarkerReplication: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplication,
-	Destination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketReplicationConfigurationRulesDestination,
-	Filter: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketReplicationConfigurationRulesFilter,
+	DeleteMarkerReplication: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplication,
+	Destination: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketReplicationConfigurationRulesDestination,
+	Filter: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketReplicationConfigurationRulesFilter,
 	Id: *string,
 	Prefix: *string,
 	Priority: *f64,
-	SourceSelectionCriteria: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteria,
+	SourceSelectionCriteria: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteria,
 	Status: *string,
 }
 ```
@@ -6406,7 +6406,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplication {
 	Status: *string,
@@ -6440,15 +6440,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketReplicationConfigurationRulesDestination {
-	AccessControlTranslation: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketReplicationConfigurationRulesDestinationAccessControlTranslation,
+	AccessControlTranslation: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketReplicationConfigurationRulesDestinationAccessControlTranslation,
 	Account: *string,
 	Bucket: *string,
-	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketReplicationConfigurationRulesDestinationEncryptionConfiguration,
-	Metrics: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetrics,
-	ReplicationTime: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketReplicationConfigurationRulesDestinationReplicationTime,
+	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketReplicationConfigurationRulesDestinationEncryptionConfiguration,
+	Metrics: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetrics,
+	ReplicationTime: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketReplicationConfigurationRulesDestinationReplicationTime,
 	StorageClass: *string,
 }
 ```
@@ -6581,7 +6581,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationAccessControlTranslation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketReplicationConfigurationRulesDestinationAccessControlTranslation {
 	Owner: *string,
@@ -6615,7 +6615,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketReplicationConfigurationRulesDestinationEncryptionConfiguration {
 	ReplicaKmsKeyId: *string,
@@ -6651,10 +6651,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetrics.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketReplicationConfigurationRulesDestinationMetrics {
-	EventThreshold: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThreshold,
+	EventThreshold: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThreshold,
 	Status: *string,
 }
 ```
@@ -6701,7 +6701,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThreshold.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThreshold {
 	Minutes: *f64,
@@ -6735,11 +6735,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationReplicationTime.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketReplicationConfigurationRulesDestinationReplicationTime {
 	Status: *string,
-	Time: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketReplicationConfigurationRulesDestinationReplicationTimeTime,
+	Time: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketReplicationConfigurationRulesDestinationReplicationTimeTime,
 }
 ```
 
@@ -6785,7 +6785,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationReplicationTimeTime.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketReplicationConfigurationRulesDestinationReplicationTimeTime {
 	Minutes: *f64,
@@ -6819,12 +6819,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketReplicationConfigurationRulesFilter {
-	And: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketReplicationConfigurationRulesFilterAnd,
+	And: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketReplicationConfigurationRulesFilterAnd,
 	Prefix: *string,
-	TagFilter: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketReplicationConfigurationRulesFilterTagFilter,
+	TagFilter: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketReplicationConfigurationRulesFilterTagFilter,
 }
 ```
 
@@ -6894,7 +6894,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAnd.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketReplicationConfigurationRulesFilterAnd {
 	Prefix: *string,
@@ -6944,7 +6944,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketReplicationConfigurationRulesFilterAndTagFilters {
 	Key: *string,
@@ -6994,7 +6994,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterTagFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketReplicationConfigurationRulesFilterTagFilter {
 	Key: *string,
@@ -7044,11 +7044,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteria.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteria {
-	ReplicaModifications: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModifications,
-	SseKmsEncryptedObjects: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjects,
+	ReplicaModifications: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModifications,
+	SseKmsEncryptedObjects: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjects,
 }
 ```
 
@@ -7094,7 +7094,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModifications.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModifications {
 	Status: *string,
@@ -7128,7 +7128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjects.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjects {
 	Status: *string,
@@ -7162,7 +7162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketTags {
 	Key: *string,
@@ -7212,7 +7212,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketVersioningConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketVersioningConfiguration {
 	Status: *string,
@@ -7246,12 +7246,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketWebsiteConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketWebsiteConfiguration {
 	ErrorDocument: *string,
 	IndexDocument: *string,
-	RedirectAllRequestsTo: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketWebsiteConfigurationRedirectAllRequestsTo,
+	RedirectAllRequestsTo: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketWebsiteConfigurationRedirectAllRequestsTo,
 	RoutingRules: interface{},
 }
 ```
@@ -7330,7 +7330,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketWebsiteConfigurationRedirectAllRequestsTo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketWebsiteConfigurationRedirectAllRequestsTo {
 	HostName: *string,
@@ -7380,11 +7380,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketWebsiteConfigurationRoutingRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketWebsiteConfigurationRoutingRules {
-	RedirectRule: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketWebsiteConfigurationRoutingRulesRedirectRule,
-	RoutingRuleCondition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3Bucket.S3BucketWebsiteConfigurationRoutingRulesRoutingRuleCondition,
+	RedirectRule: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketWebsiteConfigurationRoutingRulesRedirectRule,
+	RoutingRuleCondition: github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3.s3Bucket.S3BucketWebsiteConfigurationRoutingRulesRoutingRuleCondition,
 }
 ```
 
@@ -7434,7 +7434,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketWebsiteConfigurationRoutingRulesRedirectRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketWebsiteConfigurationRoutingRulesRedirectRule {
 	HostName: *string,
@@ -7538,7 +7538,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3Bucket.S3BucketWebsiteConfigurationRoutingRulesRoutingRuleCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 &s3bucket.S3BucketWebsiteConfigurationRoutingRulesRoutingRuleCondition {
 	HttpErrorCodeReturnedEquals: *string,
@@ -7596,7 +7596,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketAccelerateConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketAccelerateConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketAccelerateConfigurationOutputReference
 ```
@@ -7874,7 +7874,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketAnalyticsConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketAnalyticsConfigurationsList
 ```
@@ -8034,7 +8034,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketAnalyticsConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketAnalyticsConfigurationsOutputReference
 ```
@@ -8312,7 +8312,7 @@ func ResetTagFilters()
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsOutputReference.property.storageClassAnalysis">StorageClassAnalysis</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisOutputReference">S3BucketAnalyticsConfigurationsStorageClassAnalysisOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsOutputReference.property.tagFilters">TagFilters</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList">S3BucketAnalyticsConfigurationsTagFiltersList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsOutputReference.property.tagFilters">TagFilters</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketTagsList">S3BucketTagsList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsOutputReference.property.idInput">IdInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsOutputReference.property.prefixInput">PrefixInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsOutputReference.property.storageClassAnalysisInput">StorageClassAnalysisInput</a></code> | <code>interface{}</code> | *No description.* |
@@ -8360,10 +8360,10 @@ func StorageClassAnalysis() S3BucketAnalyticsConfigurationsStorageClassAnalysisO
 ##### `TagFilters`<sup>Required</sup> <a name="TagFilters" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsOutputReference.property.tagFilters"></a>
 
 ```go
-func TagFilters() S3BucketAnalyticsConfigurationsTagFiltersList
+func TagFilters() S3BucketTagsList
 ```
 
-- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList">S3BucketAnalyticsConfigurationsTagFiltersList</a>
+- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketTagsList">S3BucketTagsList</a>
 
 ---
 
@@ -8438,377 +8438,12 @@ func InternalValue() interface{}
 ---
 
 
-### S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference <a name="S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.resetBucketAccountId">ResetBucketAccountId</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.resetBucketArn">ResetBucketArn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.resetFormat">ResetFormat</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.resetPrefix">ResetPrefix</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetBucketAccountId` <a name="ResetBucketAccountId" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.resetBucketAccountId"></a>
-
-```go
-func ResetBucketAccountId()
-```
-
-##### `ResetBucketArn` <a name="ResetBucketArn" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.resetBucketArn"></a>
-
-```go
-func ResetBucketArn()
-```
-
-##### `ResetFormat` <a name="ResetFormat" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.resetFormat"></a>
-
-```go
-func ResetFormat()
-```
-
-##### `ResetPrefix` <a name="ResetPrefix" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.resetPrefix"></a>
-
-```go
-func ResetPrefix()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.bucketAccountIdInput">BucketAccountIdInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.bucketArnInput">BucketArnInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.formatInput">FormatInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.prefixInput">PrefixInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.bucketAccountId">BucketAccountId</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.bucketArn">BucketArn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.format">Format</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.prefix">Prefix</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `BucketAccountIdInput`<sup>Optional</sup> <a name="BucketAccountIdInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.bucketAccountIdInput"></a>
-
-```go
-func BucketAccountIdInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `BucketArnInput`<sup>Optional</sup> <a name="BucketArnInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.bucketArnInput"></a>
-
-```go
-func BucketArnInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `FormatInput`<sup>Optional</sup> <a name="FormatInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.formatInput"></a>
-
-```go
-func FormatInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `PrefixInput`<sup>Optional</sup> <a name="PrefixInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.prefixInput"></a>
-
-```go
-func PrefixInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `BucketAccountId`<sup>Required</sup> <a name="BucketAccountId" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.bucketAccountId"></a>
-
-```go
-func BucketAccountId() *string
-```
-
-- *Type:* *string
-
----
-
-##### `BucketArn`<sup>Required</sup> <a name="BucketArn" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.bucketArn"></a>
-
-```go
-func BucketArn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Format`<sup>Required</sup> <a name="Format" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.format"></a>
-
-```go
-func Format() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Prefix`<sup>Required</sup> <a name="Prefix" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.prefix"></a>
-
-```go
-func Prefix() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
 ### S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference <a name="S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference
 ```
@@ -9040,7 +8675,7 @@ func ResetOutputSchemaVersion()
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference.property.destination">Destination</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference">S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference.property.destination">Destination</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketInventoryConfigurationsDestinationOutputReference">S3BucketInventoryConfigurationsDestinationOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference.property.destinationInput">DestinationInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference.property.outputSchemaVersionInput">OutputSchemaVersionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference.property.outputSchemaVersion">OutputSchemaVersion</a></code> | <code>*string</code> | *No description.* |
@@ -9075,10 +8710,10 @@ func Fqn() *string
 ##### `Destination`<sup>Required</sup> <a name="Destination" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference.property.destination"></a>
 
 ```go
-func Destination() S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference
+func Destination() S3BucketInventoryConfigurationsDestinationOutputReference
 ```
 
-- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference">S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketInventoryConfigurationsDestinationOutputReference">S3BucketInventoryConfigurationsDestinationOutputReference</a>
 
 ---
 
@@ -9128,7 +8763,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsStorageClassAnalysisOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketAnalyticsConfigurationsStorageClassAnalysisOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketAnalyticsConfigurationsStorageClassAnalysisOutputReference
 ```
@@ -9414,497 +9049,12 @@ func InternalValue() interface{}
 ---
 
 
-### S3BucketAnalyticsConfigurationsTagFiltersList <a name="S3BucketAnalyticsConfigurationsTagFiltersList" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketAnalyticsConfigurationsTagFiltersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketAnalyticsConfigurationsTagFiltersList
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* *bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.allWithMapKey"></a>
-
-```go
-func AllWithMapKey(mapKeyAttributeName *string) DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* *string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.get"></a>
-
-```go
-func Get(index *f64) S3BucketAnalyticsConfigurationsTagFiltersOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.get.parameter.index"></a>
-
-- *Type:* *f64
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersList.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
-### S3BucketAnalyticsConfigurationsTagFiltersOutputReference <a name="S3BucketAnalyticsConfigurationsTagFiltersOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketAnalyticsConfigurationsTagFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketAnalyticsConfigurationsTagFiltersOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>*f64</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* *f64
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* *bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.resetKey">ResetKey</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.resetValue">ResetValue</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetKey` <a name="ResetKey" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.resetKey"></a>
-
-```go
-func ResetKey()
-```
-
-##### `ResetValue` <a name="ResetValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.resetValue"></a>
-
-```go
-func ResetValue()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.property.keyInput">KeyInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.property.valueInput">ValueInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.property.key">Key</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.property.value">Value</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `KeyInput`<sup>Optional</sup> <a name="KeyInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.property.keyInput"></a>
-
-```go
-func KeyInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `ValueInput`<sup>Optional</sup> <a name="ValueInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.property.valueInput"></a>
-
-```go
-func ValueInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Key`<sup>Required</sup> <a name="Key" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.property.key"></a>
-
-```go
-func Key() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.property.value"></a>
-
-```go
-func Value() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketAnalyticsConfigurationsTagFiltersOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
 ### S3BucketBucketEncryptionOutputReference <a name="S3BucketBucketEncryptionOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketBucketEncryptionOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketBucketEncryptionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketBucketEncryptionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketBucketEncryptionOutputReference
 ```
@@ -10195,7 +9345,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketBucketEncryptionServerSideEncryptionConfigurationBlockedEncryptionTypesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketBucketEncryptionServerSideEncryptionConfigurationBlockedEncryptionTypesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketBucketEncryptionServerSideEncryptionConfigurationBlockedEncryptionTypesOutputReference
 ```
@@ -10473,7 +9623,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketBucketEncryptionServerSideEncryptionConfigurationList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketBucketEncryptionServerSideEncryptionConfigurationList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketBucketEncryptionServerSideEncryptionConfigurationList
 ```
@@ -10633,7 +9783,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketBucketEncryptionServerSideEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketBucketEncryptionServerSideEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketBucketEncryptionServerSideEncryptionConfigurationOutputReference
 ```
@@ -11013,7 +10163,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefaultOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefaultOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefaultOutputReference
 ```
@@ -11320,7 +10470,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketCorsConfigurationCorsRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketCorsConfigurationCorsRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketCorsConfigurationCorsRulesList
 ```
@@ -11480,7 +10630,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketCorsConfigurationCorsRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketCorsConfigurationCorsRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketCorsConfigurationCorsRulesOutputReference
 ```
@@ -11921,7 +11071,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketCorsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketCorsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketCorsConfigurationOutputReference
 ```
@@ -12212,7 +11362,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketIntelligentTieringConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketIntelligentTieringConfigurationsList
 ```
@@ -12372,7 +11522,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketIntelligentTieringConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketIntelligentTieringConfigurationsOutputReference
 ```
@@ -12656,7 +11806,7 @@ func ResetTierings()
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsOutputReference.property.tagFilters">TagFilters</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList">S3BucketIntelligentTieringConfigurationsTagFiltersList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsOutputReference.property.tagFilters">TagFilters</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketTagsList">S3BucketTagsList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsOutputReference.property.tierings">Tierings</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTieringsList">S3BucketIntelligentTieringConfigurationsTieringsList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsOutputReference.property.idInput">IdInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsOutputReference.property.prefixInput">PrefixInput</a></code> | <code>*string</code> | *No description.* |
@@ -12697,10 +11847,10 @@ func Fqn() *string
 ##### `TagFilters`<sup>Required</sup> <a name="TagFilters" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsOutputReference.property.tagFilters"></a>
 
 ```go
-func TagFilters() S3BucketIntelligentTieringConfigurationsTagFiltersList
+func TagFilters() S3BucketTagsList
 ```
 
-- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList">S3BucketIntelligentTieringConfigurationsTagFiltersList</a>
+- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketTagsList">S3BucketTagsList</a>
 
 ---
 
@@ -12805,497 +11955,12 @@ func InternalValue() interface{}
 ---
 
 
-### S3BucketIntelligentTieringConfigurationsTagFiltersList <a name="S3BucketIntelligentTieringConfigurationsTagFiltersList" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketIntelligentTieringConfigurationsTagFiltersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketIntelligentTieringConfigurationsTagFiltersList
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* *bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.allWithMapKey"></a>
-
-```go
-func AllWithMapKey(mapKeyAttributeName *string) DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* *string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.get"></a>
-
-```go
-func Get(index *f64) S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.get.parameter.index"></a>
-
-- *Type:* *f64
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersList.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
-### S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference <a name="S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketIntelligentTieringConfigurationsTagFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>*f64</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* *f64
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* *bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.resetKey">ResetKey</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.resetValue">ResetValue</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetKey` <a name="ResetKey" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.resetKey"></a>
-
-```go
-func ResetKey()
-```
-
-##### `ResetValue` <a name="ResetValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.resetValue"></a>
-
-```go
-func ResetValue()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.property.keyInput">KeyInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.property.valueInput">ValueInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.property.key">Key</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.property.value">Value</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `KeyInput`<sup>Optional</sup> <a name="KeyInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.property.keyInput"></a>
-
-```go
-func KeyInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `ValueInput`<sup>Optional</sup> <a name="ValueInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.property.valueInput"></a>
-
-```go
-func ValueInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Key`<sup>Required</sup> <a name="Key" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.property.key"></a>
-
-```go
-func Key() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.property.value"></a>
-
-```go
-func Value() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
 ### S3BucketIntelligentTieringConfigurationsTieringsList <a name="S3BucketIntelligentTieringConfigurationsTieringsList" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTieringsList"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTieringsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketIntelligentTieringConfigurationsTieringsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketIntelligentTieringConfigurationsTieringsList
 ```
@@ -13455,7 +12120,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketIntelligentTieringConfigurationsTieringsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketIntelligentTieringConfigurationsTieringsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketIntelligentTieringConfigurationsTieringsOutputReference
 ```
@@ -13780,7 +12445,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketInventoryConfigurationsDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketInventoryConfigurationsDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketInventoryConfigurationsDestinationOutputReference
 ```
@@ -14145,7 +12810,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketInventoryConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketInventoryConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketInventoryConfigurationsList
 ```
@@ -14305,7 +12970,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketInventoryConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketInventoryConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketInventoryConfigurationsOutputReference
 ```
@@ -14788,7 +13453,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketLifecycleConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketLifecycleConfigurationOutputReference
 ```
@@ -15108,7 +13773,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesAbortIncompleteMultipartUploadOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketLifecycleConfigurationRulesAbortIncompleteMultipartUploadOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketLifecycleConfigurationRulesAbortIncompleteMultipartUploadOutputReference
 ```
@@ -15386,7 +14051,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketLifecycleConfigurationRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketLifecycleConfigurationRulesList
 ```
@@ -15546,7 +14211,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesNoncurrentVersionExpirationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketLifecycleConfigurationRulesNoncurrentVersionExpirationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketLifecycleConfigurationRulesNoncurrentVersionExpirationOutputReference
 ```
@@ -15853,7 +14518,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionOutputReference
 ```
@@ -16189,7 +14854,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsList
 ```
@@ -16349,7 +15014,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsOutputReference
 ```
@@ -16703,7 +15368,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketLifecycleConfigurationRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketLifecycleConfigurationRulesOutputReference
 ```
@@ -17133,7 +15798,7 @@ func ResetTransitions()
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesOutputReference.property.noncurrentVersionExpiration">NoncurrentVersionExpiration</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesNoncurrentVersionExpirationOutputReference">S3BucketLifecycleConfigurationRulesNoncurrentVersionExpirationOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesOutputReference.property.noncurrentVersionTransition">NoncurrentVersionTransition</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionOutputReference">S3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesOutputReference.property.noncurrentVersionTransitions">NoncurrentVersionTransitions</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsList">S3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesOutputReference.property.tagFilters">TagFilters</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList">S3BucketLifecycleConfigurationRulesTagFiltersList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesOutputReference.property.tagFilters">TagFilters</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketTagsList">S3BucketTagsList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesOutputReference.property.transition">Transition</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTransitionOutputReference">S3BucketLifecycleConfigurationRulesTransitionOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesOutputReference.property.transitions">Transitions</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTransitionsList">S3BucketLifecycleConfigurationRulesTransitionsList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesOutputReference.property.abortIncompleteMultipartUploadInput">AbortIncompleteMultipartUploadInput</a></code> | <code>interface{}</code> | *No description.* |
@@ -17232,10 +15897,10 @@ func NoncurrentVersionTransitions() S3BucketLifecycleConfigurationRulesNoncurren
 ##### `TagFilters`<sup>Required</sup> <a name="TagFilters" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesOutputReference.property.tagFilters"></a>
 
 ```go
-func TagFilters() S3BucketLifecycleConfigurationRulesTagFiltersList
+func TagFilters() S3BucketTagsList
 ```
 
-- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList">S3BucketLifecycleConfigurationRulesTagFiltersList</a>
+- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketTagsList">S3BucketTagsList</a>
 
 ---
 
@@ -17520,497 +16185,12 @@ func InternalValue() interface{}
 ---
 
 
-### S3BucketLifecycleConfigurationRulesTagFiltersList <a name="S3BucketLifecycleConfigurationRulesTagFiltersList" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketLifecycleConfigurationRulesTagFiltersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketLifecycleConfigurationRulesTagFiltersList
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* *bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.allWithMapKey"></a>
-
-```go
-func AllWithMapKey(mapKeyAttributeName *string) DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* *string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.get"></a>
-
-```go
-func Get(index *f64) S3BucketLifecycleConfigurationRulesTagFiltersOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.get.parameter.index"></a>
-
-- *Type:* *f64
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersList.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
-### S3BucketLifecycleConfigurationRulesTagFiltersOutputReference <a name="S3BucketLifecycleConfigurationRulesTagFiltersOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketLifecycleConfigurationRulesTagFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketLifecycleConfigurationRulesTagFiltersOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>*f64</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* *f64
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* *bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.resetKey">ResetKey</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.resetValue">ResetValue</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetKey` <a name="ResetKey" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.resetKey"></a>
-
-```go
-func ResetKey()
-```
-
-##### `ResetValue` <a name="ResetValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.resetValue"></a>
-
-```go
-func ResetValue()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.property.keyInput">KeyInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.property.valueInput">ValueInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.property.key">Key</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.property.value">Value</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `KeyInput`<sup>Optional</sup> <a name="KeyInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.property.keyInput"></a>
-
-```go
-func KeyInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `ValueInput`<sup>Optional</sup> <a name="ValueInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.property.valueInput"></a>
-
-```go
-func ValueInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Key`<sup>Required</sup> <a name="Key" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.property.key"></a>
-
-```go
-func Key() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.property.value"></a>
-
-```go
-func Value() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTagFiltersOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
 ### S3BucketLifecycleConfigurationRulesTransitionOutputReference <a name="S3BucketLifecycleConfigurationRulesTransitionOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTransitionOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTransitionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketLifecycleConfigurationRulesTransitionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketLifecycleConfigurationRulesTransitionOutputReference
 ```
@@ -18346,7 +16526,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTransitionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketLifecycleConfigurationRulesTransitionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketLifecycleConfigurationRulesTransitionsList
 ```
@@ -18506,7 +16686,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketLifecycleConfigurationRulesTransitionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketLifecycleConfigurationRulesTransitionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketLifecycleConfigurationRulesTransitionsOutputReference
 ```
@@ -18860,7 +17040,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketLoggingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketLoggingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketLoggingConfigurationOutputReference
 ```
@@ -19209,7 +17389,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketLoggingConfigurationTargetObjectKeyFormatOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketLoggingConfigurationTargetObjectKeyFormatOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketLoggingConfigurationTargetObjectKeyFormatOutputReference
 ```
@@ -19529,7 +17709,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketLoggingConfigurationTargetObjectKeyFormatPartitionedPrefixOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketLoggingConfigurationTargetObjectKeyFormatPartitionedPrefixOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketLoggingConfigurationTargetObjectKeyFormatPartitionedPrefixOutputReference
 ```
@@ -19802,319 +17982,12 @@ func InternalValue() interface{}
 ---
 
 
-### S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference <a name="S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.resetKmsKeyArn">ResetKmsKeyArn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.resetSseAlgorithm">ResetSseAlgorithm</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetKmsKeyArn` <a name="ResetKmsKeyArn" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.resetKmsKeyArn"></a>
-
-```go
-func ResetKmsKeyArn()
-```
-
-##### `ResetSseAlgorithm` <a name="ResetSseAlgorithm" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.resetSseAlgorithm"></a>
-
-```go
-func ResetSseAlgorithm()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.property.kmsKeyArnInput">KmsKeyArnInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.property.sseAlgorithmInput">SseAlgorithmInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.property.kmsKeyArn">KmsKeyArn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.property.sseAlgorithm">SseAlgorithm</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `KmsKeyArnInput`<sup>Optional</sup> <a name="KmsKeyArnInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.property.kmsKeyArnInput"></a>
-
-```go
-func KmsKeyArnInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `SseAlgorithmInput`<sup>Optional</sup> <a name="SseAlgorithmInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.property.sseAlgorithmInput"></a>
-
-```go
-func SseAlgorithmInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `KmsKeyArn`<sup>Required</sup> <a name="KmsKeyArn" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.property.kmsKeyArn"></a>
-
-```go
-func KmsKeyArn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `SseAlgorithm`<sup>Required</sup> <a name="SseAlgorithm" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.property.sseAlgorithm"></a>
-
-```go
-func SseAlgorithm() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
 ### S3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference <a name="S3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference
 ```
@@ -20353,7 +18226,7 @@ func ResetRole()
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference.property.encryptionConfiguration">EncryptionConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference">S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference.property.encryptionConfiguration">EncryptionConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference">S3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference.property.tableArn">TableArn</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference.property.tableName">TableName</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference.property.configurationStateInput">ConfigurationStateInput</a></code> | <code>*string</code> | *No description.* |
@@ -20392,10 +18265,10 @@ func Fqn() *string
 ##### `EncryptionConfiguration`<sup>Required</sup> <a name="EncryptionConfiguration" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference.property.encryptionConfiguration"></a>
 
 ```go
-func EncryptionConfiguration() S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference
+func EncryptionConfiguration() S3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference
 ```
 
-- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference">S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference">S3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference</a>
 
 ---
 
@@ -20485,7 +18358,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketMetadataConfigurationDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketMetadataConfigurationDestinationOutputReference
 ```
@@ -20762,319 +18635,12 @@ func InternalValue() S3BucketMetadataConfigurationDestination
 ---
 
 
-### S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference <a name="S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.resetKmsKeyArn">ResetKmsKeyArn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.resetSseAlgorithm">ResetSseAlgorithm</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetKmsKeyArn` <a name="ResetKmsKeyArn" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.resetKmsKeyArn"></a>
-
-```go
-func ResetKmsKeyArn()
-```
-
-##### `ResetSseAlgorithm` <a name="ResetSseAlgorithm" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.resetSseAlgorithm"></a>
-
-```go
-func ResetSseAlgorithm()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.property.kmsKeyArnInput">KmsKeyArnInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.property.sseAlgorithmInput">SseAlgorithmInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.property.kmsKeyArn">KmsKeyArn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.property.sseAlgorithm">SseAlgorithm</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `KmsKeyArnInput`<sup>Optional</sup> <a name="KmsKeyArnInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.property.kmsKeyArnInput"></a>
-
-```go
-func KmsKeyArnInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `SseAlgorithmInput`<sup>Optional</sup> <a name="SseAlgorithmInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.property.sseAlgorithmInput"></a>
-
-```go
-func SseAlgorithmInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `KmsKeyArn`<sup>Required</sup> <a name="KmsKeyArn" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.property.kmsKeyArn"></a>
-
-```go
-func KmsKeyArn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `SseAlgorithm`<sup>Required</sup> <a name="SseAlgorithm" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.property.sseAlgorithm"></a>
-
-```go
-func SseAlgorithm() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
 ### S3BucketMetadataConfigurationInventoryTableConfigurationOutputReference <a name="S3BucketMetadataConfigurationInventoryTableConfigurationOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketMetadataConfigurationInventoryTableConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketMetadataConfigurationInventoryTableConfigurationOutputReference
 ```
@@ -21306,7 +18872,7 @@ func ResetEncryptionConfiguration()
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationOutputReference.property.encryptionConfiguration">EncryptionConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference">S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationOutputReference.property.encryptionConfiguration">EncryptionConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference">S3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationOutputReference.property.tableArn">TableArn</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationOutputReference.property.tableName">TableName</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationOutputReference.property.configurationStateInput">ConfigurationStateInput</a></code> | <code>*string</code> | *No description.* |
@@ -21343,10 +18909,10 @@ func Fqn() *string
 ##### `EncryptionConfiguration`<sup>Required</sup> <a name="EncryptionConfiguration" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationOutputReference.property.encryptionConfiguration"></a>
 
 ```go
-func EncryptionConfiguration() S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference
+func EncryptionConfiguration() S3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference
 ```
 
-- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference">S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference">S3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference</a>
 
 ---
 
@@ -21416,7 +18982,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference
 ```
@@ -21723,7 +19289,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationJournalTableConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketMetadataConfigurationJournalTableConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketMetadataConfigurationJournalTableConfigurationOutputReference
 ```
@@ -22078,7 +19644,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationJournalTableConfigurationRecordExpirationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketMetadataConfigurationJournalTableConfigurationRecordExpirationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketMetadataConfigurationJournalTableConfigurationRecordExpirationOutputReference
 ```
@@ -22385,7 +19951,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketMetadataConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketMetadataConfigurationOutputReference
 ```
@@ -22771,7 +20337,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataTableConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketMetadataTableConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketMetadataTableConfigurationOutputReference
 ```
@@ -23062,7 +20628,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetadataTableConfigurationS3TablesDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketMetadataTableConfigurationS3TablesDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketMetadataTableConfigurationS3TablesDestinationOutputReference
 ```
@@ -23391,7 +20957,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketMetricsConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketMetricsConfigurationsList
 ```
@@ -23551,7 +21117,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketMetricsConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketMetricsConfigurationsOutputReference
 ```
@@ -23815,7 +21381,7 @@ func ResetTagFilters()
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsOutputReference.property.tagFilters">TagFilters</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList">S3BucketMetricsConfigurationsTagFiltersList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsOutputReference.property.tagFilters">TagFilters</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketTagsList">S3BucketTagsList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsOutputReference.property.accessPointArnInput">AccessPointArnInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsOutputReference.property.idInput">IdInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsOutputReference.property.prefixInput">PrefixInput</a></code> | <code>*string</code> | *No description.* |
@@ -23854,10 +21420,10 @@ func Fqn() *string
 ##### `TagFilters`<sup>Required</sup> <a name="TagFilters" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsOutputReference.property.tagFilters"></a>
 
 ```go
-func TagFilters() S3BucketMetricsConfigurationsTagFiltersList
+func TagFilters() S3BucketTagsList
 ```
 
-- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList">S3BucketMetricsConfigurationsTagFiltersList</a>
+- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketTagsList">S3BucketTagsList</a>
 
 ---
 
@@ -23942,497 +21508,12 @@ func InternalValue() interface{}
 ---
 
 
-### S3BucketMetricsConfigurationsTagFiltersList <a name="S3BucketMetricsConfigurationsTagFiltersList" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketMetricsConfigurationsTagFiltersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketMetricsConfigurationsTagFiltersList
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* *bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.allWithMapKey"></a>
-
-```go
-func AllWithMapKey(mapKeyAttributeName *string) DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* *string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.get"></a>
-
-```go
-func Get(index *f64) S3BucketMetricsConfigurationsTagFiltersOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.get.parameter.index"></a>
-
-- *Type:* *f64
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersList.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
-### S3BucketMetricsConfigurationsTagFiltersOutputReference <a name="S3BucketMetricsConfigurationsTagFiltersOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketMetricsConfigurationsTagFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketMetricsConfigurationsTagFiltersOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>*f64</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* *f64
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* *bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.resetKey">ResetKey</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.resetValue">ResetValue</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetKey` <a name="ResetKey" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.resetKey"></a>
-
-```go
-func ResetKey()
-```
-
-##### `ResetValue` <a name="ResetValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.resetValue"></a>
-
-```go
-func ResetValue()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.property.keyInput">KeyInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.property.valueInput">ValueInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.property.key">Key</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.property.value">Value</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `KeyInput`<sup>Optional</sup> <a name="KeyInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.property.keyInput"></a>
-
-```go
-func KeyInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `ValueInput`<sup>Optional</sup> <a name="ValueInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.property.valueInput"></a>
-
-```go
-func ValueInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Key`<sup>Required</sup> <a name="Key" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.property.key"></a>
-
-```go
-func Key() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.property.value"></a>
-
-```go
-func Value() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketMetricsConfigurationsTagFiltersOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
 ### S3BucketNotificationConfigurationEventBridgeConfigurationOutputReference <a name="S3BucketNotificationConfigurationEventBridgeConfigurationOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationEventBridgeConfigurationOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationEventBridgeConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketNotificationConfigurationEventBridgeConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketNotificationConfigurationEventBridgeConfigurationOutputReference
 ```
@@ -24705,1079 +21786,12 @@ func InternalValue() interface{}
 ---
 
 
-### S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference <a name="S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.putS3Key">PutS3Key</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.resetS3Key">ResetS3Key</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `PutS3Key` <a name="PutS3Key" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.putS3Key"></a>
-
-```go
-func PutS3Key(value S3BucketNotificationConfigurationLambdaConfigurationsFilterS3Key)
-```
-
-###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.putS3Key.parameter.value"></a>
-
-- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3Key">S3BucketNotificationConfigurationLambdaConfigurationsFilterS3Key</a>
-
----
-
-##### `ResetS3Key` <a name="ResetS3Key" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.resetS3Key"></a>
-
-```go
-func ResetS3Key()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.property.s3Key">S3Key</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference">S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.property.s3KeyInput">S3KeyInput</a></code> | <code>interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `S3Key`<sup>Required</sup> <a name="S3Key" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.property.s3Key"></a>
-
-```go
-func S3Key() S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference
-```
-
-- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference">S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference</a>
-
----
-
-##### `S3KeyInput`<sup>Optional</sup> <a name="S3KeyInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.property.s3KeyInput"></a>
-
-```go
-func S3KeyInput() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
-### S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference <a name="S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.putRules">PutRules</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.resetRules">ResetRules</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `PutRules` <a name="PutRules" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.putRules"></a>
-
-```go
-func PutRules(value interface{})
-```
-
-###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.putRules.parameter.value"></a>
-
-- *Type:* interface{}
-
----
-
-##### `ResetRules` <a name="ResetRules" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.resetRules"></a>
-
-```go
-func ResetRules()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.property.rules">Rules</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList">S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.property.rulesInput">RulesInput</a></code> | <code>interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Rules`<sup>Required</sup> <a name="Rules" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.property.rules"></a>
-
-```go
-func Rules() S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList
-```
-
-- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList">S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList</a>
-
----
-
-##### `RulesInput`<sup>Optional</sup> <a name="RulesInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.property.rulesInput"></a>
-
-```go
-func RulesInput() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
-### S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList <a name="S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* *bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.allWithMapKey"></a>
-
-```go
-func AllWithMapKey(mapKeyAttributeName *string) DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* *string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.get"></a>
-
-```go
-func Get(index *f64) S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.get.parameter.index"></a>
-
-- *Type:* *f64
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
-### S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference <a name="S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>*f64</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* *f64
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* *bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.resetName">ResetName</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.resetValue">ResetValue</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetName` <a name="ResetName" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.resetName"></a>
-
-```go
-func ResetName()
-```
-
-##### `ResetValue` <a name="ResetValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.resetValue"></a>
-
-```go
-func ResetValue()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.property.nameInput">NameInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.property.valueInput">ValueInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.property.name">Name</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.property.value">Value</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.property.nameInput"></a>
-
-```go
-func NameInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `ValueInput`<sup>Optional</sup> <a name="ValueInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.property.valueInput"></a>
-
-```go
-func ValueInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.property.name"></a>
-
-```go
-func Name() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.property.value"></a>
-
-```go
-func Value() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
 ### S3BucketNotificationConfigurationLambdaConfigurationsList <a name="S3BucketNotificationConfigurationLambdaConfigurationsList" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsList"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketNotificationConfigurationLambdaConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketNotificationConfigurationLambdaConfigurationsList
 ```
@@ -25937,7 +21951,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketNotificationConfigurationLambdaConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketNotificationConfigurationLambdaConfigurationsOutputReference
 ```
@@ -26194,7 +22208,7 @@ func ResetFunction()
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsOutputReference.property.filter">Filter</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference">S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsOutputReference.property.filter">Filter</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference">S3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsOutputReference.property.eventInput">EventInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsOutputReference.property.filterInput">FilterInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsOutputReference.property.functionInput">FunctionInput</a></code> | <code>*string</code> | *No description.* |
@@ -26231,10 +22245,10 @@ func Fqn() *string
 ##### `Filter`<sup>Required</sup> <a name="Filter" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsOutputReference.property.filter"></a>
 
 ```go
-func Filter() S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference
+func Filter() S3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference
 ```
 
-- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference">S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference">S3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference</a>
 
 ---
 
@@ -26304,7 +22318,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketNotificationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketNotificationConfigurationOutputReference
 ```
@@ -26721,7 +22735,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference
 ```
@@ -27012,7 +23026,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyOutputReference
 ```
@@ -27303,7 +23317,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesList
 ```
@@ -27463,7 +23477,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesOutputReference
 ```
@@ -27788,7 +23802,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationQueueConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketNotificationConfigurationQueueConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketNotificationConfigurationQueueConfigurationsList
 ```
@@ -27948,7 +23962,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationQueueConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketNotificationConfigurationQueueConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketNotificationConfigurationQueueConfigurationsOutputReference
 ```
@@ -28310,1079 +24324,12 @@ func InternalValue() interface{}
 ---
 
 
-### S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference <a name="S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.putS3Key">PutS3Key</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.resetS3Key">ResetS3Key</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `PutS3Key` <a name="PutS3Key" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.putS3Key"></a>
-
-```go
-func PutS3Key(value S3BucketNotificationConfigurationTopicConfigurationsFilterS3Key)
-```
-
-###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.putS3Key.parameter.value"></a>
-
-- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3Key">S3BucketNotificationConfigurationTopicConfigurationsFilterS3Key</a>
-
----
-
-##### `ResetS3Key` <a name="ResetS3Key" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.resetS3Key"></a>
-
-```go
-func ResetS3Key()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.property.s3Key">S3Key</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference">S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.property.s3KeyInput">S3KeyInput</a></code> | <code>interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `S3Key`<sup>Required</sup> <a name="S3Key" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.property.s3Key"></a>
-
-```go
-func S3Key() S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference
-```
-
-- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference">S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference</a>
-
----
-
-##### `S3KeyInput`<sup>Optional</sup> <a name="S3KeyInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.property.s3KeyInput"></a>
-
-```go
-func S3KeyInput() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
-### S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference <a name="S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.putRules">PutRules</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.resetRules">ResetRules</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `PutRules` <a name="PutRules" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.putRules"></a>
-
-```go
-func PutRules(value interface{})
-```
-
-###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.putRules.parameter.value"></a>
-
-- *Type:* interface{}
-
----
-
-##### `ResetRules` <a name="ResetRules" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.resetRules"></a>
-
-```go
-func ResetRules()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.property.rules">Rules</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList">S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.property.rulesInput">RulesInput</a></code> | <code>interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Rules`<sup>Required</sup> <a name="Rules" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.property.rules"></a>
-
-```go
-func Rules() S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList
-```
-
-- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList">S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList</a>
-
----
-
-##### `RulesInput`<sup>Optional</sup> <a name="RulesInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.property.rulesInput"></a>
-
-```go
-func RulesInput() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
-### S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList <a name="S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* *bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.allWithMapKey"></a>
-
-```go
-func AllWithMapKey(mapKeyAttributeName *string) DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* *string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.get"></a>
-
-```go
-func Get(index *f64) S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.get.parameter.index"></a>
-
-- *Type:* *f64
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
-### S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference <a name="S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>*f64</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* *f64
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* *bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.resetName">ResetName</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.resetValue">ResetValue</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetName` <a name="ResetName" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.resetName"></a>
-
-```go
-func ResetName()
-```
-
-##### `ResetValue` <a name="ResetValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.resetValue"></a>
-
-```go
-func ResetValue()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.property.nameInput">NameInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.property.valueInput">ValueInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.property.name">Name</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.property.value">Value</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.property.nameInput"></a>
-
-```go
-func NameInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `ValueInput`<sup>Optional</sup> <a name="ValueInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.property.valueInput"></a>
-
-```go
-func ValueInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.property.name"></a>
-
-```go
-func Name() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.property.value"></a>
-
-```go
-func Value() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
 ### S3BucketNotificationConfigurationTopicConfigurationsList <a name="S3BucketNotificationConfigurationTopicConfigurationsList" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsList"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketNotificationConfigurationTopicConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketNotificationConfigurationTopicConfigurationsList
 ```
@@ -29542,7 +24489,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketNotificationConfigurationTopicConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketNotificationConfigurationTopicConfigurationsOutputReference
 ```
@@ -29799,7 +24746,7 @@ func ResetTopic()
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsOutputReference.property.filter">Filter</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference">S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsOutputReference.property.filter">Filter</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference">S3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsOutputReference.property.eventInput">EventInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsOutputReference.property.filterInput">FilterInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsOutputReference.property.topicInput">TopicInput</a></code> | <code>*string</code> | *No description.* |
@@ -29836,10 +24783,10 @@ func Fqn() *string
 ##### `Filter`<sup>Required</sup> <a name="Filter" id="@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsOutputReference.property.filter"></a>
 
 ```go
-func Filter() S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference
+func Filter() S3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference
 ```
 
-- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference">S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference">S3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference</a>
 
 ---
 
@@ -29909,7 +24856,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketObjectLockConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketObjectLockConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketObjectLockConfigurationOutputReference
 ```
@@ -30229,7 +25176,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketObjectLockConfigurationRuleDefaultRetentionDefaultEventHoldOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketObjectLockConfigurationRuleDefaultRetentionDefaultEventHoldOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketObjectLockConfigurationRuleDefaultRetentionDefaultEventHoldOutputReference
 ```
@@ -30536,7 +25483,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketObjectLockConfigurationRuleDefaultRetentionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketObjectLockConfigurationRuleDefaultRetentionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketObjectLockConfigurationRuleDefaultRetentionOutputReference
 ```
@@ -30914,7 +25861,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketObjectLockConfigurationRuleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketObjectLockConfigurationRuleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketObjectLockConfigurationRuleOutputReference
 ```
@@ -31205,7 +26152,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketOwnershipControlsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketOwnershipControlsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketOwnershipControlsOutputReference
 ```
@@ -31496,7 +26443,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketOwnershipControlsRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketOwnershipControlsRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketOwnershipControlsRulesList
 ```
@@ -31656,7 +26603,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketOwnershipControlsRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketOwnershipControlsRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketOwnershipControlsRulesOutputReference
 ```
@@ -31952,7 +26899,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketPublicAccessBlockConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketPublicAccessBlockConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketPublicAccessBlockConfigurationOutputReference
 ```
@@ -32317,7 +27264,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketReplicationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketReplicationConfigurationOutputReference
 ```
@@ -32632,290 +27579,12 @@ func InternalValue() interface{}
 ---
 
 
-### S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference <a name="S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.resetStatus">ResetStatus</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetStatus` <a name="ResetStatus" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.resetStatus"></a>
-
-```go
-func ResetStatus()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.property.statusInput">StatusInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.property.status">Status</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `StatusInput`<sup>Optional</sup> <a name="StatusInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.property.statusInput"></a>
-
-```go
-func StatusInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Status`<sup>Required</sup> <a name="Status" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.property.status"></a>
-
-```go
-func Status() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
 ### S3BucketReplicationConfigurationRulesDestinationAccessControlTranslationOutputReference <a name="S3BucketReplicationConfigurationRulesDestinationAccessControlTranslationOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationAccessControlTranslationOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationAccessControlTranslationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketReplicationConfigurationRulesDestinationAccessControlTranslationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketReplicationConfigurationRulesDestinationAccessControlTranslationOutputReference
 ```
@@ -33193,7 +27862,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketReplicationConfigurationRulesDestinationEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketReplicationConfigurationRulesDestinationEncryptionConfigurationOutputReference
 ```
@@ -33466,290 +28135,12 @@ func InternalValue() interface{}
 ---
 
 
-### S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference <a name="S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.resetMinutes">ResetMinutes</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetMinutes` <a name="ResetMinutes" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.resetMinutes"></a>
-
-```go
-func ResetMinutes()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.property.minutesInput">MinutesInput</a></code> | <code>*f64</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.property.minutes">Minutes</a></code> | <code>*f64</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `MinutesInput`<sup>Optional</sup> <a name="MinutesInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.property.minutesInput"></a>
-
-```go
-func MinutesInput() *f64
-```
-
-- *Type:* *f64
-
----
-
-##### `Minutes`<sup>Required</sup> <a name="Minutes" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.property.minutes"></a>
-
-```go
-func Minutes() *f64
-```
-
-- *Type:* *f64
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
 ### S3BucketReplicationConfigurationRulesDestinationMetricsOutputReference <a name="S3BucketReplicationConfigurationRulesDestinationMetricsOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketReplicationConfigurationRulesDestinationMetricsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketReplicationConfigurationRulesDestinationMetricsOutputReference
 ```
@@ -33981,7 +28372,7 @@ func ResetStatus()
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsOutputReference.property.eventThreshold">EventThreshold</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference">S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsOutputReference.property.eventThreshold">EventThreshold</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeOutputReference">S3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsOutputReference.property.eventThresholdInput">EventThresholdInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsOutputReference.property.statusInput">StatusInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsOutputReference.property.status">Status</a></code> | <code>*string</code> | *No description.* |
@@ -34016,10 +28407,10 @@ func Fqn() *string
 ##### `EventThreshold`<sup>Required</sup> <a name="EventThreshold" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsOutputReference.property.eventThreshold"></a>
 
 ```go
-func EventThreshold() S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference
+func EventThreshold() S3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeOutputReference
 ```
 
-- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference">S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeOutputReference">S3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeOutputReference</a>
 
 ---
 
@@ -34069,7 +28460,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketReplicationConfigurationRulesDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketReplicationConfigurationRulesDestinationOutputReference
 ```
@@ -34573,7 +28964,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationReplicationTimeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketReplicationConfigurationRulesDestinationReplicationTimeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketReplicationConfigurationRulesDestinationReplicationTimeOutputReference
 ```
@@ -34893,7 +29284,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeOutputReference
 ```
@@ -35171,7 +29562,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketReplicationConfigurationRulesFilterAndOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketReplicationConfigurationRulesFilterAndOutputReference
 ```
@@ -35403,7 +29794,7 @@ func ResetTagFilters()
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndOutputReference.property.tagFilters">TagFilters</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList">S3BucketReplicationConfigurationRulesFilterAndTagFiltersList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndOutputReference.property.tagFilters">TagFilters</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketTagsList">S3BucketTagsList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndOutputReference.property.prefixInput">PrefixInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndOutputReference.property.tagFiltersInput">TagFiltersInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndOutputReference.property.prefix">Prefix</a></code> | <code>*string</code> | *No description.* |
@@ -35438,10 +29829,10 @@ func Fqn() *string
 ##### `TagFilters`<sup>Required</sup> <a name="TagFilters" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndOutputReference.property.tagFilters"></a>
 
 ```go
-func TagFilters() S3BucketReplicationConfigurationRulesFilterAndTagFiltersList
+func TagFilters() S3BucketTagsList
 ```
 
-- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList">S3BucketReplicationConfigurationRulesFilterAndTagFiltersList</a>
+- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketTagsList">S3BucketTagsList</a>
 
 ---
 
@@ -35486,497 +29877,12 @@ func InternalValue() interface{}
 ---
 
 
-### S3BucketReplicationConfigurationRulesFilterAndTagFiltersList <a name="S3BucketReplicationConfigurationRulesFilterAndTagFiltersList" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketReplicationConfigurationRulesFilterAndTagFiltersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketReplicationConfigurationRulesFilterAndTagFiltersList
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* *bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.allWithMapKey"></a>
-
-```go
-func AllWithMapKey(mapKeyAttributeName *string) DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* *string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.get"></a>
-
-```go
-func Get(index *f64) S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.get.parameter.index"></a>
-
-- *Type:* *f64
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersList.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
-### S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference <a name="S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>*f64</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* *f64
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* *bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.resetKey">ResetKey</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.resetValue">ResetValue</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetKey` <a name="ResetKey" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.resetKey"></a>
-
-```go
-func ResetKey()
-```
-
-##### `ResetValue` <a name="ResetValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.resetValue"></a>
-
-```go
-func ResetValue()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.property.keyInput">KeyInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.property.valueInput">ValueInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.property.key">Key</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.property.value">Value</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `KeyInput`<sup>Optional</sup> <a name="KeyInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.property.keyInput"></a>
-
-```go
-func KeyInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `ValueInput`<sup>Optional</sup> <a name="ValueInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.property.valueInput"></a>
-
-```go
-func ValueInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Key`<sup>Required</sup> <a name="Key" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.property.key"></a>
-
-```go
-func Key() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.property.value"></a>
-
-```go
-func Value() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
 ### S3BucketReplicationConfigurationRulesFilterOutputReference <a name="S3BucketReplicationConfigurationRulesFilterOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketReplicationConfigurationRulesFilterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketReplicationConfigurationRulesFilterOutputReference
 ```
@@ -36338,7 +30244,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterTagFilterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketReplicationConfigurationRulesFilterTagFilterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketReplicationConfigurationRulesFilterTagFilterOutputReference
 ```
@@ -36645,7 +30551,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketReplicationConfigurationRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketReplicationConfigurationRulesList
 ```
@@ -36805,7 +30711,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketReplicationConfigurationRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketReplicationConfigurationRulesOutputReference
 ```
@@ -37136,7 +31042,7 @@ func ResetStatus()
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesOutputReference.property.deleteMarkerReplication">DeleteMarkerReplication</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference">S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesOutputReference.property.deleteMarkerReplication">DeleteMarkerReplication</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketVersioningConfigurationOutputReference">S3BucketVersioningConfigurationOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesOutputReference.property.destination">Destination</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDestinationOutputReference">S3BucketReplicationConfigurationRulesDestinationOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesOutputReference.property.filter">Filter</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesFilterOutputReference">S3BucketReplicationConfigurationRulesFilterOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesOutputReference.property.sourceSelectionCriteria">SourceSelectionCriteria</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference">S3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference</a></code> | *No description.* |
@@ -37183,10 +31089,10 @@ func Fqn() *string
 ##### `DeleteMarkerReplication`<sup>Required</sup> <a name="DeleteMarkerReplication" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesOutputReference.property.deleteMarkerReplication"></a>
 
 ```go
-func DeleteMarkerReplication() S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference
+func DeleteMarkerReplication() S3BucketVersioningConfigurationOutputReference
 ```
 
-- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference">S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketVersioningConfigurationOutputReference">S3BucketVersioningConfigurationOutputReference</a>
 
 ---
 
@@ -37356,7 +31262,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference
 ```
@@ -37601,8 +31507,8 @@ func ResetSseKmsEncryptedObjects()
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference.property.replicaModifications">ReplicaModifications</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference">S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference.property.sseKmsEncryptedObjects">SseKmsEncryptedObjects</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference">S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference.property.replicaModifications">ReplicaModifications</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketVersioningConfigurationOutputReference">S3BucketVersioningConfigurationOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference.property.sseKmsEncryptedObjects">SseKmsEncryptedObjects</a></code> | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketVersioningConfigurationOutputReference">S3BucketVersioningConfigurationOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference.property.replicaModificationsInput">ReplicaModificationsInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference.property.sseKmsEncryptedObjectsInput">SseKmsEncryptedObjectsInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
@@ -37636,20 +31542,20 @@ func Fqn() *string
 ##### `ReplicaModifications`<sup>Required</sup> <a name="ReplicaModifications" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference.property.replicaModifications"></a>
 
 ```go
-func ReplicaModifications() S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference
+func ReplicaModifications() S3BucketVersioningConfigurationOutputReference
 ```
 
-- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference">S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketVersioningConfigurationOutputReference">S3BucketVersioningConfigurationOutputReference</a>
 
 ---
 
 ##### `SseKmsEncryptedObjects`<sup>Required</sup> <a name="SseKmsEncryptedObjects" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference.property.sseKmsEncryptedObjects"></a>
 
 ```go
-func SseKmsEncryptedObjects() S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference
+func SseKmsEncryptedObjects() S3BucketVersioningConfigurationOutputReference
 ```
 
-- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference">S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-awscc.s3Bucket.S3BucketVersioningConfigurationOutputReference">S3BucketVersioningConfigurationOutputReference</a>
 
 ---
 
@@ -37684,568 +31590,12 @@ func InternalValue() interface{}
 ---
 
 
-### S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference <a name="S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.resetStatus">ResetStatus</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetStatus` <a name="ResetStatus" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.resetStatus"></a>
-
-```go
-func ResetStatus()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.property.statusInput">StatusInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.property.status">Status</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `StatusInput`<sup>Optional</sup> <a name="StatusInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.property.statusInput"></a>
-
-```go
-func StatusInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Status`<sup>Required</sup> <a name="Status" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.property.status"></a>
-
-```go
-func Status() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
-### S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference <a name="S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
-
-s3bucket.NewS3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.resetStatus">ResetStatus</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetStatus` <a name="ResetStatus" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.resetStatus"></a>
-
-```go
-func ResetStatus()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.property.statusInput">StatusInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.property.status">Status</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `StatusInput`<sup>Optional</sup> <a name="StatusInput" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.property.statusInput"></a>
-
-```go
-func StatusInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Status`<sup>Required</sup> <a name="Status" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.property.status"></a>
-
-```go
-func Status() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.s3Bucket.S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
 ### S3BucketTagsList <a name="S3BucketTagsList" id="@cdktn/provider-awscc.s3Bucket.S3BucketTagsList"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketTagsList
 ```
@@ -38405,7 +31755,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketTagsOutputReference
 ```
@@ -38730,7 +32080,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketVersioningConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketVersioningConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketVersioningConfigurationOutputReference
 ```
@@ -39008,7 +32358,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketWebsiteConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketWebsiteConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketWebsiteConfigurationOutputReference
 ```
@@ -39399,7 +32749,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketWebsiteConfigurationRedirectAllRequestsToOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketWebsiteConfigurationRedirectAllRequestsToOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketWebsiteConfigurationRedirectAllRequestsToOutputReference
 ```
@@ -39706,7 +33056,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketWebsiteConfigurationRoutingRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketWebsiteConfigurationRoutingRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3BucketWebsiteConfigurationRoutingRulesList
 ```
@@ -39866,7 +33216,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketWebsiteConfigurationRoutingRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketWebsiteConfigurationRoutingRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3BucketWebsiteConfigurationRoutingRulesOutputReference
 ```
@@ -40217,7 +33567,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketWebsiteConfigurationRoutingRulesRedirectRuleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketWebsiteConfigurationRoutingRulesRedirectRuleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketWebsiteConfigurationRoutingRulesRedirectRuleOutputReference
 ```
@@ -40611,7 +33961,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3Bucket.S3BucketWebsiteConfigurationRoutingRulesRoutingRuleConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3bucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/s3bucket"
 
 s3bucket.NewS3BucketWebsiteConfigurationRoutingRulesRoutingRuleConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3BucketWebsiteConfigurationRoutingRulesRoutingRuleConditionOutputReference
 ```

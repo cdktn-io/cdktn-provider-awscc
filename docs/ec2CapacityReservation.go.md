@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2CapacityReservation.Ec2CapacityReservation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacityreservation"
 
 ec2capacityreservation.NewEc2CapacityReservation(scope Construct, id *string, config Ec2CapacityReservationConfig) Ec2CapacityReservation
 ```
@@ -532,7 +532,7 @@ func ResetUnusedReservationBillingOwnerId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2CapacityReservation.Ec2CapacityReservation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacityreservation"
 
 ec2capacityreservation.Ec2CapacityReservation_IsConstruct(x interface{}) *bool
 ```
@@ -564,7 +564,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2CapacityReservation.Ec2CapacityReservation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacityreservation"
 
 ec2capacityreservation.Ec2CapacityReservation_IsTerraformElement(x interface{}) *bool
 ```
@@ -578,7 +578,7 @@ ec2capacityreservation.Ec2CapacityReservation_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2CapacityReservation.Ec2CapacityReservation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacityreservation"
 
 ec2capacityreservation.Ec2CapacityReservation_IsTerraformResource(x interface{}) *bool
 ```
@@ -592,7 +592,7 @@ ec2capacityreservation.Ec2CapacityReservation_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2CapacityReservation.Ec2CapacityReservation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacityreservation"
 
 ec2capacityreservation.Ec2CapacityReservation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1305,7 +1305,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2CapacityReservation.Ec2CapacityReservationCapacityAllocationSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacityreservation"
 
 &ec2capacityreservation.Ec2CapacityReservationCapacityAllocationSet {
 
@@ -1318,7 +1318,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacityreservat
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2CapacityReservation.Ec2CapacityReservationCommitmentInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacityreservation"
 
 &ec2capacityreservation.Ec2CapacityReservationCommitmentInfo {
 
@@ -1331,7 +1331,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacityreservat
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2CapacityReservation.Ec2CapacityReservationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacityreservation"
 
 &ec2capacityreservation.Ec2CapacityReservationConfig {
 	Connection: interface{},
@@ -1643,7 +1643,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2CapacityReservation.Ec2CapacityReservationTagSpecifications.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacityreservation"
 
 &ec2capacityreservation.Ec2CapacityReservationTagSpecifications {
 	ResourceType: *string,
@@ -1689,7 +1689,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2CapacityReservation.Ec2CapacityReservationTagSpecificationsTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacityreservation"
 
 &ec2capacityreservation.Ec2CapacityReservationTagSpecificationsTags {
 	Key: *string,
@@ -1737,7 +1737,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2CapacityReservation.Ec2CapacityReservationCapacityAllocationSetList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacityreservation"
 
 ec2capacityreservation.NewEc2CapacityReservationCapacityAllocationSetList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2CapacityReservationCapacityAllocationSetList
 ```
@@ -1886,7 +1886,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2CapacityReservation.Ec2CapacityReservationCapacityAllocationSetOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacityreservation"
 
 ec2capacityreservation.NewEc2CapacityReservationCapacityAllocationSetOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2CapacityReservationCapacityAllocationSetOutputReference
 ```
@@ -2175,7 +2175,7 @@ func InternalValue() Ec2CapacityReservationCapacityAllocationSet
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2CapacityReservation.Ec2CapacityReservationCommitmentInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacityreservation"
 
 ec2capacityreservation.NewEc2CapacityReservationCommitmentInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2CapacityReservationCommitmentInfoOutputReference
 ```
@@ -2446,7 +2446,7 @@ func InternalValue() Ec2CapacityReservationCommitmentInfo
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2CapacityReservation.Ec2CapacityReservationTagSpecificationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacityreservation"
 
 ec2capacityreservation.NewEc2CapacityReservationTagSpecificationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2CapacityReservationTagSpecificationsList
 ```
@@ -2606,7 +2606,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2CapacityReservation.Ec2CapacityReservationTagSpecificationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacityreservation"
 
 ec2capacityreservation.NewEc2CapacityReservationTagSpecificationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2CapacityReservationTagSpecificationsOutputReference
 ```
@@ -2944,7 +2944,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2CapacityReservation.Ec2CapacityReservationTagSpecificationsTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacityreservation"
 
 ec2capacityreservation.NewEc2CapacityReservationTagSpecificationsTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2CapacityReservationTagSpecificationsTagsList
 ```
@@ -3104,7 +3104,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2CapacityReservation.Ec2CapacityReservationTagSpecificationsTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacityreservation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacityreservation"
 
 ec2capacityreservation.NewEc2CapacityReservationTagSpecificationsTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2CapacityReservationTagSpecificationsTagsOutputReference
 ```

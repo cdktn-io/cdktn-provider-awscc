@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2TargetGroup.Elasticloadbalancingv2TargetGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2targetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2targetgroup"
 
 elasticloadbalancingv2targetgroup.NewElasticloadbalancingv2TargetGroup(scope Construct, id *string, config Elasticloadbalancingv2TargetGroupConfig) Elasticloadbalancingv2TargetGroup
 ```
@@ -627,7 +627,7 @@ func ResetVpcId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.elasticloadbalancingv2TargetGroup.Elasticloadbalancingv2TargetGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2targetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2targetgroup"
 
 elasticloadbalancingv2targetgroup.Elasticloadbalancingv2TargetGroup_IsConstruct(x interface{}) *bool
 ```
@@ -659,7 +659,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.elasticloadbalancingv2TargetGroup.Elasticloadbalancingv2TargetGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2targetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2targetgroup"
 
 elasticloadbalancingv2targetgroup.Elasticloadbalancingv2TargetGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -673,7 +673,7 @@ elasticloadbalancingv2targetgroup.Elasticloadbalancingv2TargetGroup_IsTerraformE
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.elasticloadbalancingv2TargetGroup.Elasticloadbalancingv2TargetGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2targetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2targetgroup"
 
 elasticloadbalancingv2targetgroup.Elasticloadbalancingv2TargetGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -687,7 +687,7 @@ elasticloadbalancingv2targetgroup.Elasticloadbalancingv2TargetGroup_IsTerraformR
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.elasticloadbalancingv2TargetGroup.Elasticloadbalancingv2TargetGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2targetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2targetgroup"
 
 elasticloadbalancingv2targetgroup.Elasticloadbalancingv2TargetGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1411,7 +1411,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2TargetGroup.Elasticloadbalancingv2TargetGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2targetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2targetgroup"
 
 &elasticloadbalancingv2targetgroup.Elasticloadbalancingv2TargetGroupConfig {
 	Connection: interface{},
@@ -1429,7 +1429,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancin
 	HealthCheckTimeoutSeconds: *f64,
 	HealthyThresholdCount: *f64,
 	IpAddressType: *string,
-	Matcher: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.elasticloadbalancingv2TargetGroup.Elasticloadbalancingv2TargetGroupMatcher,
+	Matcher: github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3.elasticloadbalancingv2TargetGroup.Elasticloadbalancingv2TargetGroupMatcher,
 	Name: *string,
 	Port: *f64,
 	Protocol: *string,
@@ -1843,7 +1843,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2TargetGroup.Elasticloadbalancingv2TargetGroupMatcher.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2targetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2targetgroup"
 
 &elasticloadbalancingv2targetgroup.Elasticloadbalancingv2TargetGroupMatcher {
 	GrpcCode: *string,
@@ -1897,7 +1897,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2TargetGroup.Elasticloadbalancingv2TargetGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2targetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2targetgroup"
 
 &elasticloadbalancingv2targetgroup.Elasticloadbalancingv2TargetGroupTags {
 	Key: *string,
@@ -1947,7 +1947,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2TargetGroup.Elasticloadbalancingv2TargetGroupTargetGroupAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2targetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2targetgroup"
 
 &elasticloadbalancingv2targetgroup.Elasticloadbalancingv2TargetGroupTargetGroupAttributes {
 	Key: *string,
@@ -1997,7 +1997,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2TargetGroup.Elasticloadbalancingv2TargetGroupTargets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2targetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2targetgroup"
 
 &elasticloadbalancingv2targetgroup.Elasticloadbalancingv2TargetGroupTargets {
 	AvailabilityZone: *string,
@@ -2090,7 +2090,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2TargetGroup.Elasticloadbalancingv2TargetGroupMatcherOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2targetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2targetgroup"
 
 elasticloadbalancingv2targetgroup.NewElasticloadbalancingv2TargetGroupMatcherOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Elasticloadbalancingv2TargetGroupMatcherOutputReference
 ```
@@ -2397,7 +2397,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2TargetGroup.Elasticloadbalancingv2TargetGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2targetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2targetgroup"
 
 elasticloadbalancingv2targetgroup.NewElasticloadbalancingv2TargetGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Elasticloadbalancingv2TargetGroupTagsList
 ```
@@ -2557,7 +2557,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2TargetGroup.Elasticloadbalancingv2TargetGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2targetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2targetgroup"
 
 elasticloadbalancingv2targetgroup.NewElasticloadbalancingv2TargetGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Elasticloadbalancingv2TargetGroupTagsOutputReference
 ```
@@ -2882,7 +2882,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2TargetGroup.Elasticloadbalancingv2TargetGroupTargetGroupAttributesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2targetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2targetgroup"
 
 elasticloadbalancingv2targetgroup.NewElasticloadbalancingv2TargetGroupTargetGroupAttributesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Elasticloadbalancingv2TargetGroupTargetGroupAttributesList
 ```
@@ -3042,7 +3042,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2TargetGroup.Elasticloadbalancingv2TargetGroupTargetGroupAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2targetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2targetgroup"
 
 elasticloadbalancingv2targetgroup.NewElasticloadbalancingv2TargetGroupTargetGroupAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Elasticloadbalancingv2TargetGroupTargetGroupAttributesOutputReference
 ```
@@ -3367,7 +3367,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2TargetGroup.Elasticloadbalancingv2TargetGroupTargetsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2targetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2targetgroup"
 
 elasticloadbalancingv2targetgroup.NewElasticloadbalancingv2TargetGroupTargetsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Elasticloadbalancingv2TargetGroupTargetsList
 ```
@@ -3527,7 +3527,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2TargetGroup.Elasticloadbalancingv2TargetGroupTargetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2targetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2targetgroup"
 
 elasticloadbalancingv2targetgroup.NewElasticloadbalancingv2TargetGroupTargetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Elasticloadbalancingv2TargetGroupTargetsOutputReference
 ```

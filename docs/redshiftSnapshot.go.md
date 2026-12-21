@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftSnapshot.RedshiftSnapshot.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftsnapshot"
 
 redshiftsnapshot.NewRedshiftSnapshot(scope Construct, id *string, config RedshiftSnapshotConfig) RedshiftSnapshot
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.redshiftSnapshot.RedshiftSnapshot.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftsnapshot"
 
 redshiftsnapshot.RedshiftSnapshot_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.redshiftSnapshot.RedshiftSnapshot.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftsnapshot"
 
 redshiftsnapshot.RedshiftSnapshot_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ redshiftsnapshot.RedshiftSnapshot_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.redshiftSnapshot.RedshiftSnapshot.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftsnapshot"
 
 redshiftsnapshot.RedshiftSnapshot_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ redshiftsnapshot.RedshiftSnapshot_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.redshiftSnapshot.RedshiftSnapshot.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftsnapshot"
 
 redshiftsnapshot.RedshiftSnapshot_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1070,7 +1070,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftSnapshot.RedshiftSnapshotConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftsnapshot"
 
 &redshiftsnapshot.RedshiftSnapshotConfig {
 	Connection: interface{},
@@ -1240,7 +1240,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftSnapshot.RedshiftSnapshotTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftsnapshot"
 
 &redshiftsnapshot.RedshiftSnapshotTags {
 	Key: *string,
@@ -1292,7 +1292,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftSnapshot.RedshiftSnapshotTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftsnapshot"
 
 redshiftsnapshot.NewRedshiftSnapshotTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RedshiftSnapshotTagsList
 ```
@@ -1452,7 +1452,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftSnapshot.RedshiftSnapshotTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftsnapshot"
 
 redshiftsnapshot.NewRedshiftSnapshotTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RedshiftSnapshotTagsOutputReference
 ```

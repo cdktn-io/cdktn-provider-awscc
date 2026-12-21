@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 ssmcloudconnector.NewSsmCloudConnector(scope Construct, id *string, config SsmCloudConnectorConfig) SsmCloudConnector
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnector.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 ssmcloudconnector.SsmCloudConnector_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnector.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 ssmcloudconnector.SsmCloudConnector_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ ssmcloudconnector.SsmCloudConnector_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnector.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 ssmcloudconnector.SsmCloudConnector_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ ssmcloudconnector.SsmCloudConnector_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnector.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 ssmcloudconnector.SsmCloudConnector_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -951,7 +951,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnectorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 &ssmcloudconnector.SsmCloudConnectorConfig {
 	Connection: interface{},
@@ -962,7 +962,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	ConfigConnectorArn: *string,
-	Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ssmCloudConnector.SsmCloudConnectorConfiguration,
+	Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3.ssmCloudConnector.SsmCloudConnectorConfiguration,
 	DisplayName: *string,
 	RoleArn: *string,
 	Description: *string,
@@ -1149,11 +1149,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnectorConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 &ssmcloudconnector.SsmCloudConnectorConfiguration {
-	AzureConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ssmCloudConnector.SsmCloudConnectorConfigurationAzureConfiguration,
-	GcpConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ssmCloudConnector.SsmCloudConnectorConfigurationGcpConfiguration,
+	AzureConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3.ssmCloudConnector.SsmCloudConnectorConfigurationAzureConfiguration,
+	GcpConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3.ssmCloudConnector.SsmCloudConnectorConfigurationGcpConfiguration,
 }
 ```
 
@@ -1199,12 +1199,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnectorConfigurationAzureConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 &ssmcloudconnector.SsmCloudConnectorConfigurationAzureConfiguration {
 	ApplicationDisplayName: *string,
 	ApplicationId: *string,
-	Targets: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ssmCloudConnector.SsmCloudConnectorConfigurationAzureConfigurationTargets,
+	Targets: github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3.ssmCloudConnector.SsmCloudConnectorConfigurationAzureConfigurationTargets,
 	TenantDisplayName: *string,
 	TenantId: *string,
 }
@@ -1297,7 +1297,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnectorConfigurationAzureConfigurationTargets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 &ssmcloudconnector.SsmCloudConnectorConfigurationAzureConfigurationTargets {
 	Subscriptions: interface{},
@@ -1331,7 +1331,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnectorConfigurationAzureConfigurationTargetsSubscriptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 &ssmcloudconnector.SsmCloudConnectorConfigurationAzureConfigurationTargetsSubscriptions {
 	DisplayName: *string,
@@ -1384,12 +1384,12 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnectorConfigurationGcpConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 &ssmcloudconnector.SsmCloudConnectorConfigurationGcpConfiguration {
 	OrganizationId: *string,
 	ServiceAccountEmail: *string,
-	Targets: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ssmCloudConnector.SsmCloudConnectorConfigurationGcpConfigurationTargets,
+	Targets: github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3.ssmCloudConnector.SsmCloudConnectorConfigurationGcpConfigurationTargets,
 	WorkloadIdentityPoolProvider: *string,
 }
 ```
@@ -1466,7 +1466,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnectorConfigurationGcpConfigurationTargets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 &ssmcloudconnector.SsmCloudConnectorConfigurationGcpConfigurationTargets {
 	Projects: interface{},
@@ -1500,7 +1500,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnectorConfigurationGcpConfigurationTargetsProjects.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 &ssmcloudconnector.SsmCloudConnectorConfigurationGcpConfigurationTargetsProjects {
 	ProjectDisplayName: *string,
@@ -1550,7 +1550,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnectorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 &ssmcloudconnector.SsmCloudConnectorTags {
 	Key: *string,
@@ -1598,7 +1598,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnectorConfigurationAzureConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 ssmcloudconnector.NewSsmCloudConnectorConfigurationAzureConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SsmCloudConnectorConfigurationAzureConfigurationOutputReference
 ```
@@ -2005,7 +2005,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnectorConfigurationAzureConfigurationTargetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 ssmcloudconnector.NewSsmCloudConnectorConfigurationAzureConfigurationTargetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SsmCloudConnectorConfigurationAzureConfigurationTargetsOutputReference
 ```
@@ -2296,7 +2296,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnectorConfigurationAzureConfigurationTargetsSubscriptionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 ssmcloudconnector.NewSsmCloudConnectorConfigurationAzureConfigurationTargetsSubscriptionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsmCloudConnectorConfigurationAzureConfigurationTargetsSubscriptionsList
 ```
@@ -2456,7 +2456,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnectorConfigurationAzureConfigurationTargetsSubscriptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 ssmcloudconnector.NewSsmCloudConnectorConfigurationAzureConfigurationTargetsSubscriptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsmCloudConnectorConfigurationAzureConfigurationTargetsSubscriptionsOutputReference
 ```
@@ -2781,7 +2781,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnectorConfigurationGcpConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 ssmcloudconnector.NewSsmCloudConnectorConfigurationGcpConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SsmCloudConnectorConfigurationGcpConfigurationOutputReference
 ```
@@ -3159,7 +3159,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnectorConfigurationGcpConfigurationTargetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 ssmcloudconnector.NewSsmCloudConnectorConfigurationGcpConfigurationTargetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SsmCloudConnectorConfigurationGcpConfigurationTargetsOutputReference
 ```
@@ -3450,7 +3450,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnectorConfigurationGcpConfigurationTargetsProjectsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 ssmcloudconnector.NewSsmCloudConnectorConfigurationGcpConfigurationTargetsProjectsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsmCloudConnectorConfigurationGcpConfigurationTargetsProjectsList
 ```
@@ -3610,7 +3610,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnectorConfigurationGcpConfigurationTargetsProjectsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 ssmcloudconnector.NewSsmCloudConnectorConfigurationGcpConfigurationTargetsProjectsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsmCloudConnectorConfigurationGcpConfigurationTargetsProjectsOutputReference
 ```
@@ -3935,7 +3935,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnectorConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 ssmcloudconnector.NewSsmCloudConnectorConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SsmCloudConnectorConfigurationOutputReference
 ```
@@ -4268,7 +4268,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnectorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 ssmcloudconnector.NewSsmCloudConnectorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsmCloudConnectorTagsList
 ```
@@ -4428,7 +4428,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmCloudConnector.SsmCloudConnectorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmcloudconnector"
 
 ssmcloudconnector.NewSsmCloudConnectorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsmCloudConnectorTagsOutputReference
 ```

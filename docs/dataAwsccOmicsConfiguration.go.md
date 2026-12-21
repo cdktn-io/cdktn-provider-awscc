@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOmicsConfiguration.DataAwsccOmicsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsconfiguration"
 
 dataawsccomicsconfiguration.NewDataAwsccOmicsConfiguration(scope Construct, id *string, config DataAwsccOmicsConfigurationConfig) DataAwsccOmicsConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccOmicsConfiguration.DataAwsccOmicsConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsconfiguration"
 
 dataawsccomicsconfiguration.DataAwsccOmicsConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccOmicsConfiguration.DataAwsccOmicsConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsconfiguration"
 
 dataawsccomicsconfiguration.DataAwsccOmicsConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccomicsconfiguration.DataAwsccOmicsConfiguration_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccOmicsConfiguration.DataAwsccOmicsConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsconfiguration"
 
 dataawsccomicsconfiguration.DataAwsccOmicsConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccomicsconfiguration.DataAwsccOmicsConfiguration_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccOmicsConfiguration.DataAwsccOmicsConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsconfiguration"
 
 dataawsccomicsconfiguration.DataAwsccOmicsConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOmicsConfiguration.DataAwsccOmicsConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsconfiguration"
 
 &dataawsccomicsconfiguration.DataAwsccOmicsConfigurationConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOmicsConfiguration.DataAwsccOmicsConfigurationRunConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsconfiguration"
 
 &dataawsccomicsconfiguration.DataAwsccOmicsConfigurationRunConfigurations {
 
@@ -844,7 +844,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsconfi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOmicsConfiguration.DataAwsccOmicsConfigurationRunConfigurationsVpcConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsconfiguration"
 
 &dataawsccomicsconfiguration.DataAwsccOmicsConfigurationRunConfigurationsVpcConfig {
 
@@ -859,7 +859,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsconfi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOmicsConfiguration.DataAwsccOmicsConfigurationRunConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsconfiguration"
 
 dataawsccomicsconfiguration.NewDataAwsccOmicsConfigurationRunConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccOmicsConfigurationRunConfigurationsOutputReference
 ```
@@ -1119,7 +1119,7 @@ func InternalValue() DataAwsccOmicsConfigurationRunConfigurations
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOmicsConfiguration.DataAwsccOmicsConfigurationRunConfigurationsVpcConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsconfiguration"
 
 dataawsccomicsconfiguration.NewDataAwsccOmicsConfigurationRunConfigurationsVpcConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccOmicsConfigurationRunConfigurationsVpcConfigOutputReference
 ```

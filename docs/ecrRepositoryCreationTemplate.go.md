@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrRepositoryCreationTemplate.EcrRepositoryCreationTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrrepositorycreationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrrepositorycreationtemplate"
 
 ecrrepositorycreationtemplate.NewEcrRepositoryCreationTemplate(scope Construct, id *string, config EcrRepositoryCreationTemplateConfig) EcrRepositoryCreationTemplate
 ```
@@ -530,7 +530,7 @@ func ResetResourceTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ecrRepositoryCreationTemplate.EcrRepositoryCreationTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrrepositorycreationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrrepositorycreationtemplate"
 
 ecrrepositorycreationtemplate.EcrRepositoryCreationTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ecrRepositoryCreationTemplate.EcrRepositoryCreationTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrrepositorycreationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrrepositorycreationtemplate"
 
 ecrrepositorycreationtemplate.EcrRepositoryCreationTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ ecrrepositorycreationtemplate.EcrRepositoryCreationTemplate_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ecrRepositoryCreationTemplate.EcrRepositoryCreationTemplate.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrrepositorycreationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrrepositorycreationtemplate"
 
 ecrrepositorycreationtemplate.EcrRepositoryCreationTemplate_IsTerraformResource(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ ecrrepositorycreationtemplate.EcrRepositoryCreationTemplate_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ecrRepositoryCreationTemplate.EcrRepositoryCreationTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrrepositorycreationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrrepositorycreationtemplate"
 
 ecrrepositorycreationtemplate.EcrRepositoryCreationTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1072,7 +1072,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecrRepositoryCreationTemplate.EcrRepositoryCreationTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrrepositorycreationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrrepositorycreationtemplate"
 
 &ecrrepositorycreationtemplate.EcrRepositoryCreationTemplateConfig {
 	Connection: interface{},
@@ -1086,7 +1086,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrrepositorycreati
 	Prefix: *string,
 	CustomRoleArn: *string,
 	Description: *string,
-	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecrRepositoryCreationTemplate.EcrRepositoryCreationTemplateEncryptionConfiguration,
+	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3.ecrRepositoryCreationTemplate.EcrRepositoryCreationTemplateEncryptionConfiguration,
 	ImageTagMutability: *string,
 	ImageTagMutabilityExclusionFilters: interface{},
 	LifecyclePolicy: *string,
@@ -1344,7 +1344,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecrRepositoryCreationTemplate.EcrRepositoryCreationTemplateEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrrepositorycreationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrrepositorycreationtemplate"
 
 &ecrrepositorycreationtemplate.EcrRepositoryCreationTemplateEncryptionConfiguration {
 	EncryptionType: *string,
@@ -1401,7 +1401,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecrRepositoryCreationTemplate.EcrRepositoryCreationTemplateImageTagMutabilityExclusionFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrrepositorycreationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrrepositorycreationtemplate"
 
 &ecrrepositorycreationtemplate.EcrRepositoryCreationTemplateImageTagMutabilityExclusionFilters {
 	ImageTagMutabilityExclusionFilterType: *string,
@@ -1447,7 +1447,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecrRepositoryCreationTemplate.EcrRepositoryCreationTemplateResourceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrrepositorycreationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrrepositorycreationtemplate"
 
 &ecrrepositorycreationtemplate.EcrRepositoryCreationTemplateResourceTags {
 	Key: *string,
@@ -1501,7 +1501,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrRepositoryCreationTemplate.EcrRepositoryCreationTemplateEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrrepositorycreationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrrepositorycreationtemplate"
 
 ecrrepositorycreationtemplate.NewEcrRepositoryCreationTemplateEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcrRepositoryCreationTemplateEncryptionConfigurationOutputReference
 ```
@@ -1808,7 +1808,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrRepositoryCreationTemplate.EcrRepositoryCreationTemplateImageTagMutabilityExclusionFiltersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrrepositorycreationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrrepositorycreationtemplate"
 
 ecrrepositorycreationtemplate.NewEcrRepositoryCreationTemplateImageTagMutabilityExclusionFiltersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcrRepositoryCreationTemplateImageTagMutabilityExclusionFiltersList
 ```
@@ -1968,7 +1968,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrRepositoryCreationTemplate.EcrRepositoryCreationTemplateImageTagMutabilityExclusionFiltersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrrepositorycreationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrrepositorycreationtemplate"
 
 ecrrepositorycreationtemplate.NewEcrRepositoryCreationTemplateImageTagMutabilityExclusionFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcrRepositoryCreationTemplateImageTagMutabilityExclusionFiltersOutputReference
 ```
@@ -2293,7 +2293,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrRepositoryCreationTemplate.EcrRepositoryCreationTemplateResourceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrrepositorycreationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrrepositorycreationtemplate"
 
 ecrrepositorycreationtemplate.NewEcrRepositoryCreationTemplateResourceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcrRepositoryCreationTemplateResourceTagsList
 ```
@@ -2453,7 +2453,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrRepositoryCreationTemplate.EcrRepositoryCreationTemplateResourceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrrepositorycreationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrrepositorycreationtemplate"
 
 ecrrepositorycreationtemplate.NewEcrRepositoryCreationTemplateResourceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcrRepositoryCreationTemplateResourceTagsOutputReference
 ```

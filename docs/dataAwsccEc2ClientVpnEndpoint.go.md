@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.NewDataAwsccEc2ClientVpnEndpoint(scope Construct, id *string, config DataAwsccEc2ClientVpnEndpointConfig) DataAwsccEc2ClientVpnEndpoint
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpoint_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpoint_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpoint.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpoint_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpoint_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -886,7 +886,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointAuthenticationOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 &dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpointAuthenticationOptions {
 
@@ -899,7 +899,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientv
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointAuthenticationOptionsActiveDirectory.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 &dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpointAuthenticationOptionsActiveDirectory {
 
@@ -912,7 +912,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientv
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointAuthenticationOptionsFederatedAuthentication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 &dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpointAuthenticationOptionsFederatedAuthentication {
 
@@ -925,7 +925,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientv
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointAuthenticationOptionsMutualAuthentication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 &dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpointAuthenticationOptionsMutualAuthentication {
 
@@ -938,7 +938,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientv
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointAuthorizationPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 &dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpointAuthorizationPolicy {
 
@@ -951,7 +951,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientv
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointClientConnectOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 &dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpointClientConnectOptions {
 
@@ -964,7 +964,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientv
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointClientLoginBannerOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 &dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpointClientLoginBannerOptions {
 
@@ -977,7 +977,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientv
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointClientRouteEnforcementOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 &dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpointClientRouteEnforcementOptions {
 
@@ -990,7 +990,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientv
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 &dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpointConfig {
 	Connection: interface{},
@@ -1111,7 +1111,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointConnectionLogOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 &dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpointConnectionLogOptions {
 
@@ -1124,7 +1124,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientv
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointDevicePostureOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 &dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpointDevicePostureOptions {
 
@@ -1137,7 +1137,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientv
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointDevicePostureOptionsTrustProviders.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 &dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpointDevicePostureOptionsTrustProviders {
 
@@ -1150,7 +1150,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientv
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointTagSpecifications.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 &dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpointTagSpecifications {
 
@@ -1163,7 +1163,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientv
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointTagSpecificationsTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 &dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpointTagSpecificationsTags {
 
@@ -1176,7 +1176,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientv
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointTransitGatewayConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 &dataawsccec2clientvpnendpoint.DataAwsccEc2ClientVpnEndpointTransitGatewayConfiguration {
 
@@ -1191,7 +1191,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientv
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointAuthenticationOptionsActiveDirectoryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.NewDataAwsccEc2ClientVpnEndpointAuthenticationOptionsActiveDirectoryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEc2ClientVpnEndpointAuthenticationOptionsActiveDirectoryOutputReference
 ```
@@ -1451,7 +1451,7 @@ func InternalValue() DataAwsccEc2ClientVpnEndpointAuthenticationOptionsActiveDir
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointAuthenticationOptionsFederatedAuthenticationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.NewDataAwsccEc2ClientVpnEndpointAuthenticationOptionsFederatedAuthenticationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEc2ClientVpnEndpointAuthenticationOptionsFederatedAuthenticationOutputReference
 ```
@@ -1722,7 +1722,7 @@ func InternalValue() DataAwsccEc2ClientVpnEndpointAuthenticationOptionsFederated
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointAuthenticationOptionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.NewDataAwsccEc2ClientVpnEndpointAuthenticationOptionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2ClientVpnEndpointAuthenticationOptionsList
 ```
@@ -1871,7 +1871,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointAuthenticationOptionsMutualAuthenticationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.NewDataAwsccEc2ClientVpnEndpointAuthenticationOptionsMutualAuthenticationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEc2ClientVpnEndpointAuthenticationOptionsMutualAuthenticationOutputReference
 ```
@@ -2131,7 +2131,7 @@ func InternalValue() DataAwsccEc2ClientVpnEndpointAuthenticationOptionsMutualAut
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointAuthenticationOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.NewDataAwsccEc2ClientVpnEndpointAuthenticationOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2ClientVpnEndpointAuthenticationOptionsOutputReference
 ```
@@ -2442,7 +2442,7 @@ func InternalValue() DataAwsccEc2ClientVpnEndpointAuthenticationOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointAuthorizationPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.NewDataAwsccEc2ClientVpnEndpointAuthorizationPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEc2ClientVpnEndpointAuthorizationPolicyOutputReference
 ```
@@ -2724,7 +2724,7 @@ func InternalValue() DataAwsccEc2ClientVpnEndpointAuthorizationPolicy
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointClientConnectOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.NewDataAwsccEc2ClientVpnEndpointClientConnectOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEc2ClientVpnEndpointClientConnectOptionsOutputReference
 ```
@@ -2995,7 +2995,7 @@ func InternalValue() DataAwsccEc2ClientVpnEndpointClientConnectOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointClientLoginBannerOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.NewDataAwsccEc2ClientVpnEndpointClientLoginBannerOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEc2ClientVpnEndpointClientLoginBannerOptionsOutputReference
 ```
@@ -3266,7 +3266,7 @@ func InternalValue() DataAwsccEc2ClientVpnEndpointClientLoginBannerOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointClientRouteEnforcementOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.NewDataAwsccEc2ClientVpnEndpointClientRouteEnforcementOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEc2ClientVpnEndpointClientRouteEnforcementOptionsOutputReference
 ```
@@ -3526,7 +3526,7 @@ func InternalValue() DataAwsccEc2ClientVpnEndpointClientRouteEnforcementOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointConnectionLogOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.NewDataAwsccEc2ClientVpnEndpointConnectionLogOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEc2ClientVpnEndpointConnectionLogOptionsOutputReference
 ```
@@ -3819,7 +3819,7 @@ func InternalValue() DataAwsccEc2ClientVpnEndpointConnectionLogOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointDevicePostureOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.NewDataAwsccEc2ClientVpnEndpointDevicePostureOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEc2ClientVpnEndpointDevicePostureOptionsOutputReference
 ```
@@ -4090,7 +4090,7 @@ func InternalValue() DataAwsccEc2ClientVpnEndpointDevicePostureOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointDevicePostureOptionsTrustProvidersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.NewDataAwsccEc2ClientVpnEndpointDevicePostureOptionsTrustProvidersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2ClientVpnEndpointDevicePostureOptionsTrustProvidersList
 ```
@@ -4239,7 +4239,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointDevicePostureOptionsTrustProvidersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.NewDataAwsccEc2ClientVpnEndpointDevicePostureOptionsTrustProvidersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2ClientVpnEndpointDevicePostureOptionsTrustProvidersOutputReference
 ```
@@ -4539,7 +4539,7 @@ func InternalValue() DataAwsccEc2ClientVpnEndpointDevicePostureOptionsTrustProvi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointTagSpecificationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.NewDataAwsccEc2ClientVpnEndpointTagSpecificationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2ClientVpnEndpointTagSpecificationsList
 ```
@@ -4688,7 +4688,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointTagSpecificationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.NewDataAwsccEc2ClientVpnEndpointTagSpecificationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2ClientVpnEndpointTagSpecificationsOutputReference
 ```
@@ -4977,7 +4977,7 @@ func InternalValue() DataAwsccEc2ClientVpnEndpointTagSpecifications
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointTagSpecificationsTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.NewDataAwsccEc2ClientVpnEndpointTagSpecificationsTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2ClientVpnEndpointTagSpecificationsTagsList
 ```
@@ -5126,7 +5126,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointTagSpecificationsTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.NewDataAwsccEc2ClientVpnEndpointTagSpecificationsTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2ClientVpnEndpointTagSpecificationsTagsOutputReference
 ```
@@ -5415,7 +5415,7 @@ func InternalValue() DataAwsccEc2ClientVpnEndpointTagSpecificationsTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ClientVpnEndpoint.DataAwsccEc2ClientVpnEndpointTransitGatewayConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2clientvpnendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2clientvpnendpoint"
 
 dataawsccec2clientvpnendpoint.NewDataAwsccEc2ClientVpnEndpointTransitGatewayConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEc2ClientVpnEndpointTransitGatewayConfigurationOutputReference
 ```

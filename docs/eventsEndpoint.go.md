@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsEndpoint.EventsEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/eventsendpoint"
 
 eventsendpoint.NewEventsEndpoint(scope Construct, id *string, config EventsEndpointConfig) EventsEndpoint
 ```
@@ -502,7 +502,7 @@ func ResetRoleArn()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.eventsEndpoint.EventsEndpoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/eventsendpoint"
 
 eventsendpoint.EventsEndpoint_IsConstruct(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.eventsEndpoint.EventsEndpoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/eventsendpoint"
 
 eventsendpoint.EventsEndpoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ eventsendpoint.EventsEndpoint_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.eventsEndpoint.EventsEndpoint.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/eventsendpoint"
 
 eventsendpoint.EventsEndpoint_IsTerraformResource(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ eventsendpoint.EventsEndpoint_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.eventsEndpoint.EventsEndpoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/eventsendpoint"
 
 eventsendpoint.EventsEndpoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -989,7 +989,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eventsEndpoint.EventsEndpointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/eventsendpoint"
 
 &eventsendpoint.EventsEndpointConfig {
 	Connection: interface{},
@@ -1000,10 +1000,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsendpoint"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	EventBuses: interface{},
-	RoutingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.eventsEndpoint.EventsEndpointRoutingConfig,
+	RoutingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/events/v3.eventsEndpoint.EventsEndpointRoutingConfig,
 	Description: *string,
 	Name: *string,
-	ReplicationConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.eventsEndpoint.EventsEndpointReplicationConfig,
+	ReplicationConfig: github.com/cdktn-io/cdktn-provider-awscc-go/events/v3.eventsEndpoint.EventsEndpointReplicationConfig,
 	RoleArn: *string,
 }
 ```
@@ -1175,7 +1175,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eventsEndpoint.EventsEndpointEventBuses.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/eventsendpoint"
 
 &eventsendpoint.EventsEndpointEventBuses {
 	EventBusArn: *string,
@@ -1207,7 +1207,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eventsEndpoint.EventsEndpointReplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/eventsendpoint"
 
 &eventsendpoint.EventsEndpointReplicationConfig {
 	State: *string,
@@ -1239,10 +1239,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eventsEndpoint.EventsEndpointRoutingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/eventsendpoint"
 
 &eventsendpoint.EventsEndpointRoutingConfig {
-	FailoverConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.eventsEndpoint.EventsEndpointRoutingConfigFailoverConfig,
+	FailoverConfig: github.com/cdktn-io/cdktn-provider-awscc-go/events/v3.eventsEndpoint.EventsEndpointRoutingConfigFailoverConfig,
 }
 ```
 
@@ -1271,11 +1271,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eventsEndpoint.EventsEndpointRoutingConfigFailoverConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/eventsendpoint"
 
 &eventsendpoint.EventsEndpointRoutingConfigFailoverConfig {
-	Primary: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.eventsEndpoint.EventsEndpointRoutingConfigFailoverConfigPrimary,
-	Secondary: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.eventsEndpoint.EventsEndpointRoutingConfigFailoverConfigSecondary,
+	Primary: github.com/cdktn-io/cdktn-provider-awscc-go/events/v3.eventsEndpoint.EventsEndpointRoutingConfigFailoverConfigPrimary,
+	Secondary: github.com/cdktn-io/cdktn-provider-awscc-go/events/v3.eventsEndpoint.EventsEndpointRoutingConfigFailoverConfigSecondary,
 }
 ```
 
@@ -1317,7 +1317,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eventsEndpoint.EventsEndpointRoutingConfigFailoverConfigPrimary.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/eventsendpoint"
 
 &eventsendpoint.EventsEndpointRoutingConfigFailoverConfigPrimary {
 	HealthCheck: *string,
@@ -1349,7 +1349,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eventsEndpoint.EventsEndpointRoutingConfigFailoverConfigSecondary.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/eventsendpoint"
 
 &eventsendpoint.EventsEndpointRoutingConfigFailoverConfigSecondary {
 	Route: *string,
@@ -1383,7 +1383,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsEndpoint.EventsEndpointEventBusesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/eventsendpoint"
 
 eventsendpoint.NewEventsEndpointEventBusesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EventsEndpointEventBusesList
 ```
@@ -1543,7 +1543,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsEndpoint.EventsEndpointEventBusesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/eventsendpoint"
 
 eventsendpoint.NewEventsEndpointEventBusesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EventsEndpointEventBusesOutputReference
 ```
@@ -1832,7 +1832,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsEndpoint.EventsEndpointReplicationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/eventsendpoint"
 
 eventsendpoint.NewEventsEndpointReplicationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EventsEndpointReplicationConfigOutputReference
 ```
@@ -2110,7 +2110,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsEndpoint.EventsEndpointRoutingConfigFailoverConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/eventsendpoint"
 
 eventsendpoint.NewEventsEndpointRoutingConfigFailoverConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EventsEndpointRoutingConfigFailoverConfigOutputReference
 ```
@@ -2429,7 +2429,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsEndpoint.EventsEndpointRoutingConfigFailoverConfigPrimaryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/eventsendpoint"
 
 eventsendpoint.NewEventsEndpointRoutingConfigFailoverConfigPrimaryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EventsEndpointRoutingConfigFailoverConfigPrimaryOutputReference
 ```
@@ -2700,7 +2700,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsEndpoint.EventsEndpointRoutingConfigFailoverConfigSecondaryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/eventsendpoint"
 
 eventsendpoint.NewEventsEndpointRoutingConfigFailoverConfigSecondaryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EventsEndpointRoutingConfigFailoverConfigSecondaryOutputReference
 ```
@@ -2971,7 +2971,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsEndpoint.EventsEndpointRoutingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/events/v3/eventsendpoint"
 
 eventsendpoint.NewEventsEndpointRoutingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EventsEndpointRoutingConfigOutputReference
 ```

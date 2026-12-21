@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricOutboundExternalLink.DataAwsccRtbfabricOutboundExternalLink.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricoutboundexternallink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricoutboundexternallink"
 
 dataawsccrtbfabricoutboundexternallink.NewDataAwsccRtbfabricOutboundExternalLink(scope Construct, id *string, config DataAwsccRtbfabricOutboundExternalLinkConfig) DataAwsccRtbfabricOutboundExternalLink
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRtbfabricOutboundExternalLink.DataAwsccRtbfabricOutboundExternalLink.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricoutboundexternallink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricoutboundexternallink"
 
 dataawsccrtbfabricoutboundexternallink.DataAwsccRtbfabricOutboundExternalLink_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRtbfabricOutboundExternalLink.DataAwsccRtbfabricOutboundExternalLink.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricoutboundexternallink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricoutboundexternallink"
 
 dataawsccrtbfabricoutboundexternallink.DataAwsccRtbfabricOutboundExternalLink_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccrtbfabricoutboundexternallink.DataAwsccRtbfabricOutboundExternalLink_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRtbfabricOutboundExternalLink.DataAwsccRtbfabricOutboundExternalLink.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricoutboundexternallink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricoutboundexternallink"
 
 dataawsccrtbfabricoutboundexternallink.DataAwsccRtbfabricOutboundExternalLink_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccrtbfabricoutboundexternallink.DataAwsccRtbfabricOutboundExternalLink_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRtbfabricOutboundExternalLink.DataAwsccRtbfabricOutboundExternalLink.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricoutboundexternallink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricoutboundexternallink"
 
 dataawsccrtbfabricoutboundexternallink.DataAwsccRtbfabricOutboundExternalLink_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricOutboundExternalLink.DataAwsccRtbfabricOutboundExternalLinkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricoutboundexternallink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricoutboundexternallink"
 
 &dataawsccrtbfabricoutboundexternallink.DataAwsccRtbfabricOutboundExternalLinkConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricOutboundExternalLink.DataAwsccRtbfabricOutboundExternalLinkLinkAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricoutboundexternallink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricoutboundexternallink"
 
 &dataawsccrtbfabricoutboundexternallink.DataAwsccRtbfabricOutboundExternalLinkLinkAttributes {
 
@@ -866,7 +866,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabrico
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricOutboundExternalLink.DataAwsccRtbfabricOutboundExternalLinkLinkAttributesResponderErrorMasking.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricoutboundexternallink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricoutboundexternallink"
 
 &dataawsccrtbfabricoutboundexternallink.DataAwsccRtbfabricOutboundExternalLinkLinkAttributesResponderErrorMasking {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabrico
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricOutboundExternalLink.DataAwsccRtbfabricOutboundExternalLinkLinkLogSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricoutboundexternallink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricoutboundexternallink"
 
 &dataawsccrtbfabricoutboundexternallink.DataAwsccRtbfabricOutboundExternalLinkLinkLogSettings {
 
@@ -892,7 +892,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabrico
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricOutboundExternalLink.DataAwsccRtbfabricOutboundExternalLinkLinkLogSettingsApplicationLogs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricoutboundexternallink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricoutboundexternallink"
 
 &dataawsccrtbfabricoutboundexternallink.DataAwsccRtbfabricOutboundExternalLinkLinkLogSettingsApplicationLogs {
 
@@ -905,7 +905,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabrico
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricOutboundExternalLink.DataAwsccRtbfabricOutboundExternalLinkLinkLogSettingsApplicationLogsLinkApplicationLogSampling.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricoutboundexternallink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricoutboundexternallink"
 
 &dataawsccrtbfabricoutboundexternallink.DataAwsccRtbfabricOutboundExternalLinkLinkLogSettingsApplicationLogsLinkApplicationLogSampling {
 
@@ -918,7 +918,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabrico
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricOutboundExternalLink.DataAwsccRtbfabricOutboundExternalLinkTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricoutboundexternallink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricoutboundexternallink"
 
 &dataawsccrtbfabricoutboundexternallink.DataAwsccRtbfabricOutboundExternalLinkTags {
 
@@ -933,7 +933,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabrico
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricOutboundExternalLink.DataAwsccRtbfabricOutboundExternalLinkLinkAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricoutboundexternallink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricoutboundexternallink"
 
 dataawsccrtbfabricoutboundexternallink.NewDataAwsccRtbfabricOutboundExternalLinkLinkAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRtbfabricOutboundExternalLinkLinkAttributesOutputReference
 ```
@@ -1204,7 +1204,7 @@ func InternalValue() DataAwsccRtbfabricOutboundExternalLinkLinkAttributes
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricOutboundExternalLink.DataAwsccRtbfabricOutboundExternalLinkLinkAttributesResponderErrorMaskingList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricoutboundexternallink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricoutboundexternallink"
 
 dataawsccrtbfabricoutboundexternallink.NewDataAwsccRtbfabricOutboundExternalLinkLinkAttributesResponderErrorMaskingList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRtbfabricOutboundExternalLinkLinkAttributesResponderErrorMaskingList
 ```
@@ -1353,7 +1353,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricOutboundExternalLink.DataAwsccRtbfabricOutboundExternalLinkLinkAttributesResponderErrorMaskingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricoutboundexternallink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricoutboundexternallink"
 
 dataawsccrtbfabricoutboundexternallink.NewDataAwsccRtbfabricOutboundExternalLinkLinkAttributesResponderErrorMaskingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRtbfabricOutboundExternalLinkLinkAttributesResponderErrorMaskingOutputReference
 ```
@@ -1664,7 +1664,7 @@ func InternalValue() DataAwsccRtbfabricOutboundExternalLinkLinkAttributesRespond
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricOutboundExternalLink.DataAwsccRtbfabricOutboundExternalLinkLinkLogSettingsApplicationLogsLinkApplicationLogSamplingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricoutboundexternallink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricoutboundexternallink"
 
 dataawsccrtbfabricoutboundexternallink.NewDataAwsccRtbfabricOutboundExternalLinkLinkLogSettingsApplicationLogsLinkApplicationLogSamplingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRtbfabricOutboundExternalLinkLinkLogSettingsApplicationLogsLinkApplicationLogSamplingOutputReference
 ```
@@ -1935,7 +1935,7 @@ func InternalValue() DataAwsccRtbfabricOutboundExternalLinkLinkLogSettingsApplic
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricOutboundExternalLink.DataAwsccRtbfabricOutboundExternalLinkLinkLogSettingsApplicationLogsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricoutboundexternallink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricoutboundexternallink"
 
 dataawsccrtbfabricoutboundexternallink.NewDataAwsccRtbfabricOutboundExternalLinkLinkLogSettingsApplicationLogsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRtbfabricOutboundExternalLinkLinkLogSettingsApplicationLogsOutputReference
 ```
@@ -2195,7 +2195,7 @@ func InternalValue() DataAwsccRtbfabricOutboundExternalLinkLinkLogSettingsApplic
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricOutboundExternalLink.DataAwsccRtbfabricOutboundExternalLinkLinkLogSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricoutboundexternallink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricoutboundexternallink"
 
 dataawsccrtbfabricoutboundexternallink.NewDataAwsccRtbfabricOutboundExternalLinkLinkLogSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRtbfabricOutboundExternalLinkLinkLogSettingsOutputReference
 ```
@@ -2455,7 +2455,7 @@ func InternalValue() DataAwsccRtbfabricOutboundExternalLinkLinkLogSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricOutboundExternalLink.DataAwsccRtbfabricOutboundExternalLinkTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricoutboundexternallink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricoutboundexternallink"
 
 dataawsccrtbfabricoutboundexternallink.NewDataAwsccRtbfabricOutboundExternalLinkTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRtbfabricOutboundExternalLinkTagsList
 ```
@@ -2604,7 +2604,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricOutboundExternalLink.DataAwsccRtbfabricOutboundExternalLinkTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricoutboundexternallink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricoutboundexternallink"
 
 dataawsccrtbfabricoutboundexternallink.NewDataAwsccRtbfabricOutboundExternalLinkTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRtbfabricOutboundExternalLinkTagsOutputReference
 ```

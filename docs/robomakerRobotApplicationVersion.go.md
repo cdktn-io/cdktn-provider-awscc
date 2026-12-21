@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.robomakerRobotApplicationVersion.RobomakerRobotApplicationVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/robomakerrobotapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/robomakerrobotapplicationversion"
 
 robomakerrobotapplicationversion.NewRobomakerRobotApplicationVersion(scope Construct, id *string, config RobomakerRobotApplicationVersionConfig) RobomakerRobotApplicationVersion
 ```
@@ -442,7 +442,7 @@ func ResetCurrentRevisionId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.robomakerRobotApplicationVersion.RobomakerRobotApplicationVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/robomakerrobotapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/robomakerrobotapplicationversion"
 
 robomakerrobotapplicationversion.RobomakerRobotApplicationVersion_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.robomakerRobotApplicationVersion.RobomakerRobotApplicationVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/robomakerrobotapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/robomakerrobotapplicationversion"
 
 robomakerrobotapplicationversion.RobomakerRobotApplicationVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ robomakerrobotapplicationversion.RobomakerRobotApplicationVersion_IsTerraformEle
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.robomakerRobotApplicationVersion.RobomakerRobotApplicationVersion.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/robomakerrobotapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/robomakerrobotapplicationversion"
 
 robomakerrobotapplicationversion.RobomakerRobotApplicationVersion_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ robomakerrobotapplicationversion.RobomakerRobotApplicationVersion_IsTerraformRes
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.robomakerRobotApplicationVersion.RobomakerRobotApplicationVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/robomakerrobotapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/robomakerrobotapplicationversion"
 
 robomakerrobotapplicationversion.RobomakerRobotApplicationVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -808,7 +808,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.robomakerRobotApplicationVersion.RobomakerRobotApplicationVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/robomakerrobotapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/robomakerrobotapplicationversion"
 
 &robomakerrobotapplicationversion.RobomakerRobotApplicationVersionConfig {
 	Connection: interface{},

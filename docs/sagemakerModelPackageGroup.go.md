@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackageGroup.SagemakerModelPackageGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelpackagegroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelpackagegroup"
 
 sagemakermodelpackagegroup.NewSagemakerModelPackageGroup(scope Construct, id *string, config SagemakerModelPackageGroupConfig) SagemakerModelPackageGroup
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sagemakerModelPackageGroup.SagemakerModelPackageGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelpackagegroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelpackagegroup"
 
 sagemakermodelpackagegroup.SagemakerModelPackageGroup_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sagemakerModelPackageGroup.SagemakerModelPackageGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelpackagegroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelpackagegroup"
 
 sagemakermodelpackagegroup.SagemakerModelPackageGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ sagemakermodelpackagegroup.SagemakerModelPackageGroup_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sagemakerModelPackageGroup.SagemakerModelPackageGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelpackagegroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelpackagegroup"
 
 sagemakermodelpackagegroup.SagemakerModelPackageGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ sagemakermodelpackagegroup.SagemakerModelPackageGroup_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sagemakerModelPackageGroup.SagemakerModelPackageGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelpackagegroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelpackagegroup"
 
 sagemakermodelpackagegroup.SagemakerModelPackageGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -890,7 +890,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelPackageGroup.SagemakerModelPackageGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelpackagegroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelpackagegroup"
 
 &sagemakermodelpackagegroup.SagemakerModelPackageGroupConfig {
 	Connection: interface{},
@@ -1054,7 +1054,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerModelPackageGroup.SagemakerModelPackageGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelpackagegroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelpackagegroup"
 
 &sagemakermodelpackagegroup.SagemakerModelPackageGroupTags {
 	Key: *string,
@@ -1110,7 +1110,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackageGroup.SagemakerModelPackageGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelpackagegroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelpackagegroup"
 
 sagemakermodelpackagegroup.NewSagemakerModelPackageGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerModelPackageGroupTagsList
 ```
@@ -1270,7 +1270,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackageGroup.SagemakerModelPackageGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermodelpackagegroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermodelpackagegroup"
 
 sagemakermodelpackagegroup.NewSagemakerModelPackageGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerModelPackageGroupTagsOutputReference
 ```

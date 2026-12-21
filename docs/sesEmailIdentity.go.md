@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesEmailIdentity.SesEmailIdentity.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesemailidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesemailidentity"
 
 sesemailidentity.NewSesEmailIdentity(scope Construct, id *string, config SesEmailIdentityConfig) SesEmailIdentity
 ```
@@ -555,7 +555,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sesEmailIdentity.SesEmailIdentity.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesemailidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesemailidentity"
 
 sesemailidentity.SesEmailIdentity_IsConstruct(x interface{}) *bool
 ```
@@ -587,7 +587,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sesEmailIdentity.SesEmailIdentity.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesemailidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesemailidentity"
 
 sesemailidentity.SesEmailIdentity_IsTerraformElement(x interface{}) *bool
 ```
@@ -601,7 +601,7 @@ sesemailidentity.SesEmailIdentity_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sesEmailIdentity.SesEmailIdentity.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesemailidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesemailidentity"
 
 sesemailidentity.SesEmailIdentity_IsTerraformResource(x interface{}) *bool
 ```
@@ -615,7 +615,7 @@ sesemailidentity.SesEmailIdentity_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sesEmailIdentity.SesEmailIdentity.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesemailidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesemailidentity"
 
 sesemailidentity.SesEmailIdentity_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1075,7 +1075,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesEmailIdentity.SesEmailIdentityConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesemailidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesemailidentity"
 
 &sesemailidentity.SesEmailIdentityConfig {
 	Connection: interface{},
@@ -1086,11 +1086,11 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesemailidentity"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	EmailIdentity: *string,
-	ConfigurationSetAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesEmailIdentity.SesEmailIdentityConfigurationSetAttributes,
-	DkimAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesEmailIdentity.SesEmailIdentityDkimAttributes,
-	DkimSigningAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesEmailIdentity.SesEmailIdentityDkimSigningAttributes,
-	FeedbackAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesEmailIdentity.SesEmailIdentityFeedbackAttributes,
-	MailFromAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesEmailIdentity.SesEmailIdentityMailFromAttributes,
+	ConfigurationSetAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesEmailIdentity.SesEmailIdentityConfigurationSetAttributes,
+	DkimAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesEmailIdentity.SesEmailIdentityDkimAttributes,
+	DkimSigningAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesEmailIdentity.SesEmailIdentityDkimSigningAttributes,
+	FeedbackAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesEmailIdentity.SesEmailIdentityFeedbackAttributes,
+	MailFromAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesEmailIdentity.SesEmailIdentityMailFromAttributes,
 	Tags: interface{},
 }
 ```
@@ -1289,7 +1289,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesEmailIdentity.SesEmailIdentityConfigurationSetAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesemailidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesemailidentity"
 
 &sesemailidentity.SesEmailIdentityConfigurationSetAttributes {
 	ConfigurationSetName: *string,
@@ -1325,7 +1325,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesEmailIdentity.SesEmailIdentityDkimAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesemailidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesemailidentity"
 
 &sesemailidentity.SesEmailIdentityDkimAttributes {
 	SigningEnabled: interface{},
@@ -1361,7 +1361,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesEmailIdentity.SesEmailIdentityDkimSigningAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesemailidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesemailidentity"
 
 &sesemailidentity.SesEmailIdentityDkimSigningAttributes {
 	DomainSigningPrivateKey: *string,
@@ -1431,7 +1431,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesEmailIdentity.SesEmailIdentityFeedbackAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesemailidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesemailidentity"
 
 &sesemailidentity.SesEmailIdentityFeedbackAttributes {
 	EmailForwardingEnabled: interface{},
@@ -1465,7 +1465,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesEmailIdentity.SesEmailIdentityMailFromAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesemailidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesemailidentity"
 
 &sesemailidentity.SesEmailIdentityMailFromAttributes {
 	BehaviorOnMxFailure: *string,
@@ -1517,7 +1517,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesEmailIdentity.SesEmailIdentityTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesemailidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesemailidentity"
 
 &sesemailidentity.SesEmailIdentityTags {
 	Key: *string,
@@ -1565,7 +1565,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesEmailIdentity.SesEmailIdentityConfigurationSetAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesemailidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesemailidentity"
 
 sesemailidentity.NewSesEmailIdentityConfigurationSetAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesEmailIdentityConfigurationSetAttributesOutputReference
 ```
@@ -1843,7 +1843,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesEmailIdentity.SesEmailIdentityDkimAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesemailidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesemailidentity"
 
 sesemailidentity.NewSesEmailIdentityDkimAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesEmailIdentityDkimAttributesOutputReference
 ```
@@ -2121,7 +2121,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesEmailIdentity.SesEmailIdentityDkimSigningAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesemailidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesemailidentity"
 
 sesemailidentity.NewSesEmailIdentityDkimSigningAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesEmailIdentityDkimSigningAttributesOutputReference
 ```
@@ -2457,7 +2457,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesEmailIdentity.SesEmailIdentityFeedbackAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesemailidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesemailidentity"
 
 sesemailidentity.NewSesEmailIdentityFeedbackAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesEmailIdentityFeedbackAttributesOutputReference
 ```
@@ -2735,7 +2735,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesEmailIdentity.SesEmailIdentityMailFromAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesemailidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesemailidentity"
 
 sesemailidentity.NewSesEmailIdentityMailFromAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesEmailIdentityMailFromAttributesOutputReference
 ```
@@ -3042,7 +3042,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesEmailIdentity.SesEmailIdentityTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesemailidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesemailidentity"
 
 sesemailidentity.NewSesEmailIdentityTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SesEmailIdentityTagsList
 ```
@@ -3202,7 +3202,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesEmailIdentity.SesEmailIdentityTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesemailidentity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesemailidentity"
 
 sesemailidentity.NewSesEmailIdentityTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SesEmailIdentityTagsOutputReference
 ```

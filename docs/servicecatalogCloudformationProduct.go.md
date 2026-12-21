@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicecatalogCloudformationProduct.ServicecatalogCloudformationProduct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloudformationproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogcloudformationproduct"
 
 servicecatalogcloudformationproduct.NewServicecatalogCloudformationProduct(scope Construct, id *string, config ServicecatalogCloudformationProductConfig) ServicecatalogCloudformationProduct
 ```
@@ -551,7 +551,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.servicecatalogCloudformationProduct.ServicecatalogCloudformationProduct.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloudformationproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogcloudformationproduct"
 
 servicecatalogcloudformationproduct.ServicecatalogCloudformationProduct_IsConstruct(x interface{}) *bool
 ```
@@ -583,7 +583,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.servicecatalogCloudformationProduct.ServicecatalogCloudformationProduct.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloudformationproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogcloudformationproduct"
 
 servicecatalogcloudformationproduct.ServicecatalogCloudformationProduct_IsTerraformElement(x interface{}) *bool
 ```
@@ -597,7 +597,7 @@ servicecatalogcloudformationproduct.ServicecatalogCloudformationProduct_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.servicecatalogCloudformationProduct.ServicecatalogCloudformationProduct.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloudformationproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogcloudformationproduct"
 
 servicecatalogcloudformationproduct.ServicecatalogCloudformationProduct_IsTerraformResource(x interface{}) *bool
 ```
@@ -611,7 +611,7 @@ servicecatalogcloudformationproduct.ServicecatalogCloudformationProduct_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.servicecatalogCloudformationProduct.ServicecatalogCloudformationProduct.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloudformationproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogcloudformationproduct"
 
 servicecatalogcloudformationproduct.ServicecatalogCloudformationProduct_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1181,7 +1181,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloudformationproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogcloudformationproduct"
 
 &servicecatalogcloudformationproduct.ServicecatalogCloudformationProductConfig {
 	Connection: interface{},
@@ -1199,7 +1199,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloud
 	ProductType: *string,
 	ProvisioningArtifactParameters: interface{},
 	ReplaceProvisioningArtifacts: interface{},
-	SourceConnection: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductSourceConnection,
+	SourceConnection: github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductSourceConnection,
 	SupportDescription: *string,
 	SupportEmail: *string,
 	SupportUrl: *string,
@@ -1495,12 +1495,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductProvisioningArtifactParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloudformationproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogcloudformationproduct"
 
 &servicecatalogcloudformationproduct.ServicecatalogCloudformationProductProvisioningArtifactParameters {
 	Description: *string,
 	DisableTemplateValidation: interface{},
-	Info: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductProvisioningArtifactParametersInfo,
+	Info: github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductProvisioningArtifactParametersInfo,
 	Name: *string,
 	Type: *string,
 }
@@ -1599,7 +1599,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductProvisioningArtifactParametersInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloudformationproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogcloudformationproduct"
 
 &servicecatalogcloudformationproduct.ServicecatalogCloudformationProductProvisioningArtifactParametersInfo {
 	ImportFromPhysicalId: *string,
@@ -1649,10 +1649,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductSourceConnection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloudformationproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogcloudformationproduct"
 
 &servicecatalogcloudformationproduct.ServicecatalogCloudformationProductSourceConnection {
-	ConnectionParameters: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductSourceConnectionConnectionParameters,
+	ConnectionParameters: github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductSourceConnectionConnectionParameters,
 	Type: *string,
 }
 ```
@@ -1699,10 +1699,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductSourceConnectionConnectionParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloudformationproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogcloudformationproduct"
 
 &servicecatalogcloudformationproduct.ServicecatalogCloudformationProductSourceConnectionConnectionParameters {
-	CodeStar: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductSourceConnectionConnectionParametersCodeStar,
+	CodeStar: github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductSourceConnectionConnectionParametersCodeStar,
 }
 ```
 
@@ -1731,7 +1731,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductSourceConnectionConnectionParametersCodeStar.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloudformationproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogcloudformationproduct"
 
 &servicecatalogcloudformationproduct.ServicecatalogCloudformationProductSourceConnectionConnectionParametersCodeStar {
 	ArtifactPath: *string,
@@ -1813,7 +1813,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloudformationproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogcloudformationproduct"
 
 &servicecatalogcloudformationproduct.ServicecatalogCloudformationProductTags {
 	Key: *string,
@@ -1865,7 +1865,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductProvisioningArtifactParametersInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloudformationproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogcloudformationproduct"
 
 servicecatalogcloudformationproduct.NewServicecatalogCloudformationProductProvisioningArtifactParametersInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ServicecatalogCloudformationProductProvisioningArtifactParametersInfoOutputReference
 ```
@@ -2172,7 +2172,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductProvisioningArtifactParametersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloudformationproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogcloudformationproduct"
 
 servicecatalogcloudformationproduct.NewServicecatalogCloudformationProductProvisioningArtifactParametersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ServicecatalogCloudformationProductProvisioningArtifactParametersList
 ```
@@ -2332,7 +2332,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductProvisioningArtifactParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloudformationproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogcloudformationproduct"
 
 servicecatalogcloudformationproduct.NewServicecatalogCloudformationProductProvisioningArtifactParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ServicecatalogCloudformationProductProvisioningArtifactParametersOutputReference
 ```
@@ -2757,7 +2757,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductSourceConnectionConnectionParametersCodeStarOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloudformationproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogcloudformationproduct"
 
 servicecatalogcloudformationproduct.NewServicecatalogCloudformationProductSourceConnectionConnectionParametersCodeStarOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ServicecatalogCloudformationProductSourceConnectionConnectionParametersCodeStarOutputReference
 ```
@@ -3122,7 +3122,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductSourceConnectionConnectionParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloudformationproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogcloudformationproduct"
 
 servicecatalogcloudformationproduct.NewServicecatalogCloudformationProductSourceConnectionConnectionParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ServicecatalogCloudformationProductSourceConnectionConnectionParametersOutputReference
 ```
@@ -3413,7 +3413,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductSourceConnectionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloudformationproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogcloudformationproduct"
 
 servicecatalogcloudformationproduct.NewServicecatalogCloudformationProductSourceConnectionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ServicecatalogCloudformationProductSourceConnectionOutputReference
 ```
@@ -3733,7 +3733,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloudformationproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogcloudformationproduct"
 
 servicecatalogcloudformationproduct.NewServicecatalogCloudformationProductTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ServicecatalogCloudformationProductTagsList
 ```
@@ -3893,7 +3893,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicecatalogCloudformationProduct.ServicecatalogCloudformationProductTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogcloudformationproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/servicecatalogcloudformationproduct"
 
 servicecatalogcloudformationproduct.NewServicecatalogCloudformationProductTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ServicecatalogCloudformationProductTagsOutputReference
 ```

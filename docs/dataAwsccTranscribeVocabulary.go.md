@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTranscribeVocabulary.DataAwsccTranscribeVocabulary.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctranscribevocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/dataawscctranscribevocabulary"
 
 dataawscctranscribevocabulary.NewDataAwsccTranscribeVocabulary(scope Construct, id *string, config DataAwsccTranscribeVocabularyConfig) DataAwsccTranscribeVocabulary
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccTranscribeVocabulary.DataAwsccTranscribeVocabulary.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctranscribevocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/dataawscctranscribevocabulary"
 
 dataawscctranscribevocabulary.DataAwsccTranscribeVocabulary_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccTranscribeVocabulary.DataAwsccTranscribeVocabulary.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctranscribevocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/dataawscctranscribevocabulary"
 
 dataawscctranscribevocabulary.DataAwsccTranscribeVocabulary_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscctranscribevocabulary.DataAwsccTranscribeVocabulary_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccTranscribeVocabulary.DataAwsccTranscribeVocabulary.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctranscribevocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/dataawscctranscribevocabulary"
 
 dataawscctranscribevocabulary.DataAwsccTranscribeVocabulary_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscctranscribevocabulary.DataAwsccTranscribeVocabulary_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccTranscribeVocabulary.DataAwsccTranscribeVocabulary.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctranscribevocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/dataawscctranscribevocabulary"
 
 dataawscctranscribevocabulary.DataAwsccTranscribeVocabulary_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTranscribeVocabulary.DataAwsccTranscribeVocabularyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctranscribevocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/dataawscctranscribevocabulary"
 
 &dataawscctranscribevocabulary.DataAwsccTranscribeVocabularyConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTranscribeVocabulary.DataAwsccTranscribeVocabularyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctranscribevocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/dataawscctranscribevocabulary"
 
 &dataawscctranscribevocabulary.DataAwsccTranscribeVocabularyTags {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctranscribe
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTranscribeVocabulary.DataAwsccTranscribeVocabularyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctranscribevocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/dataawscctranscribevocabulary"
 
 dataawscctranscribevocabulary.NewDataAwsccTranscribeVocabularyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccTranscribeVocabularyTagsList
 ```
@@ -1006,7 +1006,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTranscribeVocabulary.DataAwsccTranscribeVocabularyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctranscribevocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/dataawscctranscribevocabulary"
 
 dataawscctranscribevocabulary.NewDataAwsccTranscribeVocabularyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccTranscribeVocabularyTagsOutputReference
 ```

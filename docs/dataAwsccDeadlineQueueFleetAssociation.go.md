@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDeadlineQueueFleetAssociation.DataAwsccDeadlineQueueFleetAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinequeuefleetassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinequeuefleetassociation"
 
 dataawsccdeadlinequeuefleetassociation.NewDataAwsccDeadlineQueueFleetAssociation(scope Construct, id *string, config DataAwsccDeadlineQueueFleetAssociationConfig) DataAwsccDeadlineQueueFleetAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDeadlineQueueFleetAssociation.DataAwsccDeadlineQueueFleetAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinequeuefleetassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinequeuefleetassociation"
 
 dataawsccdeadlinequeuefleetassociation.DataAwsccDeadlineQueueFleetAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDeadlineQueueFleetAssociation.DataAwsccDeadlineQueueFleetAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinequeuefleetassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinequeuefleetassociation"
 
 dataawsccdeadlinequeuefleetassociation.DataAwsccDeadlineQueueFleetAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdeadlinequeuefleetassociation.DataAwsccDeadlineQueueFleetAssociation_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDeadlineQueueFleetAssociation.DataAwsccDeadlineQueueFleetAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinequeuefleetassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinequeuefleetassociation"
 
 dataawsccdeadlinequeuefleetassociation.DataAwsccDeadlineQueueFleetAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdeadlinequeuefleetassociation.DataAwsccDeadlineQueueFleetAssociation_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDeadlineQueueFleetAssociation.DataAwsccDeadlineQueueFleetAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinequeuefleetassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinequeuefleetassociation"
 
 dataawsccdeadlinequeuefleetassociation.DataAwsccDeadlineQueueFleetAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDeadlineQueueFleetAssociation.DataAwsccDeadlineQueueFleetAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinequeuefleetassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinequeuefleetassociation"
 
 &dataawsccdeadlinequeuefleetassociation.DataAwsccDeadlineQueueFleetAssociationConfig {
 	Connection: interface{},

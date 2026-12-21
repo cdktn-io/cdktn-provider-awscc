@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsGlobalCluster.RdsGlobalCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsglobalcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsglobalcluster"
 
 rdsglobalcluster.NewRdsGlobalCluster(scope Construct, id *string, config RdsGlobalClusterConfig) RdsGlobalCluster
 ```
@@ -504,7 +504,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.rdsGlobalCluster.RdsGlobalCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsglobalcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsglobalcluster"
 
 rdsglobalcluster.RdsGlobalCluster_IsConstruct(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.rdsGlobalCluster.RdsGlobalCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsglobalcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsglobalcluster"
 
 rdsglobalcluster.RdsGlobalCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -550,7 +550,7 @@ rdsglobalcluster.RdsGlobalCluster_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.rdsGlobalCluster.RdsGlobalCluster.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsglobalcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsglobalcluster"
 
 rdsglobalcluster.RdsGlobalCluster_IsTerraformResource(x interface{}) *bool
 ```
@@ -564,7 +564,7 @@ rdsglobalcluster.RdsGlobalCluster_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.rdsGlobalCluster.RdsGlobalCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsglobalcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsglobalcluster"
 
 rdsglobalcluster.RdsGlobalCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -991,7 +991,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsGlobalCluster.RdsGlobalClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsglobalcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsglobalcluster"
 
 &rdsglobalcluster.RdsGlobalClusterConfig {
 	Connection: interface{},
@@ -1234,7 +1234,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsGlobalCluster.RdsGlobalClusterGlobalEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsglobalcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsglobalcluster"
 
 &rdsglobalcluster.RdsGlobalClusterGlobalEndpoint {
 
@@ -1247,7 +1247,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsglobalcluster"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsGlobalCluster.RdsGlobalClusterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsglobalcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsglobalcluster"
 
 &rdsglobalcluster.RdsGlobalClusterTags {
 	Key: *string,
@@ -1303,7 +1303,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsGlobalCluster.RdsGlobalClusterGlobalEndpointOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsglobalcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsglobalcluster"
 
 rdsglobalcluster.NewRdsGlobalClusterGlobalEndpointOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RdsGlobalClusterGlobalEndpointOutputReference
 ```
@@ -1563,7 +1563,7 @@ func InternalValue() RdsGlobalClusterGlobalEndpoint
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsGlobalCluster.RdsGlobalClusterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsglobalcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsglobalcluster"
 
 rdsglobalcluster.NewRdsGlobalClusterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RdsGlobalClusterTagsList
 ```
@@ -1723,7 +1723,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsGlobalCluster.RdsGlobalClusterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsglobalcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsglobalcluster"
 
 rdsglobalcluster.NewRdsGlobalClusterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RdsGlobalClusterTagsOutputReference
 ```

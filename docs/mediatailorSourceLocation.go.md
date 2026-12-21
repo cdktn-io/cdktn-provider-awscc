@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorSourceLocation.MediatailorSourceLocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorsourcelocation"
 
 mediatailorsourcelocation.NewMediatailorSourceLocation(scope Construct, id *string, config MediatailorSourceLocationConfig) MediatailorSourceLocation
 ```
@@ -528,7 +528,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mediatailorSourceLocation.MediatailorSourceLocation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorsourcelocation"
 
 mediatailorsourcelocation.MediatailorSourceLocation_IsConstruct(x interface{}) *bool
 ```
@@ -560,7 +560,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mediatailorSourceLocation.MediatailorSourceLocation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorsourcelocation"
 
 mediatailorsourcelocation.MediatailorSourceLocation_IsTerraformElement(x interface{}) *bool
 ```
@@ -574,7 +574,7 @@ mediatailorsourcelocation.MediatailorSourceLocation_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mediatailorSourceLocation.MediatailorSourceLocation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorsourcelocation"
 
 mediatailorsourcelocation.MediatailorSourceLocation_IsTerraformResource(x interface{}) *bool
 ```
@@ -588,7 +588,7 @@ mediatailorsourcelocation.MediatailorSourceLocation_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mediatailorSourceLocation.MediatailorSourceLocation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorsourcelocation"
 
 mediatailorsourcelocation.MediatailorSourceLocation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -971,11 +971,11 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediatailorSourceLocation.MediatailorSourceLocationAccessConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorsourcelocation"
 
 &mediatailorsourcelocation.MediatailorSourceLocationAccessConfiguration {
 	AccessType: *string,
-	SecretsManagerAccessTokenConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediatailorSourceLocation.MediatailorSourceLocationAccessConfigurationSecretsManagerAccessTokenConfiguration,
+	SecretsManagerAccessTokenConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3.mediatailorSourceLocation.MediatailorSourceLocationAccessConfigurationSecretsManagerAccessTokenConfiguration,
 }
 ```
 
@@ -1021,7 +1021,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediatailorSourceLocation.MediatailorSourceLocationAccessConfigurationSecretsManagerAccessTokenConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorsourcelocation"
 
 &mediatailorsourcelocation.MediatailorSourceLocationAccessConfigurationSecretsManagerAccessTokenConfiguration {
 	HeaderName: *string,
@@ -1087,7 +1087,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediatailorSourceLocation.MediatailorSourceLocationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorsourcelocation"
 
 &mediatailorsourcelocation.MediatailorSourceLocationConfig {
 	Connection: interface{},
@@ -1097,10 +1097,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelo
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	HttpConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediatailorSourceLocation.MediatailorSourceLocationHttpConfiguration,
+	HttpConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3.mediatailorSourceLocation.MediatailorSourceLocationHttpConfiguration,
 	SourceLocationName: *string,
-	AccessConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediatailorSourceLocation.MediatailorSourceLocationAccessConfiguration,
-	DefaultSegmentDeliveryConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediatailorSourceLocation.MediatailorSourceLocationDefaultSegmentDeliveryConfiguration,
+	AccessConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3.mediatailorSourceLocation.MediatailorSourceLocationAccessConfiguration,
+	DefaultSegmentDeliveryConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3.mediatailorSourceLocation.MediatailorSourceLocationDefaultSegmentDeliveryConfiguration,
 	SegmentDeliveryConfigurations: interface{},
 	Tags: interface{},
 }
@@ -1285,7 +1285,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediatailorSourceLocation.MediatailorSourceLocationDefaultSegmentDeliveryConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorsourcelocation"
 
 &mediatailorsourcelocation.MediatailorSourceLocationDefaultSegmentDeliveryConfiguration {
 	BaseUrl: *string,
@@ -1321,7 +1321,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediatailorSourceLocation.MediatailorSourceLocationHttpConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorsourcelocation"
 
 &mediatailorsourcelocation.MediatailorSourceLocationHttpConfiguration {
 	BaseUrl: *string,
@@ -1355,7 +1355,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediatailorSourceLocation.MediatailorSourceLocationSegmentDeliveryConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorsourcelocation"
 
 &mediatailorsourcelocation.MediatailorSourceLocationSegmentDeliveryConfigurations {
 	BaseUrl: *string,
@@ -1407,7 +1407,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediatailorSourceLocation.MediatailorSourceLocationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorsourcelocation"
 
 &mediatailorsourcelocation.MediatailorSourceLocationTags {
 	Key: *string,
@@ -1455,7 +1455,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorSourceLocation.MediatailorSourceLocationAccessConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorsourcelocation"
 
 mediatailorsourcelocation.NewMediatailorSourceLocationAccessConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediatailorSourceLocationAccessConfigurationOutputReference
 ```
@@ -1775,7 +1775,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorSourceLocation.MediatailorSourceLocationAccessConfigurationSecretsManagerAccessTokenConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorsourcelocation"
 
 mediatailorsourcelocation.NewMediatailorSourceLocationAccessConfigurationSecretsManagerAccessTokenConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediatailorSourceLocationAccessConfigurationSecretsManagerAccessTokenConfigurationOutputReference
 ```
@@ -2111,7 +2111,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorSourceLocation.MediatailorSourceLocationDefaultSegmentDeliveryConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorsourcelocation"
 
 mediatailorsourcelocation.NewMediatailorSourceLocationDefaultSegmentDeliveryConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediatailorSourceLocationDefaultSegmentDeliveryConfigurationOutputReference
 ```
@@ -2389,7 +2389,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorSourceLocation.MediatailorSourceLocationHttpConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorsourcelocation"
 
 mediatailorsourcelocation.NewMediatailorSourceLocationHttpConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediatailorSourceLocationHttpConfigurationOutputReference
 ```
@@ -2660,7 +2660,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorSourceLocation.MediatailorSourceLocationSegmentDeliveryConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorsourcelocation"
 
 mediatailorsourcelocation.NewMediatailorSourceLocationSegmentDeliveryConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MediatailorSourceLocationSegmentDeliveryConfigurationsList
 ```
@@ -2820,7 +2820,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorSourceLocation.MediatailorSourceLocationSegmentDeliveryConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorsourcelocation"
 
 mediatailorsourcelocation.NewMediatailorSourceLocationSegmentDeliveryConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MediatailorSourceLocationSegmentDeliveryConfigurationsOutputReference
 ```
@@ -3145,7 +3145,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorSourceLocation.MediatailorSourceLocationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorsourcelocation"
 
 mediatailorsourcelocation.NewMediatailorSourceLocationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MediatailorSourceLocationTagsList
 ```
@@ -3305,7 +3305,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorSourceLocation.MediatailorSourceLocationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorsourcelocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorsourcelocation"
 
 mediatailorsourcelocation.NewMediatailorSourceLocationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MediatailorSourceLocationTagsOutputReference
 ```

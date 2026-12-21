@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKmsAlias.DataAwsccKmsAlias.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckmsalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/dataawscckmsalias"
 
 dataawscckmsalias.NewDataAwsccKmsAlias(scope Construct, id *string, config DataAwsccKmsAliasConfig) DataAwsccKmsAlias
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccKmsAlias.DataAwsccKmsAlias.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckmsalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/dataawscckmsalias"
 
 dataawscckmsalias.DataAwsccKmsAlias_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccKmsAlias.DataAwsccKmsAlias.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckmsalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/dataawscckmsalias"
 
 dataawscckmsalias.DataAwsccKmsAlias_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscckmsalias.DataAwsccKmsAlias_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccKmsAlias.DataAwsccKmsAlias.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckmsalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/dataawscckmsalias"
 
 dataawscckmsalias.DataAwsccKmsAlias_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscckmsalias.DataAwsccKmsAlias_IsTerraformDataSource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccKmsAlias.DataAwsccKmsAlias.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckmsalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/dataawscckmsalias"
 
 dataawscckmsalias.DataAwsccKmsAlias_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -644,7 +644,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKmsAlias.DataAwsccKmsAliasConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckmsalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/dataawscckmsalias"
 
 &dataawscckmsalias.DataAwsccKmsAliasConfig {
 	Connection: interface{},

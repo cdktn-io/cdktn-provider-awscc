@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediaconnectBridgeOutput.DataAwsccMediaconnectBridgeOutput.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectbridgeoutput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectbridgeoutput"
 
 dataawsccmediaconnectbridgeoutput.NewDataAwsccMediaconnectBridgeOutput(scope Construct, id *string, config DataAwsccMediaconnectBridgeOutputConfig) DataAwsccMediaconnectBridgeOutput
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMediaconnectBridgeOutput.DataAwsccMediaconnectBridgeOutput.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectbridgeoutput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectbridgeoutput"
 
 dataawsccmediaconnectbridgeoutput.DataAwsccMediaconnectBridgeOutput_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMediaconnectBridgeOutput.DataAwsccMediaconnectBridgeOutput.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectbridgeoutput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectbridgeoutput"
 
 dataawsccmediaconnectbridgeoutput.DataAwsccMediaconnectBridgeOutput_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmediaconnectbridgeoutput.DataAwsccMediaconnectBridgeOutput_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMediaconnectBridgeOutput.DataAwsccMediaconnectBridgeOutput.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectbridgeoutput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectbridgeoutput"
 
 dataawsccmediaconnectbridgeoutput.DataAwsccMediaconnectBridgeOutput_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmediaconnectbridgeoutput.DataAwsccMediaconnectBridgeOutput_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMediaconnectBridgeOutput.DataAwsccMediaconnectBridgeOutput.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectbridgeoutput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectbridgeoutput"
 
 dataawsccmediaconnectbridgeoutput.DataAwsccMediaconnectBridgeOutput_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediaconnectBridgeOutput.DataAwsccMediaconnectBridgeOutputConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectbridgeoutput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectbridgeoutput"
 
 &dataawsccmediaconnectbridgeoutput.DataAwsccMediaconnectBridgeOutputConfig {
 	Connection: interface{},
@@ -776,7 +776,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediaconnectBridgeOutput.DataAwsccMediaconnectBridgeOutputNetworkOutput.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectbridgeoutput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectbridgeoutput"
 
 &dataawsccmediaconnectbridgeoutput.DataAwsccMediaconnectBridgeOutputNetworkOutput {
 
@@ -791,7 +791,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconne
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediaconnectBridgeOutput.DataAwsccMediaconnectBridgeOutputNetworkOutputOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectbridgeoutput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectbridgeoutput"
 
 dataawsccmediaconnectbridgeoutput.NewDataAwsccMediaconnectBridgeOutputNetworkOutputOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccMediaconnectBridgeOutputNetworkOutputOutputReference
 ```

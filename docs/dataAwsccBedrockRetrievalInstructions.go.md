@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBedrockRetrievalInstructions.DataAwsccBedrockRetrievalInstructions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockretrievalinstructions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockretrievalinstructions"
 
 dataawsccbedrockretrievalinstructions.NewDataAwsccBedrockRetrievalInstructions(scope Construct, id *string, config DataAwsccBedrockRetrievalInstructionsConfig) DataAwsccBedrockRetrievalInstructions
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBedrockRetrievalInstructions.DataAwsccBedrockRetrievalInstructions.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockretrievalinstructions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockretrievalinstructions"
 
 dataawsccbedrockretrievalinstructions.DataAwsccBedrockRetrievalInstructions_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBedrockRetrievalInstructions.DataAwsccBedrockRetrievalInstructions.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockretrievalinstructions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockretrievalinstructions"
 
 dataawsccbedrockretrievalinstructions.DataAwsccBedrockRetrievalInstructions_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbedrockretrievalinstructions.DataAwsccBedrockRetrievalInstructions_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBedrockRetrievalInstructions.DataAwsccBedrockRetrievalInstructions.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockretrievalinstructions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockretrievalinstructions"
 
 dataawsccbedrockretrievalinstructions.DataAwsccBedrockRetrievalInstructions_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbedrockretrievalinstructions.DataAwsccBedrockRetrievalInstructions_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBedrockRetrievalInstructions.DataAwsccBedrockRetrievalInstructions.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockretrievalinstructions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockretrievalinstructions"
 
 dataawsccbedrockretrievalinstructions.DataAwsccBedrockRetrievalInstructions_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBedrockRetrievalInstructions.DataAwsccBedrockRetrievalInstructionsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockretrievalinstructions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockretrievalinstructions"
 
 &dataawsccbedrockretrievalinstructions.DataAwsccBedrockRetrievalInstructionsConfig {
 	Connection: interface{},

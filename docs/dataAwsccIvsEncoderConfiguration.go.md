@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsEncoderConfiguration.DataAwsccIvsEncoderConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsencoderconfiguration"
 
 dataawsccivsencoderconfiguration.NewDataAwsccIvsEncoderConfiguration(scope Construct, id *string, config DataAwsccIvsEncoderConfigurationConfig) DataAwsccIvsEncoderConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIvsEncoderConfiguration.DataAwsccIvsEncoderConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsencoderconfiguration"
 
 dataawsccivsencoderconfiguration.DataAwsccIvsEncoderConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIvsEncoderConfiguration.DataAwsccIvsEncoderConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsencoderconfiguration"
 
 dataawsccivsencoderconfiguration.DataAwsccIvsEncoderConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccivsencoderconfiguration.DataAwsccIvsEncoderConfiguration_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIvsEncoderConfiguration.DataAwsccIvsEncoderConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsencoderconfiguration"
 
 dataawsccivsencoderconfiguration.DataAwsccIvsEncoderConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccivsencoderconfiguration.DataAwsccIvsEncoderConfiguration_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIvsEncoderConfiguration.DataAwsccIvsEncoderConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsencoderconfiguration"
 
 dataawsccivsencoderconfiguration.DataAwsccIvsEncoderConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvsEncoderConfiguration.DataAwsccIvsEncoderConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsencoderconfiguration"
 
 &dataawsccivsencoderconfiguration.DataAwsccIvsEncoderConfigurationConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvsEncoderConfiguration.DataAwsccIvsEncoderConfigurationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsencoderconfiguration"
 
 &dataawsccivsencoderconfiguration.DataAwsccIvsEncoderConfigurationTags {
 
@@ -800,7 +800,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsencoder
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvsEncoderConfiguration.DataAwsccIvsEncoderConfigurationVideo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsencoderconfiguration"
 
 &dataawsccivsencoderconfiguration.DataAwsccIvsEncoderConfigurationVideo {
 
@@ -815,7 +815,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsencoder
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsEncoderConfiguration.DataAwsccIvsEncoderConfigurationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsencoderconfiguration"
 
 dataawsccivsencoderconfiguration.NewDataAwsccIvsEncoderConfigurationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIvsEncoderConfigurationTagsList
 ```
@@ -964,7 +964,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsEncoderConfiguration.DataAwsccIvsEncoderConfigurationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsencoderconfiguration"
 
 dataawsccivsencoderconfiguration.NewDataAwsccIvsEncoderConfigurationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIvsEncoderConfigurationTagsOutputReference
 ```
@@ -1253,7 +1253,7 @@ func InternalValue() DataAwsccIvsEncoderConfigurationTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsEncoderConfiguration.DataAwsccIvsEncoderConfigurationVideoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsencoderconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsencoderconfiguration"
 
 dataawsccivsencoderconfiguration.NewDataAwsccIvsEncoderConfigurationVideoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIvsEncoderConfigurationVideoOutputReference
 ```

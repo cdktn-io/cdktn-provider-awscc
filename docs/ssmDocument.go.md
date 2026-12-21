@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmDocument.SsmDocument.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmdocument"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmdocument"
 
 ssmdocument.NewSsmDocument(scope Construct, id *string, config SsmDocumentConfig) SsmDocument
 ```
@@ -537,7 +537,7 @@ func ResetVersionName()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ssmDocument.SsmDocument.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmdocument"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmdocument"
 
 ssmdocument.SsmDocument_IsConstruct(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ssmDocument.SsmDocument.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmdocument"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmdocument"
 
 ssmdocument.SsmDocument_IsTerraformElement(x interface{}) *bool
 ```
@@ -583,7 +583,7 @@ ssmdocument.SsmDocument_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ssmDocument.SsmDocument.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmdocument"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmdocument"
 
 ssmdocument.SsmDocument_IsTerraformResource(x interface{}) *bool
 ```
@@ -597,7 +597,7 @@ ssmdocument.SsmDocument_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ssmDocument.SsmDocument.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmdocument"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmdocument"
 
 ssmdocument.SsmDocument_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1057,7 +1057,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentAttachments.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmdocument"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmdocument"
 
 &ssmdocument.SsmDocumentAttachments {
 	Key: *string,
@@ -1125,7 +1125,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmdocument"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmdocument"
 
 &ssmdocument.SsmDocumentConfig {
 	Connection: interface{},
@@ -1395,7 +1395,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentRequires.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmdocument"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmdocument"
 
 &ssmdocument.SsmDocumentRequires {
 	Name: *string,
@@ -1445,7 +1445,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmdocument"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmdocument"
 
 &ssmdocument.SsmDocumentTags {
 	Key: *string,
@@ -1497,7 +1497,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentAttachmentsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmdocument"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmdocument"
 
 ssmdocument.NewSsmDocumentAttachmentsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsmDocumentAttachmentsList
 ```
@@ -1657,7 +1657,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentAttachmentsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmdocument"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmdocument"
 
 ssmdocument.NewSsmDocumentAttachmentsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsmDocumentAttachmentsOutputReference
 ```
@@ -2011,7 +2011,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentRequiresList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmdocument"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmdocument"
 
 ssmdocument.NewSsmDocumentRequiresList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsmDocumentRequiresList
 ```
@@ -2171,7 +2171,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentRequiresOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmdocument"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmdocument"
 
 ssmdocument.NewSsmDocumentRequiresOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsmDocumentRequiresOutputReference
 ```
@@ -2496,7 +2496,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmdocument"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmdocument"
 
 ssmdocument.NewSsmDocumentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsmDocumentTagsList
 ```
@@ -2656,7 +2656,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmdocument"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmdocument"
 
 ssmdocument.NewSsmDocumentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsmDocumentTagsOutputReference
 ```

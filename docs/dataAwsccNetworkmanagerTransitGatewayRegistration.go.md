@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerTransitGatewayRegistration.DataAwsccNetworkmanagerTransitGatewayRegistration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagertransitgatewayregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagertransitgatewayregistration"
 
 dataawsccnetworkmanagertransitgatewayregistration.NewDataAwsccNetworkmanagerTransitGatewayRegistration(scope Construct, id *string, config DataAwsccNetworkmanagerTransitGatewayRegistrationConfig) DataAwsccNetworkmanagerTransitGatewayRegistration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerTransitGatewayRegistration.DataAwsccNetworkmanagerTransitGatewayRegistration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagertransitgatewayregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagertransitgatewayregistration"
 
 dataawsccnetworkmanagertransitgatewayregistration.DataAwsccNetworkmanagerTransitGatewayRegistration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerTransitGatewayRegistration.DataAwsccNetworkmanagerTransitGatewayRegistration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagertransitgatewayregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagertransitgatewayregistration"
 
 dataawsccnetworkmanagertransitgatewayregistration.DataAwsccNetworkmanagerTransitGatewayRegistration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccnetworkmanagertransitgatewayregistration.DataAwsccNetworkmanagerTransit
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerTransitGatewayRegistration.DataAwsccNetworkmanagerTransitGatewayRegistration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagertransitgatewayregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagertransitgatewayregistration"
 
 dataawsccnetworkmanagertransitgatewayregistration.DataAwsccNetworkmanagerTransitGatewayRegistration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccnetworkmanagertransitgatewayregistration.DataAwsccNetworkmanagerTransit
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerTransitGatewayRegistration.DataAwsccNetworkmanagerTransitGatewayRegistration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagertransitgatewayregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagertransitgatewayregistration"
 
 dataawsccnetworkmanagertransitgatewayregistration.DataAwsccNetworkmanagerTransitGatewayRegistration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -644,7 +644,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerTransitGatewayRegistration.DataAwsccNetworkmanagerTransitGatewayRegistrationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagertransitgatewayregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagertransitgatewayregistration"
 
 &dataawsccnetworkmanagertransitgatewayregistration.DataAwsccNetworkmanagerTransitGatewayRegistrationConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticacheUsers.DataAwsccElasticacheUsers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheusers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheusers"
 
 dataawsccelasticacheusers.NewDataAwsccElasticacheUsers(scope Construct, id *string, config DataAwsccElasticacheUsersConfig) DataAwsccElasticacheUsers
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccElasticacheUsers.DataAwsccElasticacheUsers.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheusers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheusers"
 
 dataawsccelasticacheusers.DataAwsccElasticacheUsers_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccElasticacheUsers.DataAwsccElasticacheUsers.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheusers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheusers"
 
 dataawsccelasticacheusers.DataAwsccElasticacheUsers_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccelasticacheusers.DataAwsccElasticacheUsers_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccElasticacheUsers.DataAwsccElasticacheUsers.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheusers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheusers"
 
 dataawsccelasticacheusers.DataAwsccElasticacheUsers_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccelasticacheusers.DataAwsccElasticacheUsers_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccElasticacheUsers.DataAwsccElasticacheUsers.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheusers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheusers"
 
 dataawsccelasticacheusers.DataAwsccElasticacheUsers_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticacheUsers.DataAwsccElasticacheUsersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheusers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheusers"
 
 &dataawsccelasticacheusers.DataAwsccElasticacheUsersConfig {
 	Connection: interface{},

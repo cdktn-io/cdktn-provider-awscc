@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerReportGenerator.LicensemanagerReportGenerator.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerreportgenerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerreportgenerator"
 
 licensemanagerreportgenerator.NewLicensemanagerReportGenerator(scope Construct, id *string, config LicensemanagerReportGeneratorConfig) LicensemanagerReportGenerator
 ```
@@ -488,7 +488,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.licensemanagerReportGenerator.LicensemanagerReportGenerator.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerreportgenerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerreportgenerator"
 
 licensemanagerreportgenerator.LicensemanagerReportGenerator_IsConstruct(x interface{}) *bool
 ```
@@ -520,7 +520,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.licensemanagerReportGenerator.LicensemanagerReportGenerator.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerreportgenerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerreportgenerator"
 
 licensemanagerreportgenerator.LicensemanagerReportGenerator_IsTerraformElement(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ licensemanagerreportgenerator.LicensemanagerReportGenerator_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.licensemanagerReportGenerator.LicensemanagerReportGenerator.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerreportgenerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerreportgenerator"
 
 licensemanagerreportgenerator.LicensemanagerReportGenerator_IsTerraformResource(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ licensemanagerreportgenerator.LicensemanagerReportGenerator_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.licensemanagerReportGenerator.LicensemanagerReportGenerator.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerreportgenerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerreportgenerator"
 
 licensemanagerreportgenerator.LicensemanagerReportGenerator_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -964,7 +964,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerReportGenerator.LicensemanagerReportGeneratorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerreportgenerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerreportgenerator"
 
 &licensemanagerreportgenerator.LicensemanagerReportGeneratorConfig {
 	Connection: interface{},
@@ -974,8 +974,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerrepor
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	ReportContext: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.licensemanagerReportGenerator.LicensemanagerReportGeneratorReportContext,
-	ReportFrequency: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.licensemanagerReportGenerator.LicensemanagerReportGeneratorReportFrequency,
+	ReportContext: github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3.licensemanagerReportGenerator.LicensemanagerReportGeneratorReportContext,
+	ReportFrequency: github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3.licensemanagerReportGenerator.LicensemanagerReportGeneratorReportFrequency,
 	ReportGeneratorName: *string,
 	ReportType: *[]*string,
 	Description: *string,
@@ -1162,7 +1162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerReportGenerator.LicensemanagerReportGeneratorReportContext.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerreportgenerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerreportgenerator"
 
 &licensemanagerreportgenerator.LicensemanagerReportGeneratorReportContext {
 	LicenseAssetGroupArns: *[]*string,
@@ -1244,7 +1244,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerReportGenerator.LicensemanagerReportGeneratorReportFrequency.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerreportgenerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerreportgenerator"
 
 &licensemanagerreportgenerator.LicensemanagerReportGeneratorReportFrequency {
 	Period: *string,
@@ -1294,7 +1294,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerReportGenerator.LicensemanagerReportGeneratorS3Location.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerreportgenerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerreportgenerator"
 
 &licensemanagerreportgenerator.LicensemanagerReportGeneratorS3Location {
 
@@ -1307,7 +1307,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerrepor
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerReportGenerator.LicensemanagerReportGeneratorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerreportgenerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerreportgenerator"
 
 &licensemanagerreportgenerator.LicensemanagerReportGeneratorTags {
 	Key: *string,
@@ -1359,7 +1359,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerReportGenerator.LicensemanagerReportGeneratorReportContextOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerreportgenerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerreportgenerator"
 
 licensemanagerreportgenerator.NewLicensemanagerReportGeneratorReportContextOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LicensemanagerReportGeneratorReportContextOutputReference
 ```
@@ -1724,7 +1724,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerReportGenerator.LicensemanagerReportGeneratorReportFrequencyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerreportgenerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerreportgenerator"
 
 licensemanagerreportgenerator.NewLicensemanagerReportGeneratorReportFrequencyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LicensemanagerReportGeneratorReportFrequencyOutputReference
 ```
@@ -2031,7 +2031,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerReportGenerator.LicensemanagerReportGeneratorS3LocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerreportgenerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerreportgenerator"
 
 licensemanagerreportgenerator.NewLicensemanagerReportGeneratorS3LocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LicensemanagerReportGeneratorS3LocationOutputReference
 ```
@@ -2302,7 +2302,7 @@ func InternalValue() LicensemanagerReportGeneratorS3Location
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerReportGenerator.LicensemanagerReportGeneratorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerreportgenerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerreportgenerator"
 
 licensemanagerreportgenerator.NewLicensemanagerReportGeneratorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LicensemanagerReportGeneratorTagsList
 ```
@@ -2462,7 +2462,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerReportGenerator.LicensemanagerReportGeneratorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerreportgenerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagerreportgenerator"
 
 licensemanagerreportgenerator.NewLicensemanagerReportGeneratorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LicensemanagerReportGeneratorTagsOutputReference
 ```

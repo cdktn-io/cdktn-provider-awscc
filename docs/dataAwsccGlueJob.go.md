@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueJob.DataAwsccGlueJob.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluejob"
 
 dataawsccgluejob.NewDataAwsccGlueJob(scope Construct, id *string, config DataAwsccGlueJobConfig) DataAwsccGlueJob
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGlueJob.DataAwsccGlueJob.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluejob"
 
 dataawsccgluejob.DataAwsccGlueJob_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGlueJob.DataAwsccGlueJob.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluejob"
 
 dataawsccgluejob.DataAwsccGlueJob_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccgluejob.DataAwsccGlueJob_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGlueJob.DataAwsccGlueJob.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluejob"
 
 dataawsccgluejob.DataAwsccGlueJob_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccgluejob.DataAwsccGlueJob_IsTerraformDataSource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGlueJob.DataAwsccGlueJob.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluejob"
 
 dataawsccgluejob.DataAwsccGlueJob_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -875,7 +875,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueJob.DataAwsccGlueJobCommand.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluejob"
 
 &dataawsccgluejob.DataAwsccGlueJobCommand {
 
@@ -888,7 +888,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejob"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueJob.DataAwsccGlueJobConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluejob"
 
 &dataawsccgluejob.DataAwsccGlueJobConfig {
 	Connection: interface{},
@@ -1009,7 +1009,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueJob.DataAwsccGlueJobConnections.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluejob"
 
 &dataawsccgluejob.DataAwsccGlueJobConnections {
 
@@ -1022,7 +1022,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejob"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueJob.DataAwsccGlueJobExecutionProperty.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluejob"
 
 &dataawsccgluejob.DataAwsccGlueJobExecutionProperty {
 
@@ -1035,7 +1035,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejob"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueJob.DataAwsccGlueJobNotificationProperty.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluejob"
 
 &dataawsccgluejob.DataAwsccGlueJobNotificationProperty {
 
@@ -1050,7 +1050,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejob"
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueJob.DataAwsccGlueJobCommandOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluejob"
 
 dataawsccgluejob.NewDataAwsccGlueJobCommandOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueJobCommandOutputReference
 ```
@@ -1343,7 +1343,7 @@ func InternalValue() DataAwsccGlueJobCommand
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueJob.DataAwsccGlueJobConnectionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluejob"
 
 dataawsccgluejob.NewDataAwsccGlueJobConnectionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueJobConnectionsOutputReference
 ```
@@ -1603,7 +1603,7 @@ func InternalValue() DataAwsccGlueJobConnections
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueJob.DataAwsccGlueJobExecutionPropertyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluejob"
 
 dataawsccgluejob.NewDataAwsccGlueJobExecutionPropertyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueJobExecutionPropertyOutputReference
 ```
@@ -1863,7 +1863,7 @@ func InternalValue() DataAwsccGlueJobExecutionProperty
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueJob.DataAwsccGlueJobNotificationPropertyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluejob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluejob"
 
 dataawsccgluejob.NewDataAwsccGlueJobNotificationPropertyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueJobNotificationPropertyOutputReference
 ```

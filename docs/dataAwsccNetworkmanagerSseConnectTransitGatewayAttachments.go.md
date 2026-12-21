@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerSseConnectTransitGatewayAttachments.DataAwsccNetworkmanagerSseConnectTransitGatewayAttachments.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagersseconnecttransitgatewayattachments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagersseconnecttransitgatewayattachments"
 
 dataawsccnetworkmanagersseconnecttransitgatewayattachments.NewDataAwsccNetworkmanagerSseConnectTransitGatewayAttachments(scope Construct, id *string, config DataAwsccNetworkmanagerSseConnectTransitGatewayAttachmentsConfig) DataAwsccNetworkmanagerSseConnectTransitGatewayAttachments
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerSseConnectTransitGatewayAttachments.DataAwsccNetworkmanagerSseConnectTransitGatewayAttachments.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagersseconnecttransitgatewayattachments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagersseconnecttransitgatewayattachments"
 
 dataawsccnetworkmanagersseconnecttransitgatewayattachments.DataAwsccNetworkmanagerSseConnectTransitGatewayAttachments_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerSseConnectTransitGatewayAttachments.DataAwsccNetworkmanagerSseConnectTransitGatewayAttachments.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagersseconnecttransitgatewayattachments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagersseconnecttransitgatewayattachments"
 
 dataawsccnetworkmanagersseconnecttransitgatewayattachments.DataAwsccNetworkmanagerSseConnectTransitGatewayAttachments_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccnetworkmanagersseconnecttransitgatewayattachments.DataAwsccNetworkmanag
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerSseConnectTransitGatewayAttachments.DataAwsccNetworkmanagerSseConnectTransitGatewayAttachments.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagersseconnecttransitgatewayattachments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagersseconnecttransitgatewayattachments"
 
 dataawsccnetworkmanagersseconnecttransitgatewayattachments.DataAwsccNetworkmanagerSseConnectTransitGatewayAttachments_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccnetworkmanagersseconnecttransitgatewayattachments.DataAwsccNetworkmanag
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerSseConnectTransitGatewayAttachments.DataAwsccNetworkmanagerSseConnectTransitGatewayAttachments.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagersseconnecttransitgatewayattachments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagersseconnecttransitgatewayattachments"
 
 dataawsccnetworkmanagersseconnecttransitgatewayattachments.DataAwsccNetworkmanagerSseConnectTransitGatewayAttachments_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerSseConnectTransitGatewayAttachments.DataAwsccNetworkmanagerSseConnectTransitGatewayAttachmentsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagersseconnecttransitgatewayattachments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagersseconnecttransitgatewayattachments"
 
 &dataawsccnetworkmanagersseconnecttransitgatewayattachments.DataAwsccNetworkmanagerSseConnectTransitGatewayAttachmentsConfig {
 	Connection: interface{},

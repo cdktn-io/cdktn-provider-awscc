@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.oamSink.OamSink.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/oamsink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/oam/v3/oamsink"
 
 oamsink.NewOamSink(scope Construct, id *string, config OamSinkConfig) OamSink
 ```
@@ -449,7 +449,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.oamSink.OamSink.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/oamsink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/oam/v3/oamsink"
 
 oamsink.OamSink_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.oamSink.OamSink.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/oamsink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/oam/v3/oamsink"
 
 oamsink.OamSink_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ oamsink.OamSink_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.oamSink.OamSink.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/oamsink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/oam/v3/oamsink"
 
 oamsink.OamSink_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ oamsink.OamSink_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.oamSink.OamSink.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/oamsink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/oam/v3/oamsink"
 
 oamsink.OamSink_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -826,7 +826,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.oamSink.OamSinkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/oamsink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/oam/v3/oamsink"
 
 &oamsink.OamSinkConfig {
 	Connection: interface{},

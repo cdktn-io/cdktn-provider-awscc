@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityscanconfiguration"
 
 inspectorv2codesecurityscanconfiguration.NewInspectorv2CodeSecurityScanConfiguration(scope Construct, id *string, config Inspectorv2CodeSecurityScanConfigurationConfig) Inspectorv2CodeSecurityScanConfiguration
 ```
@@ -496,7 +496,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityscanconfiguration"
 
 inspectorv2codesecurityscanconfiguration.Inspectorv2CodeSecurityScanConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityscanconfiguration"
 
 inspectorv2codesecurityscanconfiguration.Inspectorv2CodeSecurityScanConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ inspectorv2codesecurityscanconfiguration.Inspectorv2CodeSecurityScanConfiguratio
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityscanconfiguration"
 
 inspectorv2codesecurityscanconfiguration.Inspectorv2CodeSecurityScanConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ inspectorv2codesecurityscanconfiguration.Inspectorv2CodeSecurityScanConfiguratio
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityscanconfiguration"
 
 inspectorv2codesecurityscanconfiguration.Inspectorv2CodeSecurityScanConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -917,7 +917,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityscanconfiguration"
 
 &inspectorv2codesecurityscanconfiguration.Inspectorv2CodeSecurityScanConfigurationConfig {
 	Connection: interface{},
@@ -927,10 +927,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecu
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfigurationConfiguration,
+	Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfigurationConfiguration,
 	Level: *string,
 	Name: *string,
-	ScopeSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfigurationScopeSettings,
+	ScopeSettings: github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfigurationScopeSettings,
 	Tags: *map[string]*string,
 }
 ```
@@ -1097,11 +1097,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfigurationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityscanconfiguration"
 
 &inspectorv2codesecurityscanconfiguration.Inspectorv2CodeSecurityScanConfigurationConfiguration {
-	ContinuousIntegrationScanConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfigurationConfigurationContinuousIntegrationScanConfiguration,
-	PeriodicScanConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfigurationConfigurationPeriodicScanConfiguration,
+	ContinuousIntegrationScanConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfigurationConfigurationContinuousIntegrationScanConfiguration,
+	PeriodicScanConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfigurationConfigurationPeriodicScanConfiguration,
 	RuleSetCategories: *[]*string,
 }
 ```
@@ -1157,7 +1157,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfigurationConfigurationContinuousIntegrationScanConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityscanconfiguration"
 
 &inspectorv2codesecurityscanconfiguration.Inspectorv2CodeSecurityScanConfigurationConfigurationContinuousIntegrationScanConfiguration {
 	SupportedEvents: *[]*string,
@@ -1189,7 +1189,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfigurationConfigurationPeriodicScanConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityscanconfiguration"
 
 &inspectorv2codesecurityscanconfiguration.Inspectorv2CodeSecurityScanConfigurationConfigurationPeriodicScanConfiguration {
 	Frequency: *string,
@@ -1235,7 +1235,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfigurationScopeSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityscanconfiguration"
 
 &inspectorv2codesecurityscanconfiguration.Inspectorv2CodeSecurityScanConfigurationScopeSettings {
 	ProjectSelectionScope: *string,
@@ -1269,7 +1269,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfigurationConfigurationContinuousIntegrationScanConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityscanconfiguration"
 
 inspectorv2codesecurityscanconfiguration.NewInspectorv2CodeSecurityScanConfigurationConfigurationContinuousIntegrationScanConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Inspectorv2CodeSecurityScanConfigurationConfigurationContinuousIntegrationScanConfigurationOutputReference
 ```
@@ -1547,7 +1547,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfigurationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityscanconfiguration"
 
 inspectorv2codesecurityscanconfiguration.NewInspectorv2CodeSecurityScanConfigurationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Inspectorv2CodeSecurityScanConfigurationConfigurationOutputReference
 ```
@@ -1909,7 +1909,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfigurationConfigurationPeriodicScanConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityscanconfiguration"
 
 inspectorv2codesecurityscanconfiguration.NewInspectorv2CodeSecurityScanConfigurationConfigurationPeriodicScanConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Inspectorv2CodeSecurityScanConfigurationConfigurationPeriodicScanConfigurationOutputReference
 ```
@@ -2216,7 +2216,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.inspectorv2CodeSecurityScanConfiguration.Inspectorv2CodeSecurityScanConfigurationScopeSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityscanconfiguration"
 
 inspectorv2codesecurityscanconfiguration.NewInspectorv2CodeSecurityScanConfigurationScopeSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Inspectorv2CodeSecurityScanConfigurationScopeSettingsOutputReference
 ```

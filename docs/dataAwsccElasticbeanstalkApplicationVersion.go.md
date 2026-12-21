@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticbeanstalkApplicationVersion.DataAwsccElasticbeanstalkApplicationVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbeanstalkapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/dataawsccelasticbeanstalkapplicationversion"
 
 dataawsccelasticbeanstalkapplicationversion.NewDataAwsccElasticbeanstalkApplicationVersion(scope Construct, id *string, config DataAwsccElasticbeanstalkApplicationVersionConfig) DataAwsccElasticbeanstalkApplicationVersion
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccElasticbeanstalkApplicationVersion.DataAwsccElasticbeanstalkApplicationVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbeanstalkapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/dataawsccelasticbeanstalkapplicationversion"
 
 dataawsccelasticbeanstalkapplicationversion.DataAwsccElasticbeanstalkApplicationVersion_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccElasticbeanstalkApplicationVersion.DataAwsccElasticbeanstalkApplicationVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbeanstalkapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/dataawsccelasticbeanstalkapplicationversion"
 
 dataawsccelasticbeanstalkapplicationversion.DataAwsccElasticbeanstalkApplicationVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccelasticbeanstalkapplicationversion.DataAwsccElasticbeanstalkApplication
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccElasticbeanstalkApplicationVersion.DataAwsccElasticbeanstalkApplicationVersion.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbeanstalkapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/dataawsccelasticbeanstalkapplicationversion"
 
 dataawsccelasticbeanstalkapplicationversion.DataAwsccElasticbeanstalkApplicationVersion_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccelasticbeanstalkapplicationversion.DataAwsccElasticbeanstalkApplication
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccElasticbeanstalkApplicationVersion.DataAwsccElasticbeanstalkApplicationVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbeanstalkapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/dataawsccelasticbeanstalkapplicationversion"
 
 dataawsccelasticbeanstalkapplicationversion.DataAwsccElasticbeanstalkApplicationVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticbeanstalkApplicationVersion.DataAwsccElasticbeanstalkApplicationVersionBuildConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbeanstalkapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/dataawsccelasticbeanstalkapplicationversion"
 
 &dataawsccelasticbeanstalkapplicationversion.DataAwsccElasticbeanstalkApplicationVersionBuildConfiguration {
 
@@ -712,7 +712,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbea
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticbeanstalkApplicationVersion.DataAwsccElasticbeanstalkApplicationVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbeanstalkapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/dataawsccelasticbeanstalkapplicationversion"
 
 &dataawsccelasticbeanstalkapplicationversion.DataAwsccElasticbeanstalkApplicationVersionConfig {
 	Connection: interface{},
@@ -833,7 +833,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticbeanstalkApplicationVersion.DataAwsccElasticbeanstalkApplicationVersionImageConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbeanstalkapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/dataawsccelasticbeanstalkapplicationversion"
 
 &dataawsccelasticbeanstalkapplicationversion.DataAwsccElasticbeanstalkApplicationVersionImageConfiguration {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbea
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticbeanstalkApplicationVersion.DataAwsccElasticbeanstalkApplicationVersionImageConfigurationBuild.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbeanstalkapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/dataawsccelasticbeanstalkapplicationversion"
 
 &dataawsccelasticbeanstalkapplicationversion.DataAwsccElasticbeanstalkApplicationVersionImageConfigurationBuild {
 
@@ -859,7 +859,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbea
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticbeanstalkApplicationVersion.DataAwsccElasticbeanstalkApplicationVersionImageConfigurationSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbeanstalkapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/dataawsccelasticbeanstalkapplicationversion"
 
 &dataawsccelasticbeanstalkapplicationversion.DataAwsccElasticbeanstalkApplicationVersionImageConfigurationSource {
 
@@ -872,7 +872,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbea
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticbeanstalkApplicationVersion.DataAwsccElasticbeanstalkApplicationVersionSourceBundle.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbeanstalkapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/dataawsccelasticbeanstalkapplicationversion"
 
 &dataawsccelasticbeanstalkapplicationversion.DataAwsccElasticbeanstalkApplicationVersionSourceBundle {
 
@@ -887,7 +887,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbea
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticbeanstalkApplicationVersion.DataAwsccElasticbeanstalkApplicationVersionBuildConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbeanstalkapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/dataawsccelasticbeanstalkapplicationversion"
 
 dataawsccelasticbeanstalkapplicationversion.NewDataAwsccElasticbeanstalkApplicationVersionBuildConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccElasticbeanstalkApplicationVersionBuildConfigurationOutputReference
 ```
@@ -1191,7 +1191,7 @@ func InternalValue() DataAwsccElasticbeanstalkApplicationVersionBuildConfigurati
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticbeanstalkApplicationVersion.DataAwsccElasticbeanstalkApplicationVersionImageConfigurationBuildOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbeanstalkapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/dataawsccelasticbeanstalkapplicationversion"
 
 dataawsccelasticbeanstalkapplicationversion.NewDataAwsccElasticbeanstalkApplicationVersionImageConfigurationBuildOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccElasticbeanstalkApplicationVersionImageConfigurationBuildOutputReference
 ```
@@ -1517,7 +1517,7 @@ func InternalValue() DataAwsccElasticbeanstalkApplicationVersionImageConfigurati
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticbeanstalkApplicationVersion.DataAwsccElasticbeanstalkApplicationVersionImageConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbeanstalkapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/dataawsccelasticbeanstalkapplicationversion"
 
 dataawsccelasticbeanstalkapplicationversion.NewDataAwsccElasticbeanstalkApplicationVersionImageConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccElasticbeanstalkApplicationVersionImageConfigurationOutputReference
 ```
@@ -1788,7 +1788,7 @@ func InternalValue() DataAwsccElasticbeanstalkApplicationVersionImageConfigurati
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticbeanstalkApplicationVersion.DataAwsccElasticbeanstalkApplicationVersionImageConfigurationSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbeanstalkapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/dataawsccelasticbeanstalkapplicationversion"
 
 dataawsccelasticbeanstalkapplicationversion.NewDataAwsccElasticbeanstalkApplicationVersionImageConfigurationSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccElasticbeanstalkApplicationVersionImageConfigurationSourceOutputReference
 ```
@@ -2048,7 +2048,7 @@ func InternalValue() DataAwsccElasticbeanstalkApplicationVersionImageConfigurati
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticbeanstalkApplicationVersion.DataAwsccElasticbeanstalkApplicationVersionSourceBundleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticbeanstalkapplicationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/dataawsccelasticbeanstalkapplicationversion"
 
 dataawsccelasticbeanstalkapplicationversion.NewDataAwsccElasticbeanstalkApplicationVersionSourceBundleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccElasticbeanstalkApplicationVersionSourceBundleOutputReference
 ```

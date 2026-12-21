@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rekognitionDataset.RekognitionDataset.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rekognitiondataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/rekognitiondataset"
 
 rekognitiondataset.NewRekognitionDataset(scope Construct, id *string, config RekognitionDatasetConfig) RekognitionDataset
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.rekognitionDataset.RekognitionDataset.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rekognitiondataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/rekognitiondataset"
 
 rekognitiondataset.RekognitionDataset_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.rekognitionDataset.RekognitionDataset.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rekognitiondataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/rekognitiondataset"
 
 rekognitiondataset.RekognitionDataset_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ rekognitiondataset.RekognitionDataset_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.rekognitionDataset.RekognitionDataset.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rekognitiondataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/rekognitiondataset"
 
 rekognitiondataset.RekognitionDataset_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ rekognitiondataset.RekognitionDataset_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.rekognitionDataset.RekognitionDataset.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rekognitiondataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/rekognitiondataset"
 
 rekognitiondataset.RekognitionDataset_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -839,7 +839,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rekognitionDataset.RekognitionDatasetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rekognitiondataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/rekognitiondataset"
 
 &rekognitiondataset.RekognitionDatasetConfig {
 	Connection: interface{},
@@ -989,7 +989,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rekognitionDataset.RekognitionDatasetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rekognitiondataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/rekognitiondataset"
 
 &rekognitiondataset.RekognitionDatasetTags {
 	Key: *string,
@@ -1041,7 +1041,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rekognitionDataset.RekognitionDatasetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rekognitiondataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/rekognitiondataset"
 
 rekognitiondataset.NewRekognitionDatasetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RekognitionDatasetTagsList
 ```
@@ -1201,7 +1201,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rekognitionDataset.RekognitionDatasetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rekognitiondataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/rekognitiondataset"
 
 rekognitiondataset.NewRekognitionDatasetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RekognitionDatasetTagsOutputReference
 ```

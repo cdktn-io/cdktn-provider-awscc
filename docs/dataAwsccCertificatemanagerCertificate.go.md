@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCertificatemanagerCertificate.DataAwsccCertificatemanagerCertificate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/dataawscccertificatemanagercertificate"
 
 dataawscccertificatemanagercertificate.NewDataAwsccCertificatemanagerCertificate(scope Construct, id *string, config DataAwsccCertificatemanagerCertificateConfig) DataAwsccCertificatemanagerCertificate
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCertificatemanagerCertificate.DataAwsccCertificatemanagerCertificate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/dataawscccertificatemanagercertificate"
 
 dataawscccertificatemanagercertificate.DataAwsccCertificatemanagerCertificate_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCertificatemanagerCertificate.DataAwsccCertificatemanagerCertificate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/dataawscccertificatemanagercertificate"
 
 dataawscccertificatemanagercertificate.DataAwsccCertificatemanagerCertificate_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccertificatemanagercertificate.DataAwsccCertificatemanagerCertificate_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCertificatemanagerCertificate.DataAwsccCertificatemanagerCertificate.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/dataawscccertificatemanagercertificate"
 
 dataawscccertificatemanagercertificate.DataAwsccCertificatemanagerCertificate_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccertificatemanagercertificate.DataAwsccCertificatemanagerCertificate_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCertificatemanagerCertificate.DataAwsccCertificatemanagerCertificate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/dataawscccertificatemanagercertificate"
 
 dataawscccertificatemanagercertificate.DataAwsccCertificatemanagerCertificate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCertificatemanagerCertificate.DataAwsccCertificatemanagerCertificateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/dataawscccertificatemanagercertificate"
 
 &dataawscccertificatemanagercertificate.DataAwsccCertificatemanagerCertificateConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCertificatemanagerCertificate.DataAwsccCertificatemanagerCertificateDomainValidationOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/dataawscccertificatemanagercertificate"
 
 &dataawscccertificatemanagercertificate.DataAwsccCertificatemanagerCertificateDomainValidationOptions {
 
@@ -888,7 +888,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccertificat
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCertificatemanagerCertificate.DataAwsccCertificatemanagerCertificateTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/dataawscccertificatemanagercertificate"
 
 &dataawscccertificatemanagercertificate.DataAwsccCertificatemanagerCertificateTags {
 
@@ -903,7 +903,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccertificat
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCertificatemanagerCertificate.DataAwsccCertificatemanagerCertificateDomainValidationOptionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/dataawscccertificatemanagercertificate"
 
 dataawscccertificatemanagercertificate.NewDataAwsccCertificatemanagerCertificateDomainValidationOptionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCertificatemanagerCertificateDomainValidationOptionsList
 ```
@@ -1052,7 +1052,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCertificatemanagerCertificate.DataAwsccCertificatemanagerCertificateDomainValidationOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/dataawscccertificatemanagercertificate"
 
 dataawscccertificatemanagercertificate.NewDataAwsccCertificatemanagerCertificateDomainValidationOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCertificatemanagerCertificateDomainValidationOptionsOutputReference
 ```
@@ -1352,7 +1352,7 @@ func InternalValue() DataAwsccCertificatemanagerCertificateDomainValidationOptio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCertificatemanagerCertificate.DataAwsccCertificatemanagerCertificateTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/dataawscccertificatemanagercertificate"
 
 dataawscccertificatemanagercertificate.NewDataAwsccCertificatemanagerCertificateTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCertificatemanagerCertificateTagsList
 ```
@@ -1501,7 +1501,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCertificatemanagerCertificate.DataAwsccCertificatemanagerCertificateTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/dataawscccertificatemanagercertificate"
 
 dataawscccertificatemanagercertificate.NewDataAwsccCertificatemanagerCertificateTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCertificatemanagerCertificateTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallTlsInspectionConfigurations.DataAwsccNetworkfirewallTlsInspectionConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkfirewalltlsinspectionconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/dataawsccnetworkfirewalltlsinspectionconfigurations"
 
 dataawsccnetworkfirewalltlsinspectionconfigurations.NewDataAwsccNetworkfirewallTlsInspectionConfigurations(scope Construct, id *string, config DataAwsccNetworkfirewallTlsInspectionConfigurationsConfig) DataAwsccNetworkfirewallTlsInspectionConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallTlsInspectionConfigurations.DataAwsccNetworkfirewallTlsInspectionConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkfirewalltlsinspectionconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/dataawsccnetworkfirewalltlsinspectionconfigurations"
 
 dataawsccnetworkfirewalltlsinspectionconfigurations.DataAwsccNetworkfirewallTlsInspectionConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallTlsInspectionConfigurations.DataAwsccNetworkfirewallTlsInspectionConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkfirewalltlsinspectionconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/dataawsccnetworkfirewalltlsinspectionconfigurations"
 
 dataawsccnetworkfirewalltlsinspectionconfigurations.DataAwsccNetworkfirewallTlsInspectionConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccnetworkfirewalltlsinspectionconfigurations.DataAwsccNetworkfirewallTlsI
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallTlsInspectionConfigurations.DataAwsccNetworkfirewallTlsInspectionConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkfirewalltlsinspectionconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/dataawsccnetworkfirewalltlsinspectionconfigurations"
 
 dataawsccnetworkfirewalltlsinspectionconfigurations.DataAwsccNetworkfirewallTlsInspectionConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccnetworkfirewalltlsinspectionconfigurations.DataAwsccNetworkfirewallTlsI
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallTlsInspectionConfigurations.DataAwsccNetworkfirewallTlsInspectionConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkfirewalltlsinspectionconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/dataawsccnetworkfirewalltlsinspectionconfigurations"
 
 dataawsccnetworkfirewalltlsinspectionconfigurations.DataAwsccNetworkfirewallTlsInspectionConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallTlsInspectionConfigurations.DataAwsccNetworkfirewallTlsInspectionConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkfirewalltlsinspectionconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/dataawsccnetworkfirewalltlsinspectionconfigurations"
 
 &dataawsccnetworkfirewalltlsinspectionconfigurations.DataAwsccNetworkfirewallTlsInspectionConfigurationsConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressBucketPolicy.S3ExpressBucketPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressbucketpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressbucketpolicy"
 
 s3expressbucketpolicy.NewS3ExpressBucketPolicy(scope Construct, id *string, config S3ExpressBucketPolicyConfig) S3ExpressBucketPolicy
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.s3ExpressBucketPolicy.S3ExpressBucketPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressbucketpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressbucketpolicy"
 
 s3expressbucketpolicy.S3ExpressBucketPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.s3ExpressBucketPolicy.S3ExpressBucketPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressbucketpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressbucketpolicy"
 
 s3expressbucketpolicy.S3ExpressBucketPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ s3expressbucketpolicy.S3ExpressBucketPolicy_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.s3ExpressBucketPolicy.S3ExpressBucketPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressbucketpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressbucketpolicy"
 
 s3expressbucketpolicy.S3ExpressBucketPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ s3expressbucketpolicy.S3ExpressBucketPolicy_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.s3ExpressBucketPolicy.S3ExpressBucketPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressbucketpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressbucketpolicy"
 
 s3expressbucketpolicy.S3ExpressBucketPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -779,7 +779,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ExpressBucketPolicy.S3ExpressBucketPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressbucketpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressbucketpolicy"
 
 &s3expressbucketpolicy.S3ExpressBucketPolicyConfig {
 	Connection: interface{},

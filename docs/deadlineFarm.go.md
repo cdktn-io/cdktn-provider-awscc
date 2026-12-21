@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineFarm.DeadlineFarm.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinefarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinefarm"
 
 deadlinefarm.NewDeadlineFarm(scope Construct, id *string, config DeadlineFarmConfig) DeadlineFarm
 ```
@@ -476,7 +476,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.deadlineFarm.DeadlineFarm.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinefarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinefarm"
 
 deadlinefarm.DeadlineFarm_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.deadlineFarm.DeadlineFarm.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinefarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinefarm"
 
 deadlinefarm.DeadlineFarm_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ deadlinefarm.DeadlineFarm_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.deadlineFarm.DeadlineFarm.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinefarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinefarm"
 
 deadlinefarm.DeadlineFarm_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ deadlinefarm.DeadlineFarm_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.deadlineFarm.DeadlineFarm.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinefarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinefarm"
 
 deadlinefarm.DeadlineFarm_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -908,7 +908,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineFarm.DeadlineFarmConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinefarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinefarm"
 
 &deadlinefarm.DeadlineFarmConfig {
 	Connection: interface{},
@@ -1082,7 +1082,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineFarm.DeadlineFarmTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinefarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinefarm"
 
 &deadlinefarm.DeadlineFarmTags {
 	Key: *string,
@@ -1138,7 +1138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineFarm.DeadlineFarmTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinefarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinefarm"
 
 deadlinefarm.NewDeadlineFarmTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DeadlineFarmTagsList
 ```
@@ -1298,7 +1298,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineFarm.DeadlineFarmTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinefarm"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinefarm"
 
 deadlinefarm.NewDeadlineFarmTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DeadlineFarmTagsOutputReference
 ```

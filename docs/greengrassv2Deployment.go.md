@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2Deployment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.NewGreengrassv2Deployment(scope Construct, id *string, config Greengrassv2DeploymentConfig) Greengrassv2Deployment
 ```
@@ -516,7 +516,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2Deployment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.Greengrassv2Deployment_IsConstruct(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2Deployment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.Greengrassv2Deployment_IsTerraformElement(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ greengrassv2deployment.Greengrassv2Deployment_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2Deployment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.Greengrassv2Deployment_IsTerraformResource(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ greengrassv2deployment.Greengrassv2Deployment_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2Deployment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.Greengrassv2Deployment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -981,12 +981,12 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentComponents.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 &greengrassv2deployment.Greengrassv2DeploymentComponents {
 	ComponentVersion: *string,
-	ConfigurationUpdate: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.greengrassv2Deployment.Greengrassv2DeploymentComponentsConfigurationUpdate,
-	RunWith: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.greengrassv2Deployment.Greengrassv2DeploymentComponentsRunWith,
+	ConfigurationUpdate: github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3.greengrassv2Deployment.Greengrassv2DeploymentComponentsConfigurationUpdate,
+	RunWith: github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3.greengrassv2Deployment.Greengrassv2DeploymentComponentsRunWith,
 }
 ```
 
@@ -1041,7 +1041,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentComponentsConfigurationUpdate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 &greengrassv2deployment.Greengrassv2DeploymentComponentsConfigurationUpdate {
 	Merge: *string,
@@ -1087,11 +1087,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentComponentsRunWith.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 &greengrassv2deployment.Greengrassv2DeploymentComponentsRunWith {
 	PosixUser: *string,
-	SystemResourceLimits: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.greengrassv2Deployment.Greengrassv2DeploymentComponentsRunWithSystemResourceLimits,
+	SystemResourceLimits: github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3.greengrassv2Deployment.Greengrassv2DeploymentComponentsRunWithSystemResourceLimits,
 	WindowsUser: *string,
 }
 ```
@@ -1147,7 +1147,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentComponentsRunWithSystemResourceLimits.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 &greengrassv2deployment.Greengrassv2DeploymentComponentsRunWithSystemResourceLimits {
 	Cpus: *f64,
@@ -1193,7 +1193,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 &greengrassv2deployment.Greengrassv2DeploymentConfig {
 	Connection: interface{},
@@ -1206,8 +1206,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deploym
 	TargetArn: *string,
 	Components: interface{},
 	DeploymentName: *string,
-	DeploymentPolicies: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.greengrassv2Deployment.Greengrassv2DeploymentDeploymentPolicies,
-	IotJobConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfiguration,
+	DeploymentPolicies: github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3.greengrassv2Deployment.Greengrassv2DeploymentDeploymentPolicies,
+	IotJobConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfiguration,
 	ParentTargetArn: *string,
 	Tags: *map[string]*string,
 }
@@ -1393,11 +1393,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentDeploymentPolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 &greengrassv2deployment.Greengrassv2DeploymentDeploymentPolicies {
-	ComponentUpdatePolicy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.greengrassv2Deployment.Greengrassv2DeploymentDeploymentPoliciesComponentUpdatePolicy,
-	ConfigurationValidationPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.greengrassv2Deployment.Greengrassv2DeploymentDeploymentPoliciesConfigurationValidationPolicy,
+	ComponentUpdatePolicy: github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3.greengrassv2Deployment.Greengrassv2DeploymentDeploymentPoliciesComponentUpdatePolicy,
+	ConfigurationValidationPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3.greengrassv2Deployment.Greengrassv2DeploymentDeploymentPoliciesConfigurationValidationPolicy,
 	FailureHandlingPolicy: *string,
 }
 ```
@@ -1453,7 +1453,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentDeploymentPoliciesComponentUpdatePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 &greengrassv2deployment.Greengrassv2DeploymentDeploymentPoliciesComponentUpdatePolicy {
 	Action: *string,
@@ -1499,7 +1499,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentDeploymentPoliciesConfigurationValidationPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 &greengrassv2deployment.Greengrassv2DeploymentDeploymentPoliciesConfigurationValidationPolicy {
 	TimeoutInSeconds: *f64,
@@ -1531,12 +1531,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 &greengrassv2deployment.Greengrassv2DeploymentIotJobConfiguration {
-	AbortConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationAbortConfig,
-	JobExecutionsRolloutConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfig,
-	TimeoutConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationTimeoutConfig,
+	AbortConfig: github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationAbortConfig,
+	JobExecutionsRolloutConfig: github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfig,
+	TimeoutConfig: github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationTimeoutConfig,
 }
 ```
 
@@ -1591,7 +1591,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationAbortConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 &greengrassv2deployment.Greengrassv2DeploymentIotJobConfigurationAbortConfig {
 	CriteriaList: interface{},
@@ -1623,7 +1623,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationAbortConfigCriteriaListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 &greengrassv2deployment.Greengrassv2DeploymentIotJobConfigurationAbortConfigCriteriaListStruct {
 	Action: *string,
@@ -1697,10 +1697,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 &greengrassv2deployment.Greengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfig {
-	ExponentialRate: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfigExponentialRate,
+	ExponentialRate: github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfigExponentialRate,
 	MaximumPerMinute: *f64,
 }
 ```
@@ -1743,12 +1743,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfigExponentialRate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 &greengrassv2deployment.Greengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfigExponentialRate {
 	BaseRatePerMinute: *f64,
 	IncrementFactor: *f64,
-	RateIncreaseCriteria: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteria,
+	RateIncreaseCriteria: github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteria,
 }
 ```
 
@@ -1803,7 +1803,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteria.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 &greengrassv2deployment.Greengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteria {
 	NumberOfNotifiedThings: *f64,
@@ -1849,7 +1849,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationTimeoutConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 &greengrassv2deployment.Greengrassv2DeploymentIotJobConfigurationTimeoutConfig {
 	InProgressTimeoutInMinutes: *f64,
@@ -1883,7 +1883,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentComponentsConfigurationUpdateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.NewGreengrassv2DeploymentComponentsConfigurationUpdateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Greengrassv2DeploymentComponentsConfigurationUpdateOutputReference
 ```
@@ -2190,7 +2190,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentComponentsMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.NewGreengrassv2DeploymentComponentsMap(terraformResource IInterpolatingParent, terraformAttribute *string) Greengrassv2DeploymentComponentsMap
 ```
@@ -2337,7 +2337,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentComponentsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.NewGreengrassv2DeploymentComponentsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectKey *string) Greengrassv2DeploymentComponentsOutputReference
 ```
@@ -2708,7 +2708,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentComponentsRunWithOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.NewGreengrassv2DeploymentComponentsRunWithOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Greengrassv2DeploymentComponentsRunWithOutputReference
 ```
@@ -3057,7 +3057,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentComponentsRunWithSystemResourceLimitsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.NewGreengrassv2DeploymentComponentsRunWithSystemResourceLimitsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Greengrassv2DeploymentComponentsRunWithSystemResourceLimitsOutputReference
 ```
@@ -3364,7 +3364,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentDeploymentPoliciesComponentUpdatePolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.NewGreengrassv2DeploymentDeploymentPoliciesComponentUpdatePolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Greengrassv2DeploymentDeploymentPoliciesComponentUpdatePolicyOutputReference
 ```
@@ -3671,7 +3671,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentDeploymentPoliciesConfigurationValidationPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.NewGreengrassv2DeploymentDeploymentPoliciesConfigurationValidationPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Greengrassv2DeploymentDeploymentPoliciesConfigurationValidationPolicyOutputReference
 ```
@@ -3949,7 +3949,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentDeploymentPoliciesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.NewGreengrassv2DeploymentDeploymentPoliciesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Greengrassv2DeploymentDeploymentPoliciesOutputReference
 ```
@@ -4311,7 +4311,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationAbortConfigCriteriaListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.NewGreengrassv2DeploymentIotJobConfigurationAbortConfigCriteriaListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Greengrassv2DeploymentIotJobConfigurationAbortConfigCriteriaListStructList
 ```
@@ -4471,7 +4471,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationAbortConfigCriteriaListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.NewGreengrassv2DeploymentIotJobConfigurationAbortConfigCriteriaListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Greengrassv2DeploymentIotJobConfigurationAbortConfigCriteriaListStructOutputReference
 ```
@@ -4854,7 +4854,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationAbortConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.NewGreengrassv2DeploymentIotJobConfigurationAbortConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Greengrassv2DeploymentIotJobConfigurationAbortConfigOutputReference
 ```
@@ -5145,7 +5145,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfigExponentialRateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.NewGreengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfigExponentialRateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Greengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfigExponentialRateOutputReference
 ```
@@ -5494,7 +5494,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteriaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.NewGreengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteriaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Greengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteriaOutputReference
 ```
@@ -5801,7 +5801,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.NewGreengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Greengrassv2DeploymentIotJobConfigurationJobExecutionsRolloutConfigOutputReference
 ```
@@ -6121,7 +6121,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.NewGreengrassv2DeploymentIotJobConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Greengrassv2DeploymentIotJobConfigurationOutputReference
 ```
@@ -6496,7 +6496,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2Deployment.Greengrassv2DeploymentIotJobConfigurationTimeoutConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2deployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2deployment"
 
 greengrassv2deployment.NewGreengrassv2DeploymentIotJobConfigurationTimeoutConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Greengrassv2DeploymentIotJobConfigurationTimeoutConfigOutputReference
 ```

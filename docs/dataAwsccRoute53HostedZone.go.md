@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZone.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 dataawsccroute53hostedzone.NewDataAwsccRoute53HostedZone(scope Construct, id *string, config DataAwsccRoute53HostedZoneConfig) DataAwsccRoute53HostedZone
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZone.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 dataawsccroute53hostedzone.DataAwsccRoute53HostedZone_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZone.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 dataawsccroute53hostedzone.DataAwsccRoute53HostedZone_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53hostedzone.DataAwsccRoute53HostedZone_IsTerraformElement(x inter
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZone.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 dataawsccroute53hostedzone.DataAwsccRoute53HostedZone_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53hostedzone.DataAwsccRoute53HostedZone_IsTerraformDataSource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZone.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 dataawsccroute53hostedzone.DataAwsccRoute53HostedZone_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZoneConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 &dataawsccroute53hostedzone.DataAwsccRoute53HostedZoneConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZoneHostedZoneConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 &dataawsccroute53hostedzone.DataAwsccRoute53HostedZoneHostedZoneConfig {
 
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hos
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZoneHostedZoneFeatures.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 &dataawsccroute53hostedzone.DataAwsccRoute53HostedZoneHostedZoneFeatures {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hos
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZoneHostedZoneFeaturesChangeGuardrails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 &dataawsccroute53hostedzone.DataAwsccRoute53HostedZoneHostedZoneFeaturesChangeGuardrails {
 
@@ -881,7 +881,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hos
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZoneHostedZoneFeaturesChangeHistory.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 &dataawsccroute53hostedzone.DataAwsccRoute53HostedZoneHostedZoneFeaturesChangeHistory {
 
@@ -894,7 +894,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hos
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZoneHostedZoneTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 &dataawsccroute53hostedzone.DataAwsccRoute53HostedZoneHostedZoneTags {
 
@@ -907,7 +907,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hos
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZoneQueryLoggingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 &dataawsccroute53hostedzone.DataAwsccRoute53HostedZoneQueryLoggingConfig {
 
@@ -920,7 +920,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hos
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZoneVpCs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 &dataawsccroute53hostedzone.DataAwsccRoute53HostedZoneVpCs {
 
@@ -935,7 +935,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hos
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZoneHostedZoneConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 dataawsccroute53hostedzone.NewDataAwsccRoute53HostedZoneHostedZoneConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRoute53HostedZoneHostedZoneConfigOutputReference
 ```
@@ -1206,7 +1206,7 @@ func InternalValue() DataAwsccRoute53HostedZoneHostedZoneConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZoneHostedZoneFeaturesChangeGuardrailsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 dataawsccroute53hostedzone.NewDataAwsccRoute53HostedZoneHostedZoneFeaturesChangeGuardrailsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRoute53HostedZoneHostedZoneFeaturesChangeGuardrailsList
 ```
@@ -1355,7 +1355,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZoneHostedZoneFeaturesChangeGuardrailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 dataawsccroute53hostedzone.NewDataAwsccRoute53HostedZoneHostedZoneFeaturesChangeGuardrailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRoute53HostedZoneHostedZoneFeaturesChangeGuardrailsOutputReference
 ```
@@ -1644,7 +1644,7 @@ func InternalValue() DataAwsccRoute53HostedZoneHostedZoneFeaturesChangeGuardrail
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZoneHostedZoneFeaturesChangeHistoryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 dataawsccroute53hostedzone.NewDataAwsccRoute53HostedZoneHostedZoneFeaturesChangeHistoryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRoute53HostedZoneHostedZoneFeaturesChangeHistoryOutputReference
 ```
@@ -1915,7 +1915,7 @@ func InternalValue() DataAwsccRoute53HostedZoneHostedZoneFeaturesChangeHistory
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZoneHostedZoneFeaturesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 dataawsccroute53hostedzone.NewDataAwsccRoute53HostedZoneHostedZoneFeaturesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRoute53HostedZoneHostedZoneFeaturesOutputReference
 ```
@@ -2208,7 +2208,7 @@ func InternalValue() DataAwsccRoute53HostedZoneHostedZoneFeatures
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZoneHostedZoneTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 dataawsccroute53hostedzone.NewDataAwsccRoute53HostedZoneHostedZoneTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRoute53HostedZoneHostedZoneTagsList
 ```
@@ -2357,7 +2357,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZoneHostedZoneTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 dataawsccroute53hostedzone.NewDataAwsccRoute53HostedZoneHostedZoneTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRoute53HostedZoneHostedZoneTagsOutputReference
 ```
@@ -2646,7 +2646,7 @@ func InternalValue() DataAwsccRoute53HostedZoneHostedZoneTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZoneQueryLoggingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 dataawsccroute53hostedzone.NewDataAwsccRoute53HostedZoneQueryLoggingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRoute53HostedZoneQueryLoggingConfigOutputReference
 ```
@@ -2906,7 +2906,7 @@ func InternalValue() DataAwsccRoute53HostedZoneQueryLoggingConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZoneVpCsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 dataawsccroute53hostedzone.NewDataAwsccRoute53HostedZoneVpCsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRoute53HostedZoneVpCsList
 ```
@@ -3055,7 +3055,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53HostedZone.DataAwsccRoute53HostedZoneVpCsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53hostedzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53hostedzone"
 
 dataawsccroute53hostedzone.NewDataAwsccRoute53HostedZoneVpCsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRoute53HostedZoneVpCsOutputReference
 ```

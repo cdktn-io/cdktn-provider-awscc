@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppstreamStackUserAssociation.DataAwsccAppstreamStackUserAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamstackuserassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamstackuserassociation"
 
 dataawsccappstreamstackuserassociation.NewDataAwsccAppstreamStackUserAssociation(scope Construct, id *string, config DataAwsccAppstreamStackUserAssociationConfig) DataAwsccAppstreamStackUserAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAppstreamStackUserAssociation.DataAwsccAppstreamStackUserAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamstackuserassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamstackuserassociation"
 
 dataawsccappstreamstackuserassociation.DataAwsccAppstreamStackUserAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAppstreamStackUserAssociation.DataAwsccAppstreamStackUserAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamstackuserassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamstackuserassociation"
 
 dataawsccappstreamstackuserassociation.DataAwsccAppstreamStackUserAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccappstreamstackuserassociation.DataAwsccAppstreamStackUserAssociation_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAppstreamStackUserAssociation.DataAwsccAppstreamStackUserAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamstackuserassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamstackuserassociation"
 
 dataawsccappstreamstackuserassociation.DataAwsccAppstreamStackUserAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccappstreamstackuserassociation.DataAwsccAppstreamStackUserAssociation_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAppstreamStackUserAssociation.DataAwsccAppstreamStackUserAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamstackuserassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamstackuserassociation"
 
 dataawsccappstreamstackuserassociation.DataAwsccAppstreamStackUserAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppstreamStackUserAssociation.DataAwsccAppstreamStackUserAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamstackuserassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamstackuserassociation"
 
 &dataawsccappstreamstackuserassociation.DataAwsccAppstreamStackUserAssociationConfig {
 	Connection: interface{},

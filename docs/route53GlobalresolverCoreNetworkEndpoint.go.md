@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53GlobalresolverCoreNetworkEndpoint.Route53GlobalresolverCoreNetworkEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolvercorenetworkendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolvercorenetworkendpoint"
 
 route53globalresolvercorenetworkendpoint.NewRoute53GlobalresolverCoreNetworkEndpoint(scope Construct, id *string, config Route53GlobalresolverCoreNetworkEndpointConfig) Route53GlobalresolverCoreNetworkEndpoint
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.route53GlobalresolverCoreNetworkEndpoint.Route53GlobalresolverCoreNetworkEndpoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolvercorenetworkendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolvercorenetworkendpoint"
 
 route53globalresolvercorenetworkendpoint.Route53GlobalresolverCoreNetworkEndpoint_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.route53GlobalresolverCoreNetworkEndpoint.Route53GlobalresolverCoreNetworkEndpoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolvercorenetworkendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolvercorenetworkendpoint"
 
 route53globalresolvercorenetworkendpoint.Route53GlobalresolverCoreNetworkEndpoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ route53globalresolvercorenetworkendpoint.Route53GlobalresolverCoreNetworkEndpoin
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.route53GlobalresolverCoreNetworkEndpoint.Route53GlobalresolverCoreNetworkEndpoint.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolvercorenetworkendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolvercorenetworkendpoint"
 
 route53globalresolvercorenetworkendpoint.Route53GlobalresolverCoreNetworkEndpoint_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ route53globalresolvercorenetworkendpoint.Route53GlobalresolverCoreNetworkEndpoin
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.route53GlobalresolverCoreNetworkEndpoint.Route53GlobalresolverCoreNetworkEndpoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolvercorenetworkendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolvercorenetworkendpoint"
 
 route53globalresolvercorenetworkendpoint.Route53GlobalresolverCoreNetworkEndpoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -980,7 +980,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53GlobalresolverCoreNetworkEndpoint.Route53GlobalresolverCoreNetworkEndpointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolvercorenetworkendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolvercorenetworkendpoint"
 
 &route53globalresolvercorenetworkendpoint.Route53GlobalresolverCoreNetworkEndpointConfig {
 	Connection: interface{},
@@ -1176,7 +1176,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53GlobalresolverCoreNetworkEndpoint.Route53GlobalresolverCoreNetworkEndpointIpAddresses.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolvercorenetworkendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolvercorenetworkendpoint"
 
 &route53globalresolvercorenetworkendpoint.Route53GlobalresolverCoreNetworkEndpointIpAddresses {
 	DnsLabel: *string,
@@ -1274,7 +1274,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53GlobalresolverCoreNetworkEndpoint.Route53GlobalresolverCoreNetworkEndpointTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolvercorenetworkendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolvercorenetworkendpoint"
 
 &route53globalresolvercorenetworkendpoint.Route53GlobalresolverCoreNetworkEndpointTags {
 	Key: *string,
@@ -1322,7 +1322,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53GlobalresolverCoreNetworkEndpoint.Route53GlobalresolverCoreNetworkEndpointIpAddressesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolvercorenetworkendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolvercorenetworkendpoint"
 
 route53globalresolvercorenetworkendpoint.NewRoute53GlobalresolverCoreNetworkEndpointIpAddressesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Route53GlobalresolverCoreNetworkEndpointIpAddressesList
 ```
@@ -1482,7 +1482,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53GlobalresolverCoreNetworkEndpoint.Route53GlobalresolverCoreNetworkEndpointIpAddressesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolvercorenetworkendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolvercorenetworkendpoint"
 
 route53globalresolvercorenetworkendpoint.NewRoute53GlobalresolverCoreNetworkEndpointIpAddressesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Route53GlobalresolverCoreNetworkEndpointIpAddressesOutputReference
 ```
@@ -1880,7 +1880,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53GlobalresolverCoreNetworkEndpoint.Route53GlobalresolverCoreNetworkEndpointTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolvercorenetworkendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolvercorenetworkendpoint"
 
 route53globalresolvercorenetworkendpoint.NewRoute53GlobalresolverCoreNetworkEndpointTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Route53GlobalresolverCoreNetworkEndpointTagsList
 ```
@@ -2040,7 +2040,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53GlobalresolverCoreNetworkEndpoint.Route53GlobalresolverCoreNetworkEndpointTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolvercorenetworkendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolvercorenetworkendpoint"
 
 route53globalresolvercorenetworkendpoint.NewRoute53GlobalresolverCoreNetworkEndpointTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Route53GlobalresolverCoreNetworkEndpointTagsOutputReference
 ```

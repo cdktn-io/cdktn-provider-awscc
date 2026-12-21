@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEntityresolutionIdNamespaces.DataAwsccEntityresolutionIdNamespaces.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccentityresolutionidnamespaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/dataawsccentityresolutionidnamespaces"
 
 dataawsccentityresolutionidnamespaces.NewDataAwsccEntityresolutionIdNamespaces(scope Construct, id *string, config DataAwsccEntityresolutionIdNamespacesConfig) DataAwsccEntityresolutionIdNamespaces
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEntityresolutionIdNamespaces.DataAwsccEntityresolutionIdNamespaces.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccentityresolutionidnamespaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/dataawsccentityresolutionidnamespaces"
 
 dataawsccentityresolutionidnamespaces.DataAwsccEntityresolutionIdNamespaces_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEntityresolutionIdNamespaces.DataAwsccEntityresolutionIdNamespaces.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccentityresolutionidnamespaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/dataawsccentityresolutionidnamespaces"
 
 dataawsccentityresolutionidnamespaces.DataAwsccEntityresolutionIdNamespaces_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccentityresolutionidnamespaces.DataAwsccEntityresolutionIdNamespaces_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEntityresolutionIdNamespaces.DataAwsccEntityresolutionIdNamespaces.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccentityresolutionidnamespaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/dataawsccentityresolutionidnamespaces"
 
 dataawsccentityresolutionidnamespaces.DataAwsccEntityresolutionIdNamespaces_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccentityresolutionidnamespaces.DataAwsccEntityresolutionIdNamespaces_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEntityresolutionIdNamespaces.DataAwsccEntityresolutionIdNamespaces.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccentityresolutionidnamespaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/dataawsccentityresolutionidnamespaces"
 
 dataawsccentityresolutionidnamespaces.DataAwsccEntityresolutionIdNamespaces_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEntityresolutionIdNamespaces.DataAwsccEntityresolutionIdNamespacesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccentityresolutionidnamespaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/dataawsccentityresolutionidnamespaces"
 
 &dataawsccentityresolutionidnamespaces.DataAwsccEntityresolutionIdNamespacesConfig {
 	Connection: interface{},

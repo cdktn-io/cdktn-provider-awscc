@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.groundstationMissionProfile.GroundstationMissionProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/groundstationmissionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3/groundstationmissionprofile"
 
 groundstationmissionprofile.NewGroundstationMissionProfile(scope Construct, id *string, config GroundstationMissionProfileConfig) GroundstationMissionProfile
 ```
@@ -516,7 +516,7 @@ func ResetTelemetrySinkConfigArn()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.groundstationMissionProfile.GroundstationMissionProfile.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/groundstationmissionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3/groundstationmissionprofile"
 
 groundstationmissionprofile.GroundstationMissionProfile_IsConstruct(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.groundstationMissionProfile.GroundstationMissionProfile.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/groundstationmissionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3/groundstationmissionprofile"
 
 groundstationmissionprofile.GroundstationMissionProfile_IsTerraformElement(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ groundstationmissionprofile.GroundstationMissionProfile_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.groundstationMissionProfile.GroundstationMissionProfile.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/groundstationmissionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3/groundstationmissionprofile"
 
 groundstationmissionprofile.GroundstationMissionProfile_IsTerraformResource(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ groundstationmissionprofile.GroundstationMissionProfile_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.groundstationMissionProfile.GroundstationMissionProfile.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/groundstationmissionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3/groundstationmissionprofile"
 
 groundstationmissionprofile.GroundstationMissionProfile_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1069,7 +1069,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.groundstationMissionProfile.GroundstationMissionProfileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/groundstationmissionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3/groundstationmissionprofile"
 
 &groundstationmissionprofile.GroundstationMissionProfileConfig {
 	Connection: interface{},
@@ -1085,7 +1085,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/groundstationmissio
 	TrackingConfigArn: *string,
 	ContactPostPassDurationSeconds: *f64,
 	ContactPrePassDurationSeconds: *f64,
-	StreamsKmsKey: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.groundstationMissionProfile.GroundstationMissionProfileStreamsKmsKey,
+	StreamsKmsKey: github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3.groundstationMissionProfile.GroundstationMissionProfileStreamsKmsKey,
 	StreamsKmsRole: *string,
 	Tags: interface{},
 	TelemetrySinkConfigArn: *string,
@@ -1325,7 +1325,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.groundstationMissionProfile.GroundstationMissionProfileDataflowEdges.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/groundstationmissionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3/groundstationmissionprofile"
 
 &groundstationmissionprofile.GroundstationMissionProfileDataflowEdges {
 	Destination: *string,
@@ -1371,7 +1371,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.groundstationMissionProfile.GroundstationMissionProfileStreamsKmsKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/groundstationmissionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3/groundstationmissionprofile"
 
 &groundstationmissionprofile.GroundstationMissionProfileStreamsKmsKey {
 	KmsAliasArn: *string,
@@ -1431,7 +1431,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.groundstationMissionProfile.GroundstationMissionProfileTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/groundstationmissionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3/groundstationmissionprofile"
 
 &groundstationmissionprofile.GroundstationMissionProfileTags {
 	Key: *string,
@@ -1479,7 +1479,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.groundstationMissionProfile.GroundstationMissionProfileDataflowEdgesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/groundstationmissionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3/groundstationmissionprofile"
 
 groundstationmissionprofile.NewGroundstationMissionProfileDataflowEdgesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GroundstationMissionProfileDataflowEdgesList
 ```
@@ -1639,7 +1639,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.groundstationMissionProfile.GroundstationMissionProfileDataflowEdgesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/groundstationmissionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3/groundstationmissionprofile"
 
 groundstationmissionprofile.NewGroundstationMissionProfileDataflowEdgesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GroundstationMissionProfileDataflowEdgesOutputReference
 ```
@@ -1964,7 +1964,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.groundstationMissionProfile.GroundstationMissionProfileStreamsKmsKeyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/groundstationmissionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3/groundstationmissionprofile"
 
 groundstationmissionprofile.NewGroundstationMissionProfileStreamsKmsKeyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GroundstationMissionProfileStreamsKmsKeyOutputReference
 ```
@@ -2300,7 +2300,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.groundstationMissionProfile.GroundstationMissionProfileTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/groundstationmissionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3/groundstationmissionprofile"
 
 groundstationmissionprofile.NewGroundstationMissionProfileTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GroundstationMissionProfileTagsList
 ```
@@ -2460,7 +2460,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.groundstationMissionProfile.GroundstationMissionProfileTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/groundstationmissionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3/groundstationmissionprofile"
 
 groundstationmissionprofile.NewGroundstationMissionProfileTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GroundstationMissionProfileTagsOutputReference
 ```

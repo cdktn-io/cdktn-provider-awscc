@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmazonmqConfiguration.DataAwsccAmazonmqConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamazonmqconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amazonmq/v3/dataawsccamazonmqconfiguration"
 
 dataawsccamazonmqconfiguration.NewDataAwsccAmazonmqConfiguration(scope Construct, id *string, config DataAwsccAmazonmqConfigurationConfig) DataAwsccAmazonmqConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAmazonmqConfiguration.DataAwsccAmazonmqConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamazonmqconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amazonmq/v3/dataawsccamazonmqconfiguration"
 
 dataawsccamazonmqconfiguration.DataAwsccAmazonmqConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAmazonmqConfiguration.DataAwsccAmazonmqConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamazonmqconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amazonmq/v3/dataawsccamazonmqconfiguration"
 
 dataawsccamazonmqconfiguration.DataAwsccAmazonmqConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccamazonmqconfiguration.DataAwsccAmazonmqConfiguration_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAmazonmqConfiguration.DataAwsccAmazonmqConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamazonmqconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amazonmq/v3/dataawsccamazonmqconfiguration"
 
 dataawsccamazonmqconfiguration.DataAwsccAmazonmqConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccamazonmqconfiguration.DataAwsccAmazonmqConfiguration_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAmazonmqConfiguration.DataAwsccAmazonmqConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamazonmqconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amazonmq/v3/dataawsccamazonmqconfiguration"
 
 dataawsccamazonmqconfiguration.DataAwsccAmazonmqConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAmazonmqConfiguration.DataAwsccAmazonmqConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamazonmqconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amazonmq/v3/dataawsccamazonmqconfiguration"
 
 &dataawsccamazonmqconfiguration.DataAwsccAmazonmqConfigurationConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAmazonmqConfiguration.DataAwsccAmazonmqConfigurationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamazonmqconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amazonmq/v3/dataawsccamazonmqconfiguration"
 
 &dataawsccamazonmqconfiguration.DataAwsccAmazonmqConfigurationTags {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamazonmqco
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmazonmqConfiguration.DataAwsccAmazonmqConfigurationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamazonmqconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amazonmq/v3/dataawsccamazonmqconfiguration"
 
 dataawsccamazonmqconfiguration.NewDataAwsccAmazonmqConfigurationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAmazonmqConfigurationTagsList
 ```
@@ -1017,7 +1017,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmazonmqConfiguration.DataAwsccAmazonmqConfigurationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccamazonmqconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amazonmq/v3/dataawsccamazonmqconfiguration"
 
 dataawsccamazonmqconfiguration.NewDataAwsccAmazonmqConfigurationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAmazonmqConfigurationTagsOutputReference
 ```

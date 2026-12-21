@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityhubPolicyAssociation.SecurityhubPolicyAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubpolicyassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubpolicyassociation"
 
 securityhubpolicyassociation.NewSecurityhubPolicyAssociation(scope Construct, id *string, config SecurityhubPolicyAssociationConfig) SecurityhubPolicyAssociation
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.securityhubPolicyAssociation.SecurityhubPolicyAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubpolicyassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubpolicyassociation"
 
 securityhubpolicyassociation.SecurityhubPolicyAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.securityhubPolicyAssociation.SecurityhubPolicyAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubpolicyassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubpolicyassociation"
 
 securityhubpolicyassociation.SecurityhubPolicyAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ securityhubpolicyassociation.SecurityhubPolicyAssociation_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.securityhubPolicyAssociation.SecurityhubPolicyAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubpolicyassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubpolicyassociation"
 
 securityhubpolicyassociation.SecurityhubPolicyAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ securityhubpolicyassociation.SecurityhubPolicyAssociation_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.securityhubPolicyAssociation.SecurityhubPolicyAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubpolicyassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubpolicyassociation"
 
 securityhubpolicyassociation.SecurityhubPolicyAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -856,7 +856,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.securityhubPolicyAssociation.SecurityhubPolicyAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubpolicyassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubpolicyassociation"
 
 &securityhubpolicyassociation.SecurityhubPolicyAssociationConfig {
 	Connection: interface{},

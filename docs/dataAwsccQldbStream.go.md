@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQldbStream.DataAwsccQldbStream.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/dataawsccqldbstream"
 
 dataawsccqldbstream.NewDataAwsccQldbStream(scope Construct, id *string, config DataAwsccQldbStreamConfig) DataAwsccQldbStream
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccQldbStream.DataAwsccQldbStream.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/dataawsccqldbstream"
 
 dataawsccqldbstream.DataAwsccQldbStream_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccQldbStream.DataAwsccQldbStream.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/dataawsccqldbstream"
 
 dataawsccqldbstream.DataAwsccQldbStream_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccqldbstream.DataAwsccQldbStream_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccQldbStream.DataAwsccQldbStream.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/dataawsccqldbstream"
 
 dataawsccqldbstream.DataAwsccQldbStream_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccqldbstream.DataAwsccQldbStream_IsTerraformDataSource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccQldbStream.DataAwsccQldbStream.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/dataawsccqldbstream"
 
 dataawsccqldbstream.DataAwsccQldbStream_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQldbStream.DataAwsccQldbStreamConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/dataawsccqldbstream"
 
 &dataawsccqldbstream.DataAwsccQldbStreamConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQldbStream.DataAwsccQldbStreamKinesisConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/dataawsccqldbstream"
 
 &dataawsccqldbstream.DataAwsccQldbStreamKinesisConfiguration {
 
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqldbstream
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQldbStream.DataAwsccQldbStreamTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/dataawsccqldbstream"
 
 &dataawsccqldbstream.DataAwsccQldbStreamTags {
 
@@ -870,7 +870,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqldbstream
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQldbStream.DataAwsccQldbStreamKinesisConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/dataawsccqldbstream"
 
 dataawsccqldbstream.NewDataAwsccQldbStreamKinesisConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccQldbStreamKinesisConfigurationOutputReference
 ```
@@ -1141,7 +1141,7 @@ func InternalValue() DataAwsccQldbStreamKinesisConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQldbStream.DataAwsccQldbStreamTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/dataawsccqldbstream"
 
 dataawsccqldbstream.NewDataAwsccQldbStreamTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccQldbStreamTagsList
 ```
@@ -1290,7 +1290,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQldbStream.DataAwsccQldbStreamTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/dataawsccqldbstream"
 
 dataawsccqldbstream.NewDataAwsccQldbStreamTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccQldbStreamTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppsyncDomainNameApiAssociation.DataAwsccAppsyncDomainNameApiAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncdomainnameapiassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/dataawsccappsyncdomainnameapiassociation"
 
 dataawsccappsyncdomainnameapiassociation.NewDataAwsccAppsyncDomainNameApiAssociation(scope Construct, id *string, config DataAwsccAppsyncDomainNameApiAssociationConfig) DataAwsccAppsyncDomainNameApiAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAppsyncDomainNameApiAssociation.DataAwsccAppsyncDomainNameApiAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncdomainnameapiassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/dataawsccappsyncdomainnameapiassociation"
 
 dataawsccappsyncdomainnameapiassociation.DataAwsccAppsyncDomainNameApiAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAppsyncDomainNameApiAssociation.DataAwsccAppsyncDomainNameApiAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncdomainnameapiassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/dataawsccappsyncdomainnameapiassociation"
 
 dataawsccappsyncdomainnameapiassociation.DataAwsccAppsyncDomainNameApiAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccappsyncdomainnameapiassociation.DataAwsccAppsyncDomainNameApiAssociatio
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAppsyncDomainNameApiAssociation.DataAwsccAppsyncDomainNameApiAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncdomainnameapiassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/dataawsccappsyncdomainnameapiassociation"
 
 dataawsccappsyncdomainnameapiassociation.DataAwsccAppsyncDomainNameApiAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccappsyncdomainnameapiassociation.DataAwsccAppsyncDomainNameApiAssociatio
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAppsyncDomainNameApiAssociation.DataAwsccAppsyncDomainNameApiAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncdomainnameapiassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/dataawsccappsyncdomainnameapiassociation"
 
 dataawsccappsyncdomainnameapiassociation.DataAwsccAppsyncDomainNameApiAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppsyncDomainNameApiAssociation.DataAwsccAppsyncDomainNameApiAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappsyncdomainnameapiassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/dataawsccappsyncdomainnameapiassociation"
 
 &dataawsccappsyncdomainnameapiassociation.DataAwsccAppsyncDomainNameApiAssociationConfig {
 	Connection: interface{},

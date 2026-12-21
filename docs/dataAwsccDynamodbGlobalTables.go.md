@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDynamodbGlobalTables.DataAwsccDynamodbGlobalTables.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdynamodbglobaltables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dynamodb/v3/dataawsccdynamodbglobaltables"
 
 dataawsccdynamodbglobaltables.NewDataAwsccDynamodbGlobalTables(scope Construct, id *string, config DataAwsccDynamodbGlobalTablesConfig) DataAwsccDynamodbGlobalTables
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDynamodbGlobalTables.DataAwsccDynamodbGlobalTables.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdynamodbglobaltables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dynamodb/v3/dataawsccdynamodbglobaltables"
 
 dataawsccdynamodbglobaltables.DataAwsccDynamodbGlobalTables_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDynamodbGlobalTables.DataAwsccDynamodbGlobalTables.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdynamodbglobaltables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dynamodb/v3/dataawsccdynamodbglobaltables"
 
 dataawsccdynamodbglobaltables.DataAwsccDynamodbGlobalTables_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdynamodbglobaltables.DataAwsccDynamodbGlobalTables_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDynamodbGlobalTables.DataAwsccDynamodbGlobalTables.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdynamodbglobaltables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dynamodb/v3/dataawsccdynamodbglobaltables"
 
 dataawsccdynamodbglobaltables.DataAwsccDynamodbGlobalTables_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdynamodbglobaltables.DataAwsccDynamodbGlobalTables_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDynamodbGlobalTables.DataAwsccDynamodbGlobalTables.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdynamodbglobaltables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dynamodb/v3/dataawsccdynamodbglobaltables"
 
 dataawsccdynamodbglobaltables.DataAwsccDynamodbGlobalTables_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDynamodbGlobalTables.DataAwsccDynamodbGlobalTablesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdynamodbglobaltables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dynamodb/v3/dataawsccdynamodbglobaltables"
 
 &dataawsccdynamodbglobaltables.DataAwsccDynamodbGlobalTablesConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCeAnomalyMonitor.DataAwsccCeAnomalyMonitor.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalymonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalymonitor"
 
 dataawsccceanomalymonitor.NewDataAwsccCeAnomalyMonitor(scope Construct, id *string, config DataAwsccCeAnomalyMonitorConfig) DataAwsccCeAnomalyMonitor
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCeAnomalyMonitor.DataAwsccCeAnomalyMonitor.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalymonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalymonitor"
 
 dataawsccceanomalymonitor.DataAwsccCeAnomalyMonitor_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCeAnomalyMonitor.DataAwsccCeAnomalyMonitor.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalymonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalymonitor"
 
 dataawsccceanomalymonitor.DataAwsccCeAnomalyMonitor_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccceanomalymonitor.DataAwsccCeAnomalyMonitor_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCeAnomalyMonitor.DataAwsccCeAnomalyMonitor.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalymonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalymonitor"
 
 dataawsccceanomalymonitor.DataAwsccCeAnomalyMonitor_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccceanomalymonitor.DataAwsccCeAnomalyMonitor_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCeAnomalyMonitor.DataAwsccCeAnomalyMonitor.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalymonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalymonitor"
 
 dataawsccceanomalymonitor.DataAwsccCeAnomalyMonitor_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCeAnomalyMonitor.DataAwsccCeAnomalyMonitorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalymonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalymonitor"
 
 &dataawsccceanomalymonitor.DataAwsccCeAnomalyMonitorConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCeAnomalyMonitor.DataAwsccCeAnomalyMonitorResourceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalymonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalymonitor"
 
 &dataawsccceanomalymonitor.DataAwsccCeAnomalyMonitorResourceTags {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalym
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCeAnomalyMonitor.DataAwsccCeAnomalyMonitorResourceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalymonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalymonitor"
 
 dataawsccceanomalymonitor.NewDataAwsccCeAnomalyMonitorResourceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCeAnomalyMonitorResourceTagsList
 ```
@@ -1017,7 +1017,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCeAnomalyMonitor.DataAwsccCeAnomalyMonitorResourceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalymonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalymonitor"
 
 dataawsccceanomalymonitor.NewDataAwsccCeAnomalyMonitorResourceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCeAnomalyMonitorResourceTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptuneGlobalCluster.NeptuneGlobalCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptuneglobalcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptuneglobalcluster"
 
 neptuneglobalcluster.NewNeptuneGlobalCluster(scope Construct, id *string, config NeptuneGlobalClusterConfig) NeptuneGlobalCluster
 ```
@@ -497,7 +497,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.neptuneGlobalCluster.NeptuneGlobalCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptuneglobalcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptuneglobalcluster"
 
 neptuneglobalcluster.NeptuneGlobalCluster_IsConstruct(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.neptuneGlobalCluster.NeptuneGlobalCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptuneglobalcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptuneglobalcluster"
 
 neptuneglobalcluster.NeptuneGlobalCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ neptuneglobalcluster.NeptuneGlobalCluster_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.neptuneGlobalCluster.NeptuneGlobalCluster.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptuneglobalcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptuneglobalcluster"
 
 neptuneglobalcluster.NeptuneGlobalCluster_IsTerraformResource(x interface{}) *bool
 ```
@@ -557,7 +557,7 @@ neptuneglobalcluster.NeptuneGlobalCluster_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.neptuneGlobalCluster.NeptuneGlobalCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptuneglobalcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptuneglobalcluster"
 
 neptuneglobalcluster.NeptuneGlobalCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -951,7 +951,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.neptuneGlobalCluster.NeptuneGlobalClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptuneglobalcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptuneglobalcluster"
 
 &neptuneglobalcluster.NeptuneGlobalClusterConfig {
 	Connection: interface{},
@@ -1165,7 +1165,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.neptuneGlobalCluster.NeptuneGlobalClusterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptuneglobalcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptuneglobalcluster"
 
 &neptuneglobalcluster.NeptuneGlobalClusterTags {
 	Key: *string,
@@ -1221,7 +1221,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptuneGlobalCluster.NeptuneGlobalClusterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptuneglobalcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptuneglobalcluster"
 
 neptuneglobalcluster.NewNeptuneGlobalClusterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NeptuneGlobalClusterTagsList
 ```
@@ -1381,7 +1381,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptuneGlobalCluster.NeptuneGlobalClusterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptuneglobalcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptuneglobalcluster"
 
 neptuneglobalcluster.NewNeptuneGlobalClusterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NeptuneGlobalClusterTagsOutputReference
 ```

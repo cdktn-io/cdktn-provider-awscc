@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRtbfabricRequesterGateways.DataAwsccRtbfabricRequesterGateways.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricrequestergateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricrequestergateways"
 
 dataawsccrtbfabricrequestergateways.NewDataAwsccRtbfabricRequesterGateways(scope Construct, id *string, config DataAwsccRtbfabricRequesterGatewaysConfig) DataAwsccRtbfabricRequesterGateways
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRtbfabricRequesterGateways.DataAwsccRtbfabricRequesterGateways.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricrequestergateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricrequestergateways"
 
 dataawsccrtbfabricrequestergateways.DataAwsccRtbfabricRequesterGateways_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRtbfabricRequesterGateways.DataAwsccRtbfabricRequesterGateways.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricrequestergateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricrequestergateways"
 
 dataawsccrtbfabricrequestergateways.DataAwsccRtbfabricRequesterGateways_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccrtbfabricrequestergateways.DataAwsccRtbfabricRequesterGateways_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRtbfabricRequesterGateways.DataAwsccRtbfabricRequesterGateways.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricrequestergateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricrequestergateways"
 
 dataawsccrtbfabricrequestergateways.DataAwsccRtbfabricRequesterGateways_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccrtbfabricrequestergateways.DataAwsccRtbfabricRequesterGateways_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRtbfabricRequesterGateways.DataAwsccRtbfabricRequesterGateways.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricrequestergateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricrequestergateways"
 
 dataawsccrtbfabricrequestergateways.DataAwsccRtbfabricRequesterGateways_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRtbfabricRequesterGateways.DataAwsccRtbfabricRequesterGatewaysConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrtbfabricrequestergateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/dataawsccrtbfabricrequestergateways"
 
 &dataawsccrtbfabricrequestergateways.DataAwsccRtbfabricRequesterGatewaysConfig {
 	Connection: interface{},

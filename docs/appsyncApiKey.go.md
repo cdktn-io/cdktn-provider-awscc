@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncApiKey.AppsyncApiKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncapikey"
 
 appsyncapikey.NewAppsyncApiKey(scope Construct, id *string, config AppsyncApiKeyConfig) AppsyncApiKey
 ```
@@ -449,7 +449,7 @@ func ResetExpires()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.appsyncApiKey.AppsyncApiKey.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncapikey"
 
 appsyncapikey.AppsyncApiKey_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.appsyncApiKey.AppsyncApiKey.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncapikey"
 
 appsyncapikey.AppsyncApiKey_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ appsyncapikey.AppsyncApiKey_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.appsyncApiKey.AppsyncApiKey.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncapikey"
 
 appsyncapikey.AppsyncApiKey_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ appsyncapikey.AppsyncApiKey_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.appsyncApiKey.AppsyncApiKey.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncapikey"
 
 appsyncapikey.AppsyncApiKey_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -848,7 +848,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appsyncApiKey.AppsyncApiKeyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncapikey"
 
 &appsyncapikey.AppsyncApiKeyConfig {
 	Connection: interface{},

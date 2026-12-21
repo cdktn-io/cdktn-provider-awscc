@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEmrserverlessApplications.DataAwsccEmrserverlessApplications.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrserverlessapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emrserverless/v3/dataawsccemrserverlessapplications"
 
 dataawsccemrserverlessapplications.NewDataAwsccEmrserverlessApplications(scope Construct, id *string, config DataAwsccEmrserverlessApplicationsConfig) DataAwsccEmrserverlessApplications
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEmrserverlessApplications.DataAwsccEmrserverlessApplications.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrserverlessapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emrserverless/v3/dataawsccemrserverlessapplications"
 
 dataawsccemrserverlessapplications.DataAwsccEmrserverlessApplications_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEmrserverlessApplications.DataAwsccEmrserverlessApplications.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrserverlessapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emrserverless/v3/dataawsccemrserverlessapplications"
 
 dataawsccemrserverlessapplications.DataAwsccEmrserverlessApplications_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccemrserverlessapplications.DataAwsccEmrserverlessApplications_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEmrserverlessApplications.DataAwsccEmrserverlessApplications.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrserverlessapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emrserverless/v3/dataawsccemrserverlessapplications"
 
 dataawsccemrserverlessapplications.DataAwsccEmrserverlessApplications_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccemrserverlessapplications.DataAwsccEmrserverlessApplications_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEmrserverlessApplications.DataAwsccEmrserverlessApplications.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrserverlessapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emrserverless/v3/dataawsccemrserverlessapplications"
 
 dataawsccemrserverlessapplications.DataAwsccEmrserverlessApplications_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEmrserverlessApplications.DataAwsccEmrserverlessApplicationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrserverlessapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emrserverless/v3/dataawsccemrserverlessapplications"
 
 &dataawsccemrserverlessapplications.DataAwsccEmrserverlessApplicationsConfig {
 	Connection: interface{},

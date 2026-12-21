@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.macieFindingsFilter.MacieFindingsFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciefindingsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciefindingsfilter"
 
 maciefindingsfilter.NewMacieFindingsFilter(scope Construct, id *string, config MacieFindingsFilterConfig) MacieFindingsFilter
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.macieFindingsFilter.MacieFindingsFilter.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciefindingsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciefindingsfilter"
 
 maciefindingsfilter.MacieFindingsFilter_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.macieFindingsFilter.MacieFindingsFilter.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciefindingsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciefindingsfilter"
 
 maciefindingsfilter.MacieFindingsFilter_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ maciefindingsfilter.MacieFindingsFilter_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.macieFindingsFilter.MacieFindingsFilter.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciefindingsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciefindingsfilter"
 
 maciefindingsfilter.MacieFindingsFilter_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ maciefindingsfilter.MacieFindingsFilter_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.macieFindingsFilter.MacieFindingsFilter.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciefindingsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciefindingsfilter"
 
 maciefindingsfilter.MacieFindingsFilter_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -943,7 +943,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.macieFindingsFilter.MacieFindingsFilterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciefindingsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciefindingsfilter"
 
 &maciefindingsfilter.MacieFindingsFilterConfig {
 	Connection: interface{},
@@ -953,7 +953,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciefindingsfilter
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	FindingCriteria: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.macieFindingsFilter.MacieFindingsFilterFindingCriteria,
+	FindingCriteria: github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3.macieFindingsFilter.MacieFindingsFilterFindingCriteria,
 	Name: *string,
 	Action: *string,
 	Description: *string,
@@ -1141,7 +1141,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.macieFindingsFilter.MacieFindingsFilterFindingCriteria.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciefindingsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciefindingsfilter"
 
 &maciefindingsfilter.MacieFindingsFilterFindingCriteria {
 	Criterion: interface{},
@@ -1175,7 +1175,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.macieFindingsFilter.MacieFindingsFilterFindingCriteriaCriterion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciefindingsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciefindingsfilter"
 
 &maciefindingsfilter.MacieFindingsFilterFindingCriteriaCriterion {
 	Eq: *[]*string,
@@ -1277,7 +1277,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.macieFindingsFilter.MacieFindingsFilterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciefindingsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciefindingsfilter"
 
 &maciefindingsfilter.MacieFindingsFilterTags {
 	Key: *string,
@@ -1329,7 +1329,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.macieFindingsFilter.MacieFindingsFilterFindingCriteriaCriterionMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciefindingsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciefindingsfilter"
 
 maciefindingsfilter.NewMacieFindingsFilterFindingCriteriaCriterionMap(terraformResource IInterpolatingParent, terraformAttribute *string) MacieFindingsFilterFindingCriteriaCriterionMap
 ```
@@ -1476,7 +1476,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.macieFindingsFilter.MacieFindingsFilterFindingCriteriaCriterionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciefindingsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciefindingsfilter"
 
 maciefindingsfilter.NewMacieFindingsFilterFindingCriteriaCriterionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectKey *string) MacieFindingsFilterFindingCriteriaCriterionOutputReference
 ```
@@ -1908,7 +1908,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.macieFindingsFilter.MacieFindingsFilterFindingCriteriaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciefindingsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciefindingsfilter"
 
 maciefindingsfilter.NewMacieFindingsFilterFindingCriteriaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MacieFindingsFilterFindingCriteriaOutputReference
 ```
@@ -2199,7 +2199,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.macieFindingsFilter.MacieFindingsFilterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciefindingsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciefindingsfilter"
 
 maciefindingsfilter.NewMacieFindingsFilterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MacieFindingsFilterTagsList
 ```
@@ -2359,7 +2359,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.macieFindingsFilter.MacieFindingsFilterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciefindingsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciefindingsfilter"
 
 maciefindingsfilter.NewMacieFindingsFilterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MacieFindingsFilterTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueClassifier.DataAwsccGlueClassifier.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueclassifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueclassifier"
 
 dataawsccglueclassifier.NewDataAwsccGlueClassifier(scope Construct, id *string, config DataAwsccGlueClassifierConfig) DataAwsccGlueClassifier
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGlueClassifier.DataAwsccGlueClassifier.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueclassifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueclassifier"
 
 dataawsccglueclassifier.DataAwsccGlueClassifier_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGlueClassifier.DataAwsccGlueClassifier.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueclassifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueclassifier"
 
 dataawsccglueclassifier.DataAwsccGlueClassifier_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccglueclassifier.DataAwsccGlueClassifier_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGlueClassifier.DataAwsccGlueClassifier.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueclassifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueclassifier"
 
 dataawsccglueclassifier.DataAwsccGlueClassifier_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccglueclassifier.DataAwsccGlueClassifier_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGlueClassifier.DataAwsccGlueClassifier.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueclassifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueclassifier"
 
 dataawsccglueclassifier.DataAwsccGlueClassifier_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueClassifier.DataAwsccGlueClassifierConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueclassifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueclassifier"
 
 &dataawsccglueclassifier.DataAwsccGlueClassifierConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueClassifier.DataAwsccGlueClassifierCsvClassifier.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueclassifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueclassifier"
 
 &dataawsccglueclassifier.DataAwsccGlueClassifierCsvClassifier {
 
@@ -811,7 +811,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueclassi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueClassifier.DataAwsccGlueClassifierGrokClassifier.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueclassifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueclassifier"
 
 &dataawsccglueclassifier.DataAwsccGlueClassifierGrokClassifier {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueclassi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueClassifier.DataAwsccGlueClassifierJsonClassifier.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueclassifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueclassifier"
 
 &dataawsccglueclassifier.DataAwsccGlueClassifierJsonClassifier {
 
@@ -837,7 +837,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueclassi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueClassifier.DataAwsccGlueClassifierXmlClassifier.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueclassifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueclassifier"
 
 &dataawsccglueclassifier.DataAwsccGlueClassifierXmlClassifier {
 
@@ -852,7 +852,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueclassi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueClassifier.DataAwsccGlueClassifierCsvClassifierOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueclassifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueclassifier"
 
 dataawsccglueclassifier.NewDataAwsccGlueClassifierCsvClassifierOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueClassifierCsvClassifierOutputReference
 ```
@@ -1200,7 +1200,7 @@ func InternalValue() DataAwsccGlueClassifierCsvClassifier
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueClassifier.DataAwsccGlueClassifierGrokClassifierOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueclassifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueclassifier"
 
 dataawsccglueclassifier.NewDataAwsccGlueClassifierGrokClassifierOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueClassifierGrokClassifierOutputReference
 ```
@@ -1493,7 +1493,7 @@ func InternalValue() DataAwsccGlueClassifierGrokClassifier
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueClassifier.DataAwsccGlueClassifierJsonClassifierOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueclassifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueclassifier"
 
 dataawsccglueclassifier.NewDataAwsccGlueClassifierJsonClassifierOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueClassifierJsonClassifierOutputReference
 ```
@@ -1764,7 +1764,7 @@ func InternalValue() DataAwsccGlueClassifierJsonClassifier
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueClassifier.DataAwsccGlueClassifierXmlClassifierOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueclassifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueclassifier"
 
 dataawsccglueclassifier.NewDataAwsccGlueClassifierXmlClassifierOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueClassifierXmlClassifierOutputReference
 ```

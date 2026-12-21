@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerMlflowApp.SagemakerMlflowApp.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermlflowapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermlflowapp"
 
 sagemakermlflowapp.NewSagemakerMlflowApp(scope Construct, id *string, config SagemakerMlflowAppConfig) SagemakerMlflowApp
 ```
@@ -469,7 +469,7 @@ func ResetWeeklyMaintenanceWindowStart()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sagemakerMlflowApp.SagemakerMlflowApp.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermlflowapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermlflowapp"
 
 sagemakermlflowapp.SagemakerMlflowApp_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sagemakerMlflowApp.SagemakerMlflowApp.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermlflowapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermlflowapp"
 
 sagemakermlflowapp.SagemakerMlflowApp_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ sagemakermlflowapp.SagemakerMlflowApp_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sagemakerMlflowApp.SagemakerMlflowApp.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermlflowapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermlflowapp"
 
 sagemakermlflowapp.SagemakerMlflowApp_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ sagemakermlflowapp.SagemakerMlflowApp_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sagemakerMlflowApp.SagemakerMlflowApp.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermlflowapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermlflowapp"
 
 sagemakermlflowapp.SagemakerMlflowApp_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -967,7 +967,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerMlflowApp.SagemakerMlflowAppConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermlflowapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermlflowapp"
 
 &sagemakermlflowapp.SagemakerMlflowAppConfig {
 	Connection: interface{},
@@ -1167,7 +1167,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerMlflowApp.SagemakerMlflowAppTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermlflowapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermlflowapp"
 
 &sagemakermlflowapp.SagemakerMlflowAppTags {
 	Key: *string,
@@ -1215,7 +1215,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerMlflowApp.SagemakerMlflowAppTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermlflowapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermlflowapp"
 
 sagemakermlflowapp.NewSagemakerMlflowAppTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerMlflowAppTagsList
 ```
@@ -1375,7 +1375,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerMlflowApp.SagemakerMlflowAppTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermlflowapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermlflowapp"
 
 sagemakermlflowapp.NewSagemakerMlflowAppTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerMlflowAppTagsOutputReference
 ```

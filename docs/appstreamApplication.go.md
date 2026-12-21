@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamApplication.AppstreamApplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamapplication"
 
 appstreamapplication.NewAppstreamApplication(scope Construct, id *string, config AppstreamApplicationConfig) AppstreamApplication
 ```
@@ -503,7 +503,7 @@ func ResetWorkingDirectory()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.appstreamApplication.AppstreamApplication.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamapplication"
 
 appstreamapplication.AppstreamApplication_IsConstruct(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.appstreamApplication.AppstreamApplication.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamapplication"
 
 appstreamapplication.AppstreamApplication_IsTerraformElement(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ appstreamapplication.AppstreamApplication_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.appstreamApplication.AppstreamApplication.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamapplication"
 
 appstreamapplication.AppstreamApplication_IsTerraformResource(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ appstreamapplication.AppstreamApplication_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.appstreamApplication.AppstreamApplication.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamapplication"
 
 appstreamapplication.AppstreamApplication_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1089,7 +1089,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamApplication.AppstreamApplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamapplication"
 
 &appstreamapplication.AppstreamApplicationConfig {
 	Connection: interface{},
@@ -1100,7 +1100,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamapplicatio
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	AppBlockArn: *string,
-	IconS3Location: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appstreamApplication.AppstreamApplicationIconS3Location,
+	IconS3Location: github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3.appstreamApplication.AppstreamApplicationIconS3Location,
 	InstanceFamilies: *[]*string,
 	LaunchPath: *string,
 	Name: *string,
@@ -1359,7 +1359,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamApplication.AppstreamApplicationIconS3Location.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamapplication"
 
 &appstreamapplication.AppstreamApplicationIconS3Location {
 	S3Bucket: *string,
@@ -1405,7 +1405,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamApplication.AppstreamApplicationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamapplication"
 
 &appstreamapplication.AppstreamApplicationTags {
 	Key: *string,
@@ -1481,7 +1481,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamApplication.AppstreamApplicationIconS3LocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamapplication"
 
 appstreamapplication.NewAppstreamApplicationIconS3LocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppstreamApplicationIconS3LocationOutputReference
 ```
@@ -1774,7 +1774,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamApplication.AppstreamApplicationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamapplication"
 
 appstreamapplication.NewAppstreamApplicationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AppstreamApplicationTagsList
 ```
@@ -1934,7 +1934,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamApplication.AppstreamApplicationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamapplication"
 
 appstreamapplication.NewAppstreamApplicationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AppstreamApplicationTagsOutputReference
 ```

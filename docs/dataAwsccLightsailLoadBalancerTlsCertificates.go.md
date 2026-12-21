@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailLoadBalancerTlsCertificates.DataAwsccLightsailLoadBalancerTlsCertificates.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailloadbalancertlscertificates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailloadbalancertlscertificates"
 
 dataawscclightsailloadbalancertlscertificates.NewDataAwsccLightsailLoadBalancerTlsCertificates(scope Construct, id *string, config DataAwsccLightsailLoadBalancerTlsCertificatesConfig) DataAwsccLightsailLoadBalancerTlsCertificates
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLightsailLoadBalancerTlsCertificates.DataAwsccLightsailLoadBalancerTlsCertificates.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailloadbalancertlscertificates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailloadbalancertlscertificates"
 
 dataawscclightsailloadbalancertlscertificates.DataAwsccLightsailLoadBalancerTlsCertificates_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLightsailLoadBalancerTlsCertificates.DataAwsccLightsailLoadBalancerTlsCertificates.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailloadbalancertlscertificates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailloadbalancertlscertificates"
 
 dataawscclightsailloadbalancertlscertificates.DataAwsccLightsailLoadBalancerTlsCertificates_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclightsailloadbalancertlscertificates.DataAwsccLightsailLoadBalancerTlsC
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLightsailLoadBalancerTlsCertificates.DataAwsccLightsailLoadBalancerTlsCertificates.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailloadbalancertlscertificates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailloadbalancertlscertificates"
 
 dataawscclightsailloadbalancertlscertificates.DataAwsccLightsailLoadBalancerTlsCertificates_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclightsailloadbalancertlscertificates.DataAwsccLightsailLoadBalancerTlsC
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLightsailLoadBalancerTlsCertificates.DataAwsccLightsailLoadBalancerTlsCertificates.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailloadbalancertlscertificates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailloadbalancertlscertificates"
 
 dataawscclightsailloadbalancertlscertificates.DataAwsccLightsailLoadBalancerTlsCertificates_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLightsailLoadBalancerTlsCertificates.DataAwsccLightsailLoadBalancerTlsCertificatesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailloadbalancertlscertificates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailloadbalancertlscertificates"
 
 &dataawscclightsailloadbalancertlscertificates.DataAwsccLightsailLoadBalancerTlsCertificatesConfig {
 	Connection: interface{},

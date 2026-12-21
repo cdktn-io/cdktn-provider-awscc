@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDocdbelasticClusterSnapshot.DataAwsccDocdbelasticClusterSnapshot.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdocdbelasticclustersnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdbelastic/v3/dataawsccdocdbelasticclustersnapshot"
 
 dataawsccdocdbelasticclustersnapshot.NewDataAwsccDocdbelasticClusterSnapshot(scope Construct, id *string, config DataAwsccDocdbelasticClusterSnapshotConfig) DataAwsccDocdbelasticClusterSnapshot
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDocdbelasticClusterSnapshot.DataAwsccDocdbelasticClusterSnapshot.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdocdbelasticclustersnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdbelastic/v3/dataawsccdocdbelasticclustersnapshot"
 
 dataawsccdocdbelasticclustersnapshot.DataAwsccDocdbelasticClusterSnapshot_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDocdbelasticClusterSnapshot.DataAwsccDocdbelasticClusterSnapshot.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdocdbelasticclustersnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdbelastic/v3/dataawsccdocdbelasticclustersnapshot"
 
 dataawsccdocdbelasticclustersnapshot.DataAwsccDocdbelasticClusterSnapshot_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdocdbelasticclustersnapshot.DataAwsccDocdbelasticClusterSnapshot_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDocdbelasticClusterSnapshot.DataAwsccDocdbelasticClusterSnapshot.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdocdbelasticclustersnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdbelastic/v3/dataawsccdocdbelasticclustersnapshot"
 
 dataawsccdocdbelasticclustersnapshot.DataAwsccDocdbelasticClusterSnapshot_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdocdbelasticclustersnapshot.DataAwsccDocdbelasticClusterSnapshot_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDocdbelasticClusterSnapshot.DataAwsccDocdbelasticClusterSnapshot.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdocdbelasticclustersnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdbelastic/v3/dataawsccdocdbelasticclustersnapshot"
 
 dataawsccdocdbelasticclustersnapshot.DataAwsccDocdbelasticClusterSnapshot_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDocdbelasticClusterSnapshot.DataAwsccDocdbelasticClusterSnapshotConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdocdbelasticclustersnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdbelastic/v3/dataawsccdocdbelasticclustersnapshot"
 
 &dataawsccdocdbelasticclustersnapshot.DataAwsccDocdbelasticClusterSnapshotConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDocdbelasticClusterSnapshot.DataAwsccDocdbelasticClusterSnapshotTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdocdbelasticclustersnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdbelastic/v3/dataawsccdocdbelasticclustersnapshot"
 
 &dataawsccdocdbelasticclustersnapshot.DataAwsccDocdbelasticClusterSnapshotTags {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdocdbelast
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDocdbelasticClusterSnapshot.DataAwsccDocdbelasticClusterSnapshotTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdocdbelasticclustersnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdbelastic/v3/dataawsccdocdbelasticclustersnapshot"
 
 dataawsccdocdbelasticclustersnapshot.NewDataAwsccDocdbelasticClusterSnapshotTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDocdbelasticClusterSnapshotTagsList
 ```
@@ -1039,7 +1039,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDocdbelasticClusterSnapshot.DataAwsccDocdbelasticClusterSnapshotTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdocdbelasticclustersnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdbelastic/v3/dataawsccdocdbelasticclustersnapshot"
 
 dataawsccdocdbelasticclustersnapshot.NewDataAwsccDocdbelasticClusterSnapshotTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDocdbelasticClusterSnapshotTagsOutputReference
 ```

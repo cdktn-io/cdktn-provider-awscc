@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationPublicTypeVersion.CloudformationPublicTypeVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationpublictypeversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationpublictypeversion"
 
 cloudformationpublictypeversion.NewCloudformationPublicTypeVersion(scope Construct, id *string, config CloudformationPublicTypeVersionConfig) CloudformationPublicTypeVersion
 ```
@@ -470,7 +470,7 @@ func ResetTypeName()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cloudformationPublicTypeVersion.CloudformationPublicTypeVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationpublictypeversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationpublictypeversion"
 
 cloudformationpublictypeversion.CloudformationPublicTypeVersion_IsConstruct(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cloudformationPublicTypeVersion.CloudformationPublicTypeVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationpublictypeversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationpublictypeversion"
 
 cloudformationpublictypeversion.CloudformationPublicTypeVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ cloudformationpublictypeversion.CloudformationPublicTypeVersion_IsTerraformEleme
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cloudformationPublicTypeVersion.CloudformationPublicTypeVersion.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationpublictypeversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationpublictypeversion"
 
 cloudformationpublictypeversion.CloudformationPublicTypeVersion_IsTerraformResource(x interface{}) *bool
 ```
@@ -530,7 +530,7 @@ cloudformationpublictypeversion.CloudformationPublicTypeVersion_IsTerraformResou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cloudformationPublicTypeVersion.CloudformationPublicTypeVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationpublictypeversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationpublictypeversion"
 
 cloudformationpublictypeversion.CloudformationPublicTypeVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -913,7 +913,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudformationPublicTypeVersion.CloudformationPublicTypeVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationpublictypeversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationpublictypeversion"
 
 &cloudformationpublictypeversion.CloudformationPublicTypeVersionConfig {
 	Connection: interface{},

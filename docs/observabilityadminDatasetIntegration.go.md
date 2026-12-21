@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminDatasetIntegration.ObservabilityadminDatasetIntegration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadmindatasetintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadmindatasetintegration"
 
 observabilityadmindatasetintegration.NewObservabilityadminDatasetIntegration(scope Construct, id *string, config ObservabilityadminDatasetIntegrationConfig) ObservabilityadminDatasetIntegration
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.observabilityadminDatasetIntegration.ObservabilityadminDatasetIntegration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadmindatasetintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadmindatasetintegration"
 
 observabilityadmindatasetintegration.ObservabilityadminDatasetIntegration_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.observabilityadminDatasetIntegration.ObservabilityadminDatasetIntegration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadmindatasetintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadmindatasetintegration"
 
 observabilityadmindatasetintegration.ObservabilityadminDatasetIntegration_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ observabilityadmindatasetintegration.ObservabilityadminDatasetIntegration_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.observabilityadminDatasetIntegration.ObservabilityadminDatasetIntegration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadmindatasetintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadmindatasetintegration"
 
 observabilityadmindatasetintegration.ObservabilityadminDatasetIntegration_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ observabilityadmindatasetintegration.ObservabilityadminDatasetIntegration_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.observabilityadminDatasetIntegration.ObservabilityadminDatasetIntegration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadmindatasetintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadmindatasetintegration"
 
 observabilityadmindatasetintegration.ObservabilityadminDatasetIntegration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -832,7 +832,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminDatasetIntegration.ObservabilityadminDatasetIntegrationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadmindatasetintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadmindatasetintegration"
 
 &observabilityadmindatasetintegration.ObservabilityadminDatasetIntegrationConfig {
 	Connection: interface{},
@@ -968,7 +968,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminDatasetIntegration.ObservabilityadminDatasetIntegrationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadmindatasetintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadmindatasetintegration"
 
 &observabilityadmindatasetintegration.ObservabilityadminDatasetIntegrationTags {
 	Key: *string,
@@ -1024,7 +1024,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminDatasetIntegration.ObservabilityadminDatasetIntegrationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadmindatasetintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadmindatasetintegration"
 
 observabilityadmindatasetintegration.NewObservabilityadminDatasetIntegrationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ObservabilityadminDatasetIntegrationTagsList
 ```
@@ -1184,7 +1184,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminDatasetIntegration.ObservabilityadminDatasetIntegrationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadmindatasetintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadmindatasetintegration"
 
 observabilityadmindatasetintegration.NewObservabilityadminDatasetIntegrationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ObservabilityadminDatasetIntegrationTagsOutputReference
 ```

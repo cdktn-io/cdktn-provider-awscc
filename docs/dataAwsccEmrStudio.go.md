@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEmrStudio.DataAwsccEmrStudio.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrstudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrstudio"
 
 dataawsccemrstudio.NewDataAwsccEmrStudio(scope Construct, id *string, config DataAwsccEmrStudioConfig) DataAwsccEmrStudio
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEmrStudio.DataAwsccEmrStudio.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrstudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrstudio"
 
 dataawsccemrstudio.DataAwsccEmrStudio_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEmrStudio.DataAwsccEmrStudio.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrstudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrstudio"
 
 dataawsccemrstudio.DataAwsccEmrStudio_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccemrstudio.DataAwsccEmrStudio_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEmrStudio.DataAwsccEmrStudio.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrstudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrstudio"
 
 dataawsccemrstudio.DataAwsccEmrStudio_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccemrstudio.DataAwsccEmrStudio_IsTerraformDataSource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEmrStudio.DataAwsccEmrStudio.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrstudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrstudio"
 
 dataawsccemrstudio.DataAwsccEmrStudio_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -842,7 +842,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEmrStudio.DataAwsccEmrStudioConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrstudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrstudio"
 
 &dataawsccemrstudio.DataAwsccEmrStudioConfig {
 	Connection: interface{},
@@ -963,7 +963,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEmrStudio.DataAwsccEmrStudioTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrstudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrstudio"
 
 &dataawsccemrstudio.DataAwsccEmrStudioTags {
 
@@ -978,7 +978,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrstudio"
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEmrStudio.DataAwsccEmrStudioTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrstudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrstudio"
 
 dataawsccemrstudio.NewDataAwsccEmrStudioTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEmrStudioTagsList
 ```
@@ -1127,7 +1127,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEmrStudio.DataAwsccEmrStudioTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrstudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrstudio"
 
 dataawsccemrstudio.NewDataAwsccEmrStudioTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEmrStudioTagsOutputReference
 ```

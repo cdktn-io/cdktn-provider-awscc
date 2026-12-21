@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.logsMetricFilter.LogsMetricFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsmetricfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsmetricfilter"
 
 logsmetricfilter.NewLogsMetricFilter(scope Construct, id *string, config LogsMetricFilterConfig) LogsMetricFilter
 ```
@@ -476,7 +476,7 @@ func ResetFilterName()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.logsMetricFilter.LogsMetricFilter.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsmetricfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsmetricfilter"
 
 logsmetricfilter.LogsMetricFilter_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.logsMetricFilter.LogsMetricFilter.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsmetricfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsmetricfilter"
 
 logsmetricfilter.LogsMetricFilter_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ logsmetricfilter.LogsMetricFilter_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.logsMetricFilter.LogsMetricFilter.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsmetricfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsmetricfilter"
 
 logsmetricfilter.LogsMetricFilter_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ logsmetricfilter.LogsMetricFilter_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.logsMetricFilter.LogsMetricFilter.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsmetricfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsmetricfilter"
 
 logsmetricfilter.LogsMetricFilter_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.logsMetricFilter.LogsMetricFilterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsmetricfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsmetricfilter"
 
 &logsmetricfilter.LogsMetricFilterConfig {
 	Connection: interface{},
@@ -1153,7 +1153,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.logsMetricFilter.LogsMetricFilterMetricTransformations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsmetricfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsmetricfilter"
 
 &logsmetricfilter.LogsMetricFilterMetricTransformations {
 	MetricName: *string,
@@ -1278,7 +1278,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.logsMetricFilter.LogsMetricFilterMetricTransformationsDimensions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsmetricfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsmetricfilter"
 
 &logsmetricfilter.LogsMetricFilterMetricTransformationsDimensions {
 	Key: *string,
@@ -1334,7 +1334,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.logsMetricFilter.LogsMetricFilterMetricTransformationsDimensionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsmetricfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsmetricfilter"
 
 logsmetricfilter.NewLogsMetricFilterMetricTransformationsDimensionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LogsMetricFilterMetricTransformationsDimensionsList
 ```
@@ -1494,7 +1494,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.logsMetricFilter.LogsMetricFilterMetricTransformationsDimensionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsmetricfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsmetricfilter"
 
 logsmetricfilter.NewLogsMetricFilterMetricTransformationsDimensionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LogsMetricFilterMetricTransformationsDimensionsOutputReference
 ```
@@ -1819,7 +1819,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.logsMetricFilter.LogsMetricFilterMetricTransformationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsmetricfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsmetricfilter"
 
 logsmetricfilter.NewLogsMetricFilterMetricTransformationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LogsMetricFilterMetricTransformationsList
 ```
@@ -1979,7 +1979,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.logsMetricFilter.LogsMetricFilterMetricTransformationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/logsmetricfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/logsmetricfilter"
 
 logsmetricfilter.NewLogsMetricFilterMetricTransformationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LogsMetricFilterMetricTransformationsOutputReference
 ```

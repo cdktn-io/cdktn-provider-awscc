@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 lambdawebfunctionendpoint.NewLambdaWebFunctionEndpoint(scope Construct, id *string, config LambdaWebFunctionEndpointConfig) LambdaWebFunctionEndpoint
 ```
@@ -509,7 +509,7 @@ func ResetThrottleConfig()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 lambdawebfunctionendpoint.LambdaWebFunctionEndpoint_IsConstruct(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 lambdawebfunctionendpoint.LambdaWebFunctionEndpoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ lambdawebfunctionendpoint.LambdaWebFunctionEndpoint_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpoint.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 lambdawebfunctionendpoint.LambdaWebFunctionEndpoint_IsTerraformResource(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ lambdawebfunctionendpoint.LambdaWebFunctionEndpoint_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 lambdawebfunctionendpoint.LambdaWebFunctionEndpoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1117,7 +1117,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 &lambdawebfunctionendpoint.LambdaWebFunctionEndpointConfig {
 	Connection: interface{},
@@ -1134,8 +1134,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionen
 	Description: *string,
 	Regions: *[]*string,
 	RevisionWeights: interface{},
-	ScalingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointScalingConfig,
-	ThrottleConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointThrottleConfig,
+	ScalingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointScalingConfig,
+	ThrottleConfig: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointThrottleConfig,
 }
 ```
 
@@ -1371,7 +1371,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointRegionalEndpoints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 &lambdawebfunctionendpoint.LambdaWebFunctionEndpointRegionalEndpoints {
 
@@ -1384,7 +1384,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionen
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointRegionalEndpointsRevisionWeights.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 &lambdawebfunctionendpoint.LambdaWebFunctionEndpointRegionalEndpointsRevisionWeights {
 
@@ -1397,7 +1397,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionen
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointRegionalEndpointsScalingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 &lambdawebfunctionendpoint.LambdaWebFunctionEndpointRegionalEndpointsScalingConfig {
 
@@ -1410,7 +1410,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionen
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointRegionalEndpointsThrottleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 &lambdawebfunctionendpoint.LambdaWebFunctionEndpointRegionalEndpointsThrottleConfig {
 
@@ -1423,7 +1423,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionen
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointRevisionWeights.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 &lambdawebfunctionendpoint.LambdaWebFunctionEndpointRevisionWeights {
 	RevisionId: *string,
@@ -1473,7 +1473,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointScalingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 &lambdawebfunctionendpoint.LambdaWebFunctionEndpointScalingConfig {
 	MaxEnvironments: *f64,
@@ -1509,7 +1509,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointThrottleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 &lambdawebfunctionendpoint.LambdaWebFunctionEndpointThrottleConfig {
 	RateLimit: *f64,
@@ -1547,7 +1547,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointRegionalEndpointsMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 lambdawebfunctionendpoint.NewLambdaWebFunctionEndpointRegionalEndpointsMap(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaWebFunctionEndpointRegionalEndpointsMap
 ```
@@ -1683,7 +1683,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointRegionalEndpointsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 lambdawebfunctionendpoint.NewLambdaWebFunctionEndpointRegionalEndpointsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectKey *string) LambdaWebFunctionEndpointRegionalEndpointsOutputReference
 ```
@@ -2040,7 +2040,7 @@ func InternalValue() LambdaWebFunctionEndpointRegionalEndpoints
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointRegionalEndpointsRevisionWeightsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 lambdawebfunctionendpoint.NewLambdaWebFunctionEndpointRegionalEndpointsRevisionWeightsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdaWebFunctionEndpointRegionalEndpointsRevisionWeightsList
 ```
@@ -2189,7 +2189,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointRegionalEndpointsRevisionWeightsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 lambdawebfunctionendpoint.NewLambdaWebFunctionEndpointRegionalEndpointsRevisionWeightsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdaWebFunctionEndpointRegionalEndpointsRevisionWeightsOutputReference
 ```
@@ -2478,7 +2478,7 @@ func InternalValue() LambdaWebFunctionEndpointRegionalEndpointsRevisionWeights
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointRegionalEndpointsScalingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 lambdawebfunctionendpoint.NewLambdaWebFunctionEndpointRegionalEndpointsScalingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaWebFunctionEndpointRegionalEndpointsScalingConfigOutputReference
 ```
@@ -2738,7 +2738,7 @@ func InternalValue() LambdaWebFunctionEndpointRegionalEndpointsScalingConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointRegionalEndpointsThrottleConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 lambdawebfunctionendpoint.NewLambdaWebFunctionEndpointRegionalEndpointsThrottleConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaWebFunctionEndpointRegionalEndpointsThrottleConfigOutputReference
 ```
@@ -2998,7 +2998,7 @@ func InternalValue() LambdaWebFunctionEndpointRegionalEndpointsThrottleConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointRevisionWeightsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 lambdawebfunctionendpoint.NewLambdaWebFunctionEndpointRevisionWeightsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdaWebFunctionEndpointRevisionWeightsList
 ```
@@ -3158,7 +3158,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointRevisionWeightsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 lambdawebfunctionendpoint.NewLambdaWebFunctionEndpointRevisionWeightsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdaWebFunctionEndpointRevisionWeightsOutputReference
 ```
@@ -3483,7 +3483,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointScalingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 lambdawebfunctionendpoint.NewLambdaWebFunctionEndpointScalingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaWebFunctionEndpointScalingConfigOutputReference
 ```
@@ -3761,7 +3761,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaWebFunctionEndpoint.LambdaWebFunctionEndpointThrottleConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdawebfunctionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdawebfunctionendpoint"
 
 lambdawebfunctionendpoint.NewLambdaWebFunctionEndpointThrottleConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaWebFunctionEndpointThrottleConfigOutputReference
 ```

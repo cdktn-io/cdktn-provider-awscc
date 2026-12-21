@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsCluster.EcsCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 ecscluster.NewEcsCluster(scope Construct, id *string, config EcsClusterConfig) EcsCluster
 ```
@@ -549,7 +549,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ecsCluster.EcsCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 ecscluster.EcsCluster_IsConstruct(x interface{}) *bool
 ```
@@ -581,7 +581,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ecsCluster.EcsCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 ecscluster.EcsCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -595,7 +595,7 @@ ecscluster.EcsCluster_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ecsCluster.EcsCluster.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 ecscluster.EcsCluster_IsTerraformResource(x interface{}) *bool
 ```
@@ -609,7 +609,7 @@ ecscluster.EcsCluster_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ecsCluster.EcsCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 ecscluster.EcsCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1014,7 +1014,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsCluster.EcsClusterClusterSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 &ecscluster.EcsClusterClusterSettings {
 	Name: *string,
@@ -1069,7 +1069,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsCluster.EcsClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 &ecscluster.EcsClusterConfig {
 	Connection: interface{},
@@ -1082,9 +1082,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
 	CapacityProviders: *[]*string,
 	ClusterName: *string,
 	ClusterSettings: interface{},
-	Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsCluster.EcsClusterConfiguration,
+	Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsCluster.EcsClusterConfiguration,
 	DefaultCapacityProviderStrategy: interface{},
-	ServiceConnectDefaults: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsCluster.EcsClusterServiceConnectDefaults,
+	ServiceConnectDefaults: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsCluster.EcsClusterServiceConnectDefaults,
 	Tags: interface{},
 }
 ```
@@ -1306,11 +1306,11 @@ The following basic restrictions apply to tags:
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsCluster.EcsClusterConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 &ecscluster.EcsClusterConfiguration {
-	ExecuteCommandConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsCluster.EcsClusterConfigurationExecuteCommandConfiguration,
-	ManagedStorageConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsCluster.EcsClusterConfigurationManagedStorageConfiguration,
+	ExecuteCommandConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsCluster.EcsClusterConfigurationExecuteCommandConfiguration,
+	ManagedStorageConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsCluster.EcsClusterConfigurationManagedStorageConfiguration,
 }
 ```
 
@@ -1356,11 +1356,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsCluster.EcsClusterConfigurationExecuteCommandConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 &ecscluster.EcsClusterConfigurationExecuteCommandConfiguration {
 	KmsKeyId: *string,
-	LogConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsCluster.EcsClusterConfigurationExecuteCommandConfigurationLogConfiguration,
+	LogConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsCluster.EcsClusterConfigurationExecuteCommandConfigurationLogConfiguration,
 	Logging: *string,
 }
 ```
@@ -1430,7 +1430,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsCluster.EcsClusterConfigurationExecuteCommandConfigurationLogConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 &ecscluster.EcsClusterConfigurationExecuteCommandConfigurationLogConfiguration {
 	CloudwatchEncryptionEnabled: interface{},
@@ -1530,7 +1530,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsCluster.EcsClusterConfigurationManagedStorageConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 &ecscluster.EcsClusterConfigurationManagedStorageConfiguration {
 	FargateEphemeralStorageKmsKeyId: *string,
@@ -1586,7 +1586,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsCluster.EcsClusterDefaultCapacityProviderStrategy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 &ecscluster.EcsClusterDefaultCapacityProviderStrategy {
 	Base: *f64,
@@ -1681,7 +1681,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsCluster.EcsClusterServiceConnectDefaults.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 &ecscluster.EcsClusterServiceConnectDefaults {
 	Namespace: *string,
@@ -1721,7 +1721,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsCluster.EcsClusterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 &ecscluster.EcsClusterTags {
 	Key: *string,
@@ -1777,7 +1777,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsCluster.EcsClusterClusterSettingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 ecscluster.NewEcsClusterClusterSettingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsClusterClusterSettingsList
 ```
@@ -1937,7 +1937,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsCluster.EcsClusterClusterSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 ecscluster.NewEcsClusterClusterSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsClusterClusterSettingsOutputReference
 ```
@@ -2262,7 +2262,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsCluster.EcsClusterConfigurationExecuteCommandConfigurationLogConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 ecscluster.NewEcsClusterConfigurationExecuteCommandConfigurationLogConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsClusterConfigurationExecuteCommandConfigurationLogConfigurationOutputReference
 ```
@@ -2656,7 +2656,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsCluster.EcsClusterConfigurationExecuteCommandConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 ecscluster.NewEcsClusterConfigurationExecuteCommandConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsClusterConfigurationExecuteCommandConfigurationOutputReference
 ```
@@ -3005,7 +3005,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsCluster.EcsClusterConfigurationManagedStorageConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 ecscluster.NewEcsClusterConfigurationManagedStorageConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsClusterConfigurationManagedStorageConfigurationOutputReference
 ```
@@ -3312,7 +3312,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsCluster.EcsClusterConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 ecscluster.NewEcsClusterConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsClusterConfigurationOutputReference
 ```
@@ -3645,7 +3645,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsCluster.EcsClusterDefaultCapacityProviderStrategyList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 ecscluster.NewEcsClusterDefaultCapacityProviderStrategyList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsClusterDefaultCapacityProviderStrategyList
 ```
@@ -3805,7 +3805,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsCluster.EcsClusterDefaultCapacityProviderStrategyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 ecscluster.NewEcsClusterDefaultCapacityProviderStrategyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsClusterDefaultCapacityProviderStrategyOutputReference
 ```
@@ -4159,7 +4159,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsCluster.EcsClusterServiceConnectDefaultsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 ecscluster.NewEcsClusterServiceConnectDefaultsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsClusterServiceConnectDefaultsOutputReference
 ```
@@ -4437,7 +4437,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsCluster.EcsClusterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 ecscluster.NewEcsClusterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsClusterTagsList
 ```
@@ -4597,7 +4597,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsCluster.EcsClusterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecscluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecscluster"
 
 ecscluster.NewEcsClusterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsClusterTagsOutputReference
 ```

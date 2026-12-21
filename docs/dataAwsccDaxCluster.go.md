@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDaxCluster.DataAwsccDaxCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/dataawsccdaxcluster"
 
 dataawsccdaxcluster.NewDataAwsccDaxCluster(scope Construct, id *string, config DataAwsccDaxClusterConfig) DataAwsccDaxCluster
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDaxCluster.DataAwsccDaxCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/dataawsccdaxcluster"
 
 dataawsccdaxcluster.DataAwsccDaxCluster_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDaxCluster.DataAwsccDaxCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/dataawsccdaxcluster"
 
 dataawsccdaxcluster.DataAwsccDaxCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdaxcluster.DataAwsccDaxCluster_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDaxCluster.DataAwsccDaxCluster.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/dataawsccdaxcluster"
 
 dataawsccdaxcluster.DataAwsccDaxCluster_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdaxcluster.DataAwsccDaxCluster_IsTerraformDataSource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDaxCluster.DataAwsccDaxCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/dataawsccdaxcluster"
 
 dataawsccdaxcluster.DataAwsccDaxCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -820,7 +820,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDaxCluster.DataAwsccDaxClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/dataawsccdaxcluster"
 
 &dataawsccdaxcluster.DataAwsccDaxClusterConfig {
 	Connection: interface{},
@@ -941,7 +941,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDaxCluster.DataAwsccDaxClusterSseSpecification.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/dataawsccdaxcluster"
 
 &dataawsccdaxcluster.DataAwsccDaxClusterSseSpecification {
 
@@ -956,7 +956,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxcluster
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDaxCluster.DataAwsccDaxClusterSseSpecificationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/dataawsccdaxcluster"
 
 dataawsccdaxcluster.NewDataAwsccDaxClusterSseSpecificationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccDaxClusterSseSpecificationOutputReference
 ```

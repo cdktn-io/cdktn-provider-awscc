@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIottwinmakerScene.DataAwsccIottwinmakerScene.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottwinmakerscene"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iottwinmaker/v3/dataawscciottwinmakerscene"
 
 dataawscciottwinmakerscene.NewDataAwsccIottwinmakerScene(scope Construct, id *string, config DataAwsccIottwinmakerSceneConfig) DataAwsccIottwinmakerScene
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIottwinmakerScene.DataAwsccIottwinmakerScene.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottwinmakerscene"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iottwinmaker/v3/dataawscciottwinmakerscene"
 
 dataawscciottwinmakerscene.DataAwsccIottwinmakerScene_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIottwinmakerScene.DataAwsccIottwinmakerScene.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottwinmakerscene"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iottwinmaker/v3/dataawscciottwinmakerscene"
 
 dataawscciottwinmakerscene.DataAwsccIottwinmakerScene_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciottwinmakerscene.DataAwsccIottwinmakerScene_IsTerraformElement(x inter
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIottwinmakerScene.DataAwsccIottwinmakerScene.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottwinmakerscene"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iottwinmaker/v3/dataawscciottwinmakerscene"
 
 dataawscciottwinmakerscene.DataAwsccIottwinmakerScene_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciottwinmakerscene.DataAwsccIottwinmakerScene_IsTerraformDataSource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIottwinmakerScene.DataAwsccIottwinmakerScene.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottwinmakerscene"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iottwinmaker/v3/dataawscciottwinmakerscene"
 
 dataawscciottwinmakerscene.DataAwsccIottwinmakerScene_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIottwinmakerScene.DataAwsccIottwinmakerSceneConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottwinmakerscene"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iottwinmaker/v3/dataawscciottwinmakerscene"
 
 &dataawscciottwinmakerscene.DataAwsccIottwinmakerSceneConfig {
 	Connection: interface{},

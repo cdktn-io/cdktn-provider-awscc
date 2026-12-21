@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssoApplication.SsoApplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoapplication"
 
 ssoapplication.NewSsoApplication(scope Construct, id *string, config SsoApplicationConfig) SsoApplication
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ssoApplication.SsoApplication.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoapplication"
 
 ssoapplication.SsoApplication_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ssoApplication.SsoApplication.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoapplication"
 
 ssoapplication.SsoApplication_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ ssoapplication.SsoApplication_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ssoApplication.SsoApplication.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoapplication"
 
 ssoapplication.SsoApplication_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ ssoapplication.SsoApplication_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ssoApplication.SsoApplication.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoapplication"
 
 ssoapplication.SsoApplication_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -965,7 +965,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssoApplication.SsoApplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoapplication"
 
 &ssoapplication.SsoApplicationConfig {
 	Connection: interface{},
@@ -979,7 +979,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoapplication"
 	InstanceArn: *string,
 	Name: *string,
 	Description: *string,
-	PortalOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ssoApplication.SsoApplicationPortalOptions,
+	PortalOptions: github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3.ssoApplication.SsoApplicationPortalOptions,
 	Status: *string,
 	Tags: interface{},
 }
@@ -1177,10 +1177,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssoApplication.SsoApplicationPortalOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoapplication"
 
 &ssoapplication.SsoApplicationPortalOptions {
-	SignInOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ssoApplication.SsoApplicationPortalOptionsSignInOptions,
+	SignInOptions: github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3.ssoApplication.SsoApplicationPortalOptionsSignInOptions,
 	Visibility: *string,
 }
 ```
@@ -1227,7 +1227,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssoApplication.SsoApplicationPortalOptionsSignInOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoapplication"
 
 &ssoapplication.SsoApplicationPortalOptionsSignInOptions {
 	ApplicationUrl: *string,
@@ -1277,7 +1277,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssoApplication.SsoApplicationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoapplication"
 
 &ssoapplication.SsoApplicationTags {
 	Key: *string,
@@ -1325,7 +1325,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssoApplication.SsoApplicationPortalOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoapplication"
 
 ssoapplication.NewSsoApplicationPortalOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SsoApplicationPortalOptionsOutputReference
 ```
@@ -1645,7 +1645,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssoApplication.SsoApplicationPortalOptionsSignInOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoapplication"
 
 ssoapplication.NewSsoApplicationPortalOptionsSignInOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SsoApplicationPortalOptionsSignInOptionsOutputReference
 ```
@@ -1952,7 +1952,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssoApplication.SsoApplicationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoapplication"
 
 ssoapplication.NewSsoApplicationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsoApplicationTagsList
 ```
@@ -2112,7 +2112,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssoApplication.SsoApplicationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoapplication"
 
 ssoapplication.NewSsoApplicationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsoApplicationTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccScnNamespace.DataAwsccScnNamespace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccscnnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/dataawsccscnnamespace"
 
 dataawsccscnnamespace.NewDataAwsccScnNamespace(scope Construct, id *string, config DataAwsccScnNamespaceConfig) DataAwsccScnNamespace
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccScnNamespace.DataAwsccScnNamespace.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccscnnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/dataawsccscnnamespace"
 
 dataawsccscnnamespace.DataAwsccScnNamespace_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccScnNamespace.DataAwsccScnNamespace.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccscnnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/dataawsccscnnamespace"
 
 dataawsccscnnamespace.DataAwsccScnNamespace_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccscnnamespace.DataAwsccScnNamespace_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccScnNamespace.DataAwsccScnNamespace.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccscnnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/dataawsccscnnamespace"
 
 dataawsccscnnamespace.DataAwsccScnNamespace_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccscnnamespace.DataAwsccScnNamespace_IsTerraformDataSource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccScnNamespace.DataAwsccScnNamespace.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccscnnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/dataawsccscnnamespace"
 
 dataawsccscnnamespace.DataAwsccScnNamespace_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccScnNamespace.DataAwsccScnNamespaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccscnnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/dataawsccscnnamespace"
 
 &dataawsccscnnamespace.DataAwsccScnNamespaceConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccScnNamespace.DataAwsccScnNamespaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccscnnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/dataawsccscnnamespace"
 
 &dataawsccscnnamespace.DataAwsccScnNamespaceTags {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccscnnamespa
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccScnNamespace.DataAwsccScnNamespaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccscnnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/dataawsccscnnamespace"
 
 dataawsccscnnamespace.NewDataAwsccScnNamespaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccScnNamespaceTagsList
 ```
@@ -984,7 +984,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccScnNamespace.DataAwsccScnNamespaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccscnnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/dataawsccscnnamespace"
 
 dataawsccscnnamespace.NewDataAwsccScnNamespaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccScnNamespaceTagsOutputReference
 ```

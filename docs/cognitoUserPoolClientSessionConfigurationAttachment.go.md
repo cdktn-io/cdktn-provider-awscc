@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclientsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolclientsessionconfigurationattachment"
 
 cognitouserpoolclientsessionconfigurationattachment.NewCognitoUserPoolClientSessionConfigurationAttachment(scope Construct, id *string, config CognitoUserPoolClientSessionConfigurationAttachmentConfig) CognitoUserPoolClientSessionConfigurationAttachment
 ```
@@ -448,7 +448,7 @@ func PutSsoSession(value CognitoUserPoolClientSessionConfigurationAttachmentSsoS
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclientsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolclientsessionconfigurationattachment"
 
 cognitouserpoolclientsessionconfigurationattachment.CognitoUserPoolClientSessionConfigurationAttachment_IsConstruct(x interface{}) *bool
 ```
@@ -480,7 +480,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclientsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolclientsessionconfigurationattachment"
 
 cognitouserpoolclientsessionconfigurationattachment.CognitoUserPoolClientSessionConfigurationAttachment_IsTerraformElement(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ cognitouserpoolclientsessionconfigurationattachment.CognitoUserPoolClientSession
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclientsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolclientsessionconfigurationattachment"
 
 cognitouserpoolclientsessionconfigurationattachment.CognitoUserPoolClientSessionConfigurationAttachment_IsTerraformResource(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ cognitouserpoolclientsessionconfigurationattachment.CognitoUserPoolClientSession
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclientsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolclientsessionconfigurationattachment"
 
 cognitouserpoolclientsessionconfigurationattachment.CognitoUserPoolClientSessionConfigurationAttachment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -814,7 +814,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclientsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolclientsessionconfigurationattachment"
 
 &cognitouserpoolclientsessionconfigurationattachment.CognitoUserPoolClientSessionConfigurationAttachmentConfig {
 	Connection: interface{},
@@ -825,7 +825,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclie
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	ClientId: *string,
-	SsoSession: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachmentSsoSession,
+	SsoSession: github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachmentSsoSession,
 	UserPoolId: *string,
 }
 ```
@@ -964,7 +964,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachmentSsoSession.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclientsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolclientsessionconfigurationattachment"
 
 &cognitouserpoolclientsessionconfigurationattachment.CognitoUserPoolClientSessionConfigurationAttachmentSsoSession {
 	MaxValidityMinutes: *f64,
@@ -1002,7 +1002,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachmentSsoSessionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclientsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolclientsessionconfigurationattachment"
 
 cognitouserpoolclientsessionconfigurationattachment.NewCognitoUserPoolClientSessionConfigurationAttachmentSsoSessionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CognitoUserPoolClientSessionConfigurationAttachmentSsoSessionOutputReference
 ```

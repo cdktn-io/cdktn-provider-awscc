@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessRecoveryGroups.DataAwsccRoute53RecoveryreadinessRecoveryGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessrecoverygroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessrecoverygroups"
 
 dataawsccroute53recoveryreadinessrecoverygroups.NewDataAwsccRoute53RecoveryreadinessRecoveryGroups(scope Construct, id *string, config DataAwsccRoute53RecoveryreadinessRecoveryGroupsConfig) DataAwsccRoute53RecoveryreadinessRecoveryGroups
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessRecoveryGroups.DataAwsccRoute53RecoveryreadinessRecoveryGroups.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessrecoverygroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessrecoverygroups"
 
 dataawsccroute53recoveryreadinessrecoverygroups.DataAwsccRoute53RecoveryreadinessRecoveryGroups_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessRecoveryGroups.DataAwsccRoute53RecoveryreadinessRecoveryGroups.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessrecoverygroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessrecoverygroups"
 
 dataawsccroute53recoveryreadinessrecoverygroups.DataAwsccRoute53RecoveryreadinessRecoveryGroups_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53recoveryreadinessrecoverygroups.DataAwsccRoute53Recoveryreadines
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessRecoveryGroups.DataAwsccRoute53RecoveryreadinessRecoveryGroups.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessrecoverygroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessrecoverygroups"
 
 dataawsccroute53recoveryreadinessrecoverygroups.DataAwsccRoute53RecoveryreadinessRecoveryGroups_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53recoveryreadinessrecoverygroups.DataAwsccRoute53Recoveryreadines
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessRecoveryGroups.DataAwsccRoute53RecoveryreadinessRecoveryGroups.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessrecoverygroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessrecoverygroups"
 
 dataawsccroute53recoveryreadinessrecoverygroups.DataAwsccRoute53RecoveryreadinessRecoveryGroups_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessRecoveryGroups.DataAwsccRoute53RecoveryreadinessRecoveryGroupsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessrecoverygroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessrecoverygroups"
 
 &dataawsccroute53recoveryreadinessrecoverygroups.DataAwsccRoute53RecoveryreadinessRecoveryGroupsConfig {
 	Connection: interface{},

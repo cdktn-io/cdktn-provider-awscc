@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerDeviceFleet.SagemakerDeviceFleet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerdevicefleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerdevicefleet"
 
 sagemakerdevicefleet.NewSagemakerDeviceFleet(scope Construct, id *string, config SagemakerDeviceFleetConfig) SagemakerDeviceFleet
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sagemakerDeviceFleet.SagemakerDeviceFleet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerdevicefleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerdevicefleet"
 
 sagemakerdevicefleet.SagemakerDeviceFleet_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sagemakerDeviceFleet.SagemakerDeviceFleet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerdevicefleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerdevicefleet"
 
 sagemakerdevicefleet.SagemakerDeviceFleet_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ sagemakerdevicefleet.SagemakerDeviceFleet_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sagemakerDeviceFleet.SagemakerDeviceFleet.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerdevicefleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerdevicefleet"
 
 sagemakerdevicefleet.SagemakerDeviceFleet_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ sagemakerdevicefleet.SagemakerDeviceFleet_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sagemakerDeviceFleet.SagemakerDeviceFleet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerdevicefleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerdevicefleet"
 
 sagemakerdevicefleet.SagemakerDeviceFleet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -885,7 +885,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerDeviceFleet.SagemakerDeviceFleetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerdevicefleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerdevicefleet"
 
 &sagemakerdevicefleet.SagemakerDeviceFleetConfig {
 	Connection: interface{},
@@ -896,7 +896,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerdeviceflee
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	DeviceFleetName: *string,
-	OutputConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerDeviceFleet.SagemakerDeviceFleetOutputConfig,
+	OutputConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerDeviceFleet.SagemakerDeviceFleetOutputConfig,
 	RoleArn: *string,
 	Description: *string,
 	Tags: interface{},
@@ -1067,7 +1067,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerDeviceFleet.SagemakerDeviceFleetOutputConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerdevicefleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerdevicefleet"
 
 &sagemakerdevicefleet.SagemakerDeviceFleetOutputConfig {
 	S3OutputLocation: *string,
@@ -1117,7 +1117,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerDeviceFleet.SagemakerDeviceFleetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerdevicefleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerdevicefleet"
 
 &sagemakerdevicefleet.SagemakerDeviceFleetTags {
 	Key: *string,
@@ -1173,7 +1173,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerDeviceFleet.SagemakerDeviceFleetOutputConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerdevicefleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerdevicefleet"
 
 sagemakerdevicefleet.NewSagemakerDeviceFleetOutputConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerDeviceFleetOutputConfigOutputReference
 ```
@@ -1473,7 +1473,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerDeviceFleet.SagemakerDeviceFleetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerdevicefleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerdevicefleet"
 
 sagemakerdevicefleet.NewSagemakerDeviceFleetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerDeviceFleetTagsList
 ```
@@ -1633,7 +1633,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerDeviceFleet.SagemakerDeviceFleetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerdevicefleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerdevicefleet"
 
 sagemakerdevicefleet.NewSagemakerDeviceFleetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerDeviceFleetTagsOutputReference
 ```

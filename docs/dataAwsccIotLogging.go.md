@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotLogging.DataAwsccIotLogging.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotlogging"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotlogging"
 
 dataawscciotlogging.NewDataAwsccIotLogging(scope Construct, id *string, config DataAwsccIotLoggingConfig) DataAwsccIotLogging
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotLogging.DataAwsccIotLogging.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotlogging"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotlogging"
 
 dataawscciotlogging.DataAwsccIotLogging_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotLogging.DataAwsccIotLogging.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotlogging"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotlogging"
 
 dataawscciotlogging.DataAwsccIotLogging_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotlogging.DataAwsccIotLogging_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotLogging.DataAwsccIotLogging.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotlogging"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotlogging"
 
 dataawscciotlogging.DataAwsccIotLogging_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotlogging.DataAwsccIotLogging_IsTerraformDataSource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotLogging.DataAwsccIotLogging.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotlogging"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotlogging"
 
 dataawscciotlogging.DataAwsccIotLogging_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotLogging.DataAwsccIotLoggingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotlogging"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotlogging"
 
 &dataawscciotlogging.DataAwsccIotLoggingConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotLogging.DataAwsccIotLoggingEventConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotlogging"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotlogging"
 
 &dataawscciotlogging.DataAwsccIotLoggingEventConfigurations {
 
@@ -802,7 +802,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotlogging
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotLogging.DataAwsccIotLoggingEventConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotlogging"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotlogging"
 
 dataawscciotlogging.NewDataAwsccIotLoggingEventConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotLoggingEventConfigurationsList
 ```
@@ -951,7 +951,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotLogging.DataAwsccIotLoggingEventConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotlogging"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotlogging"
 
 dataawscciotlogging.NewDataAwsccIotLoggingEventConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotLoggingEventConfigurationsOutputReference
 ```

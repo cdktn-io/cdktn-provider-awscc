@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRumAppMonitors.DataAwsccRumAppMonitors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrumappmonitors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/dataawsccrumappmonitors"
 
 dataawsccrumappmonitors.NewDataAwsccRumAppMonitors(scope Construct, id *string, config DataAwsccRumAppMonitorsConfig) DataAwsccRumAppMonitors
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRumAppMonitors.DataAwsccRumAppMonitors.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrumappmonitors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/dataawsccrumappmonitors"
 
 dataawsccrumappmonitors.DataAwsccRumAppMonitors_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRumAppMonitors.DataAwsccRumAppMonitors.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrumappmonitors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/dataawsccrumappmonitors"
 
 dataawsccrumappmonitors.DataAwsccRumAppMonitors_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccrumappmonitors.DataAwsccRumAppMonitors_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRumAppMonitors.DataAwsccRumAppMonitors.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrumappmonitors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/dataawsccrumappmonitors"
 
 dataawsccrumappmonitors.DataAwsccRumAppMonitors_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccrumappmonitors.DataAwsccRumAppMonitors_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRumAppMonitors.DataAwsccRumAppMonitors.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrumappmonitors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/dataawsccrumappmonitors"
 
 dataawsccrumappmonitors.DataAwsccRumAppMonitors_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRumAppMonitors.DataAwsccRumAppMonitorsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrumappmonitors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/dataawsccrumappmonitors"
 
 &dataawsccrumappmonitors.DataAwsccRumAppMonitorsConfig {
 	Connection: interface{},

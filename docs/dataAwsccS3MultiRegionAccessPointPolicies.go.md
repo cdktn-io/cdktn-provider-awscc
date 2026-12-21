@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3MultiRegionAccessPointPolicies.DataAwsccS3MultiRegionAccessPointPolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3multiregionaccesspointpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3multiregionaccesspointpolicies"
 
 dataawsccs3multiregionaccesspointpolicies.NewDataAwsccS3MultiRegionAccessPointPolicies(scope Construct, id *string, config DataAwsccS3MultiRegionAccessPointPoliciesConfig) DataAwsccS3MultiRegionAccessPointPolicies
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccS3MultiRegionAccessPointPolicies.DataAwsccS3MultiRegionAccessPointPolicies.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3multiregionaccesspointpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3multiregionaccesspointpolicies"
 
 dataawsccs3multiregionaccesspointpolicies.DataAwsccS3MultiRegionAccessPointPolicies_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccS3MultiRegionAccessPointPolicies.DataAwsccS3MultiRegionAccessPointPolicies.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3multiregionaccesspointpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3multiregionaccesspointpolicies"
 
 dataawsccs3multiregionaccesspointpolicies.DataAwsccS3MultiRegionAccessPointPolicies_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccs3multiregionaccesspointpolicies.DataAwsccS3MultiRegionAccessPointPolic
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccS3MultiRegionAccessPointPolicies.DataAwsccS3MultiRegionAccessPointPolicies.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3multiregionaccesspointpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3multiregionaccesspointpolicies"
 
 dataawsccs3multiregionaccesspointpolicies.DataAwsccS3MultiRegionAccessPointPolicies_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccs3multiregionaccesspointpolicies.DataAwsccS3MultiRegionAccessPointPolic
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccS3MultiRegionAccessPointPolicies.DataAwsccS3MultiRegionAccessPointPolicies.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3multiregionaccesspointpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3multiregionaccesspointpolicies"
 
 dataawsccs3multiregionaccesspointpolicies.DataAwsccS3MultiRegionAccessPointPolicies_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3MultiRegionAccessPointPolicies.DataAwsccS3MultiRegionAccessPointPoliciesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3multiregionaccesspointpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3multiregionaccesspointpolicies"
 
 &dataawsccs3multiregionaccesspointpolicies.DataAwsccS3MultiRegionAccessPointPoliciesConfig {
 	Connection: interface{},

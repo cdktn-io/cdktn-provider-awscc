@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJob.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.NewIotJob(scope Construct, id *string, config IotJobConfig) IotJob
 ```
@@ -624,7 +624,7 @@ func ResetTimeoutConfig()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotJob.IotJob.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.IotJob_IsConstruct(x interface{}) *bool
 ```
@@ -656,7 +656,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotJob.IotJob.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.IotJob_IsTerraformElement(x interface{}) *bool
 ```
@@ -670,7 +670,7 @@ iotjob.IotJob_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotJob.IotJob.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.IotJob_IsTerraformResource(x interface{}) *bool
 ```
@@ -684,7 +684,7 @@ iotjob.IotJob_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotJob.IotJob.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.IotJob_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1298,7 +1298,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotJob.IotJobAbortConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 &iotjob.IotJobAbortConfig {
 	CriteriaList: interface{},
@@ -1332,7 +1332,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotJob.IotJobAbortConfigCriteriaListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 &iotjob.IotJobAbortConfigCriteriaListStruct {
 	Action: *string,
@@ -1414,7 +1414,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotJob.IotJobConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 &iotjob.IotJobConfig {
 	Connection: interface{},
@@ -1426,20 +1426,20 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
 	Provisioners: *[]interface{},
 	JobId: *string,
 	Targets: *[]*string,
-	AbortConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotJob.IotJobAbortConfig,
+	AbortConfig: github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3.iotJob.IotJobAbortConfig,
 	Description: *string,
 	DestinationPackageVersions: *[]*string,
 	Document: *string,
 	DocumentParameters: *map[string]*string,
 	DocumentSource: *string,
-	JobExecutionsRetryConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotJob.IotJobJobExecutionsRetryConfig,
-	JobExecutionsRolloutConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotJob.IotJobJobExecutionsRolloutConfig,
+	JobExecutionsRetryConfig: github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3.iotJob.IotJobJobExecutionsRetryConfig,
+	JobExecutionsRolloutConfig: github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3.iotJob.IotJobJobExecutionsRolloutConfig,
 	JobTemplateArn: *string,
-	PresignedUrlConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotJob.IotJobPresignedUrlConfig,
-	SchedulingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotJob.IotJobSchedulingConfig,
+	PresignedUrlConfig: github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3.iotJob.IotJobPresignedUrlConfig,
+	SchedulingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3.iotJob.IotJobSchedulingConfig,
 	Tags: interface{},
 	TargetSelection: *string,
-	TimeoutConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotJob.IotJobTimeoutConfig,
+	TimeoutConfig: github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3.iotJob.IotJobTimeoutConfig,
 }
 ```
 
@@ -1776,7 +1776,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRetryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 &iotjob.IotJobJobExecutionsRetryConfig {
 	CriteriaList: interface{},
@@ -1810,7 +1810,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRetryConfigCriteriaListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 &iotjob.IotJobJobExecutionsRetryConfigCriteriaListStruct {
 	FailureType: *string,
@@ -1860,10 +1860,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRolloutConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 &iotjob.IotJobJobExecutionsRolloutConfig {
-	ExponentialRate: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotJob.IotJobJobExecutionsRolloutConfigExponentialRate,
+	ExponentialRate: github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3.iotJob.IotJobJobExecutionsRolloutConfigExponentialRate,
 	MaximumPerMinute: *f64,
 }
 ```
@@ -1912,12 +1912,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRolloutConfigExponentialRate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 &iotjob.IotJobJobExecutionsRolloutConfigExponentialRate {
 	BaseRatePerMinute: *f64,
 	IncrementFactor: *f64,
-	RateIncreaseCriteria: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotJob.IotJobJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteria,
+	RateIncreaseCriteria: github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3.iotJob.IotJobJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteria,
 }
 ```
 
@@ -1978,7 +1978,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteria.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 &iotjob.IotJobJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteria {
 	NumberOfNotifiedThings: *f64,
@@ -2028,7 +2028,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotJob.IotJobPresignedUrlConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 &iotjob.IotJobPresignedUrlConfig {
 	ExpiresInSec: *f64,
@@ -2080,7 +2080,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotJob.IotJobSchedulingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 &iotjob.IotJobSchedulingConfig {
 	EndBehavior: *string,
@@ -2162,7 +2162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotJob.IotJobSchedulingConfigMaintenanceWindows.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 &iotjob.IotJobSchedulingConfigMaintenanceWindows {
 	DurationInMinutes: *f64,
@@ -2212,7 +2212,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotJob.IotJobTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 &iotjob.IotJobTags {
 	Key: *string,
@@ -2262,7 +2262,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotJob.IotJobTimeoutConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 &iotjob.IotJobTimeoutConfig {
 	InProgressTimeoutInMinutes: *f64,
@@ -2300,7 +2300,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobAbortConfigCriteriaListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.NewIotJobAbortConfigCriteriaListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotJobAbortConfigCriteriaListStructList
 ```
@@ -2460,7 +2460,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobAbortConfigCriteriaListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.NewIotJobAbortConfigCriteriaListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotJobAbortConfigCriteriaListStructOutputReference
 ```
@@ -2843,7 +2843,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobAbortConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.NewIotJobAbortConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotJobAbortConfigOutputReference
 ```
@@ -3134,7 +3134,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRetryConfigCriteriaListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.NewIotJobJobExecutionsRetryConfigCriteriaListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotJobJobExecutionsRetryConfigCriteriaListStructList
 ```
@@ -3294,7 +3294,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRetryConfigCriteriaListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.NewIotJobJobExecutionsRetryConfigCriteriaListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotJobJobExecutionsRetryConfigCriteriaListStructOutputReference
 ```
@@ -3619,7 +3619,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRetryConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.NewIotJobJobExecutionsRetryConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotJobJobExecutionsRetryConfigOutputReference
 ```
@@ -3910,7 +3910,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRolloutConfigExponentialRateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.NewIotJobJobExecutionsRolloutConfigExponentialRateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotJobJobExecutionsRolloutConfigExponentialRateOutputReference
 ```
@@ -4259,7 +4259,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteriaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.NewIotJobJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteriaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotJobJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteriaOutputReference
 ```
@@ -4566,7 +4566,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRolloutConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.NewIotJobJobExecutionsRolloutConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotJobJobExecutionsRolloutConfigOutputReference
 ```
@@ -4886,7 +4886,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobPresignedUrlConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.NewIotJobPresignedUrlConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotJobPresignedUrlConfigOutputReference
 ```
@@ -5193,7 +5193,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobSchedulingConfigMaintenanceWindowsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.NewIotJobSchedulingConfigMaintenanceWindowsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotJobSchedulingConfigMaintenanceWindowsList
 ```
@@ -5353,7 +5353,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobSchedulingConfigMaintenanceWindowsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.NewIotJobSchedulingConfigMaintenanceWindowsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotJobSchedulingConfigMaintenanceWindowsOutputReference
 ```
@@ -5678,7 +5678,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobSchedulingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.NewIotJobSchedulingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotJobSchedulingConfigOutputReference
 ```
@@ -6056,7 +6056,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.NewIotJobTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotJobTagsList
 ```
@@ -6216,7 +6216,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.NewIotJobTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotJobTagsOutputReference
 ```
@@ -6541,7 +6541,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobTimeoutConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotjob"
 
 iotjob.NewIotJobTimeoutConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotJobTimeoutConfigOutputReference
 ```

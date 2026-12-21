@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKmsReplicaKey.DataAwsccKmsReplicaKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckmsreplicakey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/dataawscckmsreplicakey"
 
 dataawscckmsreplicakey.NewDataAwsccKmsReplicaKey(scope Construct, id *string, config DataAwsccKmsReplicaKeyConfig) DataAwsccKmsReplicaKey
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccKmsReplicaKey.DataAwsccKmsReplicaKey.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckmsreplicakey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/dataawscckmsreplicakey"
 
 dataawscckmsreplicakey.DataAwsccKmsReplicaKey_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccKmsReplicaKey.DataAwsccKmsReplicaKey.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckmsreplicakey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/dataawscckmsreplicakey"
 
 dataawscckmsreplicakey.DataAwsccKmsReplicaKey_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscckmsreplicakey.DataAwsccKmsReplicaKey_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccKmsReplicaKey.DataAwsccKmsReplicaKey.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckmsreplicakey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/dataawscckmsreplicakey"
 
 dataawscckmsreplicakey.DataAwsccKmsReplicaKey_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscckmsreplicakey.DataAwsccKmsReplicaKey_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccKmsReplicaKey.DataAwsccKmsReplicaKey.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckmsreplicakey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/dataawscckmsreplicakey"
 
 dataawscckmsreplicakey.DataAwsccKmsReplicaKey_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKmsReplicaKey.DataAwsccKmsReplicaKeyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckmsreplicakey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/dataawscckmsreplicakey"
 
 &dataawscckmsreplicakey.DataAwsccKmsReplicaKeyConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKmsReplicaKey.DataAwsccKmsReplicaKeyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckmsreplicakey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/dataawscckmsreplicakey"
 
 &dataawscckmsreplicakey.DataAwsccKmsReplicaKeyTags {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckmsreplica
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKmsReplicaKey.DataAwsccKmsReplicaKeyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckmsreplicakey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/dataawscckmsreplicakey"
 
 dataawscckmsreplicakey.NewDataAwsccKmsReplicaKeyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccKmsReplicaKeyTagsList
 ```
@@ -995,7 +995,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKmsReplicaKey.DataAwsccKmsReplicaKeyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckmsreplicakey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/dataawscckmsreplicakey"
 
 dataawscckmsreplicakey.NewDataAwsccKmsReplicaKeyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccKmsReplicaKeyTagsOutputReference
 ```

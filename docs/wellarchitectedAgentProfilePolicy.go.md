@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedAgentProfilePolicy.WellarchitectedAgentProfilePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedagentprofilepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedagentprofilepolicy"
 
 wellarchitectedagentprofilepolicy.NewWellarchitectedAgentProfilePolicy(scope Construct, id *string, config WellarchitectedAgentProfilePolicyConfig) WellarchitectedAgentProfilePolicy
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.wellarchitectedAgentProfilePolicy.WellarchitectedAgentProfilePolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedagentprofilepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedagentprofilepolicy"
 
 wellarchitectedagentprofilepolicy.WellarchitectedAgentProfilePolicy_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.wellarchitectedAgentProfilePolicy.WellarchitectedAgentProfilePolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedagentprofilepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedagentprofilepolicy"
 
 wellarchitectedagentprofilepolicy.WellarchitectedAgentProfilePolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ wellarchitectedagentprofilepolicy.WellarchitectedAgentProfilePolicy_IsTerraformE
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.wellarchitectedAgentProfilePolicy.WellarchitectedAgentProfilePolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedagentprofilepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedagentprofilepolicy"
 
 wellarchitectedagentprofilepolicy.WellarchitectedAgentProfilePolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ wellarchitectedagentprofilepolicy.WellarchitectedAgentProfilePolicy_IsTerraformR
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.wellarchitectedAgentProfilePolicy.WellarchitectedAgentProfilePolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedagentprofilepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedagentprofilepolicy"
 
 wellarchitectedagentprofilepolicy.WellarchitectedAgentProfilePolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -779,7 +779,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wellarchitectedAgentProfilePolicy.WellarchitectedAgentProfilePolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedagentprofilepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedagentprofilepolicy"
 
 &wellarchitectedagentprofilepolicy.WellarchitectedAgentProfilePolicyConfig {
 	Connection: interface{},

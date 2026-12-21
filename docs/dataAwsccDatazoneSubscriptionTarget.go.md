@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatazoneSubscriptionTarget.DataAwsccDatazoneSubscriptionTarget.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonesubscriptiontarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonesubscriptiontarget"
 
 dataawsccdatazonesubscriptiontarget.NewDataAwsccDatazoneSubscriptionTarget(scope Construct, id *string, config DataAwsccDatazoneSubscriptionTargetConfig) DataAwsccDatazoneSubscriptionTarget
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDatazoneSubscriptionTarget.DataAwsccDatazoneSubscriptionTarget.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonesubscriptiontarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonesubscriptiontarget"
 
 dataawsccdatazonesubscriptiontarget.DataAwsccDatazoneSubscriptionTarget_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDatazoneSubscriptionTarget.DataAwsccDatazoneSubscriptionTarget.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonesubscriptiontarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonesubscriptiontarget"
 
 dataawsccdatazonesubscriptiontarget.DataAwsccDatazoneSubscriptionTarget_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdatazonesubscriptiontarget.DataAwsccDatazoneSubscriptionTarget_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDatazoneSubscriptionTarget.DataAwsccDatazoneSubscriptionTarget.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonesubscriptiontarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonesubscriptiontarget"
 
 dataawsccdatazonesubscriptiontarget.DataAwsccDatazoneSubscriptionTarget_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdatazonesubscriptiontarget.DataAwsccDatazoneSubscriptionTarget_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDatazoneSubscriptionTarget.DataAwsccDatazoneSubscriptionTarget.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonesubscriptiontarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonesubscriptiontarget"
 
 dataawsccdatazonesubscriptiontarget.DataAwsccDatazoneSubscriptionTarget_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -809,7 +809,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatazoneSubscriptionTarget.DataAwsccDatazoneSubscriptionTargetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonesubscriptiontarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonesubscriptiontarget"
 
 &dataawsccdatazonesubscriptiontarget.DataAwsccDatazoneSubscriptionTargetConfig {
 	Connection: interface{},
@@ -930,7 +930,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatazoneSubscriptionTarget.DataAwsccDatazoneSubscriptionTargetSubscriptionTargetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonesubscriptiontarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonesubscriptiontarget"
 
 &dataawsccdatazonesubscriptiontarget.DataAwsccDatazoneSubscriptionTargetSubscriptionTargetConfig {
 
@@ -945,7 +945,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonesu
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatazoneSubscriptionTarget.DataAwsccDatazoneSubscriptionTargetSubscriptionTargetConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonesubscriptiontarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonesubscriptiontarget"
 
 dataawsccdatazonesubscriptiontarget.NewDataAwsccDatazoneSubscriptionTargetSubscriptionTargetConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDatazoneSubscriptionTargetSubscriptionTargetConfigList
 ```
@@ -1094,7 +1094,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatazoneSubscriptionTarget.DataAwsccDatazoneSubscriptionTargetSubscriptionTargetConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonesubscriptiontarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonesubscriptiontarget"
 
 dataawsccdatazonesubscriptiontarget.NewDataAwsccDatazoneSubscriptionTargetSubscriptionTargetConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDatazoneSubscriptionTargetSubscriptionTargetConfigOutputReference
 ```

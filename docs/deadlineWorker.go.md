@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorker.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlineworker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlineworker"
 
 deadlineworker.NewDeadlineWorker(scope Construct, id *string, config DeadlineWorkerConfig) DeadlineWorker
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorker.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlineworker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlineworker"
 
 deadlineworker.DeadlineWorker_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorker.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlineworker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlineworker"
 
 deadlineworker.DeadlineWorker_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ deadlineworker.DeadlineWorker_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorker.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlineworker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlineworker"
 
 deadlineworker.DeadlineWorker_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ deadlineworker.DeadlineWorker_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorker.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlineworker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlineworker"
 
 deadlineworker.DeadlineWorker_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -918,7 +918,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorkerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlineworker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlineworker"
 
 &deadlineworker.DeadlineWorkerConfig {
 	Connection: interface{},
@@ -930,7 +930,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlineworker"
 	Provisioners: *[]interface{},
 	FarmId: *string,
 	FleetId: *string,
-	HostProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.deadlineWorker.DeadlineWorkerHostProperties,
+	HostProperties: github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3.deadlineWorker.DeadlineWorkerHostProperties,
 	Tags: interface{},
 }
 ```
@@ -1084,11 +1084,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorkerHostProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlineworker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlineworker"
 
 &deadlineworker.DeadlineWorkerHostProperties {
 	HostName: *string,
-	IpAddresses: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.deadlineWorker.DeadlineWorkerHostPropertiesIpAddresses,
+	IpAddresses: github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3.deadlineWorker.DeadlineWorkerHostPropertiesIpAddresses,
 }
 ```
 
@@ -1134,7 +1134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorkerHostPropertiesIpAddresses.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlineworker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlineworker"
 
 &deadlineworker.DeadlineWorkerHostPropertiesIpAddresses {
 	IpV4Addresses: *[]*string,
@@ -1184,7 +1184,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorkerTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlineworker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlineworker"
 
 &deadlineworker.DeadlineWorkerTags {
 	Key: *string,
@@ -1232,7 +1232,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorkerHostPropertiesIpAddressesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlineworker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlineworker"
 
 deadlineworker.NewDeadlineWorkerHostPropertiesIpAddressesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DeadlineWorkerHostPropertiesIpAddressesOutputReference
 ```
@@ -1539,7 +1539,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorkerHostPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlineworker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlineworker"
 
 deadlineworker.NewDeadlineWorkerHostPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DeadlineWorkerHostPropertiesOutputReference
 ```
@@ -1859,7 +1859,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorkerTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlineworker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlineworker"
 
 deadlineworker.NewDeadlineWorkerTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DeadlineWorkerTagsList
 ```
@@ -2019,7 +2019,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorkerTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlineworker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlineworker"
 
 deadlineworker.NewDeadlineWorkerTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DeadlineWorkerTagsOutputReference
 ```

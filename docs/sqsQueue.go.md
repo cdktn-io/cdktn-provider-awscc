@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sqsQueue.SqsQueue.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sqsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sqs/v3/sqsqueue"
 
 sqsqueue.NewSqsQueue(scope Construct, id *string, config SqsQueueConfig) SqsQueue
 ```
@@ -560,7 +560,7 @@ func ResetVisibilityTimeout()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sqsQueue.SqsQueue.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sqsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sqs/v3/sqsqueue"
 
 sqsqueue.SqsQueue_IsConstruct(x interface{}) *bool
 ```
@@ -592,7 +592,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sqsQueue.SqsQueue.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sqsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sqs/v3/sqsqueue"
 
 sqsqueue.SqsQueue_IsTerraformElement(x interface{}) *bool
 ```
@@ -606,7 +606,7 @@ sqsqueue.SqsQueue_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sqsQueue.SqsQueue.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sqsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sqs/v3/sqsqueue"
 
 sqsqueue.SqsQueue_IsTerraformResource(x interface{}) *bool
 ```
@@ -620,7 +620,7 @@ sqsqueue.SqsQueue_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sqsQueue.SqsQueue.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sqsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sqs/v3/sqsqueue"
 
 sqsqueue.SqsQueue_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1234,7 +1234,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sqsQueue.SqsQueueConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sqsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sqs/v3/sqsqueue"
 
 &sqsqueue.SqsQueueConfig {
 	Connection: interface{},
@@ -1650,7 +1650,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sqsQueue.SqsQueueTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sqsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sqs/v3/sqsqueue"
 
 &sqsqueue.SqsQueueTags {
 	Key: *string,
@@ -1698,7 +1698,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sqsQueue.SqsQueueTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sqsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sqs/v3/sqsqueue"
 
 sqsqueue.NewSqsQueueTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SqsQueueTagsList
 ```
@@ -1858,7 +1858,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sqsQueue.SqsQueueTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sqsqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sqs/v3/sqsqueue"
 
 sqsqueue.NewSqsQueueTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SqsQueueTagsOutputReference
 ```

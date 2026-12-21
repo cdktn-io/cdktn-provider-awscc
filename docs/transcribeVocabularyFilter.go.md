@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transcribeVocabularyFilter.TranscribeVocabularyFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribevocabularyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribevocabularyfilter"
 
 transcribevocabularyfilter.NewTranscribeVocabularyFilter(scope Construct, id *string, config TranscribeVocabularyFilterConfig) TranscribeVocabularyFilter
 ```
@@ -476,7 +476,7 @@ func ResetWords()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.transcribeVocabularyFilter.TranscribeVocabularyFilter.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribevocabularyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribevocabularyfilter"
 
 transcribevocabularyfilter.TranscribeVocabularyFilter_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.transcribeVocabularyFilter.TranscribeVocabularyFilter.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribevocabularyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribevocabularyfilter"
 
 transcribevocabularyfilter.TranscribeVocabularyFilter_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ transcribevocabularyfilter.TranscribeVocabularyFilter_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.transcribeVocabularyFilter.TranscribeVocabularyFilter.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribevocabularyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribevocabularyfilter"
 
 transcribevocabularyfilter.TranscribeVocabularyFilter_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ transcribevocabularyfilter.TranscribeVocabularyFilter_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.transcribeVocabularyFilter.TranscribeVocabularyFilter.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribevocabularyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribevocabularyfilter"
 
 transcribevocabularyfilter.TranscribeVocabularyFilter_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -919,7 +919,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.transcribeVocabularyFilter.TranscribeVocabularyFilterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribevocabularyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribevocabularyfilter"
 
 &transcribevocabularyfilter.TranscribeVocabularyFilterConfig {
 	Connection: interface{},
@@ -1117,7 +1117,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.transcribeVocabularyFilter.TranscribeVocabularyFilterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribevocabularyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribevocabularyfilter"
 
 &transcribevocabularyfilter.TranscribeVocabularyFilterTags {
 	Key: *string,
@@ -1169,7 +1169,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transcribeVocabularyFilter.TranscribeVocabularyFilterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribevocabularyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribevocabularyfilter"
 
 transcribevocabularyfilter.NewTranscribeVocabularyFilterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) TranscribeVocabularyFilterTagsList
 ```
@@ -1329,7 +1329,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transcribeVocabularyFilter.TranscribeVocabularyFilterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribevocabularyfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribevocabularyfilter"
 
 transcribevocabularyfilter.NewTranscribeVocabularyFilterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) TranscribeVocabularyFilterTagsOutputReference
 ```

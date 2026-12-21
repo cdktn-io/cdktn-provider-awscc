@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotPolicy.DataAwsccIotPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotpolicy"
 
 dataawscciotpolicy.NewDataAwsccIotPolicy(scope Construct, id *string, config DataAwsccIotPolicyConfig) DataAwsccIotPolicy
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotPolicy.DataAwsccIotPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotpolicy"
 
 dataawscciotpolicy.DataAwsccIotPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotPolicy.DataAwsccIotPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotpolicy"
 
 dataawscciotpolicy.DataAwsccIotPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotpolicy.DataAwsccIotPolicy_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotPolicy.DataAwsccIotPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotpolicy"
 
 dataawscciotpolicy.DataAwsccIotPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotpolicy.DataAwsccIotPolicy_IsTerraformDataSource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotPolicy.DataAwsccIotPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotpolicy"
 
 dataawscciotpolicy.DataAwsccIotPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotPolicy.DataAwsccIotPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotpolicy"
 
 &dataawscciotpolicy.DataAwsccIotPolicyConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotPolicy.DataAwsccIotPolicyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotpolicy"
 
 &dataawscciotpolicy.DataAwsccIotPolicyTags {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotpolicy"
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotPolicy.DataAwsccIotPolicyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotpolicy"
 
 dataawscciotpolicy.NewDataAwsccIotPolicyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotPolicyTagsList
 ```
@@ -962,7 +962,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotPolicy.DataAwsccIotPolicyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotpolicy"
 
 dataawscciotpolicy.NewDataAwsccIotPolicyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotPolicyTagsOutputReference
 ```

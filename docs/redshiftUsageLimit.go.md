@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftUsageLimit.RedshiftUsageLimit.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftusagelimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftusagelimit"
 
 redshiftusagelimit.NewRedshiftUsageLimit(scope Construct, id *string, config RedshiftUsageLimitConfig) RedshiftUsageLimit
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.redshiftUsageLimit.RedshiftUsageLimit.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftusagelimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftusagelimit"
 
 redshiftusagelimit.RedshiftUsageLimit_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.redshiftUsageLimit.RedshiftUsageLimit.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftusagelimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftusagelimit"
 
 redshiftusagelimit.RedshiftUsageLimit_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ redshiftusagelimit.RedshiftUsageLimit_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.redshiftUsageLimit.RedshiftUsageLimit.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftusagelimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftusagelimit"
 
 redshiftusagelimit.RedshiftUsageLimit_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ redshiftusagelimit.RedshiftUsageLimit_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.redshiftUsageLimit.RedshiftUsageLimit.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftusagelimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftusagelimit"
 
 redshiftusagelimit.RedshiftUsageLimit_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -945,7 +945,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftUsageLimit.RedshiftUsageLimitConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftusagelimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftusagelimit"
 
 &redshiftusagelimit.RedshiftUsageLimitConfig {
 	Connection: interface{},
@@ -1163,7 +1163,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftUsageLimit.RedshiftUsageLimitTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftusagelimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftusagelimit"
 
 &redshiftusagelimit.RedshiftUsageLimitTags {
 	Key: *string,
@@ -1215,7 +1215,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftUsageLimit.RedshiftUsageLimitTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftusagelimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftusagelimit"
 
 redshiftusagelimit.NewRedshiftUsageLimitTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RedshiftUsageLimitTagsList
 ```
@@ -1375,7 +1375,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftUsageLimit.RedshiftUsageLimitTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftusagelimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftusagelimit"
 
 redshiftusagelimit.NewRedshiftUsageLimitTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RedshiftUsageLimitTagsOutputReference
 ```

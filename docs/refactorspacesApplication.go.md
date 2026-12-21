@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.refactorspacesApplication.RefactorspacesApplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/refactorspacesapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3/refactorspacesapplication"
 
 refactorspacesapplication.NewRefactorspacesApplication(scope Construct, id *string, config RefactorspacesApplicationConfig) RefactorspacesApplication
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.refactorspacesApplication.RefactorspacesApplication.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/refactorspacesapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3/refactorspacesapplication"
 
 refactorspacesapplication.RefactorspacesApplication_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.refactorspacesApplication.RefactorspacesApplication.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/refactorspacesapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3/refactorspacesapplication"
 
 refactorspacesapplication.RefactorspacesApplication_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ refactorspacesapplication.RefactorspacesApplication_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.refactorspacesApplication.RefactorspacesApplication.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/refactorspacesapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3/refactorspacesapplication"
 
 refactorspacesapplication.RefactorspacesApplication_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ refactorspacesapplication.RefactorspacesApplication_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.refactorspacesApplication.RefactorspacesApplication.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/refactorspacesapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3/refactorspacesapplication"
 
 refactorspacesapplication.RefactorspacesApplication_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -995,7 +995,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.refactorspacesApplication.RefactorspacesApplicationApiGatewayProxy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/refactorspacesapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3/refactorspacesapplication"
 
 &refactorspacesapplication.RefactorspacesApplicationApiGatewayProxy {
 	EndpointType: *string,
@@ -1041,7 +1041,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.refactorspacesApplication.RefactorspacesApplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/refactorspacesapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3/refactorspacesapplication"
 
 &refactorspacesapplication.RefactorspacesApplicationConfig {
 	Connection: interface{},
@@ -1055,7 +1055,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/refactorspacesappli
 	Name: *string,
 	ProxyType: *string,
 	VpcId: *string,
-	ApiGatewayProxy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.refactorspacesApplication.RefactorspacesApplicationApiGatewayProxy,
+	ApiGatewayProxy: github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3.refactorspacesApplication.RefactorspacesApplicationApiGatewayProxy,
 	Tags: interface{},
 }
 ```
@@ -1229,7 +1229,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.refactorspacesApplication.RefactorspacesApplicationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/refactorspacesapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3/refactorspacesapplication"
 
 &refactorspacesapplication.RefactorspacesApplicationTags {
 	Key: *string,
@@ -1281,7 +1281,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.refactorspacesApplication.RefactorspacesApplicationApiGatewayProxyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/refactorspacesapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3/refactorspacesapplication"
 
 refactorspacesapplication.NewRefactorspacesApplicationApiGatewayProxyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RefactorspacesApplicationApiGatewayProxyOutputReference
 ```
@@ -1588,7 +1588,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.refactorspacesApplication.RefactorspacesApplicationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/refactorspacesapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3/refactorspacesapplication"
 
 refactorspacesapplication.NewRefactorspacesApplicationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RefactorspacesApplicationTagsList
 ```
@@ -1748,7 +1748,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.refactorspacesApplication.RefactorspacesApplicationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/refactorspacesapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/refactorspaces/v3/refactorspacesapplication"
 
 refactorspacesapplication.NewRefactorspacesApplicationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RefactorspacesApplicationTagsOutputReference
 ```

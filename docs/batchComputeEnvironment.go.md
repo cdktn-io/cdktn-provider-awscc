@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.NewBatchComputeEnvironment(scope Construct, id *string, config BatchComputeEnvironmentConfig) BatchComputeEnvironment
 ```
@@ -564,7 +564,7 @@ func ResetUpdatePolicy()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.BatchComputeEnvironment_IsConstruct(x interface{}) *bool
 ```
@@ -596,7 +596,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.BatchComputeEnvironment_IsTerraformElement(x interface{}) *bool
 ```
@@ -610,7 +610,7 @@ batchcomputeenvironment.BatchComputeEnvironment_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.BatchComputeEnvironment_IsTerraformResource(x interface{}) *bool
 ```
@@ -624,7 +624,7 @@ batchcomputeenvironment.BatchComputeEnvironment_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.BatchComputeEnvironment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1139,7 +1139,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResources.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 &batchcomputeenvironment.BatchComputeEnvironmentComputeResources {
 	AllocationStrategy: *string,
@@ -1151,12 +1151,12 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenviron
 	ImageId: *string,
 	InstanceRole: *string,
 	InstanceTypes: *[]*string,
-	LaunchTemplate: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesLaunchTemplate,
-	ManagedInstancesProvider: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProvider,
+	LaunchTemplate: github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesLaunchTemplate,
+	ManagedInstancesProvider: github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProvider,
 	MaxvCpus: *f64,
 	MinvCpus: *f64,
 	PlacementGroup: *string,
-	ScalingPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesScalingPolicy,
+	ScalingPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesScalingPolicy,
 	SecurityGroupIds: *[]*string,
 	SpotIamFleetRole: *string,
 	Subnets: *[]*string,
@@ -1455,7 +1455,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesEc2Configuration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 &batchcomputeenvironment.BatchComputeEnvironmentComputeResourcesEc2Configuration {
 	BatchImageStatus: *string,
@@ -1529,7 +1529,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesLaunchTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 &batchcomputeenvironment.BatchComputeEnvironmentComputeResourcesLaunchTemplate {
 	LaunchTemplateId: *string,
@@ -1617,7 +1617,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesLaunchTemplateOverrides.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 &batchcomputeenvironment.BatchComputeEnvironmentComputeResourcesLaunchTemplateOverrides {
 	LaunchTemplateId: *string,
@@ -1705,12 +1705,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProvider.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 &batchcomputeenvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProvider {
-	InfrastructureOptimization: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInfrastructureOptimization,
+	InfrastructureOptimization: github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInfrastructureOptimization,
 	InfrastructureRoleArn: *string,
-	InstanceLaunchTemplate: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplate,
+	InstanceLaunchTemplate: github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplate,
 	PropagateTags: *string,
 }
 ```
@@ -1779,7 +1779,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInfrastructureOptimization.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 &batchcomputeenvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInfrastructureOptimization {
 	ScaleInAfter: *f64,
@@ -1811,19 +1811,19 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 &batchcomputeenvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplate {
 	CapacityOptionType: *string,
-	CapacityReservations: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateCapacityReservations,
+	CapacityReservations: github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateCapacityReservations,
 	Ec2InstanceProfileArn: *string,
 	FipsEnabled: interface{},
 	InstanceMetadataTagsPropagation: interface{},
-	InstanceRequirements: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateInstanceRequirements,
-	LocalStorageConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateLocalStorageConfiguration,
+	InstanceRequirements: github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateInstanceRequirements,
+	LocalStorageConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateLocalStorageConfiguration,
 	Monitoring: *string,
-	NetworkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateNetworkConfiguration,
-	StorageConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateStorageConfiguration,
+	NetworkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateNetworkConfiguration,
+	StorageConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateStorageConfiguration,
 }
 ```
 
@@ -1969,7 +1969,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateCapacityReservations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 &batchcomputeenvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateCapacityReservations {
 	ReservationGroupArn: *string,
@@ -2015,7 +2015,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateInstanceRequirements.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 &batchcomputeenvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateInstanceRequirements {
 	AllowedInstanceTypes: *[]*string,
@@ -2047,7 +2047,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateLocalStorageConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 &batchcomputeenvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateLocalStorageConfiguration {
 	UseLocalStorage: interface{},
@@ -2079,7 +2079,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateNetworkConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 &batchcomputeenvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateNetworkConfiguration {
 	SecurityGroups: *[]*string,
@@ -2125,7 +2125,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateStorageConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 &batchcomputeenvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateStorageConfiguration {
 	StorageSizeGiB: *f64,
@@ -2157,7 +2157,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesScalingPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 &batchcomputeenvironment.BatchComputeEnvironmentComputeResourcesScalingPolicy {
 	MinScaleDownDelayMinutes: *f64,
@@ -2189,7 +2189,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 &batchcomputeenvironment.BatchComputeEnvironmentConfig {
 	Connection: interface{},
@@ -2201,16 +2201,16 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenviron
 	Provisioners: *[]interface{},
 	Type: *string,
 	ComputeEnvironmentName: *string,
-	ComputeResources: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.batchComputeEnvironment.BatchComputeEnvironmentComputeResources,
+	ComputeResources: github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3.batchComputeEnvironment.BatchComputeEnvironmentComputeResources,
 	Context: *string,
-	EcsSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.batchComputeEnvironment.BatchComputeEnvironmentEcsSettings,
-	EksConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.batchComputeEnvironment.BatchComputeEnvironmentEksConfiguration,
+	EcsSettings: github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3.batchComputeEnvironment.BatchComputeEnvironmentEcsSettings,
+	EksConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3.batchComputeEnvironment.BatchComputeEnvironmentEksConfiguration,
 	ReplaceComputeEnvironment: interface{},
 	ServiceRole: *string,
 	State: *string,
 	Tags: *map[string]*string,
 	UnmanagedvCpus: *f64,
-	UpdatePolicy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.batchComputeEnvironment.BatchComputeEnvironmentUpdatePolicy,
+	UpdatePolicy: github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3.batchComputeEnvironment.BatchComputeEnvironmentUpdatePolicy,
 }
 ```
 
@@ -2461,7 +2461,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentEcsSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 &batchcomputeenvironment.BatchComputeEnvironmentEcsSettings {
 	ContainerInsights: *string,
@@ -2497,10 +2497,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentEksConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 &batchcomputeenvironment.BatchComputeEnvironmentEksConfiguration {
-	AccessEntry: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.batchComputeEnvironment.BatchComputeEnvironmentEksConfigurationAccessEntry,
+	AccessEntry: github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3.batchComputeEnvironment.BatchComputeEnvironmentEksConfigurationAccessEntry,
 	EksClusterArn: *string,
 	KubernetesNamespace: *string,
 }
@@ -2561,7 +2561,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentEksConfigurationAccessEntry.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 &batchcomputeenvironment.BatchComputeEnvironmentEksConfigurationAccessEntry {
 	DesiredState: *string,
@@ -2595,7 +2595,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentUpdatePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 &batchcomputeenvironment.BatchComputeEnvironmentUpdatePolicy {
 	JobExecutionTimeoutMinutes: *f64,
@@ -2643,7 +2643,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesEc2ConfigurationList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.NewBatchComputeEnvironmentComputeResourcesEc2ConfigurationList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BatchComputeEnvironmentComputeResourcesEc2ConfigurationList
 ```
@@ -2803,7 +2803,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesEc2ConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.NewBatchComputeEnvironmentComputeResourcesEc2ConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BatchComputeEnvironmentComputeResourcesEc2ConfigurationOutputReference
 ```
@@ -3186,7 +3186,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesLaunchTemplateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.NewBatchComputeEnvironmentComputeResourcesLaunchTemplateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BatchComputeEnvironmentComputeResourcesLaunchTemplateOutputReference
 ```
@@ -3593,7 +3593,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesLaunchTemplateOverridesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.NewBatchComputeEnvironmentComputeResourcesLaunchTemplateOverridesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BatchComputeEnvironmentComputeResourcesLaunchTemplateOverridesList
 ```
@@ -3753,7 +3753,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesLaunchTemplateOverridesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.NewBatchComputeEnvironmentComputeResourcesLaunchTemplateOverridesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BatchComputeEnvironmentComputeResourcesLaunchTemplateOverridesOutputReference
 ```
@@ -4165,7 +4165,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInfrastructureOptimizationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.NewBatchComputeEnvironmentComputeResourcesManagedInstancesProviderInfrastructureOptimizationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInfrastructureOptimizationOutputReference
 ```
@@ -4443,7 +4443,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateCapacityReservationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.NewBatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateCapacityReservationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateCapacityReservationsOutputReference
 ```
@@ -4750,7 +4750,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateInstanceRequirementsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.NewBatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateInstanceRequirementsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateInstanceRequirementsOutputReference
 ```
@@ -5028,7 +5028,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateLocalStorageConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.NewBatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateLocalStorageConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateLocalStorageConfigurationOutputReference
 ```
@@ -5306,7 +5306,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateNetworkConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.NewBatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateNetworkConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateNetworkConfigurationOutputReference
 ```
@@ -5613,7 +5613,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.NewBatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateOutputReference
 ```
@@ -6217,7 +6217,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateStorageConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.NewBatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateStorageConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BatchComputeEnvironmentComputeResourcesManagedInstancesProviderInstanceLaunchTemplateStorageConfigurationOutputReference
 ```
@@ -6495,7 +6495,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesManagedInstancesProviderOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.NewBatchComputeEnvironmentComputeResourcesManagedInstancesProviderOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BatchComputeEnvironmentComputeResourcesManagedInstancesProviderOutputReference
 ```
@@ -6886,7 +6886,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.NewBatchComputeEnvironmentComputeResourcesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BatchComputeEnvironmentComputeResourcesOutputReference
 ```
@@ -7796,7 +7796,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentComputeResourcesScalingPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.NewBatchComputeEnvironmentComputeResourcesScalingPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BatchComputeEnvironmentComputeResourcesScalingPolicyOutputReference
 ```
@@ -8074,7 +8074,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentEcsSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.NewBatchComputeEnvironmentEcsSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BatchComputeEnvironmentEcsSettingsOutputReference
 ```
@@ -8352,7 +8352,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentEksConfigurationAccessEntryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.NewBatchComputeEnvironmentEksConfigurationAccessEntryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BatchComputeEnvironmentEksConfigurationAccessEntryOutputReference
 ```
@@ -8641,7 +8641,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentEksConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.NewBatchComputeEnvironmentEksConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BatchComputeEnvironmentEksConfigurationOutputReference
 ```
@@ -8990,7 +8990,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchComputeEnvironment.BatchComputeEnvironmentUpdatePolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchcomputeenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchcomputeenvironment"
 
 batchcomputeenvironment.NewBatchComputeEnvironmentUpdatePolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BatchComputeEnvironmentUpdatePolicyOutputReference
 ```

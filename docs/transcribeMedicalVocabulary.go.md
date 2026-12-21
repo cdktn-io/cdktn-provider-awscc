@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transcribeMedicalVocabulary.TranscribeMedicalVocabulary.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribemedicalvocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribemedicalvocabulary"
 
 transcribemedicalvocabulary.NewTranscribeMedicalVocabulary(scope Construct, id *string, config TranscribeMedicalVocabularyConfig) TranscribeMedicalVocabulary
 ```
@@ -462,7 +462,7 @@ func ResetVocabularyFileUri()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.transcribeMedicalVocabulary.TranscribeMedicalVocabulary.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribemedicalvocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribemedicalvocabulary"
 
 transcribemedicalvocabulary.TranscribeMedicalVocabulary_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.transcribeMedicalVocabulary.TranscribeMedicalVocabulary.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribemedicalvocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribemedicalvocabulary"
 
 transcribemedicalvocabulary.TranscribeMedicalVocabulary_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ transcribemedicalvocabulary.TranscribeMedicalVocabulary_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.transcribeMedicalVocabulary.TranscribeMedicalVocabulary.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribemedicalvocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribemedicalvocabulary"
 
 transcribemedicalvocabulary.TranscribeMedicalVocabulary_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ transcribemedicalvocabulary.TranscribeMedicalVocabulary_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.transcribeMedicalVocabulary.TranscribeMedicalVocabulary.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribemedicalvocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribemedicalvocabulary"
 
 transcribemedicalvocabulary.TranscribeMedicalVocabulary_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -861,7 +861,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.transcribeMedicalVocabulary.TranscribeMedicalVocabularyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribemedicalvocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribemedicalvocabulary"
 
 &transcribemedicalvocabulary.TranscribeMedicalVocabularyConfig {
 	Connection: interface{},
@@ -1027,7 +1027,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.transcribeMedicalVocabulary.TranscribeMedicalVocabularyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribemedicalvocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribemedicalvocabulary"
 
 &transcribemedicalvocabulary.TranscribeMedicalVocabularyTags {
 	Key: *string,
@@ -1079,7 +1079,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transcribeMedicalVocabulary.TranscribeMedicalVocabularyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribemedicalvocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribemedicalvocabulary"
 
 transcribemedicalvocabulary.NewTranscribeMedicalVocabularyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) TranscribeMedicalVocabularyTagsList
 ```
@@ -1239,7 +1239,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transcribeMedicalVocabulary.TranscribeMedicalVocabularyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transcribemedicalvocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transcribe/v3/transcribemedicalvocabulary"
 
 transcribemedicalvocabulary.NewTranscribeMedicalVocabularyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) TranscribeMedicalVocabularyTagsOutputReference
 ```

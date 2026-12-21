@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentProfile.DataAwsccWellarchitectedAgentProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedagentprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedagentprofile"
 
 dataawsccwellarchitectedagentprofile.NewDataAwsccWellarchitectedAgentProfile(scope Construct, id *string, config DataAwsccWellarchitectedAgentProfileConfig) DataAwsccWellarchitectedAgentProfile
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentProfile.DataAwsccWellarchitectedAgentProfile.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedagentprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedagentprofile"
 
 dataawsccwellarchitectedagentprofile.DataAwsccWellarchitectedAgentProfile_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentProfile.DataAwsccWellarchitectedAgentProfile.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedagentprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedagentprofile"
 
 dataawsccwellarchitectedagentprofile.DataAwsccWellarchitectedAgentProfile_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccwellarchitectedagentprofile.DataAwsccWellarchitectedAgentProfile_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentProfile.DataAwsccWellarchitectedAgentProfile.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedagentprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedagentprofile"
 
 dataawsccwellarchitectedagentprofile.DataAwsccWellarchitectedAgentProfile_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccwellarchitectedagentprofile.DataAwsccWellarchitectedAgentProfile_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentProfile.DataAwsccWellarchitectedAgentProfile.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedagentprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedagentprofile"
 
 dataawsccwellarchitectedagentprofile.DataAwsccWellarchitectedAgentProfile_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -776,7 +776,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentProfile.DataAwsccWellarchitectedAgentProfileAggregationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedagentprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedagentprofile"
 
 &dataawsccwellarchitectedagentprofile.DataAwsccWellarchitectedAgentProfileAggregationConfiguration {
 
@@ -789,7 +789,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchit
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentProfile.DataAwsccWellarchitectedAgentProfileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedagentprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedagentprofile"
 
 &dataawsccwellarchitectedagentprofile.DataAwsccWellarchitectedAgentProfileConfig {
 	Connection: interface{},
@@ -910,7 +910,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentProfile.DataAwsccWellarchitectedAgentProfileTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedagentprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedagentprofile"
 
 &dataawsccwellarchitectedagentprofile.DataAwsccWellarchitectedAgentProfileTags {
 
@@ -925,7 +925,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchit
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentProfile.DataAwsccWellarchitectedAgentProfileAggregationConfigurationList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedagentprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedagentprofile"
 
 dataawsccwellarchitectedagentprofile.NewDataAwsccWellarchitectedAgentProfileAggregationConfigurationList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccWellarchitectedAgentProfileAggregationConfigurationList
 ```
@@ -1074,7 +1074,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentProfile.DataAwsccWellarchitectedAgentProfileAggregationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedagentprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedagentprofile"
 
 dataawsccwellarchitectedagentprofile.NewDataAwsccWellarchitectedAgentProfileAggregationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccWellarchitectedAgentProfileAggregationConfigurationOutputReference
 ```
@@ -1374,7 +1374,7 @@ func InternalValue() DataAwsccWellarchitectedAgentProfileAggregationConfiguratio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentProfile.DataAwsccWellarchitectedAgentProfileTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedagentprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedagentprofile"
 
 dataawsccwellarchitectedagentprofile.NewDataAwsccWellarchitectedAgentProfileTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccWellarchitectedAgentProfileTagsList
 ```
@@ -1523,7 +1523,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentProfile.DataAwsccWellarchitectedAgentProfileTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedagentprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedagentprofile"
 
 dataawsccwellarchitectedagentprofile.NewDataAwsccWellarchitectedAgentProfileTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccWellarchitectedAgentProfileTagsOutputReference
 ```

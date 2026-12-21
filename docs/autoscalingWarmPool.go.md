@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.autoscalingWarmPool.AutoscalingWarmPool.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalingwarmpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalingwarmpool"
 
 autoscalingwarmpool.NewAutoscalingWarmPool(scope Construct, id *string, config AutoscalingWarmPoolConfig) AutoscalingWarmPool
 ```
@@ -476,7 +476,7 @@ func ResetPoolState()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.autoscalingWarmPool.AutoscalingWarmPool.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalingwarmpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalingwarmpool"
 
 autoscalingwarmpool.AutoscalingWarmPool_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.autoscalingWarmPool.AutoscalingWarmPool.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalingwarmpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalingwarmpool"
 
 autoscalingwarmpool.AutoscalingWarmPool_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ autoscalingwarmpool.AutoscalingWarmPool_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.autoscalingWarmPool.AutoscalingWarmPool.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalingwarmpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalingwarmpool"
 
 autoscalingwarmpool.AutoscalingWarmPool_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ autoscalingwarmpool.AutoscalingWarmPool_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.autoscalingWarmPool.AutoscalingWarmPool.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalingwarmpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalingwarmpool"
 
 autoscalingwarmpool.AutoscalingWarmPool_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -886,7 +886,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.autoscalingWarmPool.AutoscalingWarmPoolConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalingwarmpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalingwarmpool"
 
 &autoscalingwarmpool.AutoscalingWarmPoolConfig {
 	Connection: interface{},
@@ -897,7 +897,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalingwarmpool
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	AutoScalingGroupName: *string,
-	InstanceReusePolicy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.autoscalingWarmPool.AutoscalingWarmPoolInstanceReusePolicy,
+	InstanceReusePolicy: github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3.autoscalingWarmPool.AutoscalingWarmPoolInstanceReusePolicy,
 	MaxGroupPreparedCapacity: *f64,
 	MinSize: *f64,
 	PoolState: *string,
@@ -1058,7 +1058,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.autoscalingWarmPool.AutoscalingWarmPoolInstanceReusePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalingwarmpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalingwarmpool"
 
 &autoscalingwarmpool.AutoscalingWarmPoolInstanceReusePolicy {
 	ReuseOnScaleIn: interface{},
@@ -1092,7 +1092,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.autoscalingWarmPool.AutoscalingWarmPoolInstanceReusePolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalingwarmpool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalingwarmpool"
 
 autoscalingwarmpool.NewAutoscalingWarmPoolInstanceReusePolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AutoscalingWarmPoolInstanceReusePolicyOutputReference
 ```

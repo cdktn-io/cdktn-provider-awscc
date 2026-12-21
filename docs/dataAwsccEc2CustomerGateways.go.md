@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2CustomerGateways.DataAwsccEc2CustomerGateways.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2customergateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2customergateways"
 
 dataawsccec2customergateways.NewDataAwsccEc2CustomerGateways(scope Construct, id *string, config DataAwsccEc2CustomerGatewaysConfig) DataAwsccEc2CustomerGateways
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2CustomerGateways.DataAwsccEc2CustomerGateways.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2customergateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2customergateways"
 
 dataawsccec2customergateways.DataAwsccEc2CustomerGateways_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2CustomerGateways.DataAwsccEc2CustomerGateways.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2customergateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2customergateways"
 
 dataawsccec2customergateways.DataAwsccEc2CustomerGateways_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2customergateways.DataAwsccEc2CustomerGateways_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2CustomerGateways.DataAwsccEc2CustomerGateways.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2customergateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2customergateways"
 
 dataawsccec2customergateways.DataAwsccEc2CustomerGateways_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2customergateways.DataAwsccEc2CustomerGateways_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2CustomerGateways.DataAwsccEc2CustomerGateways.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2customergateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2customergateways"
 
 dataawsccec2customergateways.DataAwsccEc2CustomerGateways_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2CustomerGateways.DataAwsccEc2CustomerGatewaysConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2customergateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2customergateways"
 
 &dataawsccec2customergateways.DataAwsccEc2CustomerGatewaysConfig {
 	Connection: interface{},

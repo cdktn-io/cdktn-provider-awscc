@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDataset.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 cleanroomsmltrainingdataset.NewCleanroomsmlTrainingDataset(scope Construct, id *string, config CleanroomsmlTrainingDatasetConfig) CleanroomsmlTrainingDataset
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDataset.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 cleanroomsmltrainingdataset.CleanroomsmlTrainingDataset_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDataset.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 cleanroomsmltrainingdataset.CleanroomsmlTrainingDataset_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ cleanroomsmltrainingdataset.CleanroomsmlTrainingDataset_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDataset.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 cleanroomsmltrainingdataset.CleanroomsmlTrainingDataset_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ cleanroomsmltrainingdataset.CleanroomsmlTrainingDataset_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDataset.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 cleanroomsmltrainingdataset.CleanroomsmlTrainingDataset_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -907,7 +907,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 &cleanroomsmltrainingdataset.CleanroomsmlTrainingDatasetConfig {
 	Connection: interface{},
@@ -1081,7 +1081,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 &cleanroomsmltrainingdataset.CleanroomsmlTrainingDatasetTags {
 	Key: *string,
@@ -1127,10 +1127,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTrainingData.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 &cleanroomsmltrainingdataset.CleanroomsmlTrainingDatasetTrainingData {
-	InputConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTrainingDataInputConfig,
+	InputConfig: github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTrainingDataInputConfig,
 	Type: *string,
 }
 ```
@@ -1173,10 +1173,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTrainingDataInputConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 &cleanroomsmltrainingdataset.CleanroomsmlTrainingDatasetTrainingDataInputConfig {
-	DataSource: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTrainingDataInputConfigDataSource,
+	DataSource: github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTrainingDataInputConfigDataSource,
 	Schema: interface{},
 }
 ```
@@ -1219,10 +1219,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTrainingDataInputConfigDataSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 &cleanroomsmltrainingdataset.CleanroomsmlTrainingDatasetTrainingDataInputConfigDataSource {
-	GlueDataSource: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTrainingDataInputConfigDataSourceGlueDataSource,
+	GlueDataSource: github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTrainingDataInputConfigDataSourceGlueDataSource,
 }
 ```
 
@@ -1251,7 +1251,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTrainingDataInputConfigDataSourceGlueDataSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 &cleanroomsmltrainingdataset.CleanroomsmlTrainingDatasetTrainingDataInputConfigDataSourceGlueDataSource {
 	DatabaseName: *string,
@@ -1311,7 +1311,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTrainingDataInputConfigSchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 &cleanroomsmltrainingdataset.CleanroomsmlTrainingDatasetTrainingDataInputConfigSchema {
 	ColumnName: *string,
@@ -1359,7 +1359,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 cleanroomsmltrainingdataset.NewCleanroomsmlTrainingDatasetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CleanroomsmlTrainingDatasetTagsList
 ```
@@ -1519,7 +1519,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 cleanroomsmltrainingdataset.NewCleanroomsmlTrainingDatasetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CleanroomsmlTrainingDatasetTagsOutputReference
 ```
@@ -1844,7 +1844,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTrainingDataInputConfigDataSourceGlueDataSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 cleanroomsmltrainingdataset.NewCleanroomsmlTrainingDatasetTrainingDataInputConfigDataSourceGlueDataSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsmlTrainingDatasetTrainingDataInputConfigDataSourceGlueDataSourceOutputReference
 ```
@@ -2166,7 +2166,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTrainingDataInputConfigDataSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 cleanroomsmltrainingdataset.NewCleanroomsmlTrainingDatasetTrainingDataInputConfigDataSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsmlTrainingDatasetTrainingDataInputConfigDataSourceOutputReference
 ```
@@ -2450,7 +2450,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTrainingDataInputConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 cleanroomsmltrainingdataset.NewCleanroomsmlTrainingDatasetTrainingDataInputConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsmlTrainingDatasetTrainingDataInputConfigOutputReference
 ```
@@ -2769,7 +2769,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTrainingDataInputConfigSchemaList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 cleanroomsmltrainingdataset.NewCleanroomsmlTrainingDatasetTrainingDataInputConfigSchemaList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CleanroomsmlTrainingDatasetTrainingDataInputConfigSchemaList
 ```
@@ -2929,7 +2929,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTrainingDataInputConfigSchemaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 cleanroomsmltrainingdataset.NewCleanroomsmlTrainingDatasetTrainingDataInputConfigSchemaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CleanroomsmlTrainingDatasetTrainingDataInputConfigSchemaOutputReference
 ```
@@ -3240,7 +3240,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTrainingDataList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 cleanroomsmltrainingdataset.NewCleanroomsmlTrainingDatasetTrainingDataList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CleanroomsmlTrainingDatasetTrainingDataList
 ```
@@ -3400,7 +3400,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsmlTrainingDataset.CleanroomsmlTrainingDatasetTrainingDataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsmltrainingdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanroomsml/v3/cleanroomsmltrainingdataset"
 
 cleanroomsmltrainingdataset.NewCleanroomsmlTrainingDatasetTrainingDataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CleanroomsmlTrainingDatasetTrainingDataOutputReference
 ```

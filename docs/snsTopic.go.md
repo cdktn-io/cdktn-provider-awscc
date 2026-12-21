@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.snsTopic.SnsTopic.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/snstopic"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sns/v3/snstopic"
 
 snstopic.NewSnsTopic(scope Construct, id *string, config SnsTopicConfig) SnsTopic
 ```
@@ -572,7 +572,7 @@ func ResetTracingConfig()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.snsTopic.SnsTopic.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/snstopic"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sns/v3/snstopic"
 
 snstopic.SnsTopic_IsConstruct(x interface{}) *bool
 ```
@@ -604,7 +604,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.snsTopic.SnsTopic.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/snstopic"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sns/v3/snstopic"
 
 snstopic.SnsTopic_IsTerraformElement(x interface{}) *bool
 ```
@@ -618,7 +618,7 @@ snstopic.SnsTopic_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.snsTopic.SnsTopic.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/snstopic"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sns/v3/snstopic"
 
 snstopic.SnsTopic_IsTerraformResource(x interface{}) *bool
 ```
@@ -632,7 +632,7 @@ snstopic.SnsTopic_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.snsTopic.SnsTopic.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/snstopic"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sns/v3/snstopic"
 
 snstopic.SnsTopic_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1191,7 +1191,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.snsTopic.SnsTopicConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/snstopic"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sns/v3/snstopic"
 
 &snstopic.SnsTopicConfig {
 	Connection: interface{},
@@ -1545,7 +1545,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.snsTopic.SnsTopicDeliveryStatusLogging.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/snstopic"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sns/v3/snstopic"
 
 &snstopic.SnsTopicDeliveryStatusLogging {
 	FailureFeedbackRoleArn: *string,
@@ -1631,7 +1631,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.snsTopic.SnsTopicSubscription.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/snstopic"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sns/v3/snstopic"
 
 &snstopic.SnsTopicSubscription {
 	Endpoint: *string,
@@ -1683,7 +1683,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.snsTopic.SnsTopicTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/snstopic"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sns/v3/snstopic"
 
 &snstopic.SnsTopicTags {
 	Key: *string,
@@ -1735,7 +1735,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.snsTopic.SnsTopicDeliveryStatusLoggingList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/snstopic"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sns/v3/snstopic"
 
 snstopic.NewSnsTopicDeliveryStatusLoggingList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SnsTopicDeliveryStatusLoggingList
 ```
@@ -1895,7 +1895,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.snsTopic.SnsTopicDeliveryStatusLoggingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/snstopic"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sns/v3/snstopic"
 
 snstopic.NewSnsTopicDeliveryStatusLoggingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SnsTopicDeliveryStatusLoggingOutputReference
 ```
@@ -2278,7 +2278,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.snsTopic.SnsTopicSubscriptionList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/snstopic"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sns/v3/snstopic"
 
 snstopic.NewSnsTopicSubscriptionList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SnsTopicSubscriptionList
 ```
@@ -2438,7 +2438,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.snsTopic.SnsTopicSubscriptionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/snstopic"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sns/v3/snstopic"
 
 snstopic.NewSnsTopicSubscriptionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SnsTopicSubscriptionOutputReference
 ```
@@ -2763,7 +2763,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.snsTopic.SnsTopicTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/snstopic"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sns/v3/snstopic"
 
 snstopic.NewSnsTopicTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SnsTopicTagsList
 ```
@@ -2923,7 +2923,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.snsTopic.SnsTopicTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/snstopic"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sns/v3/snstopic"
 
 snstopic.NewSnsTopicTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SnsTopicTagsOutputReference
 ```

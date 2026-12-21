@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.shieldProtection.ShieldProtection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldprotection"
 
 shieldprotection.NewShieldProtection(scope Construct, id *string, config ShieldProtectionConfig) ShieldProtection
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.shieldProtection.ShieldProtection.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldprotection"
 
 shieldprotection.ShieldProtection_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.shieldProtection.ShieldProtection.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldprotection"
 
 shieldprotection.ShieldProtection_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ shieldprotection.ShieldProtection_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.shieldProtection.ShieldProtection.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldprotection"
 
 shieldprotection.ShieldProtection_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ shieldprotection.ShieldProtection_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.shieldProtection.ShieldProtection.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldprotection"
 
 shieldprotection.ShieldProtection_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -914,10 +914,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.shieldProtection.ShieldProtectionApplicationLayerAutomaticResponseConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldprotection"
 
 &shieldprotection.ShieldProtectionApplicationLayerAutomaticResponseConfiguration {
-	Action: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.shieldProtection.ShieldProtectionApplicationLayerAutomaticResponseConfigurationAction,
+	Action: github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3.shieldProtection.ShieldProtectionApplicationLayerAutomaticResponseConfigurationAction,
 	Status: *string,
 }
 ```
@@ -966,7 +966,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.shieldProtection.ShieldProtectionApplicationLayerAutomaticResponseConfigurationAction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldprotection"
 
 &shieldprotection.ShieldProtectionApplicationLayerAutomaticResponseConfigurationAction {
 	Block: *string,
@@ -1020,7 +1020,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.shieldProtection.ShieldProtectionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldprotection"
 
 &shieldprotection.ShieldProtectionConfig {
 	Connection: interface{},
@@ -1032,7 +1032,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldprotection"
 	Provisioners: *[]interface{},
 	Name: *string,
 	ResourceArn: *string,
-	ApplicationLayerAutomaticResponseConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.shieldProtection.ShieldProtectionApplicationLayerAutomaticResponseConfiguration,
+	ApplicationLayerAutomaticResponseConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3.shieldProtection.ShieldProtectionApplicationLayerAutomaticResponseConfiguration,
 	HealthCheckArns: *[]*string,
 	Tags: interface{},
 }
@@ -1204,7 +1204,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.shieldProtection.ShieldProtectionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldprotection"
 
 &shieldprotection.ShieldProtectionTags {
 	Key: *string,
@@ -1260,7 +1260,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.shieldProtection.ShieldProtectionApplicationLayerAutomaticResponseConfigurationActionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldprotection"
 
 shieldprotection.NewShieldProtectionApplicationLayerAutomaticResponseConfigurationActionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ShieldProtectionApplicationLayerAutomaticResponseConfigurationActionOutputReference
 ```
@@ -1567,7 +1567,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.shieldProtection.ShieldProtectionApplicationLayerAutomaticResponseConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldprotection"
 
 shieldprotection.NewShieldProtectionApplicationLayerAutomaticResponseConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ShieldProtectionApplicationLayerAutomaticResponseConfigurationOutputReference
 ```
@@ -1887,7 +1887,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.shieldProtection.ShieldProtectionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldprotection"
 
 shieldprotection.NewShieldProtectionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ShieldProtectionTagsList
 ```
@@ -2047,7 +2047,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.shieldProtection.ShieldProtectionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/shieldprotection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/shieldprotection"
 
 shieldprotection.NewShieldProtectionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ShieldProtectionTagsOutputReference
 ```

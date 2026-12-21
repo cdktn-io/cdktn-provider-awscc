@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotTopicRuleDestination.DataAwsccIotTopicRuleDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottopicruledestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciottopicruledestination"
 
 dataawscciottopicruledestination.NewDataAwsccIotTopicRuleDestination(scope Construct, id *string, config DataAwsccIotTopicRuleDestinationConfig) DataAwsccIotTopicRuleDestination
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotTopicRuleDestination.DataAwsccIotTopicRuleDestination.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottopicruledestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciottopicruledestination"
 
 dataawscciottopicruledestination.DataAwsccIotTopicRuleDestination_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotTopicRuleDestination.DataAwsccIotTopicRuleDestination.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottopicruledestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciottopicruledestination"
 
 dataawscciottopicruledestination.DataAwsccIotTopicRuleDestination_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciottopicruledestination.DataAwsccIotTopicRuleDestination_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotTopicRuleDestination.DataAwsccIotTopicRuleDestination.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottopicruledestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciottopicruledestination"
 
 dataawscciottopicruledestination.DataAwsccIotTopicRuleDestination_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciottopicruledestination.DataAwsccIotTopicRuleDestination_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotTopicRuleDestination.DataAwsccIotTopicRuleDestination.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottopicruledestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciottopicruledestination"
 
 dataawscciottopicruledestination.DataAwsccIotTopicRuleDestination_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotTopicRuleDestination.DataAwsccIotTopicRuleDestinationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottopicruledestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciottopicruledestination"
 
 &dataawscciottopicruledestination.DataAwsccIotTopicRuleDestinationConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotTopicRuleDestination.DataAwsccIotTopicRuleDestinationHttpUrlProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottopicruledestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciottopicruledestination"
 
 &dataawscciottopicruledestination.DataAwsccIotTopicRuleDestinationHttpUrlProperties {
 
@@ -822,7 +822,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottopicru
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotTopicRuleDestination.DataAwsccIotTopicRuleDestinationInfluxDbProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottopicruledestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciottopicruledestination"
 
 &dataawscciottopicruledestination.DataAwsccIotTopicRuleDestinationInfluxDbProperties {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottopicru
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotTopicRuleDestination.DataAwsccIotTopicRuleDestinationVpcProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottopicruledestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciottopicruledestination"
 
 &dataawscciottopicruledestination.DataAwsccIotTopicRuleDestinationVpcProperties {
 
@@ -850,7 +850,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottopicru
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotTopicRuleDestination.DataAwsccIotTopicRuleDestinationHttpUrlPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottopicruledestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciottopicruledestination"
 
 dataawscciottopicruledestination.NewDataAwsccIotTopicRuleDestinationHttpUrlPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotTopicRuleDestinationHttpUrlPropertiesOutputReference
 ```
@@ -1110,7 +1110,7 @@ func InternalValue() DataAwsccIotTopicRuleDestinationHttpUrlProperties
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotTopicRuleDestination.DataAwsccIotTopicRuleDestinationInfluxDbPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottopicruledestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciottopicruledestination"
 
 dataawscciottopicruledestination.NewDataAwsccIotTopicRuleDestinationInfluxDbPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotTopicRuleDestinationInfluxDbPropertiesOutputReference
 ```
@@ -1414,7 +1414,7 @@ func InternalValue() DataAwsccIotTopicRuleDestinationInfluxDbProperties
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotTopicRuleDestination.DataAwsccIotTopicRuleDestinationVpcPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciottopicruledestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciottopicruledestination"
 
 dataawscciottopicruledestination.NewDataAwsccIotTopicRuleDestinationVpcPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotTopicRuleDestinationVpcPropertiesOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2CapacityManagerDataExport.Ec2CapacityManagerDataExport.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacitymanagerdataexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacitymanagerdataexport"
 
 ec2capacitymanagerdataexport.NewEc2CapacityManagerDataExport(scope Construct, id *string, config Ec2CapacityManagerDataExportConfig) Ec2CapacityManagerDataExport
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2CapacityManagerDataExport.Ec2CapacityManagerDataExport.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacitymanagerdataexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacitymanagerdataexport"
 
 ec2capacitymanagerdataexport.Ec2CapacityManagerDataExport_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2CapacityManagerDataExport.Ec2CapacityManagerDataExport.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacitymanagerdataexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacitymanagerdataexport"
 
 ec2capacitymanagerdataexport.Ec2CapacityManagerDataExport_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ ec2capacitymanagerdataexport.Ec2CapacityManagerDataExport_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2CapacityManagerDataExport.Ec2CapacityManagerDataExport.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacitymanagerdataexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacitymanagerdataexport"
 
 ec2capacitymanagerdataexport.Ec2CapacityManagerDataExport_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ ec2capacitymanagerdataexport.Ec2CapacityManagerDataExport_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2CapacityManagerDataExport.Ec2CapacityManagerDataExport.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacitymanagerdataexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacitymanagerdataexport"
 
 ec2capacitymanagerdataexport.Ec2CapacityManagerDataExport_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -883,7 +883,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2CapacityManagerDataExport.Ec2CapacityManagerDataExportConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacitymanagerdataexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacitymanagerdataexport"
 
 &ec2capacitymanagerdataexport.Ec2CapacityManagerDataExportConfig {
 	Connection: interface{},
@@ -1073,7 +1073,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2CapacityManagerDataExport.Ec2CapacityManagerDataExportTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacitymanagerdataexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacitymanagerdataexport"
 
 &ec2capacitymanagerdataexport.Ec2CapacityManagerDataExportTags {
 	Key: *string,
@@ -1129,7 +1129,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2CapacityManagerDataExport.Ec2CapacityManagerDataExportTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacitymanagerdataexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacitymanagerdataexport"
 
 ec2capacitymanagerdataexport.NewEc2CapacityManagerDataExportTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2CapacityManagerDataExportTagsList
 ```
@@ -1289,7 +1289,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2CapacityManagerDataExport.Ec2CapacityManagerDataExportTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2capacitymanagerdataexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2capacitymanagerdataexport"
 
 ec2capacitymanagerdataexport.NewEc2CapacityManagerDataExportTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2CapacityManagerDataExportTagsOutputReference
 ```

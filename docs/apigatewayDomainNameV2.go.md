@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayDomainNameV2.ApigatewayDomainNameV2.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnamev2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainnamev2"
 
 apigatewaydomainnamev2.NewApigatewayDomainNameV2(scope Construct, id *string, config ApigatewayDomainNameV2Config) ApigatewayDomainNameV2
 ```
@@ -517,7 +517,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apigatewayDomainNameV2.ApigatewayDomainNameV2.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnamev2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainnamev2"
 
 apigatewaydomainnamev2.ApigatewayDomainNameV2_IsConstruct(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apigatewayDomainNameV2.ApigatewayDomainNameV2.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnamev2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainnamev2"
 
 apigatewaydomainnamev2.ApigatewayDomainNameV2_IsTerraformElement(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ apigatewaydomainnamev2.ApigatewayDomainNameV2_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apigatewayDomainNameV2.ApigatewayDomainNameV2.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnamev2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainnamev2"
 
 apigatewaydomainnamev2.ApigatewayDomainNameV2_IsTerraformResource(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ apigatewaydomainnamev2.ApigatewayDomainNameV2_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apigatewayDomainNameV2.ApigatewayDomainNameV2.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnamev2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainnamev2"
 
 apigatewaydomainnamev2.ApigatewayDomainNameV2_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1015,7 +1015,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayDomainNameV2.ApigatewayDomainNameV2Config.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnamev2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainnamev2"
 
 &apigatewaydomainnamev2.ApigatewayDomainNameV2Config {
 	Connection: interface{},
@@ -1028,7 +1028,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnam
 	CertificateArn: *string,
 	DomainName: *string,
 	EndpointAccessMode: *string,
-	EndpointConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apigatewayDomainNameV2.ApigatewayDomainNameV2EndpointConfiguration,
+	EndpointConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3.apigatewayDomainNameV2.ApigatewayDomainNameV2EndpointConfiguration,
 	Policy: *string,
 	RoutingMode: *string,
 	SecurityPolicy: *string,
@@ -1231,7 +1231,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayDomainNameV2.ApigatewayDomainNameV2EndpointConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnamev2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainnamev2"
 
 &apigatewaydomainnamev2.ApigatewayDomainNameV2EndpointConfiguration {
 	IpAddressType: *string,
@@ -1277,7 +1277,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayDomainNameV2.ApigatewayDomainNameV2Tags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnamev2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainnamev2"
 
 &apigatewaydomainnamev2.ApigatewayDomainNameV2Tags {
 	Key: *string,
@@ -1325,7 +1325,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayDomainNameV2.ApigatewayDomainNameV2EndpointConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnamev2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainnamev2"
 
 apigatewaydomainnamev2.NewApigatewayDomainNameV2EndpointConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApigatewayDomainNameV2EndpointConfigurationOutputReference
 ```
@@ -1632,7 +1632,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayDomainNameV2.ApigatewayDomainNameV2TagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnamev2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainnamev2"
 
 apigatewaydomainnamev2.NewApigatewayDomainNameV2TagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApigatewayDomainNameV2TagsList
 ```
@@ -1792,7 +1792,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayDomainNameV2.ApigatewayDomainNameV2TagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnamev2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainnamev2"
 
 apigatewaydomainnamev2.NewApigatewayDomainNameV2TagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApigatewayDomainNameV2TagsOutputReference
 ```

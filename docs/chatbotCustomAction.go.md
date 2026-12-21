@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chatbotCustomAction.ChatbotCustomAction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotcustomaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotcustomaction"
 
 chatbotcustomaction.NewChatbotCustomAction(scope Construct, id *string, config ChatbotCustomActionConfig) ChatbotCustomAction
 ```
@@ -495,7 +495,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.chatbotCustomAction.ChatbotCustomAction.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotcustomaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotcustomaction"
 
 chatbotcustomaction.ChatbotCustomAction_IsConstruct(x interface{}) *bool
 ```
@@ -527,7 +527,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.chatbotCustomAction.ChatbotCustomAction.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotcustomaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotcustomaction"
 
 chatbotcustomaction.ChatbotCustomAction_IsTerraformElement(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ chatbotcustomaction.ChatbotCustomAction_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.chatbotCustomAction.ChatbotCustomAction.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotcustomaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotcustomaction"
 
 chatbotcustomaction.ChatbotCustomAction_IsTerraformResource(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ chatbotcustomaction.ChatbotCustomAction_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.chatbotCustomAction.ChatbotCustomAction.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotcustomaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotcustomaction"
 
 chatbotcustomaction.ChatbotCustomAction_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -916,7 +916,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chatbotCustomAction.ChatbotCustomActionAttachments.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotcustomaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotcustomaction"
 
 &chatbotcustomaction.ChatbotCustomActionAttachments {
 	ButtonText: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chatbotCustomAction.ChatbotCustomActionAttachmentsCriteria.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotcustomaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotcustomaction"
 
 &chatbotcustomaction.ChatbotCustomActionAttachmentsCriteria {
 	Operator: *string,
@@ -1050,7 +1050,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chatbotCustomAction.ChatbotCustomActionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotcustomaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotcustomaction"
 
 &chatbotcustomaction.ChatbotCustomActionConfig {
 	Connection: interface{},
@@ -1061,7 +1061,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotcustomaction
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	ActionName: *string,
-	Definition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.chatbotCustomAction.ChatbotCustomActionDefinition,
+	Definition: github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3.chatbotCustomAction.ChatbotCustomActionDefinition,
 	AliasName: *string,
 	Attachments: interface{},
 	Tags: interface{},
@@ -1222,7 +1222,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chatbotCustomAction.ChatbotCustomActionDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotcustomaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotcustomaction"
 
 &chatbotcustomaction.ChatbotCustomActionDefinition {
 	CommandText: *string,
@@ -1254,7 +1254,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chatbotCustomAction.ChatbotCustomActionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotcustomaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotcustomaction"
 
 &chatbotcustomaction.ChatbotCustomActionTags {
 	Key: *string,
@@ -1302,7 +1302,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chatbotCustomAction.ChatbotCustomActionAttachmentsCriteriaList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotcustomaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotcustomaction"
 
 chatbotcustomaction.NewChatbotCustomActionAttachmentsCriteriaList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ChatbotCustomActionAttachmentsCriteriaList
 ```
@@ -1462,7 +1462,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chatbotCustomAction.ChatbotCustomActionAttachmentsCriteriaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotcustomaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotcustomaction"
 
 chatbotcustomaction.NewChatbotCustomActionAttachmentsCriteriaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ChatbotCustomActionAttachmentsCriteriaOutputReference
 ```
@@ -1816,7 +1816,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chatbotCustomAction.ChatbotCustomActionAttachmentsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotcustomaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotcustomaction"
 
 chatbotcustomaction.NewChatbotCustomActionAttachmentsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ChatbotCustomActionAttachmentsList
 ```
@@ -1976,7 +1976,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chatbotCustomAction.ChatbotCustomActionAttachmentsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotcustomaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotcustomaction"
 
 chatbotcustomaction.NewChatbotCustomActionAttachmentsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ChatbotCustomActionAttachmentsOutputReference
 ```
@@ -2372,7 +2372,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chatbotCustomAction.ChatbotCustomActionDefinitionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotcustomaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotcustomaction"
 
 chatbotcustomaction.NewChatbotCustomActionDefinitionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ChatbotCustomActionDefinitionOutputReference
 ```
@@ -2643,7 +2643,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chatbotCustomAction.ChatbotCustomActionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotcustomaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotcustomaction"
 
 chatbotcustomaction.NewChatbotCustomActionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ChatbotCustomActionTagsList
 ```
@@ -2803,7 +2803,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chatbotCustomAction.ChatbotCustomActionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotcustomaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotcustomaction"
 
 chatbotcustomaction.NewChatbotCustomActionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ChatbotCustomActionTagsOutputReference
 ```

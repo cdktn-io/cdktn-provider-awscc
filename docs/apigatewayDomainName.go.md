@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayDomainName.ApigatewayDomainName.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainname"
 
 apigatewaydomainname.NewApigatewayDomainName(scope Construct, id *string, config ApigatewayDomainNameConfig) ApigatewayDomainName
 ```
@@ -544,7 +544,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apigatewayDomainName.ApigatewayDomainName.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainname"
 
 apigatewaydomainname.ApigatewayDomainName_IsConstruct(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apigatewayDomainName.ApigatewayDomainName.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainname"
 
 apigatewaydomainname.ApigatewayDomainName_IsTerraformElement(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ apigatewaydomainname.ApigatewayDomainName_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apigatewayDomainName.ApigatewayDomainName.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainname"
 
 apigatewaydomainname.ApigatewayDomainName_IsTerraformResource(x interface{}) *bool
 ```
@@ -604,7 +604,7 @@ apigatewaydomainname.ApigatewayDomainName_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apigatewayDomainName.ApigatewayDomainName.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainname"
 
 apigatewaydomainname.ApigatewayDomainName_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1119,7 +1119,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayDomainName.ApigatewayDomainNameConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainname"
 
 &apigatewaydomainname.ApigatewayDomainNameConfig {
 	Connection: interface{},
@@ -1132,8 +1132,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnam
 	CertificateArn: *string,
 	DomainName: *string,
 	EndpointAccessMode: *string,
-	EndpointConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apigatewayDomainName.ApigatewayDomainNameEndpointConfiguration,
-	MutualTlsAuthentication: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apigatewayDomainName.ApigatewayDomainNameMutualTlsAuthentication,
+	EndpointConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3.apigatewayDomainName.ApigatewayDomainNameEndpointConfiguration,
+	MutualTlsAuthentication: github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3.apigatewayDomainName.ApigatewayDomainNameMutualTlsAuthentication,
 	OwnershipVerificationCertificateArn: *string,
 	RegionalCertificateArn: *string,
 	RoutingMode: *string,
@@ -1369,7 +1369,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayDomainName.ApigatewayDomainNameEndpointConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainname"
 
 &apigatewaydomainname.ApigatewayDomainNameEndpointConfiguration {
 	IpAddressType: *string,
@@ -1415,7 +1415,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayDomainName.ApigatewayDomainNameMutualTlsAuthentication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainname"
 
 &apigatewaydomainname.ApigatewayDomainNameMutualTlsAuthentication {
 	TruststoreUri: *string,
@@ -1461,7 +1461,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayDomainName.ApigatewayDomainNameTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainname"
 
 &apigatewaydomainname.ApigatewayDomainNameTags {
 	Key: *string,
@@ -1515,7 +1515,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayDomainName.ApigatewayDomainNameEndpointConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainname"
 
 apigatewaydomainname.NewApigatewayDomainNameEndpointConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApigatewayDomainNameEndpointConfigurationOutputReference
 ```
@@ -1822,7 +1822,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayDomainName.ApigatewayDomainNameMutualTlsAuthenticationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainname"
 
 apigatewaydomainname.NewApigatewayDomainNameMutualTlsAuthenticationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApigatewayDomainNameMutualTlsAuthenticationOutputReference
 ```
@@ -2129,7 +2129,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayDomainName.ApigatewayDomainNameTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainname"
 
 apigatewaydomainname.NewApigatewayDomainNameTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApigatewayDomainNameTagsList
 ```
@@ -2289,7 +2289,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayDomainName.ApigatewayDomainNameTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainname"
 
 apigatewaydomainname.NewApigatewayDomainNameTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApigatewayDomainNameTagsOutputReference
 ```

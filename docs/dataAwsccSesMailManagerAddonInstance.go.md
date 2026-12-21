@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddonInstance.DataAwsccSesMailManagerAddonInstance.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanageraddoninstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanageraddoninstance"
 
 dataawsccsesmailmanageraddoninstance.NewDataAwsccSesMailManagerAddonInstance(scope Construct, id *string, config DataAwsccSesMailManagerAddonInstanceConfig) DataAwsccSesMailManagerAddonInstance
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddonInstance.DataAwsccSesMailManagerAddonInstance.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanageraddoninstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanageraddoninstance"
 
 dataawsccsesmailmanageraddoninstance.DataAwsccSesMailManagerAddonInstance_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddonInstance.DataAwsccSesMailManagerAddonInstance.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanageraddoninstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanageraddoninstance"
 
 dataawsccsesmailmanageraddoninstance.DataAwsccSesMailManagerAddonInstance_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsesmailmanageraddoninstance.DataAwsccSesMailManagerAddonInstance_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddonInstance.DataAwsccSesMailManagerAddonInstance.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanageraddoninstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanageraddoninstance"
 
 dataawsccsesmailmanageraddoninstance.DataAwsccSesMailManagerAddonInstance_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsesmailmanageraddoninstance.DataAwsccSesMailManagerAddonInstance_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddonInstance.DataAwsccSesMailManagerAddonInstance.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanageraddoninstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanageraddoninstance"
 
 dataawsccsesmailmanageraddoninstance.DataAwsccSesMailManagerAddonInstance_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddonInstance.DataAwsccSesMailManagerAddonInstanceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanageraddoninstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanageraddoninstance"
 
 &dataawsccsesmailmanageraddoninstance.DataAwsccSesMailManagerAddonInstanceConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddonInstance.DataAwsccSesMailManagerAddonInstanceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanageraddoninstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanageraddoninstance"
 
 &dataawsccsesmailmanageraddoninstance.DataAwsccSesMailManagerAddonInstanceTags {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailman
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddonInstance.DataAwsccSesMailManagerAddonInstanceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanageraddoninstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanageraddoninstance"
 
 dataawsccsesmailmanageraddoninstance.NewDataAwsccSesMailManagerAddonInstanceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSesMailManagerAddonInstanceTagsList
 ```
@@ -962,7 +962,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddonInstance.DataAwsccSesMailManagerAddonInstanceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanageraddoninstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanageraddoninstance"
 
 dataawsccsesmailmanageraddoninstance.NewDataAwsccSesMailManagerAddonInstanceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSesMailManagerAddonInstanceTagsOutputReference
 ```

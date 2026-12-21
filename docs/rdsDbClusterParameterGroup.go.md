@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbClusterParameterGroup.RdsDbClusterParameterGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbclusterparametergroup"
 
 rdsdbclusterparametergroup.NewRdsDbClusterParameterGroup(scope Construct, id *string, config RdsDbClusterParameterGroupConfig) RdsDbClusterParameterGroup
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.rdsDbClusterParameterGroup.RdsDbClusterParameterGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbclusterparametergroup"
 
 rdsdbclusterparametergroup.RdsDbClusterParameterGroup_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.rdsDbClusterParameterGroup.RdsDbClusterParameterGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbclusterparametergroup"
 
 rdsdbclusterparametergroup.RdsDbClusterParameterGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ rdsdbclusterparametergroup.RdsDbClusterParameterGroup_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.rdsDbClusterParameterGroup.RdsDbClusterParameterGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbclusterparametergroup"
 
 rdsdbclusterparametergroup.RdsDbClusterParameterGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ rdsdbclusterparametergroup.RdsDbClusterParameterGroup_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.rdsDbClusterParameterGroup.RdsDbClusterParameterGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbclusterparametergroup"
 
 rdsdbclusterparametergroup.RdsDbClusterParameterGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -872,7 +872,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsDbClusterParameterGroup.RdsDbClusterParameterGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbclusterparametergroup"
 
 &rdsdbclusterparametergroup.RdsDbClusterParameterGroupConfig {
 	Connection: interface{},
@@ -1081,7 +1081,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsDbClusterParameterGroup.RdsDbClusterParameterGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbclusterparametergroup"
 
 &rdsdbclusterparametergroup.RdsDbClusterParameterGroupTags {
 	Key: *string,
@@ -1137,7 +1137,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbClusterParameterGroup.RdsDbClusterParameterGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbclusterparametergroup"
 
 rdsdbclusterparametergroup.NewRdsDbClusterParameterGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RdsDbClusterParameterGroupTagsList
 ```
@@ -1297,7 +1297,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbClusterParameterGroup.RdsDbClusterParameterGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbclusterparametergroup"
 
 rdsdbclusterparametergroup.NewRdsDbClusterParameterGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RdsDbClusterParameterGroupTagsOutputReference
 ```

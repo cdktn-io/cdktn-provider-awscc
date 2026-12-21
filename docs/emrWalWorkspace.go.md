@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrWalWorkspace.EmrWalWorkspace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrwalworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrwalworkspace"
 
 emrwalworkspace.NewEmrWalWorkspace(scope Construct, id *string, config EmrWalWorkspaceConfig) EmrWalWorkspace
 ```
@@ -462,7 +462,7 @@ func ResetWalWorkspaceName()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.emrWalWorkspace.EmrWalWorkspace.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrwalworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrwalworkspace"
 
 emrwalworkspace.EmrWalWorkspace_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.emrWalWorkspace.EmrWalWorkspace.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrwalworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrwalworkspace"
 
 emrwalworkspace.EmrWalWorkspace_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ emrwalworkspace.EmrWalWorkspace_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.emrWalWorkspace.EmrWalWorkspace.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrwalworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrwalworkspace"
 
 emrwalworkspace.EmrWalWorkspace_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ emrwalworkspace.EmrWalWorkspace_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.emrWalWorkspace.EmrWalWorkspace.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrwalworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrwalworkspace"
 
 emrwalworkspace.EmrWalWorkspace_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -806,7 +806,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.emrWalWorkspace.EmrWalWorkspaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrwalworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrwalworkspace"
 
 &emrwalworkspace.EmrWalWorkspaceConfig {
 	Connection: interface{},
@@ -940,7 +940,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.emrWalWorkspace.EmrWalWorkspaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrwalworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrwalworkspace"
 
 &emrwalworkspace.EmrWalWorkspaceTags {
 	Key: *string,
@@ -996,7 +996,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrWalWorkspace.EmrWalWorkspaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrwalworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrwalworkspace"
 
 emrwalworkspace.NewEmrWalWorkspaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EmrWalWorkspaceTagsList
 ```
@@ -1156,7 +1156,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrWalWorkspace.EmrWalWorkspaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/emrwalworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/emrwalworkspace"
 
 emrwalworkspace.NewEmrWalWorkspaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EmrWalWorkspaceTagsOutputReference
 ```

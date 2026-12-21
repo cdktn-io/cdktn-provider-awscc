@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsPublicKeys.DataAwsccIvsPublicKeys.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivspublickeys"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivspublickeys"
 
 dataawsccivspublickeys.NewDataAwsccIvsPublicKeys(scope Construct, id *string, config DataAwsccIvsPublicKeysConfig) DataAwsccIvsPublicKeys
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIvsPublicKeys.DataAwsccIvsPublicKeys.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivspublickeys"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivspublickeys"
 
 dataawsccivspublickeys.DataAwsccIvsPublicKeys_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIvsPublicKeys.DataAwsccIvsPublicKeys.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivspublickeys"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivspublickeys"
 
 dataawsccivspublickeys.DataAwsccIvsPublicKeys_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccivspublickeys.DataAwsccIvsPublicKeys_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIvsPublicKeys.DataAwsccIvsPublicKeys.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivspublickeys"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivspublickeys"
 
 dataawsccivspublickeys.DataAwsccIvsPublicKeys_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccivspublickeys.DataAwsccIvsPublicKeys_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIvsPublicKeys.DataAwsccIvsPublicKeys.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivspublickeys"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivspublickeys"
 
 dataawsccivspublickeys.DataAwsccIvsPublicKeys_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvsPublicKeys.DataAwsccIvsPublicKeysConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivspublickeys"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivspublickeys"
 
 &dataawsccivspublickeys.DataAwsccIvsPublicKeysConfig {
 	Connection: interface{},

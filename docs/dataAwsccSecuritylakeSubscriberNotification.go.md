@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecuritylakeSubscriberNotification.DataAwsccSecuritylakeSubscriberNotification.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecuritylakesubscribernotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/dataawsccsecuritylakesubscribernotification"
 
 dataawsccsecuritylakesubscribernotification.NewDataAwsccSecuritylakeSubscriberNotification(scope Construct, id *string, config DataAwsccSecuritylakeSubscriberNotificationConfig) DataAwsccSecuritylakeSubscriberNotification
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSecuritylakeSubscriberNotification.DataAwsccSecuritylakeSubscriberNotification.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecuritylakesubscribernotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/dataawsccsecuritylakesubscribernotification"
 
 dataawsccsecuritylakesubscribernotification.DataAwsccSecuritylakeSubscriberNotification_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSecuritylakeSubscriberNotification.DataAwsccSecuritylakeSubscriberNotification.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecuritylakesubscribernotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/dataawsccsecuritylakesubscribernotification"
 
 dataawsccsecuritylakesubscribernotification.DataAwsccSecuritylakeSubscriberNotification_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsecuritylakesubscribernotification.DataAwsccSecuritylakeSubscriberNotif
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSecuritylakeSubscriberNotification.DataAwsccSecuritylakeSubscriberNotification.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecuritylakesubscribernotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/dataawsccsecuritylakesubscribernotification"
 
 dataawsccsecuritylakesubscribernotification.DataAwsccSecuritylakeSubscriberNotification_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsecuritylakesubscribernotification.DataAwsccSecuritylakeSubscriberNotif
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSecuritylakeSubscriberNotification.DataAwsccSecuritylakeSubscriberNotification.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecuritylakesubscribernotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/dataawsccsecuritylakesubscribernotification"
 
 dataawsccsecuritylakesubscribernotification.DataAwsccSecuritylakeSubscriberNotification_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecuritylakeSubscriberNotification.DataAwsccSecuritylakeSubscriberNotificationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecuritylakesubscribernotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/dataawsccsecuritylakesubscribernotification"
 
 &dataawsccsecuritylakesubscribernotification.DataAwsccSecuritylakeSubscriberNotificationConfig {
 	Connection: interface{},
@@ -776,7 +776,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecuritylakeSubscriberNotification.DataAwsccSecuritylakeSubscriberNotificationNotificationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecuritylakesubscribernotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/dataawsccsecuritylakesubscribernotification"
 
 &dataawsccsecuritylakesubscribernotification.DataAwsccSecuritylakeSubscriberNotificationNotificationConfiguration {
 
@@ -789,7 +789,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityla
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecuritylakeSubscriberNotification.DataAwsccSecuritylakeSubscriberNotificationNotificationConfigurationHttpsNotificationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecuritylakesubscribernotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/dataawsccsecuritylakesubscribernotification"
 
 &dataawsccsecuritylakesubscribernotification.DataAwsccSecuritylakeSubscriberNotificationNotificationConfigurationHttpsNotificationConfiguration {
 
@@ -804,7 +804,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityla
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecuritylakeSubscriberNotification.DataAwsccSecuritylakeSubscriberNotificationNotificationConfigurationHttpsNotificationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecuritylakesubscribernotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/dataawsccsecuritylakesubscribernotification"
 
 dataawsccsecuritylakesubscribernotification.NewDataAwsccSecuritylakeSubscriberNotificationNotificationConfigurationHttpsNotificationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSecuritylakeSubscriberNotificationNotificationConfigurationHttpsNotificationConfigurationOutputReference
 ```
@@ -1108,7 +1108,7 @@ func InternalValue() DataAwsccSecuritylakeSubscriberNotificationNotificationConf
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecuritylakeSubscriberNotification.DataAwsccSecuritylakeSubscriberNotificationNotificationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecuritylakesubscribernotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/dataawsccsecuritylakesubscribernotification"
 
 dataawsccsecuritylakesubscribernotification.NewDataAwsccSecuritylakeSubscriberNotificationNotificationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSecuritylakeSubscriberNotificationNotificationConfigurationOutputReference
 ```

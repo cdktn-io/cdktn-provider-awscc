@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerTemplate.DataAwsccNetworksecuritymanagerTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagertemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagertemplate"
 
 dataawsccnetworksecuritymanagertemplate.NewDataAwsccNetworksecuritymanagerTemplate(scope Construct, id *string, config DataAwsccNetworksecuritymanagerTemplateConfig) DataAwsccNetworksecuritymanagerTemplate
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerTemplate.DataAwsccNetworksecuritymanagerTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagertemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagertemplate"
 
 dataawsccnetworksecuritymanagertemplate.DataAwsccNetworksecuritymanagerTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerTemplate.DataAwsccNetworksecuritymanagerTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagertemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagertemplate"
 
 dataawsccnetworksecuritymanagertemplate.DataAwsccNetworksecuritymanagerTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccnetworksecuritymanagertemplate.DataAwsccNetworksecuritymanagerTemplate_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerTemplate.DataAwsccNetworksecuritymanagerTemplate.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagertemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagertemplate"
 
 dataawsccnetworksecuritymanagertemplate.DataAwsccNetworksecuritymanagerTemplate_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccnetworksecuritymanagertemplate.DataAwsccNetworksecuritymanagerTemplate_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerTemplate.DataAwsccNetworksecuritymanagerTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagertemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagertemplate"
 
 dataawsccnetworksecuritymanagertemplate.DataAwsccNetworksecuritymanagerTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerTemplate.DataAwsccNetworksecuritymanagerTemplateAssociatedRuleListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagertemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagertemplate"
 
 &dataawsccnetworksecuritymanagertemplate.DataAwsccNetworksecuritymanagerTemplateAssociatedRuleListStruct {
 
@@ -745,7 +745,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksec
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerTemplate.DataAwsccNetworksecuritymanagerTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagertemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagertemplate"
 
 &dataawsccnetworksecuritymanagertemplate.DataAwsccNetworksecuritymanagerTemplateConfig {
 	Connection: interface{},
@@ -866,7 +866,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerTemplate.DataAwsccNetworksecuritymanagerTemplateTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagertemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagertemplate"
 
 &dataawsccnetworksecuritymanagertemplate.DataAwsccNetworksecuritymanagerTemplateTags {
 
@@ -881,7 +881,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksec
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerTemplate.DataAwsccNetworksecuritymanagerTemplateAssociatedRuleListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagertemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagertemplate"
 
 dataawsccnetworksecuritymanagertemplate.NewDataAwsccNetworksecuritymanagerTemplateAssociatedRuleListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccNetworksecuritymanagerTemplateAssociatedRuleListStructList
 ```
@@ -1030,7 +1030,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerTemplate.DataAwsccNetworksecuritymanagerTemplateAssociatedRuleListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagertemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagertemplate"
 
 dataawsccnetworksecuritymanagertemplate.NewDataAwsccNetworksecuritymanagerTemplateAssociatedRuleListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccNetworksecuritymanagerTemplateAssociatedRuleListStructOutputReference
 ```
@@ -1308,7 +1308,7 @@ func InternalValue() DataAwsccNetworksecuritymanagerTemplateAssociatedRuleListSt
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerTemplate.DataAwsccNetworksecuritymanagerTemplateTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagertemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagertemplate"
 
 dataawsccnetworksecuritymanagertemplate.NewDataAwsccNetworksecuritymanagerTemplateTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccNetworksecuritymanagerTemplateTagsList
 ```
@@ -1457,7 +1457,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworksecuritymanagerTemplate.DataAwsccNetworksecuritymanagerTemplateTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworksecuritymanagertemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networksecuritymanager/v3/dataawsccnetworksecuritymanagertemplate"
 
 dataawsccnetworksecuritymanagertemplate.NewDataAwsccNetworksecuritymanagerTemplateTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccNetworksecuritymanagerTemplateTagsOutputReference
 ```

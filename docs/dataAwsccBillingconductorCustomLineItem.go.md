@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItem.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 dataawsccbillingconductorcustomlineitem.NewDataAwsccBillingconductorCustomLineItem(scope Construct, id *string, config DataAwsccBillingconductorCustomLineItemConfig) DataAwsccBillingconductorCustomLineItem
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItem.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 dataawsccbillingconductorcustomlineitem.DataAwsccBillingconductorCustomLineItem_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItem.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 dataawsccbillingconductorcustomlineitem.DataAwsccBillingconductorCustomLineItem_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbillingconductorcustomlineitem.DataAwsccBillingconductorCustomLineItem_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItem.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 dataawsccbillingconductorcustomlineitem.DataAwsccBillingconductorCustomLineItem_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbillingconductorcustomlineitem.DataAwsccBillingconductorCustomLineItem_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItem.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 dataawsccbillingconductorcustomlineitem.DataAwsccBillingconductorCustomLineItem_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -787,7 +787,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItemBillingPeriodRange.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 &dataawsccbillingconductorcustomlineitem.DataAwsccBillingconductorCustomLineItemBillingPeriodRange {
 
@@ -800,7 +800,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingcon
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItemConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 &dataawsccbillingconductorcustomlineitem.DataAwsccBillingconductorCustomLineItemConfig {
 	Connection: interface{},
@@ -921,7 +921,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 &dataawsccbillingconductorcustomlineitem.DataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetails {
 
@@ -934,7 +934,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingcon
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsFlat.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 &dataawsccbillingconductorcustomlineitem.DataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsFlat {
 
@@ -947,7 +947,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingcon
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsLineItemFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 &dataawsccbillingconductorcustomlineitem.DataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsLineItemFilters {
 
@@ -960,7 +960,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingcon
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsPercentage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 &dataawsccbillingconductorcustomlineitem.DataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsPercentage {
 
@@ -973,7 +973,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingcon
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItemPresentationDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 &dataawsccbillingconductorcustomlineitem.DataAwsccBillingconductorCustomLineItemPresentationDetails {
 
@@ -986,7 +986,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingcon
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItemTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 &dataawsccbillingconductorcustomlineitem.DataAwsccBillingconductorCustomLineItemTags {
 
@@ -1001,7 +1001,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingcon
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItemBillingPeriodRangeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 dataawsccbillingconductorcustomlineitem.NewDataAwsccBillingconductorCustomLineItemBillingPeriodRangeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccBillingconductorCustomLineItemBillingPeriodRangeOutputReference
 ```
@@ -1272,7 +1272,7 @@ func InternalValue() DataAwsccBillingconductorCustomLineItemBillingPeriodRange
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsFlatOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 dataawsccbillingconductorcustomlineitem.NewDataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsFlatOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsFlatOutputReference
 ```
@@ -1532,7 +1532,7 @@ func InternalValue() DataAwsccBillingconductorCustomLineItemCustomLineItemCharge
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsLineItemFiltersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 dataawsccbillingconductorcustomlineitem.NewDataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsLineItemFiltersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsLineItemFiltersList
 ```
@@ -1681,7 +1681,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsLineItemFiltersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 dataawsccbillingconductorcustomlineitem.NewDataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsLineItemFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsLineItemFiltersOutputReference
 ```
@@ -1992,7 +1992,7 @@ func InternalValue() DataAwsccBillingconductorCustomLineItemCustomLineItemCharge
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 dataawsccbillingconductorcustomlineitem.NewDataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsOutputReference
 ```
@@ -2285,7 +2285,7 @@ func InternalValue() DataAwsccBillingconductorCustomLineItemCustomLineItemCharge
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsPercentageOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 dataawsccbillingconductorcustomlineitem.NewDataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsPercentageOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccBillingconductorCustomLineItemCustomLineItemChargeDetailsPercentageOutputReference
 ```
@@ -2556,7 +2556,7 @@ func InternalValue() DataAwsccBillingconductorCustomLineItemCustomLineItemCharge
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItemPresentationDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 dataawsccbillingconductorcustomlineitem.NewDataAwsccBillingconductorCustomLineItemPresentationDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccBillingconductorCustomLineItemPresentationDetailsOutputReference
 ```
@@ -2816,7 +2816,7 @@ func InternalValue() DataAwsccBillingconductorCustomLineItemPresentationDetails
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItemTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 dataawsccbillingconductorcustomlineitem.NewDataAwsccBillingconductorCustomLineItemTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccBillingconductorCustomLineItemTagsList
 ```
@@ -2965,7 +2965,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItem.DataAwsccBillingconductorCustomLineItemTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorcustomlineitem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorcustomlineitem"
 
 dataawsccbillingconductorcustomlineitem.NewDataAwsccBillingconductorCustomLineItemTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccBillingconductorCustomLineItemTagsOutputReference
 ```

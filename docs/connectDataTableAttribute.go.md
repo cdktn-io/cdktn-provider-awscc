@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectDataTableAttribute.ConnectDataTableAttribute.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectdatatableattribute"
 
 connectdatatableattribute.NewConnectDataTableAttribute(scope Construct, id *string, config ConnectDataTableAttributeConfig) ConnectDataTableAttribute
 ```
@@ -469,7 +469,7 @@ func ResetValidation()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.connectDataTableAttribute.ConnectDataTableAttribute.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectdatatableattribute"
 
 connectdatatableattribute.ConnectDataTableAttribute_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.connectDataTableAttribute.ConnectDataTableAttribute.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectdatatableattribute"
 
 connectdatatableattribute.ConnectDataTableAttribute_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ connectdatatableattribute.ConnectDataTableAttribute_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.connectDataTableAttribute.ConnectDataTableAttribute.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectdatatableattribute"
 
 connectdatatableattribute.ConnectDataTableAttribute_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ connectdatatableattribute.ConnectDataTableAttribute_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.connectDataTableAttribute.ConnectDataTableAttribute.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectdatatableattribute"
 
 connectdatatableattribute.ConnectDataTableAttribute_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -967,7 +967,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectDataTableAttribute.ConnectDataTableAttributeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectdatatableattribute"
 
 &connectdatatableattribute.ConnectDataTableAttributeConfig {
 	Connection: interface{},
@@ -983,7 +983,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectdatatableatt
 	ValueType: *string,
 	Description: *string,
 	Primary: interface{},
-	Validation: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.connectDataTableAttribute.ConnectDataTableAttributeValidation,
+	Validation: github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3.connectDataTableAttribute.ConnectDataTableAttributeValidation,
 }
 ```
 
@@ -1167,7 +1167,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectDataTableAttribute.ConnectDataTableAttributeLockVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectdatatableattribute"
 
 &connectdatatableattribute.ConnectDataTableAttributeLockVersion {
 
@@ -1180,10 +1180,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectdatatableatt
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectDataTableAttribute.ConnectDataTableAttributeValidation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectdatatableattribute"
 
 &connectdatatableattribute.ConnectDataTableAttributeValidation {
-	Enum: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.connectDataTableAttribute.ConnectDataTableAttributeValidationEnum,
+	Enum: github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3.connectDataTableAttribute.ConnectDataTableAttributeValidationEnum,
 	ExclusiveMaximum: *f64,
 	ExclusiveMinimum: *f64,
 	Maximum: *f64,
@@ -1338,7 +1338,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectDataTableAttribute.ConnectDataTableAttributeValidationEnum.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectdatatableattribute"
 
 &connectdatatableattribute.ConnectDataTableAttributeValidationEnum {
 	Strict: interface{},
@@ -1386,7 +1386,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectDataTableAttribute.ConnectDataTableAttributeLockVersionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectdatatableattribute"
 
 connectdatatableattribute.NewConnectDataTableAttributeLockVersionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConnectDataTableAttributeLockVersionOutputReference
 ```
@@ -1657,7 +1657,7 @@ func InternalValue() ConnectDataTableAttributeLockVersion
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectDataTableAttribute.ConnectDataTableAttributeValidationEnumOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectdatatableattribute"
 
 connectdatatableattribute.NewConnectDataTableAttributeValidationEnumOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConnectDataTableAttributeValidationEnumOutputReference
 ```
@@ -1964,7 +1964,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectDataTableAttribute.ConnectDataTableAttributeValidationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectdatatableattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectdatatableattribute"
 
 connectdatatableattribute.NewConnectDataTableAttributeValidationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConnectDataTableAttributeValidationOutputReference
 ```

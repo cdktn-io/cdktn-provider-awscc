@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccControltowerEnabledControl.DataAwsccControltowerEnabledControl.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccontroltowerenabledcontrol"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/dataawscccontroltowerenabledcontrol"
 
 dataawscccontroltowerenabledcontrol.NewDataAwsccControltowerEnabledControl(scope Construct, id *string, config DataAwsccControltowerEnabledControlConfig) DataAwsccControltowerEnabledControl
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccControltowerEnabledControl.DataAwsccControltowerEnabledControl.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccontroltowerenabledcontrol"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/dataawscccontroltowerenabledcontrol"
 
 dataawscccontroltowerenabledcontrol.DataAwsccControltowerEnabledControl_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccControltowerEnabledControl.DataAwsccControltowerEnabledControl.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccontroltowerenabledcontrol"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/dataawscccontroltowerenabledcontrol"
 
 dataawscccontroltowerenabledcontrol.DataAwsccControltowerEnabledControl_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccontroltowerenabledcontrol.DataAwsccControltowerEnabledControl_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccControltowerEnabledControl.DataAwsccControltowerEnabledControl.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccontroltowerenabledcontrol"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/dataawscccontroltowerenabledcontrol"
 
 dataawscccontroltowerenabledcontrol.DataAwsccControltowerEnabledControl_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccontroltowerenabledcontrol.DataAwsccControltowerEnabledControl_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccControltowerEnabledControl.DataAwsccControltowerEnabledControl.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccontroltowerenabledcontrol"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/dataawscccontroltowerenabledcontrol"
 
 dataawscccontroltowerenabledcontrol.DataAwsccControltowerEnabledControl_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -644,7 +644,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccControltowerEnabledControl.DataAwsccControltowerEnabledControlConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccontroltowerenabledcontrol"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/dataawscccontroltowerenabledcontrol"
 
 &dataawscccontroltowerenabledcontrol.DataAwsccControltowerEnabledControlConfig {
 	Connection: interface{},

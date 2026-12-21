@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesContactList.SesContactList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescontactlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescontactlist"
 
 sescontactlist.NewSesContactList(scope Construct, id *string, config SesContactListConfig) SesContactList
 ```
@@ -489,7 +489,7 @@ func ResetTopics()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sesContactList.SesContactList.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescontactlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescontactlist"
 
 sescontactlist.SesContactList_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sesContactList.SesContactList.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescontactlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescontactlist"
 
 sescontactlist.SesContactList_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ sescontactlist.SesContactList_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sesContactList.SesContactList.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescontactlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescontactlist"
 
 sescontactlist.SesContactList_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ sescontactlist.SesContactList_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sesContactList.SesContactList.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescontactlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescontactlist"
 
 sescontactlist.SesContactList_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -877,7 +877,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesContactList.SesContactListConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescontactlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescontactlist"
 
 &sescontactlist.SesContactListConfig {
 	Connection: interface{},
@@ -1043,7 +1043,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesContactList.SesContactListTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescontactlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescontactlist"
 
 &sescontactlist.SesContactListTags {
 	Key: *string,
@@ -1089,7 +1089,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesContactList.SesContactListTopics.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescontactlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescontactlist"
 
 &sescontactlist.SesContactListTopics {
 	DefaultSubscriptionStatus: *string,
@@ -1171,7 +1171,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesContactList.SesContactListTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescontactlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescontactlist"
 
 sescontactlist.NewSesContactListTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SesContactListTagsList
 ```
@@ -1331,7 +1331,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesContactList.SesContactListTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescontactlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescontactlist"
 
 sescontactlist.NewSesContactListTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SesContactListTagsOutputReference
 ```
@@ -1656,7 +1656,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesContactList.SesContactListTopicsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescontactlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescontactlist"
 
 sescontactlist.NewSesContactListTopicsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SesContactListTopicsList
 ```
@@ -1816,7 +1816,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesContactList.SesContactListTopicsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescontactlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescontactlist"
 
 sescontactlist.NewSesContactListTopicsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SesContactListTopicsOutputReference
 ```

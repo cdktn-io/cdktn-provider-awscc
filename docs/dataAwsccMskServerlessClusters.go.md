@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMskServerlessClusters.DataAwsccMskServerlessClusters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlessclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlessclusters"
 
 dataawsccmskserverlessclusters.NewDataAwsccMskServerlessClusters(scope Construct, id *string, config DataAwsccMskServerlessClustersConfig) DataAwsccMskServerlessClusters
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMskServerlessClusters.DataAwsccMskServerlessClusters.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlessclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlessclusters"
 
 dataawsccmskserverlessclusters.DataAwsccMskServerlessClusters_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMskServerlessClusters.DataAwsccMskServerlessClusters.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlessclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlessclusters"
 
 dataawsccmskserverlessclusters.DataAwsccMskServerlessClusters_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmskserverlessclusters.DataAwsccMskServerlessClusters_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMskServerlessClusters.DataAwsccMskServerlessClusters.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlessclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlessclusters"
 
 dataawsccmskserverlessclusters.DataAwsccMskServerlessClusters_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmskserverlessclusters.DataAwsccMskServerlessClusters_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMskServerlessClusters.DataAwsccMskServerlessClusters.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlessclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlessclusters"
 
 dataawsccmskserverlessclusters.DataAwsccMskServerlessClusters_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMskServerlessClusters.DataAwsccMskServerlessClustersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskserverlessclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskserverlessclusters"
 
 &dataawsccmskserverlessclusters.DataAwsccMskServerlessClustersConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverRuleAssociations.DataAwsccRoute53ResolverResolverRuleAssociations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverruleassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverruleassociations"
 
 dataawsccroute53resolverresolverruleassociations.NewDataAwsccRoute53ResolverResolverRuleAssociations(scope Construct, id *string, config DataAwsccRoute53ResolverResolverRuleAssociationsConfig) DataAwsccRoute53ResolverResolverRuleAssociations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverRuleAssociations.DataAwsccRoute53ResolverResolverRuleAssociations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverruleassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverruleassociations"
 
 dataawsccroute53resolverresolverruleassociations.DataAwsccRoute53ResolverResolverRuleAssociations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverRuleAssociations.DataAwsccRoute53ResolverResolverRuleAssociations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverruleassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverruleassociations"
 
 dataawsccroute53resolverresolverruleassociations.DataAwsccRoute53ResolverResolverRuleAssociations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53resolverresolverruleassociations.DataAwsccRoute53ResolverResolve
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverRuleAssociations.DataAwsccRoute53ResolverResolverRuleAssociations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverruleassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverruleassociations"
 
 dataawsccroute53resolverresolverruleassociations.DataAwsccRoute53ResolverResolverRuleAssociations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53resolverresolverruleassociations.DataAwsccRoute53ResolverResolve
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverRuleAssociations.DataAwsccRoute53ResolverResolverRuleAssociations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverruleassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverruleassociations"
 
 dataawsccroute53resolverresolverruleassociations.DataAwsccRoute53ResolverResolverRuleAssociations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverRuleAssociations.DataAwsccRoute53ResolverResolverRuleAssociationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverruleassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverruleassociations"
 
 &dataawsccroute53resolverresolverruleassociations.DataAwsccRoute53ResolverResolverRuleAssociationsConfig {
 	Connection: interface{},

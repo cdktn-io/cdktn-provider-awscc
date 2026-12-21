@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndex.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 dataawscckendraindex.NewDataAwsccKendraIndex(scope Construct, id *string, config DataAwsccKendraIndexConfig) DataAwsccKendraIndex
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndex.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 dataawscckendraindex.DataAwsccKendraIndex_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndex.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 dataawscckendraindex.DataAwsccKendraIndex_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscckendraindex.DataAwsccKendraIndex_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndex.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 dataawscckendraindex.DataAwsccKendraIndex_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscckendraindex.DataAwsccKendraIndex_IsTerraformDataSource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndex.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 dataawscckendraindex.DataAwsccKendraIndex_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexCapacityUnits.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 &dataawscckendraindex.DataAwsccKendraIndexCapacityUnits {
 
@@ -767,7 +767,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrainde
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 &dataawscckendraindex.DataAwsccKendraIndexConfig {
 	Connection: interface{},
@@ -888,7 +888,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexDocumentMetadataConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 &dataawscckendraindex.DataAwsccKendraIndexDocumentMetadataConfigurations {
 
@@ -901,7 +901,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrainde
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexDocumentMetadataConfigurationsRelevance.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 &dataawscckendraindex.DataAwsccKendraIndexDocumentMetadataConfigurationsRelevance {
 
@@ -914,7 +914,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrainde
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexDocumentMetadataConfigurationsRelevanceValueImportanceItems.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 &dataawscckendraindex.DataAwsccKendraIndexDocumentMetadataConfigurationsRelevanceValueImportanceItems {
 
@@ -927,7 +927,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrainde
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexDocumentMetadataConfigurationsSearch.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 &dataawscckendraindex.DataAwsccKendraIndexDocumentMetadataConfigurationsSearch {
 
@@ -940,7 +940,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrainde
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexServerSideEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 &dataawscckendraindex.DataAwsccKendraIndexServerSideEncryptionConfiguration {
 
@@ -953,7 +953,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrainde
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 &dataawscckendraindex.DataAwsccKendraIndexTags {
 
@@ -966,7 +966,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrainde
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexUserTokenConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 &dataawscckendraindex.DataAwsccKendraIndexUserTokenConfigurations {
 
@@ -979,7 +979,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrainde
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexUserTokenConfigurationsJsonTokenTypeConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 &dataawscckendraindex.DataAwsccKendraIndexUserTokenConfigurationsJsonTokenTypeConfiguration {
 
@@ -992,7 +992,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrainde
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexUserTokenConfigurationsJwtTokenTypeConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 &dataawscckendraindex.DataAwsccKendraIndexUserTokenConfigurationsJwtTokenTypeConfiguration {
 
@@ -1007,7 +1007,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrainde
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexCapacityUnitsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 dataawscckendraindex.NewDataAwsccKendraIndexCapacityUnitsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccKendraIndexCapacityUnitsOutputReference
 ```
@@ -1278,7 +1278,7 @@ func InternalValue() DataAwsccKendraIndexCapacityUnits
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexDocumentMetadataConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 dataawscckendraindex.NewDataAwsccKendraIndexDocumentMetadataConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccKendraIndexDocumentMetadataConfigurationsList
 ```
@@ -1427,7 +1427,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexDocumentMetadataConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 dataawscckendraindex.NewDataAwsccKendraIndexDocumentMetadataConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccKendraIndexDocumentMetadataConfigurationsOutputReference
 ```
@@ -1738,7 +1738,7 @@ func InternalValue() DataAwsccKendraIndexDocumentMetadataConfigurations
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexDocumentMetadataConfigurationsRelevanceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 dataawscckendraindex.NewDataAwsccKendraIndexDocumentMetadataConfigurationsRelevanceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccKendraIndexDocumentMetadataConfigurationsRelevanceOutputReference
 ```
@@ -2042,7 +2042,7 @@ func InternalValue() DataAwsccKendraIndexDocumentMetadataConfigurationsRelevance
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexDocumentMetadataConfigurationsRelevanceValueImportanceItemsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 dataawscckendraindex.NewDataAwsccKendraIndexDocumentMetadataConfigurationsRelevanceValueImportanceItemsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccKendraIndexDocumentMetadataConfigurationsRelevanceValueImportanceItemsList
 ```
@@ -2191,7 +2191,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexDocumentMetadataConfigurationsRelevanceValueImportanceItemsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 dataawscckendraindex.NewDataAwsccKendraIndexDocumentMetadataConfigurationsRelevanceValueImportanceItemsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccKendraIndexDocumentMetadataConfigurationsRelevanceValueImportanceItemsOutputReference
 ```
@@ -2480,7 +2480,7 @@ func InternalValue() DataAwsccKendraIndexDocumentMetadataConfigurationsRelevance
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexDocumentMetadataConfigurationsSearchOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 dataawscckendraindex.NewDataAwsccKendraIndexDocumentMetadataConfigurationsSearchOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccKendraIndexDocumentMetadataConfigurationsSearchOutputReference
 ```
@@ -2773,7 +2773,7 @@ func InternalValue() DataAwsccKendraIndexDocumentMetadataConfigurationsSearch
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexServerSideEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 dataawscckendraindex.NewDataAwsccKendraIndexServerSideEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccKendraIndexServerSideEncryptionConfigurationOutputReference
 ```
@@ -3033,7 +3033,7 @@ func InternalValue() DataAwsccKendraIndexServerSideEncryptionConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 dataawscckendraindex.NewDataAwsccKendraIndexTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccKendraIndexTagsList
 ```
@@ -3182,7 +3182,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 dataawscckendraindex.NewDataAwsccKendraIndexTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccKendraIndexTagsOutputReference
 ```
@@ -3471,7 +3471,7 @@ func InternalValue() DataAwsccKendraIndexTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexUserTokenConfigurationsJsonTokenTypeConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 dataawscckendraindex.NewDataAwsccKendraIndexUserTokenConfigurationsJsonTokenTypeConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccKendraIndexUserTokenConfigurationsJsonTokenTypeConfigurationOutputReference
 ```
@@ -3742,7 +3742,7 @@ func InternalValue() DataAwsccKendraIndexUserTokenConfigurationsJsonTokenTypeCon
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexUserTokenConfigurationsJwtTokenTypeConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 dataawscckendraindex.NewDataAwsccKendraIndexUserTokenConfigurationsJwtTokenTypeConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccKendraIndexUserTokenConfigurationsJwtTokenTypeConfigurationOutputReference
 ```
@@ -4068,7 +4068,7 @@ func InternalValue() DataAwsccKendraIndexUserTokenConfigurationsJwtTokenTypeConf
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexUserTokenConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 dataawscckendraindex.NewDataAwsccKendraIndexUserTokenConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccKendraIndexUserTokenConfigurationsList
 ```
@@ -4217,7 +4217,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraIndex.DataAwsccKendraIndexUserTokenConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendraindex"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendraindex"
 
 dataawscckendraindex.NewDataAwsccKendraIndexUserTokenConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccKendraIndexUserTokenConfigurationsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectPrompt.ConnectPrompt.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectprompt"
 
 connectprompt.NewConnectPrompt(scope Construct, id *string, config ConnectPromptConfig) ConnectPrompt
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.connectPrompt.ConnectPrompt.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectprompt"
 
 connectprompt.ConnectPrompt_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.connectPrompt.ConnectPrompt.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectprompt"
 
 connectprompt.ConnectPrompt_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ connectprompt.ConnectPrompt_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.connectPrompt.ConnectPrompt.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectprompt"
 
 connectprompt.ConnectPrompt_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ connectprompt.ConnectPrompt_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.connectPrompt.ConnectPrompt.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectprompt"
 
 connectprompt.ConnectPrompt_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -890,7 +890,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectPrompt.ConnectPromptConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectprompt"
 
 &connectprompt.ConnectPromptConfig {
 	Connection: interface{},
@@ -1072,7 +1072,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectPrompt.ConnectPromptTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectprompt"
 
 &connectprompt.ConnectPromptTags {
 	Key: *string,
@@ -1128,7 +1128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectPrompt.ConnectPromptTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectprompt"
 
 connectprompt.NewConnectPromptTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ConnectPromptTagsList
 ```
@@ -1288,7 +1288,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectPrompt.ConnectPromptTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectprompt"
 
 connectprompt.NewConnectPromptTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ConnectPromptTagsOutputReference
 ```

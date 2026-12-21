@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTrigger.GlueTrigger.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetrigger"
 
 gluetrigger.NewGlueTrigger(scope Construct, id *string, config GlueTriggerConfig) GlueTrigger
 ```
@@ -530,7 +530,7 @@ func ResetWorkflowName()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.glueTrigger.GlueTrigger.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetrigger"
 
 gluetrigger.GlueTrigger_IsConstruct(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.glueTrigger.GlueTrigger.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetrigger"
 
 gluetrigger.GlueTrigger_IsTerraformElement(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ gluetrigger.GlueTrigger_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.glueTrigger.GlueTrigger.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetrigger"
 
 gluetrigger.GlueTrigger_IsTerraformResource(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ gluetrigger.GlueTrigger_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.glueTrigger.GlueTrigger.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetrigger"
 
 gluetrigger.GlueTrigger_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1050,13 +1050,13 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerActions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetrigger"
 
 &gluetrigger.GlueTriggerActions {
 	Arguments: *string,
 	CrawlerName: *string,
 	JobName: *string,
-	NotificationProperty: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueTrigger.GlueTriggerActionsNotificationProperty,
+	NotificationProperty: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueTrigger.GlueTriggerActionsNotificationProperty,
 	SecurityConfiguration: *string,
 	Timeout: *f64,
 }
@@ -1168,7 +1168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerActionsNotificationProperty.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetrigger"
 
 &gluetrigger.GlueTriggerActionsNotificationProperty {
 	NotifyDelayAfter: *f64,
@@ -1202,7 +1202,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetrigger"
 
 &gluetrigger.GlueTriggerConfig {
 	Connection: interface{},
@@ -1215,9 +1215,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetrigger"
 	Actions: interface{},
 	Type: *string,
 	Description: *string,
-	EventBatchingCondition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueTrigger.GlueTriggerEventBatchingCondition,
+	EventBatchingCondition: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueTrigger.GlueTriggerEventBatchingCondition,
 	Name: *string,
-	Predicate: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueTrigger.GlueTriggerPredicate,
+	Predicate: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueTrigger.GlueTriggerPredicate,
 	Schedule: *string,
 	StartOnCreation: interface{},
 	Tags: *string,
@@ -1464,7 +1464,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerEventBatchingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetrigger"
 
 &gluetrigger.GlueTriggerEventBatchingCondition {
 	BatchSize: *f64,
@@ -1514,7 +1514,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerPredicate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetrigger"
 
 &gluetrigger.GlueTriggerPredicate {
 	Conditions: interface{},
@@ -1564,7 +1564,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerPredicateConditions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetrigger"
 
 &gluetrigger.GlueTriggerPredicateConditions {
 	CrawlerName: *string,
@@ -1664,7 +1664,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerActionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetrigger"
 
 gluetrigger.NewGlueTriggerActionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GlueTriggerActionsList
 ```
@@ -1824,7 +1824,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerActionsNotificationPropertyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetrigger"
 
 gluetrigger.NewGlueTriggerActionsNotificationPropertyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueTriggerActionsNotificationPropertyOutputReference
 ```
@@ -2102,7 +2102,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerActionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetrigger"
 
 gluetrigger.NewGlueTriggerActionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GlueTriggerActionsOutputReference
 ```
@@ -2556,7 +2556,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerEventBatchingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetrigger"
 
 gluetrigger.NewGlueTriggerEventBatchingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueTriggerEventBatchingConditionOutputReference
 ```
@@ -2863,7 +2863,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerPredicateConditionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetrigger"
 
 gluetrigger.NewGlueTriggerPredicateConditionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GlueTriggerPredicateConditionsList
 ```
@@ -3023,7 +3023,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerPredicateConditionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetrigger"
 
 gluetrigger.NewGlueTriggerPredicateConditionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GlueTriggerPredicateConditionsOutputReference
 ```
@@ -3435,7 +3435,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerPredicateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetrigger"
 
 gluetrigger.NewGlueTriggerPredicateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueTriggerPredicateOutputReference
 ```

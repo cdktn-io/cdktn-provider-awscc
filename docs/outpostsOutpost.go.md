@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/outpostsoutpost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/outposts/v3/outpostsoutpost"
 
 outpostsoutpost.NewOutpostsOutpost(scope Construct, id *string, config OutpostsOutpostConfig) OutpostsOutpost
 ```
@@ -483,7 +483,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/outpostsoutpost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/outposts/v3/outpostsoutpost"
 
 outpostsoutpost.OutpostsOutpost_IsConstruct(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/outpostsoutpost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/outposts/v3/outpostsoutpost"
 
 outpostsoutpost.OutpostsOutpost_IsTerraformElement(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ outpostsoutpost.OutpostsOutpost_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/outpostsoutpost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/outposts/v3/outpostsoutpost"
 
 outpostsoutpost.OutpostsOutpost_IsTerraformResource(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ outpostsoutpost.OutpostsOutpost_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/outpostsoutpost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/outposts/v3/outpostsoutpost"
 
 outpostsoutpost.OutpostsOutpost_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -992,7 +992,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/outpostsoutpost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/outposts/v3/outpostsoutpost"
 
 &outpostsoutpost.OutpostsOutpostConfig {
 	Connection: interface{},
@@ -1192,7 +1192,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/outpostsoutpost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/outposts/v3/outpostsoutpost"
 
 &outpostsoutpost.OutpostsOutpostTags {
 	Key: *string,
@@ -1240,7 +1240,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/outpostsoutpost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/outposts/v3/outpostsoutpost"
 
 outpostsoutpost.NewOutpostsOutpostTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) OutpostsOutpostTagsList
 ```
@@ -1400,7 +1400,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/outpostsoutpost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/outposts/v3/outpostsoutpost"
 
 outpostsoutpost.NewOutpostsOutpostTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) OutpostsOutpostTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDaxParameterGroup.DataAwsccDaxParameterGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/dataawsccdaxparametergroup"
 
 dataawsccdaxparametergroup.NewDataAwsccDaxParameterGroup(scope Construct, id *string, config DataAwsccDaxParameterGroupConfig) DataAwsccDaxParameterGroup
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDaxParameterGroup.DataAwsccDaxParameterGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/dataawsccdaxparametergroup"
 
 dataawsccdaxparametergroup.DataAwsccDaxParameterGroup_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDaxParameterGroup.DataAwsccDaxParameterGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/dataawsccdaxparametergroup"
 
 dataawsccdaxparametergroup.DataAwsccDaxParameterGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdaxparametergroup.DataAwsccDaxParameterGroup_IsTerraformElement(x inter
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDaxParameterGroup.DataAwsccDaxParameterGroup.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/dataawsccdaxparametergroup"
 
 dataawsccdaxparametergroup.DataAwsccDaxParameterGroup_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdaxparametergroup.DataAwsccDaxParameterGroup_IsTerraformDataSource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDaxParameterGroup.DataAwsccDaxParameterGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/dataawsccdaxparametergroup"
 
 dataawsccdaxparametergroup.DataAwsccDaxParameterGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDaxParameterGroup.DataAwsccDaxParameterGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/dataawsccdaxparametergroup"
 
 &dataawsccdaxparametergroup.DataAwsccDaxParameterGroupConfig {
 	Connection: interface{},

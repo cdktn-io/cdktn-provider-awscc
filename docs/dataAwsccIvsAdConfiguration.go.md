@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsAdConfiguration.DataAwsccIvsAdConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsadconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsadconfiguration"
 
 dataawsccivsadconfiguration.NewDataAwsccIvsAdConfiguration(scope Construct, id *string, config DataAwsccIvsAdConfigurationConfig) DataAwsccIvsAdConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIvsAdConfiguration.DataAwsccIvsAdConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsadconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsadconfiguration"
 
 dataawsccivsadconfiguration.DataAwsccIvsAdConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIvsAdConfiguration.DataAwsccIvsAdConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsadconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsadconfiguration"
 
 dataawsccivsadconfiguration.DataAwsccIvsAdConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccivsadconfiguration.DataAwsccIvsAdConfiguration_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIvsAdConfiguration.DataAwsccIvsAdConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsadconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsadconfiguration"
 
 dataawsccivsadconfiguration.DataAwsccIvsAdConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccivsadconfiguration.DataAwsccIvsAdConfiguration_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIvsAdConfiguration.DataAwsccIvsAdConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsadconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsadconfiguration"
 
 dataawsccivsadconfiguration.DataAwsccIvsAdConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvsAdConfiguration.DataAwsccIvsAdConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsadconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsadconfiguration"
 
 &dataawsccivsadconfiguration.DataAwsccIvsAdConfigurationConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvsAdConfiguration.DataAwsccIvsAdConfigurationMediaTailorPlaybackConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsadconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsadconfiguration"
 
 &dataawsccivsadconfiguration.DataAwsccIvsAdConfigurationMediaTailorPlaybackConfigurations {
 
@@ -811,7 +811,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsadconfi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvsAdConfiguration.DataAwsccIvsAdConfigurationPostRollConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsadconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsadconfiguration"
 
 &dataawsccivsadconfiguration.DataAwsccIvsAdConfigurationPostRollConfiguration {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsadconfi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvsAdConfiguration.DataAwsccIvsAdConfigurationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsadconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsadconfiguration"
 
 &dataawsccivsadconfiguration.DataAwsccIvsAdConfigurationTags {
 
@@ -839,7 +839,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsadconfi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsAdConfiguration.DataAwsccIvsAdConfigurationMediaTailorPlaybackConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsadconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsadconfiguration"
 
 dataawsccivsadconfiguration.NewDataAwsccIvsAdConfigurationMediaTailorPlaybackConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIvsAdConfigurationMediaTailorPlaybackConfigurationsList
 ```
@@ -988,7 +988,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsAdConfiguration.DataAwsccIvsAdConfigurationMediaTailorPlaybackConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsadconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsadconfiguration"
 
 dataawsccivsadconfiguration.NewDataAwsccIvsAdConfigurationMediaTailorPlaybackConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIvsAdConfigurationMediaTailorPlaybackConfigurationsOutputReference
 ```
@@ -1266,7 +1266,7 @@ func InternalValue() DataAwsccIvsAdConfigurationMediaTailorPlaybackConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsAdConfiguration.DataAwsccIvsAdConfigurationPostRollConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsadconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsadconfiguration"
 
 dataawsccivsadconfiguration.NewDataAwsccIvsAdConfigurationPostRollConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIvsAdConfigurationPostRollConfigurationOutputReference
 ```
@@ -1537,7 +1537,7 @@ func InternalValue() DataAwsccIvsAdConfigurationPostRollConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsAdConfiguration.DataAwsccIvsAdConfigurationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsadconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsadconfiguration"
 
 dataawsccivsadconfiguration.NewDataAwsccIvsAdConfigurationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIvsAdConfigurationTagsList
 ```
@@ -1686,7 +1686,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsAdConfiguration.DataAwsccIvsAdConfigurationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsadconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsadconfiguration"
 
 dataawsccivsadconfiguration.NewDataAwsccIvsAdConfigurationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIvsAdConfigurationTagsOutputReference
 ```

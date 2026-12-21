@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGateway.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2natgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2natgateway"
 
 ec2natgateway.NewEc2NatGateway(scope Construct, id *string, config Ec2NatGatewayConfig) Ec2NatGateway
 ```
@@ -545,7 +545,7 @@ func ResetVpcId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGateway.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2natgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2natgateway"
 
 ec2natgateway.Ec2NatGateway_IsConstruct(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGateway.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2natgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2natgateway"
 
 ec2natgateway.Ec2NatGateway_IsTerraformElement(x interface{}) *bool
 ```
@@ -591,7 +591,7 @@ ec2natgateway.Ec2NatGateway_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGateway.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2natgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2natgateway"
 
 ec2natgateway.Ec2NatGateway_IsTerraformResource(x interface{}) *bool
 ```
@@ -605,7 +605,7 @@ ec2natgateway.Ec2NatGateway_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGateway.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2natgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2natgateway"
 
 ec2natgateway.Ec2NatGateway_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1164,7 +1164,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGatewayAvailabilityZoneAddresses.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2natgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2natgateway"
 
 &ec2natgateway.Ec2NatGatewayAvailabilityZoneAddresses {
 	AllocationIds: *[]*string,
@@ -1236,7 +1236,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGatewayConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2natgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2natgateway"
 
 &ec2natgateway.Ec2NatGatewayConfig {
 	Connection: interface{},
@@ -1549,7 +1549,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGatewayTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2natgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2natgateway"
 
 &ec2natgateway.Ec2NatGatewayTags {
 	Key: *string,
@@ -1601,7 +1601,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGatewayAvailabilityZoneAddressesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2natgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2natgateway"
 
 ec2natgateway.NewEc2NatGatewayAvailabilityZoneAddressesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2NatGatewayAvailabilityZoneAddressesList
 ```
@@ -1761,7 +1761,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGatewayAvailabilityZoneAddressesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2natgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2natgateway"
 
 ec2natgateway.NewEc2NatGatewayAvailabilityZoneAddressesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2NatGatewayAvailabilityZoneAddressesOutputReference
 ```
@@ -2115,7 +2115,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGatewayTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2natgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2natgateway"
 
 ec2natgateway.NewEc2NatGatewayTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2NatGatewayTagsList
 ```
@@ -2275,7 +2275,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGatewayTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2natgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2natgateway"
 
 ec2natgateway.NewEc2NatGatewayTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2NatGatewayTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3FilesAccessPoint.S3FilesAccessPoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesaccesspoint"
 
 s3filesaccesspoint.NewS3FilesAccessPoint(scope Construct, id *string, config S3FilesAccessPointConfig) S3FilesAccessPoint
 ```
@@ -502,7 +502,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.s3FilesAccessPoint.S3FilesAccessPoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesaccesspoint"
 
 s3filesaccesspoint.S3FilesAccessPoint_IsConstruct(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.s3FilesAccessPoint.S3FilesAccessPoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesaccesspoint"
 
 s3filesaccesspoint.S3FilesAccessPoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ s3filesaccesspoint.S3FilesAccessPoint_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.s3FilesAccessPoint.S3FilesAccessPoint.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesaccesspoint"
 
 s3filesaccesspoint.S3FilesAccessPoint_IsTerraformResource(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ s3filesaccesspoint.S3FilesAccessPoint_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.s3FilesAccessPoint.S3FilesAccessPoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesaccesspoint"
 
 s3filesaccesspoint.S3FilesAccessPoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -956,7 +956,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3FilesAccessPoint.S3FilesAccessPointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesaccesspoint"
 
 &s3filesaccesspoint.S3FilesAccessPointConfig {
 	Connection: interface{},
@@ -968,8 +968,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesaccesspoint"
 	Provisioners: *[]interface{},
 	FileSystemId: *string,
 	ClientToken: *string,
-	PosixUser: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3FilesAccessPoint.S3FilesAccessPointPosixUser,
-	RootDirectory: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3FilesAccessPoint.S3FilesAccessPointRootDirectory,
+	PosixUser: github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3.s3FilesAccessPoint.S3FilesAccessPointPosixUser,
+	RootDirectory: github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3.s3FilesAccessPoint.S3FilesAccessPointRootDirectory,
 	Tags: interface{},
 }
 ```
@@ -1138,7 +1138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3FilesAccessPoint.S3FilesAccessPointPosixUser.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesaccesspoint"
 
 &s3filesaccesspoint.S3FilesAccessPointPosixUser {
 	Gid: *string,
@@ -1204,10 +1204,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3FilesAccessPoint.S3FilesAccessPointRootDirectory.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesaccesspoint"
 
 &s3filesaccesspoint.S3FilesAccessPointRootDirectory {
-	CreationPermissions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3FilesAccessPoint.S3FilesAccessPointRootDirectoryCreationPermissions,
+	CreationPermissions: github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3.s3FilesAccessPoint.S3FilesAccessPointRootDirectoryCreationPermissions,
 	Path: *string,
 }
 ```
@@ -1258,7 +1258,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3FilesAccessPoint.S3FilesAccessPointRootDirectoryCreationPermissions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesaccesspoint"
 
 &s3filesaccesspoint.S3FilesAccessPointRootDirectoryCreationPermissions {
 	OwnerGid: *string,
@@ -1324,7 +1324,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3FilesAccessPoint.S3FilesAccessPointTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesaccesspoint"
 
 &s3filesaccesspoint.S3FilesAccessPointTags {
 	Key: *string,
@@ -1372,7 +1372,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3FilesAccessPoint.S3FilesAccessPointPosixUserOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesaccesspoint"
 
 s3filesaccesspoint.NewS3FilesAccessPointPosixUserOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3FilesAccessPointPosixUserOutputReference
 ```
@@ -1708,7 +1708,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3FilesAccessPoint.S3FilesAccessPointRootDirectoryCreationPermissionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesaccesspoint"
 
 s3filesaccesspoint.NewS3FilesAccessPointRootDirectoryCreationPermissionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3FilesAccessPointRootDirectoryCreationPermissionsOutputReference
 ```
@@ -2044,7 +2044,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3FilesAccessPoint.S3FilesAccessPointRootDirectoryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesaccesspoint"
 
 s3filesaccesspoint.NewS3FilesAccessPointRootDirectoryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3FilesAccessPointRootDirectoryOutputReference
 ```
@@ -2364,7 +2364,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3FilesAccessPoint.S3FilesAccessPointTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesaccesspoint"
 
 s3filesaccesspoint.NewS3FilesAccessPointTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3FilesAccessPointTagsList
 ```
@@ -2524,7 +2524,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3FilesAccessPoint.S3FilesAccessPointTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesaccesspoint"
 
 s3filesaccesspoint.NewS3FilesAccessPointTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3FilesAccessPointTagsOutputReference
 ```

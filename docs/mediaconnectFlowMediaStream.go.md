@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectFlowMediaStream.MediaconnectFlowMediaStream.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowmediastream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowmediastream"
 
 mediaconnectflowmediastream.NewMediaconnectFlowMediaStream(scope Construct, id *string, config MediaconnectFlowMediaStreamConfig) MediaconnectFlowMediaStream
 ```
@@ -496,7 +496,7 @@ func ResetVideoFormat()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mediaconnectFlowMediaStream.MediaconnectFlowMediaStream.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowmediastream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowmediastream"
 
 mediaconnectflowmediastream.MediaconnectFlowMediaStream_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mediaconnectFlowMediaStream.MediaconnectFlowMediaStream.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowmediastream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowmediastream"
 
 mediaconnectflowmediastream.MediaconnectFlowMediaStream_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ mediaconnectflowmediastream.MediaconnectFlowMediaStream_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mediaconnectFlowMediaStream.MediaconnectFlowMediaStream.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowmediastream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowmediastream"
 
 mediaconnectflowmediastream.MediaconnectFlowMediaStream_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ mediaconnectflowmediastream.MediaconnectFlowMediaStream_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mediaconnectFlowMediaStream.MediaconnectFlowMediaStream.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowmediastream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowmediastream"
 
 mediaconnectflowmediastream.MediaconnectFlowMediaStream_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1016,10 +1016,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconnectFlowMediaStream.MediaconnectFlowMediaStreamAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowmediastream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowmediastream"
 
 &mediaconnectflowmediastream.MediaconnectFlowMediaStreamAttributes {
-	Fmtp: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediaconnectFlowMediaStream.MediaconnectFlowMediaStreamAttributesFmtp,
+	Fmtp: github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3.mediaconnectFlowMediaStream.MediaconnectFlowMediaStreamAttributesFmtp,
 	Lang: *string,
 }
 ```
@@ -1068,7 +1068,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconnectFlowMediaStream.MediaconnectFlowMediaStreamAttributesFmtp.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowmediastream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowmediastream"
 
 &mediaconnectflowmediastream.MediaconnectFlowMediaStreamAttributesFmtp {
 	ChannelOrder: *string,
@@ -1198,7 +1198,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconnectFlowMediaStream.MediaconnectFlowMediaStreamConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowmediastream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowmediastream"
 
 &mediaconnectflowmediastream.MediaconnectFlowMediaStreamConfig {
 	Connection: interface{},
@@ -1212,7 +1212,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowmed
 	MediaStreamId: *f64,
 	MediaStreamName: *string,
 	MediaStreamType: *string,
-	Attributes: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediaconnectFlowMediaStream.MediaconnectFlowMediaStreamAttributes,
+	Attributes: github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3.mediaconnectFlowMediaStream.MediaconnectFlowMediaStreamAttributes,
 	ClockRate: *f64,
 	Description: *string,
 	Tags: interface{},
@@ -1446,7 +1446,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconnectFlowMediaStream.MediaconnectFlowMediaStreamTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowmediastream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowmediastream"
 
 &mediaconnectflowmediastream.MediaconnectFlowMediaStreamTags {
 	Key: *string,
@@ -1498,7 +1498,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectFlowMediaStream.MediaconnectFlowMediaStreamAttributesFmtpOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowmediastream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowmediastream"
 
 mediaconnectflowmediastream.NewMediaconnectFlowMediaStreamAttributesFmtpOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediaconnectFlowMediaStreamAttributesFmtpOutputReference
 ```
@@ -1950,7 +1950,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectFlowMediaStream.MediaconnectFlowMediaStreamAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowmediastream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowmediastream"
 
 mediaconnectflowmediastream.NewMediaconnectFlowMediaStreamAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediaconnectFlowMediaStreamAttributesOutputReference
 ```
@@ -2270,7 +2270,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectFlowMediaStream.MediaconnectFlowMediaStreamTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowmediastream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowmediastream"
 
 mediaconnectflowmediastream.NewMediaconnectFlowMediaStreamTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MediaconnectFlowMediaStreamTagsList
 ```
@@ -2430,7 +2430,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectFlowMediaStream.MediaconnectFlowMediaStreamTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowmediastream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowmediastream"
 
 mediaconnectflowmediastream.NewMediaconnectFlowMediaStreamTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MediaconnectFlowMediaStreamTagsOutputReference
 ```

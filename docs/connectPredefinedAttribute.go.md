@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectPredefinedAttribute.ConnectPredefinedAttribute.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectpredefinedattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectpredefinedattribute"
 
 connectpredefinedattribute.NewConnectPredefinedAttribute(scope Construct, id *string, config ConnectPredefinedAttributeConfig) ConnectPredefinedAttribute
 ```
@@ -482,7 +482,7 @@ func ResetValues()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.connectPredefinedAttribute.ConnectPredefinedAttribute.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectpredefinedattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectpredefinedattribute"
 
 connectpredefinedattribute.ConnectPredefinedAttribute_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.connectPredefinedAttribute.ConnectPredefinedAttribute.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectpredefinedattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectpredefinedattribute"
 
 connectpredefinedattribute.ConnectPredefinedAttribute_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ connectpredefinedattribute.ConnectPredefinedAttribute_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.connectPredefinedAttribute.ConnectPredefinedAttribute.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectpredefinedattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectpredefinedattribute"
 
 connectpredefinedattribute.ConnectPredefinedAttribute_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ connectpredefinedattribute.ConnectPredefinedAttribute_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.connectPredefinedAttribute.ConnectPredefinedAttribute.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectpredefinedattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectpredefinedattribute"
 
 connectpredefinedattribute.ConnectPredefinedAttribute_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -914,7 +914,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectPredefinedAttribute.ConnectPredefinedAttributeAttributeConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectpredefinedattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectpredefinedattribute"
 
 &connectpredefinedattribute.ConnectPredefinedAttributeAttributeConfiguration {
 	EnableValueValidationOnAssociation: interface{},
@@ -964,7 +964,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectPredefinedAttribute.ConnectPredefinedAttributeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectpredefinedattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectpredefinedattribute"
 
 &connectpredefinedattribute.ConnectPredefinedAttributeConfig {
 	Connection: interface{},
@@ -976,9 +976,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectpredefinedat
 	Provisioners: *[]interface{},
 	InstanceArn: *string,
 	Name: *string,
-	AttributeConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.connectPredefinedAttribute.ConnectPredefinedAttributeAttributeConfiguration,
+	AttributeConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3.connectPredefinedAttribute.ConnectPredefinedAttributeAttributeConfiguration,
 	Purposes: *[]*string,
-	Values: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.connectPredefinedAttribute.ConnectPredefinedAttributeValues,
+	Values: github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3.connectPredefinedAttribute.ConnectPredefinedAttributeValues,
 }
 ```
 
@@ -1146,7 +1146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectPredefinedAttribute.ConnectPredefinedAttributeValues.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectpredefinedattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectpredefinedattribute"
 
 &connectpredefinedattribute.ConnectPredefinedAttributeValues {
 	StringList: *[]*string,
@@ -1182,7 +1182,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectPredefinedAttribute.ConnectPredefinedAttributeAttributeConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectpredefinedattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectpredefinedattribute"
 
 connectpredefinedattribute.NewConnectPredefinedAttributeAttributeConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConnectPredefinedAttributeAttributeConfigurationOutputReference
 ```
@@ -1489,7 +1489,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectPredefinedAttribute.ConnectPredefinedAttributeValuesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectpredefinedattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectpredefinedattribute"
 
 connectpredefinedattribute.NewConnectPredefinedAttributeValuesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConnectPredefinedAttributeValuesOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDmsDataMigration.DataAwsccDmsDataMigration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsdatamigration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsdatamigration"
 
 dataawsccdmsdatamigration.NewDataAwsccDmsDataMigration(scope Construct, id *string, config DataAwsccDmsDataMigrationConfig) DataAwsccDmsDataMigration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDmsDataMigration.DataAwsccDmsDataMigration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsdatamigration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsdatamigration"
 
 dataawsccdmsdatamigration.DataAwsccDmsDataMigration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDmsDataMigration.DataAwsccDmsDataMigration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsdatamigration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsdatamigration"
 
 dataawsccdmsdatamigration.DataAwsccDmsDataMigration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdmsdatamigration.DataAwsccDmsDataMigration_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDmsDataMigration.DataAwsccDmsDataMigration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsdatamigration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsdatamigration"
 
 dataawsccdmsdatamigration.DataAwsccDmsDataMigration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdmsdatamigration.DataAwsccDmsDataMigration_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDmsDataMigration.DataAwsccDmsDataMigration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsdatamigration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsdatamigration"
 
 dataawsccdmsdatamigration.DataAwsccDmsDataMigration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDmsDataMigration.DataAwsccDmsDataMigrationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsdatamigration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsdatamigration"
 
 &dataawsccdmsdatamigration.DataAwsccDmsDataMigrationConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDmsDataMigration.DataAwsccDmsDataMigrationDataMigrationSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsdatamigration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsdatamigration"
 
 &dataawsccdmsdatamigration.DataAwsccDmsDataMigrationDataMigrationSettings {
 
@@ -866,7 +866,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsdatamig
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDmsDataMigration.DataAwsccDmsDataMigrationSourceDataSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsdatamigration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsdatamigration"
 
 &dataawsccdmsdatamigration.DataAwsccDmsDataMigrationSourceDataSettings {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsdatamig
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDmsDataMigration.DataAwsccDmsDataMigrationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsdatamigration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsdatamigration"
 
 &dataawsccdmsdatamigration.DataAwsccDmsDataMigrationTags {
 
@@ -894,7 +894,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsdatamig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDmsDataMigration.DataAwsccDmsDataMigrationDataMigrationSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsdatamigration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsdatamigration"
 
 dataawsccdmsdatamigration.NewDataAwsccDmsDataMigrationDataMigrationSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccDmsDataMigrationDataMigrationSettingsOutputReference
 ```
@@ -1176,7 +1176,7 @@ func InternalValue() DataAwsccDmsDataMigrationDataMigrationSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDmsDataMigration.DataAwsccDmsDataMigrationSourceDataSettingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsdatamigration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsdatamigration"
 
 dataawsccdmsdatamigration.NewDataAwsccDmsDataMigrationSourceDataSettingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDmsDataMigrationSourceDataSettingsList
 ```
@@ -1325,7 +1325,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDmsDataMigration.DataAwsccDmsDataMigrationSourceDataSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsdatamigration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsdatamigration"
 
 dataawsccdmsdatamigration.NewDataAwsccDmsDataMigrationSourceDataSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDmsDataMigrationSourceDataSettingsOutputReference
 ```
@@ -1636,7 +1636,7 @@ func InternalValue() DataAwsccDmsDataMigrationSourceDataSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDmsDataMigration.DataAwsccDmsDataMigrationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsdatamigration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsdatamigration"
 
 dataawsccdmsdatamigration.NewDataAwsccDmsDataMigrationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDmsDataMigrationTagsList
 ```
@@ -1785,7 +1785,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDmsDataMigration.DataAwsccDmsDataMigrationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsdatamigration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsdatamigration"
 
 dataawsccdmsdatamigration.NewDataAwsccDmsDataMigrationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDmsDataMigrationTagsOutputReference
 ```

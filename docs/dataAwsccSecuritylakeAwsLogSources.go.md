@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecuritylakeAwsLogSources.DataAwsccSecuritylakeAwsLogSources.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecuritylakeawslogsources"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/dataawsccsecuritylakeawslogsources"
 
 dataawsccsecuritylakeawslogsources.NewDataAwsccSecuritylakeAwsLogSources(scope Construct, id *string, config DataAwsccSecuritylakeAwsLogSourcesConfig) DataAwsccSecuritylakeAwsLogSources
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSecuritylakeAwsLogSources.DataAwsccSecuritylakeAwsLogSources.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecuritylakeawslogsources"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/dataawsccsecuritylakeawslogsources"
 
 dataawsccsecuritylakeawslogsources.DataAwsccSecuritylakeAwsLogSources_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSecuritylakeAwsLogSources.DataAwsccSecuritylakeAwsLogSources.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecuritylakeawslogsources"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/dataawsccsecuritylakeawslogsources"
 
 dataawsccsecuritylakeawslogsources.DataAwsccSecuritylakeAwsLogSources_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsecuritylakeawslogsources.DataAwsccSecuritylakeAwsLogSources_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSecuritylakeAwsLogSources.DataAwsccSecuritylakeAwsLogSources.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecuritylakeawslogsources"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/dataawsccsecuritylakeawslogsources"
 
 dataawsccsecuritylakeawslogsources.DataAwsccSecuritylakeAwsLogSources_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsecuritylakeawslogsources.DataAwsccSecuritylakeAwsLogSources_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSecuritylakeAwsLogSources.DataAwsccSecuritylakeAwsLogSources.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecuritylakeawslogsources"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/dataawsccsecuritylakeawslogsources"
 
 dataawsccsecuritylakeawslogsources.DataAwsccSecuritylakeAwsLogSources_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecuritylakeAwsLogSources.DataAwsccSecuritylakeAwsLogSourcesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecuritylakeawslogsources"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/dataawsccsecuritylakeawslogsources"
 
 &dataawsccsecuritylakeawslogsources.DataAwsccSecuritylakeAwsLogSourcesConfig {
 	Connection: interface{},

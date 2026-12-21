@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspaceswebSessionLogger.WorkspaceswebSessionLogger.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebsessionlogger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebsessionlogger"
 
 workspaceswebsessionlogger.NewWorkspaceswebSessionLogger(scope Construct, id *string, config WorkspaceswebSessionLoggerConfig) WorkspaceswebSessionLogger
 ```
@@ -502,7 +502,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.workspaceswebSessionLogger.WorkspaceswebSessionLogger.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebsessionlogger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebsessionlogger"
 
 workspaceswebsessionlogger.WorkspaceswebSessionLogger_IsConstruct(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.workspaceswebSessionLogger.WorkspaceswebSessionLogger.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebsessionlogger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebsessionlogger"
 
 workspaceswebsessionlogger.WorkspaceswebSessionLogger_IsTerraformElement(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ workspaceswebsessionlogger.WorkspaceswebSessionLogger_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.workspaceswebSessionLogger.WorkspaceswebSessionLogger.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebsessionlogger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebsessionlogger"
 
 workspaceswebsessionlogger.WorkspaceswebSessionLogger_IsTerraformResource(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ workspaceswebsessionlogger.WorkspaceswebSessionLogger_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.workspaceswebSessionLogger.WorkspaceswebSessionLogger.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebsessionlogger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebsessionlogger"
 
 workspaceswebsessionlogger.WorkspaceswebSessionLogger_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -967,7 +967,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspaceswebSessionLogger.WorkspaceswebSessionLoggerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebsessionlogger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebsessionlogger"
 
 &workspaceswebsessionlogger.WorkspaceswebSessionLoggerConfig {
 	Connection: interface{},
@@ -977,8 +977,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebsessio
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	EventFilter: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.workspaceswebSessionLogger.WorkspaceswebSessionLoggerEventFilter,
-	LogConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.workspaceswebSessionLogger.WorkspaceswebSessionLoggerLogConfiguration,
+	EventFilter: github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3.workspaceswebSessionLogger.WorkspaceswebSessionLoggerEventFilter,
+	LogConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3.workspaceswebSessionLogger.WorkspaceswebSessionLoggerLogConfiguration,
 	AdditionalEncryptionContext: *map[string]*string,
 	CustomerManagedKey: *string,
 	DisplayName: *string,
@@ -1153,7 +1153,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspaceswebSessionLogger.WorkspaceswebSessionLoggerEventFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebsessionlogger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebsessionlogger"
 
 &workspaceswebsessionlogger.WorkspaceswebSessionLoggerEventFilter {
 	All: *string,
@@ -1199,10 +1199,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspaceswebSessionLogger.WorkspaceswebSessionLoggerLogConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebsessionlogger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebsessionlogger"
 
 &workspaceswebsessionlogger.WorkspaceswebSessionLoggerLogConfiguration {
-	S3: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.workspaceswebSessionLogger.WorkspaceswebSessionLoggerLogConfigurationS3,
+	S3: github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3.workspaceswebSessionLogger.WorkspaceswebSessionLoggerLogConfigurationS3,
 }
 ```
 
@@ -1231,7 +1231,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspaceswebSessionLogger.WorkspaceswebSessionLoggerLogConfigurationS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebsessionlogger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebsessionlogger"
 
 &workspaceswebsessionlogger.WorkspaceswebSessionLoggerLogConfigurationS3 {
 	Bucket: *string,
@@ -1319,7 +1319,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspaceswebSessionLogger.WorkspaceswebSessionLoggerTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebsessionlogger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebsessionlogger"
 
 &workspaceswebsessionlogger.WorkspaceswebSessionLoggerTags {
 	Key: *string,
@@ -1367,7 +1367,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspaceswebSessionLogger.WorkspaceswebSessionLoggerEventFilterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebsessionlogger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebsessionlogger"
 
 workspaceswebsessionlogger.NewWorkspaceswebSessionLoggerEventFilterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WorkspaceswebSessionLoggerEventFilterOutputReference
 ```
@@ -1674,7 +1674,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspaceswebSessionLogger.WorkspaceswebSessionLoggerLogConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebsessionlogger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebsessionlogger"
 
 workspaceswebsessionlogger.NewWorkspaceswebSessionLoggerLogConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WorkspaceswebSessionLoggerLogConfigurationOutputReference
 ```
@@ -1965,7 +1965,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspaceswebSessionLogger.WorkspaceswebSessionLoggerLogConfigurationS3OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebsessionlogger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebsessionlogger"
 
 workspaceswebsessionlogger.NewWorkspaceswebSessionLoggerLogConfigurationS3OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WorkspaceswebSessionLoggerLogConfigurationS3OutputReference
 ```
@@ -2359,7 +2359,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspaceswebSessionLogger.WorkspaceswebSessionLoggerTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebsessionlogger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebsessionlogger"
 
 workspaceswebsessionlogger.NewWorkspaceswebSessionLoggerTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WorkspaceswebSessionLoggerTagsList
 ```
@@ -2519,7 +2519,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspaceswebSessionLogger.WorkspaceswebSessionLoggerTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebsessionlogger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebsessionlogger"
 
 workspaceswebsessionlogger.NewWorkspaceswebSessionLoggerTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WorkspaceswebSessionLoggerTagsOutputReference
 ```

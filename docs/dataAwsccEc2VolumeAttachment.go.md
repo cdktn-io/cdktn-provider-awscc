@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2VolumeAttachment.DataAwsccEc2VolumeAttachment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2volumeattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2volumeattachment"
 
 dataawsccec2volumeattachment.NewDataAwsccEc2VolumeAttachment(scope Construct, id *string, config DataAwsccEc2VolumeAttachmentConfig) DataAwsccEc2VolumeAttachment
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2VolumeAttachment.DataAwsccEc2VolumeAttachment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2volumeattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2volumeattachment"
 
 dataawsccec2volumeattachment.DataAwsccEc2VolumeAttachment_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2VolumeAttachment.DataAwsccEc2VolumeAttachment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2volumeattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2volumeattachment"
 
 dataawsccec2volumeattachment.DataAwsccEc2VolumeAttachment_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2volumeattachment.DataAwsccEc2VolumeAttachment_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2VolumeAttachment.DataAwsccEc2VolumeAttachment.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2volumeattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2volumeattachment"
 
 dataawsccec2volumeattachment.DataAwsccEc2VolumeAttachment_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2volumeattachment.DataAwsccEc2VolumeAttachment_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2VolumeAttachment.DataAwsccEc2VolumeAttachment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2volumeattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2volumeattachment"
 
 dataawsccec2volumeattachment.DataAwsccEc2VolumeAttachment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2VolumeAttachment.DataAwsccEc2VolumeAttachmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2volumeattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2volumeattachment"
 
 &dataawsccec2volumeattachment.DataAwsccEc2VolumeAttachmentConfig {
 	Connection: interface{},

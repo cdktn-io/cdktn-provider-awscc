@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 nimblestudiostudiocomponent.NewNimblestudioStudioComponent(scope Construct, id *string, config NimblestudioStudioComponentConfig) NimblestudioStudioComponent
 ```
@@ -523,7 +523,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponent.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 nimblestudiostudiocomponent.NimblestudioStudioComponent_IsConstruct(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponent.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 nimblestudiostudiocomponent.NimblestudioStudioComponent_IsTerraformElement(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ nimblestudiostudiocomponent.NimblestudioStudioComponent_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponent.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 nimblestudiostudiocomponent.NimblestudioStudioComponent_IsTerraformResource(x interface{}) *bool
 ```
@@ -583,7 +583,7 @@ nimblestudiostudiocomponent.NimblestudioStudioComponent_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponent.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 nimblestudiostudiocomponent.NimblestudioStudioComponent_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1054,7 +1054,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 &nimblestudiostudiocomponent.NimblestudioStudioComponentConfig {
 	Connection: interface{},
@@ -1067,7 +1067,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudioc
 	Name: *string,
 	StudioId: *string,
 	Type: *string,
-	Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.nimblestudioStudioComponent.NimblestudioStudioComponentConfiguration,
+	Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3.nimblestudioStudioComponent.NimblestudioStudioComponentConfiguration,
 	Description: *string,
 	Ec2SecurityGroupIds: *[]*string,
 	InitializationScripts: interface{},
@@ -1296,13 +1296,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponentConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 &nimblestudiostudiocomponent.NimblestudioStudioComponentConfiguration {
-	ActiveDirectoryConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.nimblestudioStudioComponent.NimblestudioStudioComponentConfigurationActiveDirectoryConfiguration,
-	ComputeFarmConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.nimblestudioStudioComponent.NimblestudioStudioComponentConfigurationComputeFarmConfiguration,
-	LicenseServiceConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.nimblestudioStudioComponent.NimblestudioStudioComponentConfigurationLicenseServiceConfiguration,
-	SharedFileSystemConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.nimblestudioStudioComponent.NimblestudioStudioComponentConfigurationSharedFileSystemConfiguration,
+	ActiveDirectoryConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3.nimblestudioStudioComponent.NimblestudioStudioComponentConfigurationActiveDirectoryConfiguration,
+	ComputeFarmConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3.nimblestudioStudioComponent.NimblestudioStudioComponentConfigurationComputeFarmConfiguration,
+	LicenseServiceConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3.nimblestudioStudioComponent.NimblestudioStudioComponentConfigurationLicenseServiceConfiguration,
+	SharedFileSystemConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3.nimblestudioStudioComponent.NimblestudioStudioComponentConfigurationSharedFileSystemConfiguration,
 }
 ```
 
@@ -1370,7 +1370,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponentConfigurationActiveDirectoryConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 &nimblestudiostudiocomponent.NimblestudioStudioComponentConfigurationActiveDirectoryConfiguration {
 	ComputerAttributes: interface{},
@@ -1430,7 +1430,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponentConfigurationActiveDirectoryConfigurationComputerAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 &nimblestudiostudiocomponent.NimblestudioStudioComponentConfigurationActiveDirectoryConfigurationComputerAttributes {
 	Name: *string,
@@ -1476,7 +1476,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponentConfigurationComputeFarmConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 &nimblestudiostudiocomponent.NimblestudioStudioComponentConfigurationComputeFarmConfiguration {
 	ActiveDirectoryUser: *string,
@@ -1522,7 +1522,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponentConfigurationLicenseServiceConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 &nimblestudiostudiocomponent.NimblestudioStudioComponentConfigurationLicenseServiceConfiguration {
 	Endpoint: *string,
@@ -1554,7 +1554,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponentConfigurationSharedFileSystemConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 &nimblestudiostudiocomponent.NimblestudioStudioComponentConfigurationSharedFileSystemConfiguration {
 	Endpoint: *string,
@@ -1642,7 +1642,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponentInitializationScripts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 &nimblestudiostudiocomponent.NimblestudioStudioComponentInitializationScripts {
 	LaunchProfileProtocolVersion: *string,
@@ -1716,7 +1716,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponentScriptParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 &nimblestudiostudiocomponent.NimblestudioStudioComponentScriptParameters {
 	Key: *string,
@@ -1764,7 +1764,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponentConfigurationActiveDirectoryConfigurationComputerAttributesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 nimblestudiostudiocomponent.NewNimblestudioStudioComponentConfigurationActiveDirectoryConfigurationComputerAttributesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NimblestudioStudioComponentConfigurationActiveDirectoryConfigurationComputerAttributesList
 ```
@@ -1924,7 +1924,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponentConfigurationActiveDirectoryConfigurationComputerAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 nimblestudiostudiocomponent.NewNimblestudioStudioComponentConfigurationActiveDirectoryConfigurationComputerAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NimblestudioStudioComponentConfigurationActiveDirectoryConfigurationComputerAttributesOutputReference
 ```
@@ -2249,7 +2249,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponentConfigurationActiveDirectoryConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 nimblestudiostudiocomponent.NewNimblestudioStudioComponentConfigurationActiveDirectoryConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NimblestudioStudioComponentConfigurationActiveDirectoryConfigurationOutputReference
 ```
@@ -2598,7 +2598,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponentConfigurationComputeFarmConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 nimblestudiostudiocomponent.NewNimblestudioStudioComponentConfigurationComputeFarmConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NimblestudioStudioComponentConfigurationComputeFarmConfigurationOutputReference
 ```
@@ -2905,7 +2905,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponentConfigurationLicenseServiceConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 nimblestudiostudiocomponent.NewNimblestudioStudioComponentConfigurationLicenseServiceConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NimblestudioStudioComponentConfigurationLicenseServiceConfigurationOutputReference
 ```
@@ -3183,7 +3183,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponentConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 nimblestudiostudiocomponent.NewNimblestudioStudioComponentConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NimblestudioStudioComponentConfigurationOutputReference
 ```
@@ -3600,7 +3600,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponentConfigurationSharedFileSystemConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 nimblestudiostudiocomponent.NewNimblestudioStudioComponentConfigurationSharedFileSystemConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NimblestudioStudioComponentConfigurationSharedFileSystemConfigurationOutputReference
 ```
@@ -3994,7 +3994,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponentInitializationScriptsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 nimblestudiostudiocomponent.NewNimblestudioStudioComponentInitializationScriptsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NimblestudioStudioComponentInitializationScriptsList
 ```
@@ -4154,7 +4154,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponentInitializationScriptsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 nimblestudiostudiocomponent.NewNimblestudioStudioComponentInitializationScriptsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NimblestudioStudioComponentInitializationScriptsOutputReference
 ```
@@ -4537,7 +4537,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponentScriptParametersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 nimblestudiostudiocomponent.NewNimblestudioStudioComponentScriptParametersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NimblestudioStudioComponentScriptParametersList
 ```
@@ -4697,7 +4697,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.nimblestudioStudioComponent.NimblestudioStudioComponentScriptParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudiocomponent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudiocomponent"
 
 nimblestudiostudiocomponent.NewNimblestudioStudioComponentScriptParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NimblestudioStudioComponentScriptParametersOutputReference
 ```

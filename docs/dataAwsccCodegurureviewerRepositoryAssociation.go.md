@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodegurureviewerRepositoryAssociation.DataAwsccCodegurureviewerRepositoryAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodegurureviewerrepositoryassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codegurureviewer/v3/dataawscccodegurureviewerrepositoryassociation"
 
 dataawscccodegurureviewerrepositoryassociation.NewDataAwsccCodegurureviewerRepositoryAssociation(scope Construct, id *string, config DataAwsccCodegurureviewerRepositoryAssociationConfig) DataAwsccCodegurureviewerRepositoryAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCodegurureviewerRepositoryAssociation.DataAwsccCodegurureviewerRepositoryAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodegurureviewerrepositoryassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codegurureviewer/v3/dataawscccodegurureviewerrepositoryassociation"
 
 dataawscccodegurureviewerrepositoryassociation.DataAwsccCodegurureviewerRepositoryAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCodegurureviewerRepositoryAssociation.DataAwsccCodegurureviewerRepositoryAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodegurureviewerrepositoryassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codegurureviewer/v3/dataawscccodegurureviewerrepositoryassociation"
 
 dataawscccodegurureviewerrepositoryassociation.DataAwsccCodegurureviewerRepositoryAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccodegurureviewerrepositoryassociation.DataAwsccCodegurureviewerReposito
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCodegurureviewerRepositoryAssociation.DataAwsccCodegurureviewerRepositoryAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodegurureviewerrepositoryassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codegurureviewer/v3/dataawscccodegurureviewerrepositoryassociation"
 
 dataawscccodegurureviewerrepositoryassociation.DataAwsccCodegurureviewerRepositoryAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccodegurureviewerrepositoryassociation.DataAwsccCodegurureviewerReposito
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCodegurureviewerRepositoryAssociation.DataAwsccCodegurureviewerRepositoryAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodegurureviewerrepositoryassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codegurureviewer/v3/dataawscccodegurureviewerrepositoryassociation"
 
 dataawscccodegurureviewerrepositoryassociation.DataAwsccCodegurureviewerRepositoryAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodegurureviewerRepositoryAssociation.DataAwsccCodegurureviewerRepositoryAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodegurureviewerrepositoryassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codegurureviewer/v3/dataawscccodegurureviewerrepositoryassociation"
 
 &dataawscccodegurureviewerrepositoryassociation.DataAwsccCodegurureviewerRepositoryAssociationConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodegurureviewerRepositoryAssociation.DataAwsccCodegurureviewerRepositoryAssociationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodegurureviewerrepositoryassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codegurureviewer/v3/dataawscccodegurureviewerrepositoryassociation"
 
 &dataawscccodegurureviewerrepositoryassociation.DataAwsccCodegurureviewerRepositoryAssociationTags {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodegurure
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodegurureviewerRepositoryAssociation.DataAwsccCodegurureviewerRepositoryAssociationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodegurureviewerrepositoryassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codegurureviewer/v3/dataawscccodegurureviewerrepositoryassociation"
 
 dataawscccodegurureviewerrepositoryassociation.NewDataAwsccCodegurureviewerRepositoryAssociationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCodegurureviewerRepositoryAssociationTagsList
 ```
@@ -984,7 +984,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodegurureviewerRepositoryAssociation.DataAwsccCodegurureviewerRepositoryAssociationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodegurureviewerrepositoryassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codegurureviewer/v3/dataawscccodegurureviewerrepositoryassociation"
 
 dataawscccodegurureviewerrepositoryassociation.NewDataAwsccCodegurureviewerRepositoryAssociationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCodegurureviewerRepositoryAssociationTagsOutputReference
 ```

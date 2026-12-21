@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectSecurityKey.DataAwsccConnectSecurityKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectsecuritykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectsecuritykey"
 
 dataawsccconnectsecuritykey.NewDataAwsccConnectSecurityKey(scope Construct, id *string, config DataAwsccConnectSecurityKeyConfig) DataAwsccConnectSecurityKey
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConnectSecurityKey.DataAwsccConnectSecurityKey.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectsecuritykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectsecuritykey"
 
 dataawsccconnectsecuritykey.DataAwsccConnectSecurityKey_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConnectSecurityKey.DataAwsccConnectSecurityKey.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectsecuritykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectsecuritykey"
 
 dataawsccconnectsecuritykey.DataAwsccConnectSecurityKey_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconnectsecuritykey.DataAwsccConnectSecurityKey_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConnectSecurityKey.DataAwsccConnectSecurityKey.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectsecuritykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectsecuritykey"
 
 dataawsccconnectsecuritykey.DataAwsccConnectSecurityKey_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconnectsecuritykey.DataAwsccConnectSecurityKey_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConnectSecurityKey.DataAwsccConnectSecurityKey.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectsecuritykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectsecuritykey"
 
 dataawsccconnectsecuritykey.DataAwsccConnectSecurityKey_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectSecurityKey.DataAwsccConnectSecurityKeyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectsecuritykey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectsecuritykey"
 
 &dataawsccconnectsecuritykey.DataAwsccConnectSecurityKeyConfig {
 	Connection: interface{},

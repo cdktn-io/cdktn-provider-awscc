@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resiliencehubApp.ResiliencehubApp.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resiliencehubapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehub/v3/resiliencehubapp"
 
 resiliencehubapp.NewResiliencehubApp(scope Construct, id *string, config ResiliencehubAppConfig) ResiliencehubApp
 ```
@@ -516,7 +516,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.resiliencehubApp.ResiliencehubApp.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resiliencehubapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehub/v3/resiliencehubapp"
 
 resiliencehubapp.ResiliencehubApp_IsConstruct(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.resiliencehubApp.ResiliencehubApp.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resiliencehubapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehub/v3/resiliencehubapp"
 
 resiliencehubapp.ResiliencehubApp_IsTerraformElement(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ resiliencehubapp.ResiliencehubApp_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.resiliencehubApp.ResiliencehubApp.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resiliencehubapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehub/v3/resiliencehubapp"
 
 resiliencehubapp.ResiliencehubApp_IsTerraformResource(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ resiliencehubapp.ResiliencehubApp_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.resiliencehubApp.ResiliencehubApp.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resiliencehubapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehub/v3/resiliencehubapp"
 
 resiliencehubapp.ResiliencehubApp_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1036,7 +1036,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.resiliencehubApp.ResiliencehubAppConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resiliencehubapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehub/v3/resiliencehubapp"
 
 &resiliencehubapp.ResiliencehubAppConfig {
 	Connection: interface{},
@@ -1052,7 +1052,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resiliencehubapp"
 	AppAssessmentSchedule: *string,
 	Description: *string,
 	EventSubscriptions: interface{},
-	PermissionModel: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.resiliencehubApp.ResiliencehubAppPermissionModel,
+	PermissionModel: github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehub/v3.resiliencehubApp.ResiliencehubAppPermissionModel,
 	ResiliencyPolicyArn: *string,
 	Tags: *map[string]*string,
 }
@@ -1280,7 +1280,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.resiliencehubApp.ResiliencehubAppEventSubscriptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resiliencehubapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehub/v3/resiliencehubapp"
 
 &resiliencehubapp.ResiliencehubAppEventSubscriptions {
 	EventType: *string,
@@ -1346,7 +1346,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.resiliencehubApp.ResiliencehubAppPermissionModel.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resiliencehubapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehub/v3/resiliencehubapp"
 
 &resiliencehubapp.ResiliencehubAppPermissionModel {
 	CrossAccountRoleArns: *[]*string,
@@ -1416,11 +1416,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.resiliencehubApp.ResiliencehubAppResourceMappings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resiliencehubapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehub/v3/resiliencehubapp"
 
 &resiliencehubapp.ResiliencehubAppResourceMappings {
 	MappingType: *string,
-	PhysicalResourceId: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.resiliencehubApp.ResiliencehubAppResourceMappingsPhysicalResourceId,
+	PhysicalResourceId: github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehub/v3.resiliencehubApp.ResiliencehubAppResourceMappingsPhysicalResourceId,
 	EksSourceName: *string,
 	LogicalStackName: *string,
 	ResourceName: *string,
@@ -1518,7 +1518,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.resiliencehubApp.ResiliencehubAppResourceMappingsPhysicalResourceId.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resiliencehubapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehub/v3/resiliencehubapp"
 
 &resiliencehubapp.ResiliencehubAppResourceMappingsPhysicalResourceId {
 	Identifier: *string,
@@ -1594,7 +1594,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resiliencehubApp.ResiliencehubAppEventSubscriptionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resiliencehubapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehub/v3/resiliencehubapp"
 
 resiliencehubapp.NewResiliencehubAppEventSubscriptionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ResiliencehubAppEventSubscriptionsList
 ```
@@ -1754,7 +1754,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resiliencehubApp.ResiliencehubAppEventSubscriptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resiliencehubapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehub/v3/resiliencehubapp"
 
 resiliencehubapp.NewResiliencehubAppEventSubscriptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ResiliencehubAppEventSubscriptionsOutputReference
 ```
@@ -2108,7 +2108,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resiliencehubApp.ResiliencehubAppPermissionModelOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resiliencehubapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehub/v3/resiliencehubapp"
 
 resiliencehubapp.NewResiliencehubAppPermissionModelOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ResiliencehubAppPermissionModelOutputReference
 ```
@@ -2444,7 +2444,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resiliencehubApp.ResiliencehubAppResourceMappingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resiliencehubapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehub/v3/resiliencehubapp"
 
 resiliencehubapp.NewResiliencehubAppResourceMappingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ResiliencehubAppResourceMappingsList
 ```
@@ -2604,7 +2604,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resiliencehubApp.ResiliencehubAppResourceMappingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resiliencehubapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehub/v3/resiliencehubapp"
 
 resiliencehubapp.NewResiliencehubAppResourceMappingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ResiliencehubAppResourceMappingsOutputReference
 ```
@@ -3044,7 +3044,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resiliencehubApp.ResiliencehubAppResourceMappingsPhysicalResourceIdOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resiliencehubapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehub/v3/resiliencehubapp"
 
 resiliencehubapp.NewResiliencehubAppResourceMappingsPhysicalResourceIdOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ResiliencehubAppResourceMappingsPhysicalResourceIdOutputReference
 ```

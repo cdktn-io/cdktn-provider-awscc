@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcrPublicRepositories.DataAwsccEcrPublicRepositories.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpublicrepositories"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpublicrepositories"
 
 dataawsccecrpublicrepositories.NewDataAwsccEcrPublicRepositories(scope Construct, id *string, config DataAwsccEcrPublicRepositoriesConfig) DataAwsccEcrPublicRepositories
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEcrPublicRepositories.DataAwsccEcrPublicRepositories.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpublicrepositories"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpublicrepositories"
 
 dataawsccecrpublicrepositories.DataAwsccEcrPublicRepositories_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEcrPublicRepositories.DataAwsccEcrPublicRepositories.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpublicrepositories"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpublicrepositories"
 
 dataawsccecrpublicrepositories.DataAwsccEcrPublicRepositories_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccecrpublicrepositories.DataAwsccEcrPublicRepositories_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEcrPublicRepositories.DataAwsccEcrPublicRepositories.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpublicrepositories"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpublicrepositories"
 
 dataawsccecrpublicrepositories.DataAwsccEcrPublicRepositories_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccecrpublicrepositories.DataAwsccEcrPublicRepositories_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEcrPublicRepositories.DataAwsccEcrPublicRepositories.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpublicrepositories"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpublicrepositories"
 
 dataawsccecrpublicrepositories.DataAwsccEcrPublicRepositories_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcrPublicRepositories.DataAwsccEcrPublicRepositoriesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpublicrepositories"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpublicrepositories"
 
 &dataawsccecrpublicrepositories.DataAwsccEcrPublicRepositoriesConfig {
 	Connection: interface{},

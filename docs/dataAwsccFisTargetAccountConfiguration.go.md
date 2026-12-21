@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFisTargetAccountConfiguration.DataAwsccFisTargetAccountConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfistargetaccountconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fis/v3/dataawsccfistargetaccountconfiguration"
 
 dataawsccfistargetaccountconfiguration.NewDataAwsccFisTargetAccountConfiguration(scope Construct, id *string, config DataAwsccFisTargetAccountConfigurationConfig) DataAwsccFisTargetAccountConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccFisTargetAccountConfiguration.DataAwsccFisTargetAccountConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfistargetaccountconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fis/v3/dataawsccfistargetaccountconfiguration"
 
 dataawsccfistargetaccountconfiguration.DataAwsccFisTargetAccountConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccFisTargetAccountConfiguration.DataAwsccFisTargetAccountConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfistargetaccountconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fis/v3/dataawsccfistargetaccountconfiguration"
 
 dataawsccfistargetaccountconfiguration.DataAwsccFisTargetAccountConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccfistargetaccountconfiguration.DataAwsccFisTargetAccountConfiguration_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccFisTargetAccountConfiguration.DataAwsccFisTargetAccountConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfistargetaccountconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fis/v3/dataawsccfistargetaccountconfiguration"
 
 dataawsccfistargetaccountconfiguration.DataAwsccFisTargetAccountConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccfistargetaccountconfiguration.DataAwsccFisTargetAccountConfiguration_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccFisTargetAccountConfiguration.DataAwsccFisTargetAccountConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfistargetaccountconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fis/v3/dataawsccfistargetaccountconfiguration"
 
 dataawsccfistargetaccountconfiguration.DataAwsccFisTargetAccountConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccFisTargetAccountConfiguration.DataAwsccFisTargetAccountConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfistargetaccountconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fis/v3/dataawsccfistargetaccountconfiguration"
 
 &dataawsccfistargetaccountconfiguration.DataAwsccFisTargetAccountConfigurationConfig {
 	Connection: interface{},

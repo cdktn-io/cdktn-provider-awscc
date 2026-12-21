@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightDlpSetting.QuicksightDlpSetting.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightdlpsetting"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightdlpsetting"
 
 quicksightdlpsetting.NewQuicksightDlpSetting(scope Construct, id *string, config QuicksightDlpSettingConfig) QuicksightDlpSetting
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.quicksightDlpSetting.QuicksightDlpSetting.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightdlpsetting"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightdlpsetting"
 
 quicksightdlpsetting.QuicksightDlpSetting_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.quicksightDlpSetting.QuicksightDlpSetting.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightdlpsetting"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightdlpsetting"
 
 quicksightdlpsetting.QuicksightDlpSetting_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ quicksightdlpsetting.QuicksightDlpSetting_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.quicksightDlpSetting.QuicksightDlpSetting.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightdlpsetting"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightdlpsetting"
 
 quicksightdlpsetting.QuicksightDlpSetting_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ quicksightdlpsetting.QuicksightDlpSetting_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.quicksightDlpSetting.QuicksightDlpSetting.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightdlpsetting"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightdlpsetting"
 
 quicksightdlpsetting.QuicksightDlpSetting_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1002,7 +1002,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightDlpSetting.QuicksightDlpSettingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightdlpsetting"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightdlpsetting"
 
 &quicksightdlpsetting.QuicksightDlpSettingConfig {
 	Connection: interface{},
@@ -1014,7 +1014,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightdlpsettin
 	Provisioners: *[]interface{},
 	DlpSettingId: *string,
 	Name: *string,
-	ProviderConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightDlpSetting.QuicksightDlpSettingProviderConfig,
+	ProviderConfig: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightDlpSetting.QuicksightDlpSettingProviderConfig,
 	ProviderOutageAction: *string,
 	ProviderType: *string,
 	AwsAccountId: *string,
@@ -1216,10 +1216,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightDlpSetting.QuicksightDlpSettingProviderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightdlpsetting"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightdlpsetting"
 
 &quicksightdlpsetting.QuicksightDlpSettingProviderConfig {
-	MicrosoftPurview: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightDlpSetting.QuicksightDlpSettingProviderConfigMicrosoftPurview,
+	MicrosoftPurview: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightDlpSetting.QuicksightDlpSettingProviderConfigMicrosoftPurview,
 }
 ```
 
@@ -1248,10 +1248,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightDlpSetting.QuicksightDlpSettingProviderConfigMicrosoftPurview.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightdlpsetting"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightdlpsetting"
 
 &quicksightdlpsetting.QuicksightDlpSettingProviderConfigMicrosoftPurview {
-	Credentials: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightDlpSetting.QuicksightDlpSettingProviderConfigMicrosoftPurviewCredentials,
+	Credentials: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightDlpSetting.QuicksightDlpSettingProviderConfigMicrosoftPurviewCredentials,
 	LabelActionMappings: interface{},
 	UnmappedAction: *string,
 }
@@ -1308,7 +1308,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightDlpSetting.QuicksightDlpSettingProviderConfigMicrosoftPurviewCredentials.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightdlpsetting"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightdlpsetting"
 
 &quicksightdlpsetting.QuicksightDlpSettingProviderConfigMicrosoftPurviewCredentials {
 	SecretArn: *string,
@@ -1340,7 +1340,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightDlpSetting.QuicksightDlpSettingProviderConfigMicrosoftPurviewLabelActionMappings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightdlpsetting"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightdlpsetting"
 
 &quicksightdlpsetting.QuicksightDlpSettingProviderConfigMicrosoftPurviewLabelActionMappings {
 	Action: *string,
@@ -1400,7 +1400,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightDlpSetting.QuicksightDlpSettingTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightdlpsetting"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightdlpsetting"
 
 &quicksightdlpsetting.QuicksightDlpSettingTags {
 	Key: *string,
@@ -1452,7 +1452,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightDlpSetting.QuicksightDlpSettingProviderConfigMicrosoftPurviewCredentialsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightdlpsetting"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightdlpsetting"
 
 quicksightdlpsetting.NewQuicksightDlpSettingProviderConfigMicrosoftPurviewCredentialsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightDlpSettingProviderConfigMicrosoftPurviewCredentialsOutputReference
 ```
@@ -1730,7 +1730,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightDlpSetting.QuicksightDlpSettingProviderConfigMicrosoftPurviewLabelActionMappingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightdlpsetting"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightdlpsetting"
 
 quicksightdlpsetting.NewQuicksightDlpSettingProviderConfigMicrosoftPurviewLabelActionMappingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightDlpSettingProviderConfigMicrosoftPurviewLabelActionMappingsList
 ```
@@ -1890,7 +1890,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightDlpSetting.QuicksightDlpSettingProviderConfigMicrosoftPurviewLabelActionMappingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightdlpsetting"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightdlpsetting"
 
 quicksightdlpsetting.NewQuicksightDlpSettingProviderConfigMicrosoftPurviewLabelActionMappingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightDlpSettingProviderConfigMicrosoftPurviewLabelActionMappingsOutputReference
 ```
@@ -2244,7 +2244,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightDlpSetting.QuicksightDlpSettingProviderConfigMicrosoftPurviewOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightdlpsetting"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightdlpsetting"
 
 quicksightdlpsetting.NewQuicksightDlpSettingProviderConfigMicrosoftPurviewOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightDlpSettingProviderConfigMicrosoftPurviewOutputReference
 ```
@@ -2606,7 +2606,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightDlpSetting.QuicksightDlpSettingProviderConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightdlpsetting"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightdlpsetting"
 
 quicksightdlpsetting.NewQuicksightDlpSettingProviderConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightDlpSettingProviderConfigOutputReference
 ```
@@ -2897,7 +2897,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightDlpSetting.QuicksightDlpSettingTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightdlpsetting"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightdlpsetting"
 
 quicksightdlpsetting.NewQuicksightDlpSettingTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightDlpSettingTagsList
 ```
@@ -3057,7 +3057,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightDlpSetting.QuicksightDlpSettingTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightdlpsetting"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightdlpsetting"
 
 quicksightdlpsetting.NewQuicksightDlpSettingTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightDlpSettingTagsOutputReference
 ```

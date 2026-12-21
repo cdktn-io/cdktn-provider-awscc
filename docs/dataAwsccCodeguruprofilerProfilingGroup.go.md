@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodeguruprofilerProfilingGroup.DataAwsccCodeguruprofilerProfilingGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeguruprofilerprofilinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeguruprofiler/v3/dataawscccodeguruprofilerprofilinggroup"
 
 dataawscccodeguruprofilerprofilinggroup.NewDataAwsccCodeguruprofilerProfilingGroup(scope Construct, id *string, config DataAwsccCodeguruprofilerProfilingGroupConfig) DataAwsccCodeguruprofilerProfilingGroup
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCodeguruprofilerProfilingGroup.DataAwsccCodeguruprofilerProfilingGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeguruprofilerprofilinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeguruprofiler/v3/dataawscccodeguruprofilerprofilinggroup"
 
 dataawscccodeguruprofilerprofilinggroup.DataAwsccCodeguruprofilerProfilingGroup_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCodeguruprofilerProfilingGroup.DataAwsccCodeguruprofilerProfilingGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeguruprofilerprofilinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeguruprofiler/v3/dataawscccodeguruprofilerprofilinggroup"
 
 dataawscccodeguruprofilerprofilinggroup.DataAwsccCodeguruprofilerProfilingGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccodeguruprofilerprofilinggroup.DataAwsccCodeguruprofilerProfilingGroup_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCodeguruprofilerProfilingGroup.DataAwsccCodeguruprofilerProfilingGroup.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeguruprofilerprofilinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeguruprofiler/v3/dataawscccodeguruprofilerprofilinggroup"
 
 dataawscccodeguruprofilerprofilinggroup.DataAwsccCodeguruprofilerProfilingGroup_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccodeguruprofilerprofilinggroup.DataAwsccCodeguruprofilerProfilingGroup_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCodeguruprofilerProfilingGroup.DataAwsccCodeguruprofilerProfilingGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeguruprofilerprofilinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeguruprofiler/v3/dataawscccodeguruprofilerprofilinggroup"
 
 dataawscccodeguruprofilerprofilinggroup.DataAwsccCodeguruprofilerProfilingGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodeguruprofilerProfilingGroup.DataAwsccCodeguruprofilerProfilingGroupAgentPermissions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeguruprofilerprofilinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeguruprofiler/v3/dataawscccodeguruprofilerprofilinggroup"
 
 &dataawscccodeguruprofilerprofilinggroup.DataAwsccCodeguruprofilerProfilingGroupAgentPermissions {
 
@@ -701,7 +701,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodegurupr
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodeguruprofilerProfilingGroup.DataAwsccCodeguruprofilerProfilingGroupAnomalyDetectionNotificationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeguruprofilerprofilinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeguruprofiler/v3/dataawscccodeguruprofilerprofilinggroup"
 
 &dataawscccodeguruprofilerprofilinggroup.DataAwsccCodeguruprofilerProfilingGroupAnomalyDetectionNotificationConfiguration {
 
@@ -714,7 +714,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodegurupr
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodeguruprofilerProfilingGroup.DataAwsccCodeguruprofilerProfilingGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeguruprofilerprofilinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeguruprofiler/v3/dataawscccodeguruprofilerprofilinggroup"
 
 &dataawscccodeguruprofilerprofilinggroup.DataAwsccCodeguruprofilerProfilingGroupConfig {
 	Connection: interface{},
@@ -835,7 +835,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodeguruprofilerProfilingGroup.DataAwsccCodeguruprofilerProfilingGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeguruprofilerprofilinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeguruprofiler/v3/dataawscccodeguruprofilerprofilinggroup"
 
 &dataawscccodeguruprofilerprofilinggroup.DataAwsccCodeguruprofilerProfilingGroupTags {
 
@@ -850,7 +850,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodegurupr
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodeguruprofilerProfilingGroup.DataAwsccCodeguruprofilerProfilingGroupAgentPermissionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeguruprofilerprofilinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeguruprofiler/v3/dataawscccodeguruprofilerprofilinggroup"
 
 dataawscccodeguruprofilerprofilinggroup.NewDataAwsccCodeguruprofilerProfilingGroupAgentPermissionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCodeguruprofilerProfilingGroupAgentPermissionsOutputReference
 ```
@@ -1110,7 +1110,7 @@ func InternalValue() DataAwsccCodeguruprofilerProfilingGroupAgentPermissions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodeguruprofilerProfilingGroup.DataAwsccCodeguruprofilerProfilingGroupAnomalyDetectionNotificationConfigurationList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeguruprofilerprofilinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeguruprofiler/v3/dataawscccodeguruprofilerprofilinggroup"
 
 dataawscccodeguruprofilerprofilinggroup.NewDataAwsccCodeguruprofilerProfilingGroupAnomalyDetectionNotificationConfigurationList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCodeguruprofilerProfilingGroupAnomalyDetectionNotificationConfigurationList
 ```
@@ -1259,7 +1259,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodeguruprofilerProfilingGroup.DataAwsccCodeguruprofilerProfilingGroupAnomalyDetectionNotificationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeguruprofilerprofilinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeguruprofiler/v3/dataawscccodeguruprofilerprofilinggroup"
 
 dataawscccodeguruprofilerprofilinggroup.NewDataAwsccCodeguruprofilerProfilingGroupAnomalyDetectionNotificationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCodeguruprofilerProfilingGroupAnomalyDetectionNotificationConfigurationOutputReference
 ```
@@ -1548,7 +1548,7 @@ func InternalValue() DataAwsccCodeguruprofilerProfilingGroupAnomalyDetectionNoti
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodeguruprofilerProfilingGroup.DataAwsccCodeguruprofilerProfilingGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeguruprofilerprofilinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeguruprofiler/v3/dataawscccodeguruprofilerprofilinggroup"
 
 dataawscccodeguruprofilerprofilinggroup.NewDataAwsccCodeguruprofilerProfilingGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCodeguruprofilerProfilingGroupTagsList
 ```
@@ -1697,7 +1697,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodeguruprofilerProfilingGroup.DataAwsccCodeguruprofilerProfilingGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeguruprofilerprofilinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeguruprofiler/v3/dataawscccodeguruprofilerprofilinggroup"
 
 dataawscccodeguruprofilerprofilinggroup.NewDataAwsccCodeguruprofilerProfilingGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCodeguruprofilerProfilingGroupTagsOutputReference
 ```

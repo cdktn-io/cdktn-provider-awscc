@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesDedicatedIpPools.DataAwsccSesDedicatedIpPools.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesdedicatedippools"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesdedicatedippools"
 
 dataawsccsesdedicatedippools.NewDataAwsccSesDedicatedIpPools(scope Construct, id *string, config DataAwsccSesDedicatedIpPoolsConfig) DataAwsccSesDedicatedIpPools
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSesDedicatedIpPools.DataAwsccSesDedicatedIpPools.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesdedicatedippools"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesdedicatedippools"
 
 dataawsccsesdedicatedippools.DataAwsccSesDedicatedIpPools_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSesDedicatedIpPools.DataAwsccSesDedicatedIpPools.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesdedicatedippools"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesdedicatedippools"
 
 dataawsccsesdedicatedippools.DataAwsccSesDedicatedIpPools_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsesdedicatedippools.DataAwsccSesDedicatedIpPools_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSesDedicatedIpPools.DataAwsccSesDedicatedIpPools.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesdedicatedippools"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesdedicatedippools"
 
 dataawsccsesdedicatedippools.DataAwsccSesDedicatedIpPools_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsesdedicatedippools.DataAwsccSesDedicatedIpPools_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSesDedicatedIpPools.DataAwsccSesDedicatedIpPools.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesdedicatedippools"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesdedicatedippools"
 
 dataawsccsesdedicatedippools.DataAwsccSesDedicatedIpPools_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesDedicatedIpPools.DataAwsccSesDedicatedIpPoolsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesdedicatedippools"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesdedicatedippools"
 
 &dataawsccsesdedicatedippools.DataAwsccSesDedicatedIpPoolsConfig {
 	Connection: interface{},

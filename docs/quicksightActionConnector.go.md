@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.NewQuicksightActionConnector(scope Construct, id *string, config QuicksightActionConnectorConfig) QuicksightActionConnector
 ```
@@ -502,7 +502,7 @@ func ResetVpcConnectionArn()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnector.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.QuicksightActionConnector_IsConstruct(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnector.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.QuicksightActionConnector_IsTerraformElement(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ quicksightactionconnector.QuicksightActionConnector_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnector.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.QuicksightActionConnector_IsTerraformResource(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ quicksightactionconnector.QuicksightActionConnector_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnector.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.QuicksightActionConnector_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1055,10 +1055,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 &quicksightactionconnector.QuicksightActionConnectorAuthenticationConfig {
-	AuthenticationMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadata,
+	AuthenticationMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadata,
 	AuthenticationType: *string,
 }
 ```
@@ -1101,15 +1101,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 &quicksightactionconnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadata {
-	ApiKeyConnectionMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataApiKeyConnectionMetadata,
-	AuthorizationCodeGrantMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadata,
-	BasicAuthConnectionMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataBasicAuthConnectionMetadata,
-	ClientCredentialsGrantMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadata,
-	IamConnectionMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataIamConnectionMetadata,
-	NoneConnectionMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataNoneConnectionMetadata,
+	ApiKeyConnectionMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataApiKeyConnectionMetadata,
+	AuthorizationCodeGrantMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadata,
+	BasicAuthConnectionMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataBasicAuthConnectionMetadata,
+	ClientCredentialsGrantMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadata,
+	IamConnectionMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataIamConnectionMetadata,
+	NoneConnectionMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataNoneConnectionMetadata,
 }
 ```
 
@@ -1203,7 +1203,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataApiKeyConnectionMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 &quicksightactionconnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataApiKeyConnectionMetadata {
 	ApiKey: *string,
@@ -1263,10 +1263,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 &quicksightactionconnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadata {
-	AuthorizationCodeGrantCredentialsDetails: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadataAuthorizationCodeGrantCredentialsDetails,
+	AuthorizationCodeGrantCredentialsDetails: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadataAuthorizationCodeGrantCredentialsDetails,
 	AuthorizationCodeGrantCredentialsSource: *string,
 	BaseEndpoint: *string,
 	RedirectUrl: *string,
@@ -1337,10 +1337,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadataAuthorizationCodeGrantCredentialsDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 &quicksightactionconnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadataAuthorizationCodeGrantCredentialsDetails {
-	AuthorizationCodeGrantDetails: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadataAuthorizationCodeGrantCredentialsDetailsAuthorizationCodeGrantDetails,
+	AuthorizationCodeGrantDetails: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadataAuthorizationCodeGrantCredentialsDetailsAuthorizationCodeGrantDetails,
 }
 ```
 
@@ -1369,7 +1369,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadataAuthorizationCodeGrantCredentialsDetailsAuthorizationCodeGrantDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 &quicksightactionconnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadataAuthorizationCodeGrantCredentialsDetailsAuthorizationCodeGrantDetails {
 	AuthorizationEndpoint: *string,
@@ -1443,7 +1443,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataBasicAuthConnectionMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 &quicksightactionconnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataBasicAuthConnectionMetadata {
 	BaseEndpoint: *string,
@@ -1503,11 +1503,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 &quicksightactionconnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadata {
 	BaseEndpoint: *string,
-	ClientCredentialsDetails: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadataClientCredentialsDetails,
+	ClientCredentialsDetails: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadataClientCredentialsDetails,
 	ClientCredentialsSource: *string,
 }
 ```
@@ -1563,10 +1563,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadataClientCredentialsDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 &quicksightactionconnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadataClientCredentialsDetails {
-	ClientCredentialsGrantDetails: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadataClientCredentialsDetailsClientCredentialsGrantDetails,
+	ClientCredentialsGrantDetails: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadataClientCredentialsDetailsClientCredentialsGrantDetails,
 }
 ```
 
@@ -1595,7 +1595,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadataClientCredentialsDetailsClientCredentialsGrantDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 &quicksightactionconnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadataClientCredentialsDetailsClientCredentialsGrantDetails {
 	ClientId: *string,
@@ -1655,7 +1655,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataIamConnectionMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 &quicksightactionconnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataIamConnectionMetadata {
 	RoleArn: *string,
@@ -1687,7 +1687,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataNoneConnectionMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 &quicksightactionconnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataNoneConnectionMetadata {
 	BaseEndpoint: *string,
@@ -1719,7 +1719,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 &quicksightactionconnector.QuicksightActionConnectorConfig {
 	Connection: interface{},
@@ -1730,7 +1730,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactioncon
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	ActionConnectorId: *string,
-	AuthenticationConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfig,
+	AuthenticationConfig: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfig,
 	AwsAccountId: *string,
 	Name: *string,
 	Type: *string,
@@ -1947,7 +1947,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorPermissions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 &quicksightactionconnector.QuicksightActionConnectorPermissions {
 	Actions: *[]*string,
@@ -2013,7 +2013,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 &quicksightactionconnector.QuicksightActionConnectorTags {
 	Key: *string,
@@ -2065,7 +2065,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataApiKeyConnectionMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.NewQuicksightActionConnectorAuthenticationConfigAuthenticationMetadataApiKeyConnectionMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataApiKeyConnectionMetadataOutputReference
 ```
@@ -2401,7 +2401,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadataAuthorizationCodeGrantCredentialsDetailsAuthorizationCodeGrantDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.NewQuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadataAuthorizationCodeGrantCredentialsDetailsAuthorizationCodeGrantDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadataAuthorizationCodeGrantCredentialsDetailsAuthorizationCodeGrantDetailsOutputReference
 ```
@@ -2766,7 +2766,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadataAuthorizationCodeGrantCredentialsDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.NewQuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadataAuthorizationCodeGrantCredentialsDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadataAuthorizationCodeGrantCredentialsDetailsOutputReference
 ```
@@ -3057,7 +3057,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.NewQuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataAuthorizationCodeGrantMetadataOutputReference
 ```
@@ -3435,7 +3435,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataBasicAuthConnectionMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.NewQuicksightActionConnectorAuthenticationConfigAuthenticationMetadataBasicAuthConnectionMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataBasicAuthConnectionMetadataOutputReference
 ```
@@ -3771,7 +3771,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadataClientCredentialsDetailsClientCredentialsGrantDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.NewQuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadataClientCredentialsDetailsClientCredentialsGrantDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadataClientCredentialsDetailsClientCredentialsGrantDetailsOutputReference
 ```
@@ -4107,7 +4107,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadataClientCredentialsDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.NewQuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadataClientCredentialsDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadataClientCredentialsDetailsOutputReference
 ```
@@ -4398,7 +4398,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.NewQuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataClientCredentialsGrantMetadataOutputReference
 ```
@@ -4747,7 +4747,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataIamConnectionMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.NewQuicksightActionConnectorAuthenticationConfigAuthenticationMetadataIamConnectionMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataIamConnectionMetadataOutputReference
 ```
@@ -5025,7 +5025,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataNoneConnectionMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.NewQuicksightActionConnectorAuthenticationConfigAuthenticationMetadataNoneConnectionMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataNoneConnectionMetadataOutputReference
 ```
@@ -5303,7 +5303,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.NewQuicksightActionConnectorAuthenticationConfigAuthenticationMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightActionConnectorAuthenticationConfigAuthenticationMetadataOutputReference
 ```
@@ -5804,7 +5804,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorAuthenticationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.NewQuicksightActionConnectorAuthenticationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightActionConnectorAuthenticationConfigOutputReference
 ```
@@ -6110,7 +6110,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorPermissionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.NewQuicksightActionConnectorPermissionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightActionConnectorPermissionsList
 ```
@@ -6270,7 +6270,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorPermissionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.NewQuicksightActionConnectorPermissionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightActionConnectorPermissionsOutputReference
 ```
@@ -6595,7 +6595,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.NewQuicksightActionConnectorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightActionConnectorTagsList
 ```
@@ -6755,7 +6755,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightActionConnector.QuicksightActionConnectorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightactionconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightactionconnector"
 
 quicksightactionconnector.NewQuicksightActionConnectorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightActionConnectorTagsOutputReference
 ```

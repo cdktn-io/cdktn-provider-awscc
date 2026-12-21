@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneOwner.DatazoneOwner.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneowner"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneowner"
 
 datazoneowner.NewDatazoneOwner(scope Construct, id *string, config DatazoneOwnerConfig) DatazoneOwner
 ```
@@ -448,7 +448,7 @@ func PutOwner(value DatazoneOwnerOwner)
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.datazoneOwner.DatazoneOwner.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneowner"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneowner"
 
 datazoneowner.DatazoneOwner_IsConstruct(x interface{}) *bool
 ```
@@ -480,7 +480,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.datazoneOwner.DatazoneOwner.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneowner"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneowner"
 
 datazoneowner.DatazoneOwner_IsTerraformElement(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ datazoneowner.DatazoneOwner_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.datazoneOwner.DatazoneOwner.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneowner"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneowner"
 
 datazoneowner.DatazoneOwner_IsTerraformResource(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ datazoneowner.DatazoneOwner_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.datazoneOwner.DatazoneOwner.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneowner"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneowner"
 
 datazoneowner.DatazoneOwner_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -858,7 +858,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneOwner.DatazoneOwnerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneowner"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneowner"
 
 &datazoneowner.DatazoneOwnerConfig {
 	Connection: interface{},
@@ -871,7 +871,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneowner"
 	DomainIdentifier: *string,
 	EntityIdentifier: *string,
 	EntityType: *string,
-	Owner: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneOwner.DatazoneOwnerOwner,
+	Owner: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneOwner.DatazoneOwnerOwner,
 }
 ```
 
@@ -1024,11 +1024,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneOwner.DatazoneOwnerOwner.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneowner"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneowner"
 
 &datazoneowner.DatazoneOwnerOwner {
-	Group: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneOwner.DatazoneOwnerOwnerGroup,
-	User: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneOwner.DatazoneOwnerOwnerUser,
+	Group: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneOwner.DatazoneOwnerOwnerGroup,
+	User: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneOwner.DatazoneOwnerOwnerUser,
 }
 ```
 
@@ -1074,7 +1074,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneOwner.DatazoneOwnerOwnerGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneowner"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneowner"
 
 &datazoneowner.DatazoneOwnerOwnerGroup {
 	GroupIdentifier: *string,
@@ -1108,7 +1108,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneOwner.DatazoneOwnerOwnerUser.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneowner"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneowner"
 
 &datazoneowner.DatazoneOwnerOwnerUser {
 	UserIdentifier: *string,
@@ -1144,7 +1144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneOwner.DatazoneOwnerOwnerGroupOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneowner"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneowner"
 
 datazoneowner.NewDatazoneOwnerOwnerGroupOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneOwnerOwnerGroupOutputReference
 ```
@@ -1422,7 +1422,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneOwner.DatazoneOwnerOwnerOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneowner"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneowner"
 
 datazoneowner.NewDatazoneOwnerOwnerOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneOwnerOwnerOutputReference
 ```
@@ -1755,7 +1755,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneOwner.DatazoneOwnerOwnerUserOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneowner"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneowner"
 
 datazoneowner.NewDatazoneOwnerOwnerUserOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneOwnerOwnerUserOutputReference
 ```

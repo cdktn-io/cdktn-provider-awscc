@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectView.ConnectView.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectview"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectview"
 
 connectview.NewConnectView(scope Construct, id *string, config ConnectViewConfig) ConnectView
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.connectView.ConnectView.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectview"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectview"
 
 connectview.ConnectView_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.connectView.ConnectView.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectview"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectview"
 
 connectview.ConnectView_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ connectview.ConnectView_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.connectView.ConnectView.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectview"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectview"
 
 connectview.ConnectView_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ connectview.ConnectView_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.connectView.ConnectView.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectview"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectview"
 
 connectview.ConnectView_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -927,7 +927,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectView.ConnectViewConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectview"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectview"
 
 &connectview.ConnectViewConfig {
 	Connection: interface{},
@@ -1125,7 +1125,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectView.ConnectViewTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectview"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectview"
 
 &connectview.ConnectViewTags {
 	Key: *string,
@@ -1177,7 +1177,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectView.ConnectViewTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectview"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectview"
 
 connectview.NewConnectViewTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ConnectViewTagsList
 ```
@@ -1337,7 +1337,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectView.ConnectViewTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectview"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectview"
 
 connectview.NewConnectViewTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ConnectViewTagsOutputReference
 ```

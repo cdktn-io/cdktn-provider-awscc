@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebNetworkSettingsPlural.DataAwsccWorkspaceswebNetworkSettingsPlural.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebnetworksettingsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebnetworksettingsplural"
 
 dataawsccworkspaceswebnetworksettingsplural.NewDataAwsccWorkspaceswebNetworkSettingsPlural(scope Construct, id *string, config DataAwsccWorkspaceswebNetworkSettingsPluralConfig) DataAwsccWorkspaceswebNetworkSettingsPlural
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebNetworkSettingsPlural.DataAwsccWorkspaceswebNetworkSettingsPlural.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebnetworksettingsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebnetworksettingsplural"
 
 dataawsccworkspaceswebnetworksettingsplural.DataAwsccWorkspaceswebNetworkSettingsPlural_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebNetworkSettingsPlural.DataAwsccWorkspaceswebNetworkSettingsPlural.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebnetworksettingsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebnetworksettingsplural"
 
 dataawsccworkspaceswebnetworksettingsplural.DataAwsccWorkspaceswebNetworkSettingsPlural_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccworkspaceswebnetworksettingsplural.DataAwsccWorkspaceswebNetworkSetting
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebNetworkSettingsPlural.DataAwsccWorkspaceswebNetworkSettingsPlural.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebnetworksettingsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebnetworksettingsplural"
 
 dataawsccworkspaceswebnetworksettingsplural.DataAwsccWorkspaceswebNetworkSettingsPlural_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccworkspaceswebnetworksettingsplural.DataAwsccWorkspaceswebNetworkSetting
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebNetworkSettingsPlural.DataAwsccWorkspaceswebNetworkSettingsPlural.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebnetworksettingsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebnetworksettingsplural"
 
 dataawsccworkspaceswebnetworksettingsplural.DataAwsccWorkspaceswebNetworkSettingsPlural_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebNetworkSettingsPlural.DataAwsccWorkspaceswebNetworkSettingsPluralConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebnetworksettingsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebnetworksettingsplural"
 
 &dataawsccworkspaceswebnetworksettingsplural.DataAwsccWorkspaceswebNetworkSettingsPluralConfig {
 	Connection: interface{},

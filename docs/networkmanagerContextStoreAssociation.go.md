@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerContextStoreAssociation.NetworkmanagerContextStoreAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercontextstoreassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercontextstoreassociation"
 
 networkmanagercontextstoreassociation.NewNetworkmanagerContextStoreAssociation(scope Construct, id *string, config NetworkmanagerContextStoreAssociationConfig) NetworkmanagerContextStoreAssociation
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.networkmanagerContextStoreAssociation.NetworkmanagerContextStoreAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercontextstoreassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercontextstoreassociation"
 
 networkmanagercontextstoreassociation.NetworkmanagerContextStoreAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.networkmanagerContextStoreAssociation.NetworkmanagerContextStoreAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercontextstoreassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercontextstoreassociation"
 
 networkmanagercontextstoreassociation.NetworkmanagerContextStoreAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ networkmanagercontextstoreassociation.NetworkmanagerContextStoreAssociation_IsTe
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.networkmanagerContextStoreAssociation.NetworkmanagerContextStoreAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercontextstoreassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercontextstoreassociation"
 
 networkmanagercontextstoreassociation.NetworkmanagerContextStoreAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ networkmanagercontextstoreassociation.NetworkmanagerContextStoreAssociation_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.networkmanagerContextStoreAssociation.NetworkmanagerContextStoreAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercontextstoreassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercontextstoreassociation"
 
 networkmanagercontextstoreassociation.NetworkmanagerContextStoreAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -801,7 +801,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkmanagerContextStoreAssociation.NetworkmanagerContextStoreAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercontextstoreassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercontextstoreassociation"
 
 &networkmanagercontextstoreassociation.NetworkmanagerContextStoreAssociationConfig {
 	Connection: interface{},

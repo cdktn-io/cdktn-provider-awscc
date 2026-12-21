@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallLoggingConfiguration.DataAwsccNetworkfirewallLoggingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/dataawsccnetworkfirewallloggingconfiguration"
 
 dataawsccnetworkfirewallloggingconfiguration.NewDataAwsccNetworkfirewallLoggingConfiguration(scope Construct, id *string, config DataAwsccNetworkfirewallLoggingConfigurationConfig) DataAwsccNetworkfirewallLoggingConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallLoggingConfiguration.DataAwsccNetworkfirewallLoggingConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/dataawsccnetworkfirewallloggingconfiguration"
 
 dataawsccnetworkfirewallloggingconfiguration.DataAwsccNetworkfirewallLoggingConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallLoggingConfiguration.DataAwsccNetworkfirewallLoggingConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/dataawsccnetworkfirewallloggingconfiguration"
 
 dataawsccnetworkfirewallloggingconfiguration.DataAwsccNetworkfirewallLoggingConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccnetworkfirewallloggingconfiguration.DataAwsccNetworkfirewallLoggingConf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallLoggingConfiguration.DataAwsccNetworkfirewallLoggingConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/dataawsccnetworkfirewallloggingconfiguration"
 
 dataawsccnetworkfirewallloggingconfiguration.DataAwsccNetworkfirewallLoggingConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccnetworkfirewallloggingconfiguration.DataAwsccNetworkfirewallLoggingConf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallLoggingConfiguration.DataAwsccNetworkfirewallLoggingConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/dataawsccnetworkfirewallloggingconfiguration"
 
 dataawsccnetworkfirewallloggingconfiguration.DataAwsccNetworkfirewallLoggingConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallLoggingConfiguration.DataAwsccNetworkfirewallLoggingConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/dataawsccnetworkfirewallloggingconfiguration"
 
 &dataawsccnetworkfirewallloggingconfiguration.DataAwsccNetworkfirewallLoggingConfigurationConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallLoggingConfiguration.DataAwsccNetworkfirewallLoggingConfigurationLoggingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/dataawsccnetworkfirewallloggingconfiguration"
 
 &dataawsccnetworkfirewallloggingconfiguration.DataAwsccNetworkfirewallLoggingConfigurationLoggingConfiguration {
 
@@ -800,7 +800,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkfir
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallLoggingConfiguration.DataAwsccNetworkfirewallLoggingConfigurationLoggingConfigurationLogDestinationConfigs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/dataawsccnetworkfirewallloggingconfiguration"
 
 &dataawsccnetworkfirewallloggingconfiguration.DataAwsccNetworkfirewallLoggingConfigurationLoggingConfigurationLogDestinationConfigs {
 
@@ -815,7 +815,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkfir
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallLoggingConfiguration.DataAwsccNetworkfirewallLoggingConfigurationLoggingConfigurationLogDestinationConfigsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/dataawsccnetworkfirewallloggingconfiguration"
 
 dataawsccnetworkfirewallloggingconfiguration.NewDataAwsccNetworkfirewallLoggingConfigurationLoggingConfigurationLogDestinationConfigsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccNetworkfirewallLoggingConfigurationLoggingConfigurationLogDestinationConfigsList
 ```
@@ -964,7 +964,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallLoggingConfiguration.DataAwsccNetworkfirewallLoggingConfigurationLoggingConfigurationLogDestinationConfigsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/dataawsccnetworkfirewallloggingconfiguration"
 
 dataawsccnetworkfirewallloggingconfiguration.NewDataAwsccNetworkfirewallLoggingConfigurationLoggingConfigurationLogDestinationConfigsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccNetworkfirewallLoggingConfigurationLoggingConfigurationLogDestinationConfigsOutputReference
 ```
@@ -1264,7 +1264,7 @@ func InternalValue() DataAwsccNetworkfirewallLoggingConfigurationLoggingConfigur
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallLoggingConfiguration.DataAwsccNetworkfirewallLoggingConfigurationLoggingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkfirewallloggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/dataawsccnetworkfirewallloggingconfiguration"
 
 dataawsccnetworkfirewallloggingconfiguration.NewDataAwsccNetworkfirewallLoggingConfigurationLoggingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccNetworkfirewallLoggingConfigurationLoggingConfigurationOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspacesWorkspacesPool.DataAwsccWorkspacesWorkspacesPool.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesworkspacespool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesworkspacespool"
 
 dataawsccworkspacesworkspacespool.NewDataAwsccWorkspacesWorkspacesPool(scope Construct, id *string, config DataAwsccWorkspacesWorkspacesPoolConfig) DataAwsccWorkspacesWorkspacesPool
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWorkspacesWorkspacesPool.DataAwsccWorkspacesWorkspacesPool.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesworkspacespool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesworkspacespool"
 
 dataawsccworkspacesworkspacespool.DataAwsccWorkspacesWorkspacesPool_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWorkspacesWorkspacesPool.DataAwsccWorkspacesWorkspacesPool.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesworkspacespool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesworkspacespool"
 
 dataawsccworkspacesworkspacespool.DataAwsccWorkspacesWorkspacesPool_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccworkspacesworkspacespool.DataAwsccWorkspacesWorkspacesPool_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWorkspacesWorkspacesPool.DataAwsccWorkspacesWorkspacesPool.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesworkspacespool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesworkspacespool"
 
 dataawsccworkspacesworkspacespool.DataAwsccWorkspacesWorkspacesPool_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccworkspacesworkspacespool.DataAwsccWorkspacesWorkspacesPool_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWorkspacesWorkspacesPool.DataAwsccWorkspacesWorkspacesPool.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesworkspacespool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesworkspacespool"
 
 dataawsccworkspacesworkspacespool.DataAwsccWorkspacesWorkspacesPool_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspacesWorkspacesPool.DataAwsccWorkspacesWorkspacesPoolApplicationSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesworkspacespool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesworkspacespool"
 
 &dataawsccworkspacesworkspacespool.DataAwsccWorkspacesWorkspacesPoolApplicationSettings {
 
@@ -767,7 +767,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaces
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspacesWorkspacesPool.DataAwsccWorkspacesWorkspacesPoolCapacity.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesworkspacespool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesworkspacespool"
 
 &dataawsccworkspacesworkspacespool.DataAwsccWorkspacesWorkspacesPoolCapacity {
 
@@ -780,7 +780,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaces
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspacesWorkspacesPool.DataAwsccWorkspacesWorkspacesPoolConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesworkspacespool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesworkspacespool"
 
 &dataawsccworkspacesworkspacespool.DataAwsccWorkspacesWorkspacesPoolConfig {
 	Connection: interface{},
@@ -901,7 +901,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspacesWorkspacesPool.DataAwsccWorkspacesWorkspacesPoolTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesworkspacespool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesworkspacespool"
 
 &dataawsccworkspacesworkspacespool.DataAwsccWorkspacesWorkspacesPoolTags {
 
@@ -914,7 +914,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaces
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspacesWorkspacesPool.DataAwsccWorkspacesWorkspacesPoolTimeoutSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesworkspacespool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesworkspacespool"
 
 &dataawsccworkspacesworkspacespool.DataAwsccWorkspacesWorkspacesPoolTimeoutSettings {
 
@@ -929,7 +929,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaces
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspacesWorkspacesPool.DataAwsccWorkspacesWorkspacesPoolApplicationSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesworkspacespool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesworkspacespool"
 
 dataawsccworkspacesworkspacespool.NewDataAwsccWorkspacesWorkspacesPoolApplicationSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccWorkspacesWorkspacesPoolApplicationSettingsOutputReference
 ```
@@ -1200,7 +1200,7 @@ func InternalValue() DataAwsccWorkspacesWorkspacesPoolApplicationSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspacesWorkspacesPool.DataAwsccWorkspacesWorkspacesPoolCapacityOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesworkspacespool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesworkspacespool"
 
 dataawsccworkspacesworkspacespool.NewDataAwsccWorkspacesWorkspacesPoolCapacityOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccWorkspacesWorkspacesPoolCapacityOutputReference
 ```
@@ -1460,7 +1460,7 @@ func InternalValue() DataAwsccWorkspacesWorkspacesPoolCapacity
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspacesWorkspacesPool.DataAwsccWorkspacesWorkspacesPoolTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesworkspacespool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesworkspacespool"
 
 dataawsccworkspacesworkspacespool.NewDataAwsccWorkspacesWorkspacesPoolTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccWorkspacesWorkspacesPoolTagsList
 ```
@@ -1609,7 +1609,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspacesWorkspacesPool.DataAwsccWorkspacesWorkspacesPoolTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesworkspacespool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesworkspacespool"
 
 dataawsccworkspacesworkspacespool.NewDataAwsccWorkspacesWorkspacesPoolTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccWorkspacesWorkspacesPoolTagsOutputReference
 ```
@@ -1898,7 +1898,7 @@ func InternalValue() DataAwsccWorkspacesWorkspacesPoolTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspacesWorkspacesPool.DataAwsccWorkspacesWorkspacesPoolTimeoutSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesworkspacespool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/dataawsccworkspacesworkspacespool"
 
 dataawsccworkspacesworkspacespool.NewDataAwsccWorkspacesWorkspacesPoolTimeoutSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccWorkspacesWorkspacesPoolTimeoutSettingsOutputReference
 ```

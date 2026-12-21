@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRolesanywhereCrl.DataAwsccRolesanywhereCrl.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywherecrl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywherecrl"
 
 dataawsccrolesanywherecrl.NewDataAwsccRolesanywhereCrl(scope Construct, id *string, config DataAwsccRolesanywhereCrlConfig) DataAwsccRolesanywhereCrl
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRolesanywhereCrl.DataAwsccRolesanywhereCrl.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywherecrl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywherecrl"
 
 dataawsccrolesanywherecrl.DataAwsccRolesanywhereCrl_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRolesanywhereCrl.DataAwsccRolesanywhereCrl.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywherecrl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywherecrl"
 
 dataawsccrolesanywherecrl.DataAwsccRolesanywhereCrl_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccrolesanywherecrl.DataAwsccRolesanywhereCrl_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRolesanywhereCrl.DataAwsccRolesanywhereCrl.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywherecrl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywherecrl"
 
 dataawsccrolesanywherecrl.DataAwsccRolesanywhereCrl_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccrolesanywherecrl.DataAwsccRolesanywhereCrl_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRolesanywhereCrl.DataAwsccRolesanywhereCrl.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywherecrl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywherecrl"
 
 dataawsccrolesanywherecrl.DataAwsccRolesanywhereCrl_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRolesanywhereCrl.DataAwsccRolesanywhereCrlConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywherecrl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywherecrl"
 
 &dataawsccrolesanywherecrl.DataAwsccRolesanywhereCrlConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRolesanywhereCrl.DataAwsccRolesanywhereCrlTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywherecrl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywherecrl"
 
 &dataawsccrolesanywherecrl.DataAwsccRolesanywhereCrlTags {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywh
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRolesanywhereCrl.DataAwsccRolesanywhereCrlTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywherecrl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywherecrl"
 
 dataawsccrolesanywherecrl.NewDataAwsccRolesanywhereCrlTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRolesanywhereCrlTagsList
 ```
@@ -973,7 +973,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRolesanywhereCrl.DataAwsccRolesanywhereCrlTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywherecrl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywherecrl"
 
 dataawsccrolesanywherecrl.NewDataAwsccRolesanywhereCrlTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRolesanywhereCrlTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEksAccessEntry.DataAwsccEksAccessEntry.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaccessentry"
 
 dataawscceksaccessentry.NewDataAwsccEksAccessEntry(scope Construct, id *string, config DataAwsccEksAccessEntryConfig) DataAwsccEksAccessEntry
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEksAccessEntry.DataAwsccEksAccessEntry.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaccessentry"
 
 dataawscceksaccessentry.DataAwsccEksAccessEntry_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEksAccessEntry.DataAwsccEksAccessEntry.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaccessentry"
 
 dataawscceksaccessentry.DataAwsccEksAccessEntry_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscceksaccessentry.DataAwsccEksAccessEntry_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEksAccessEntry.DataAwsccEksAccessEntry.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaccessentry"
 
 dataawscceksaccessentry.DataAwsccEksAccessEntry_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscceksaccessentry.DataAwsccEksAccessEntry_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEksAccessEntry.DataAwsccEksAccessEntry.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaccessentry"
 
 dataawscceksaccessentry.DataAwsccEksAccessEntry_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEksAccessEntry.DataAwsccEksAccessEntryAccessPolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaccessentry"
 
 &dataawscceksaccessentry.DataAwsccEksAccessEntryAccessPolicies {
 
@@ -723,7 +723,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaccesse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEksAccessEntry.DataAwsccEksAccessEntryAccessPoliciesAccessScope.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaccessentry"
 
 &dataawscceksaccessentry.DataAwsccEksAccessEntryAccessPoliciesAccessScope {
 
@@ -736,7 +736,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaccesse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEksAccessEntry.DataAwsccEksAccessEntryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaccessentry"
 
 &dataawscceksaccessentry.DataAwsccEksAccessEntryConfig {
 	Connection: interface{},
@@ -857,7 +857,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEksAccessEntry.DataAwsccEksAccessEntryTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaccessentry"
 
 &dataawscceksaccessentry.DataAwsccEksAccessEntryTags {
 
@@ -872,7 +872,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaccesse
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEksAccessEntry.DataAwsccEksAccessEntryAccessPoliciesAccessScopeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaccessentry"
 
 dataawscceksaccessentry.NewDataAwsccEksAccessEntryAccessPoliciesAccessScopeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEksAccessEntryAccessPoliciesAccessScopeOutputReference
 ```
@@ -1143,7 +1143,7 @@ func InternalValue() DataAwsccEksAccessEntryAccessPoliciesAccessScope
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEksAccessEntry.DataAwsccEksAccessEntryAccessPoliciesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaccessentry"
 
 dataawscceksaccessentry.NewDataAwsccEksAccessEntryAccessPoliciesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEksAccessEntryAccessPoliciesList
 ```
@@ -1292,7 +1292,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEksAccessEntry.DataAwsccEksAccessEntryAccessPoliciesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaccessentry"
 
 dataawscceksaccessentry.NewDataAwsccEksAccessEntryAccessPoliciesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEksAccessEntryAccessPoliciesOutputReference
 ```
@@ -1581,7 +1581,7 @@ func InternalValue() DataAwsccEksAccessEntryAccessPolicies
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEksAccessEntry.DataAwsccEksAccessEntryTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaccessentry"
 
 dataawscceksaccessentry.NewDataAwsccEksAccessEntryTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEksAccessEntryTagsList
 ```
@@ -1730,7 +1730,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEksAccessEntry.DataAwsccEksAccessEntryTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaccessentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaccessentry"
 
 dataawscceksaccessentry.NewDataAwsccEksAccessEntryTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEksAccessEntryTagsOutputReference
 ```

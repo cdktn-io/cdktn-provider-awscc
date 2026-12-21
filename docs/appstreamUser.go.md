@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamUser.AppstreamUser.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamuser"
 
 appstreamuser.NewAppstreamUser(scope Construct, id *string, config AppstreamUserConfig) AppstreamUser
 ```
@@ -456,7 +456,7 @@ func ResetMessageAction()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.appstreamUser.AppstreamUser.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamuser"
 
 appstreamuser.AppstreamUser_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.appstreamUser.AppstreamUser.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamuser"
 
 appstreamuser.AppstreamUser_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ appstreamuser.AppstreamUser_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.appstreamUser.AppstreamUser.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamuser"
 
 appstreamuser.AppstreamUser_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ appstreamuser.AppstreamUser_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.appstreamUser.AppstreamUser.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamuser"
 
 appstreamuser.AppstreamUser_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -877,7 +877,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamUser.AppstreamUserConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamuser"
 
 &appstreamuser.AppstreamUserConfig {
 	Connection: interface{},

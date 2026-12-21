@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2RouteServerEndpoint.DataAwsccEc2RouteServerEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routeserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2routeserverendpoint"
 
 dataawsccec2routeserverendpoint.NewDataAwsccEc2RouteServerEndpoint(scope Construct, id *string, config DataAwsccEc2RouteServerEndpointConfig) DataAwsccEc2RouteServerEndpoint
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2RouteServerEndpoint.DataAwsccEc2RouteServerEndpoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routeserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2routeserverendpoint"
 
 dataawsccec2routeserverendpoint.DataAwsccEc2RouteServerEndpoint_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2RouteServerEndpoint.DataAwsccEc2RouteServerEndpoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routeserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2routeserverendpoint"
 
 dataawsccec2routeserverendpoint.DataAwsccEc2RouteServerEndpoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2routeserverendpoint.DataAwsccEc2RouteServerEndpoint_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2RouteServerEndpoint.DataAwsccEc2RouteServerEndpoint.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routeserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2routeserverendpoint"
 
 dataawsccec2routeserverendpoint.DataAwsccEc2RouteServerEndpoint_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2routeserverendpoint.DataAwsccEc2RouteServerEndpoint_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2RouteServerEndpoint.DataAwsccEc2RouteServerEndpoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routeserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2routeserverendpoint"
 
 dataawsccec2routeserverendpoint.DataAwsccEc2RouteServerEndpoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2RouteServerEndpoint.DataAwsccEc2RouteServerEndpointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routeserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2routeserverendpoint"
 
 &dataawsccec2routeserverendpoint.DataAwsccEc2RouteServerEndpointConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2RouteServerEndpoint.DataAwsccEc2RouteServerEndpointTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routeserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2routeserverendpoint"
 
 &dataawsccec2routeserverendpoint.DataAwsccEc2RouteServerEndpointTags {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routese
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2RouteServerEndpoint.DataAwsccEc2RouteServerEndpointTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routeserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2routeserverendpoint"
 
 dataawsccec2routeserverendpoint.NewDataAwsccEc2RouteServerEndpointTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2RouteServerEndpointTagsList
 ```
@@ -995,7 +995,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2RouteServerEndpoint.DataAwsccEc2RouteServerEndpointTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routeserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2routeserverendpoint"
 
 dataawsccec2routeserverendpoint.NewDataAwsccEc2RouteServerEndpointTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2RouteServerEndpointTagsOutputReference
 ```

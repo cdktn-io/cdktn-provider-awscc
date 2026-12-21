@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAutoscalingplansScalingPlans.DataAwsccAutoscalingplansScalingPlans.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalingplansscalingplans"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscalingplans/v3/dataawsccautoscalingplansscalingplans"
 
 dataawsccautoscalingplansscalingplans.NewDataAwsccAutoscalingplansScalingPlans(scope Construct, id *string, config DataAwsccAutoscalingplansScalingPlansConfig) DataAwsccAutoscalingplansScalingPlans
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAutoscalingplansScalingPlans.DataAwsccAutoscalingplansScalingPlans.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalingplansscalingplans"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscalingplans/v3/dataawsccautoscalingplansscalingplans"
 
 dataawsccautoscalingplansscalingplans.DataAwsccAutoscalingplansScalingPlans_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAutoscalingplansScalingPlans.DataAwsccAutoscalingplansScalingPlans.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalingplansscalingplans"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscalingplans/v3/dataawsccautoscalingplansscalingplans"
 
 dataawsccautoscalingplansscalingplans.DataAwsccAutoscalingplansScalingPlans_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccautoscalingplansscalingplans.DataAwsccAutoscalingplansScalingPlans_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAutoscalingplansScalingPlans.DataAwsccAutoscalingplansScalingPlans.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalingplansscalingplans"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscalingplans/v3/dataawsccautoscalingplansscalingplans"
 
 dataawsccautoscalingplansscalingplans.DataAwsccAutoscalingplansScalingPlans_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccautoscalingplansscalingplans.DataAwsccAutoscalingplansScalingPlans_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAutoscalingplansScalingPlans.DataAwsccAutoscalingplansScalingPlans.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalingplansscalingplans"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscalingplans/v3/dataawsccautoscalingplansscalingplans"
 
 dataawsccautoscalingplansscalingplans.DataAwsccAutoscalingplansScalingPlans_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAutoscalingplansScalingPlans.DataAwsccAutoscalingplansScalingPlansConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccautoscalingplansscalingplans"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscalingplans/v3/dataawsccautoscalingplansscalingplans"
 
 &dataawsccautoscalingplansscalingplans.DataAwsccAutoscalingplansScalingPlansConfig {
 	Connection: interface{},

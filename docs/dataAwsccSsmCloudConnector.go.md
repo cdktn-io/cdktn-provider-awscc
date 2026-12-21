@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 dataawsccssmcloudconnector.NewDataAwsccSsmCloudConnector(scope Construct, id *string, config DataAwsccSsmCloudConnectorConfig) DataAwsccSsmCloudConnector
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnector.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 dataawsccssmcloudconnector.DataAwsccSsmCloudConnector_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnector.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 dataawsccssmcloudconnector.DataAwsccSsmCloudConnector_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccssmcloudconnector.DataAwsccSsmCloudConnector_IsTerraformElement(x inter
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnector.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 dataawsccssmcloudconnector.DataAwsccSsmCloudConnector_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccssmcloudconnector.DataAwsccSsmCloudConnector_IsTerraformDataSource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnector.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 dataawsccssmcloudconnector.DataAwsccSsmCloudConnector_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnectorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 &dataawsccssmcloudconnector.DataAwsccSsmCloudConnectorConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnectorConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 &dataawsccssmcloudconnector.DataAwsccSsmCloudConnectorConfiguration {
 
@@ -866,7 +866,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudco
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnectorConfigurationAzureConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 &dataawsccssmcloudconnector.DataAwsccSsmCloudConnectorConfigurationAzureConfiguration {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudco
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnectorConfigurationAzureConfigurationTargets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 &dataawsccssmcloudconnector.DataAwsccSsmCloudConnectorConfigurationAzureConfigurationTargets {
 
@@ -892,7 +892,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudco
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnectorConfigurationAzureConfigurationTargetsSubscriptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 &dataawsccssmcloudconnector.DataAwsccSsmCloudConnectorConfigurationAzureConfigurationTargetsSubscriptions {
 
@@ -905,7 +905,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudco
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnectorConfigurationGcpConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 &dataawsccssmcloudconnector.DataAwsccSsmCloudConnectorConfigurationGcpConfiguration {
 
@@ -918,7 +918,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudco
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnectorConfigurationGcpConfigurationTargets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 &dataawsccssmcloudconnector.DataAwsccSsmCloudConnectorConfigurationGcpConfigurationTargets {
 
@@ -931,7 +931,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudco
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnectorConfigurationGcpConfigurationTargetsProjects.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 &dataawsccssmcloudconnector.DataAwsccSsmCloudConnectorConfigurationGcpConfigurationTargetsProjects {
 
@@ -944,7 +944,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudco
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnectorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 &dataawsccssmcloudconnector.DataAwsccSsmCloudConnectorTags {
 
@@ -959,7 +959,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudco
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnectorConfigurationAzureConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 dataawsccssmcloudconnector.NewDataAwsccSsmCloudConnectorConfigurationAzureConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSsmCloudConnectorConfigurationAzureConfigurationOutputReference
 ```
@@ -1263,7 +1263,7 @@ func InternalValue() DataAwsccSsmCloudConnectorConfigurationAzureConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnectorConfigurationAzureConfigurationTargetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 dataawsccssmcloudconnector.NewDataAwsccSsmCloudConnectorConfigurationAzureConfigurationTargetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSsmCloudConnectorConfigurationAzureConfigurationTargetsOutputReference
 ```
@@ -1523,7 +1523,7 @@ func InternalValue() DataAwsccSsmCloudConnectorConfigurationAzureConfigurationTa
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnectorConfigurationAzureConfigurationTargetsSubscriptionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 dataawsccssmcloudconnector.NewDataAwsccSsmCloudConnectorConfigurationAzureConfigurationTargetsSubscriptionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSsmCloudConnectorConfigurationAzureConfigurationTargetsSubscriptionsList
 ```
@@ -1672,7 +1672,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnectorConfigurationAzureConfigurationTargetsSubscriptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 dataawsccssmcloudconnector.NewDataAwsccSsmCloudConnectorConfigurationAzureConfigurationTargetsSubscriptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSsmCloudConnectorConfigurationAzureConfigurationTargetsSubscriptionsOutputReference
 ```
@@ -1961,7 +1961,7 @@ func InternalValue() DataAwsccSsmCloudConnectorConfigurationAzureConfigurationTa
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnectorConfigurationGcpConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 dataawsccssmcloudconnector.NewDataAwsccSsmCloudConnectorConfigurationGcpConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSsmCloudConnectorConfigurationGcpConfigurationOutputReference
 ```
@@ -2254,7 +2254,7 @@ func InternalValue() DataAwsccSsmCloudConnectorConfigurationGcpConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnectorConfigurationGcpConfigurationTargetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 dataawsccssmcloudconnector.NewDataAwsccSsmCloudConnectorConfigurationGcpConfigurationTargetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSsmCloudConnectorConfigurationGcpConfigurationTargetsOutputReference
 ```
@@ -2514,7 +2514,7 @@ func InternalValue() DataAwsccSsmCloudConnectorConfigurationGcpConfigurationTarg
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnectorConfigurationGcpConfigurationTargetsProjectsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 dataawsccssmcloudconnector.NewDataAwsccSsmCloudConnectorConfigurationGcpConfigurationTargetsProjectsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSsmCloudConnectorConfigurationGcpConfigurationTargetsProjectsList
 ```
@@ -2663,7 +2663,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnectorConfigurationGcpConfigurationTargetsProjectsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 dataawsccssmcloudconnector.NewDataAwsccSsmCloudConnectorConfigurationGcpConfigurationTargetsProjectsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSsmCloudConnectorConfigurationGcpConfigurationTargetsProjectsOutputReference
 ```
@@ -2952,7 +2952,7 @@ func InternalValue() DataAwsccSsmCloudConnectorConfigurationGcpConfigurationTarg
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnectorConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 dataawsccssmcloudconnector.NewDataAwsccSsmCloudConnectorConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSsmCloudConnectorConfigurationOutputReference
 ```
@@ -3223,7 +3223,7 @@ func InternalValue() DataAwsccSsmCloudConnectorConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnectorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 dataawsccssmcloudconnector.NewDataAwsccSsmCloudConnectorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSsmCloudConnectorTagsList
 ```
@@ -3372,7 +3372,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmCloudConnector.DataAwsccSsmCloudConnectorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmcloudconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmcloudconnector"
 
 dataawsccssmcloudconnector.NewDataAwsccSsmCloudConnectorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSsmCloudConnectorTagsOutputReference
 ```

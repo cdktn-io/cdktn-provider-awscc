@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradConnector.DataAwsccPcaconnectoradConnector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoradconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoradconnector"
 
 dataawsccpcaconnectoradconnector.NewDataAwsccPcaconnectoradConnector(scope Construct, id *string, config DataAwsccPcaconnectoradConnectorConfig) DataAwsccPcaconnectoradConnector
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradConnector.DataAwsccPcaconnectoradConnector.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoradconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoradconnector"
 
 dataawsccpcaconnectoradconnector.DataAwsccPcaconnectoradConnector_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradConnector.DataAwsccPcaconnectoradConnector.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoradconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoradconnector"
 
 dataawsccpcaconnectoradconnector.DataAwsccPcaconnectoradConnector_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccpcaconnectoradconnector.DataAwsccPcaconnectoradConnector_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradConnector.DataAwsccPcaconnectoradConnector.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoradconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoradconnector"
 
 dataawsccpcaconnectoradconnector.DataAwsccPcaconnectoradConnector_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccpcaconnectoradconnector.DataAwsccPcaconnectoradConnector_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradConnector.DataAwsccPcaconnectoradConnector.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoradconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoradconnector"
 
 dataawsccpcaconnectoradconnector.DataAwsccPcaconnectoradConnector_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradConnector.DataAwsccPcaconnectoradConnectorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoradconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoradconnector"
 
 &dataawsccpcaconnectoradconnector.DataAwsccPcaconnectoradConnectorConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradConnector.DataAwsccPcaconnectoradConnectorVpcInformation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoradconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoradconnector"
 
 &dataawsccpcaconnectoradconnector.DataAwsccPcaconnectoradConnectorVpcInformation {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnect
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradConnector.DataAwsccPcaconnectoradConnectorVpcInformationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoradconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoradconnector"
 
 dataawsccpcaconnectoradconnector.NewDataAwsccPcaconnectoradConnectorVpcInformationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccPcaconnectoradConnectorVpcInformationOutputReference
 ```

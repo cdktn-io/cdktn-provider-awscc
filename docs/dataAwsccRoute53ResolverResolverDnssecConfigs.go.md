@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverDnssecConfigs.DataAwsccRoute53ResolverResolverDnssecConfigs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverdnssecconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverdnssecconfigs"
 
 dataawsccroute53resolverresolverdnssecconfigs.NewDataAwsccRoute53ResolverResolverDnssecConfigs(scope Construct, id *string, config DataAwsccRoute53ResolverResolverDnssecConfigsConfig) DataAwsccRoute53ResolverResolverDnssecConfigs
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverDnssecConfigs.DataAwsccRoute53ResolverResolverDnssecConfigs.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverdnssecconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverdnssecconfigs"
 
 dataawsccroute53resolverresolverdnssecconfigs.DataAwsccRoute53ResolverResolverDnssecConfigs_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverDnssecConfigs.DataAwsccRoute53ResolverResolverDnssecConfigs.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverdnssecconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverdnssecconfigs"
 
 dataawsccroute53resolverresolverdnssecconfigs.DataAwsccRoute53ResolverResolverDnssecConfigs_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53resolverresolverdnssecconfigs.DataAwsccRoute53ResolverResolverDn
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverDnssecConfigs.DataAwsccRoute53ResolverResolverDnssecConfigs.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverdnssecconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverdnssecconfigs"
 
 dataawsccroute53resolverresolverdnssecconfigs.DataAwsccRoute53ResolverResolverDnssecConfigs_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53resolverresolverdnssecconfigs.DataAwsccRoute53ResolverResolverDn
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverDnssecConfigs.DataAwsccRoute53ResolverResolverDnssecConfigs.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverdnssecconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverdnssecconfigs"
 
 dataawsccroute53resolverresolverdnssecconfigs.DataAwsccRoute53ResolverResolverDnssecConfigs_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverDnssecConfigs.DataAwsccRoute53ResolverResolverDnssecConfigsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverdnssecconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverdnssecconfigs"
 
 &dataawsccroute53resolverresolverdnssecconfigs.DataAwsccRoute53ResolverResolverDnssecConfigsConfig {
 	Connection: interface{},

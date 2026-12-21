@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBcmpricingcalculatorBillEstimate.DataAwsccBcmpricingcalculatorBillEstimate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmpricingcalculatorbillestimate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmpricingcalculator/v3/dataawsccbcmpricingcalculatorbillestimate"
 
 dataawsccbcmpricingcalculatorbillestimate.NewDataAwsccBcmpricingcalculatorBillEstimate(scope Construct, id *string, config DataAwsccBcmpricingcalculatorBillEstimateConfig) DataAwsccBcmpricingcalculatorBillEstimate
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBcmpricingcalculatorBillEstimate.DataAwsccBcmpricingcalculatorBillEstimate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmpricingcalculatorbillestimate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmpricingcalculator/v3/dataawsccbcmpricingcalculatorbillestimate"
 
 dataawsccbcmpricingcalculatorbillestimate.DataAwsccBcmpricingcalculatorBillEstimate_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBcmpricingcalculatorBillEstimate.DataAwsccBcmpricingcalculatorBillEstimate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmpricingcalculatorbillestimate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmpricingcalculator/v3/dataawsccbcmpricingcalculatorbillestimate"
 
 dataawsccbcmpricingcalculatorbillestimate.DataAwsccBcmpricingcalculatorBillEstimate_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbcmpricingcalculatorbillestimate.DataAwsccBcmpricingcalculatorBillEstim
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBcmpricingcalculatorBillEstimate.DataAwsccBcmpricingcalculatorBillEstimate.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmpricingcalculatorbillestimate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmpricingcalculator/v3/dataawsccbcmpricingcalculatorbillestimate"
 
 dataawsccbcmpricingcalculatorbillestimate.DataAwsccBcmpricingcalculatorBillEstimate_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbcmpricingcalculatorbillestimate.DataAwsccBcmpricingcalculatorBillEstim
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBcmpricingcalculatorBillEstimate.DataAwsccBcmpricingcalculatorBillEstimate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmpricingcalculatorbillestimate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmpricingcalculator/v3/dataawsccbcmpricingcalculatorbillestimate"
 
 dataawsccbcmpricingcalculatorbillestimate.DataAwsccBcmpricingcalculatorBillEstimate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBcmpricingcalculatorBillEstimate.DataAwsccBcmpricingcalculatorBillEstimateBillInterval.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmpricingcalculatorbillestimate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmpricingcalculator/v3/dataawsccbcmpricingcalculatorbillestimate"
 
 &dataawsccbcmpricingcalculatorbillestimate.DataAwsccBcmpricingcalculatorBillEstimateBillInterval {
 
@@ -767,7 +767,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmpricing
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBcmpricingcalculatorBillEstimate.DataAwsccBcmpricingcalculatorBillEstimateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmpricingcalculatorbillestimate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmpricingcalculator/v3/dataawsccbcmpricingcalculatorbillestimate"
 
 &dataawsccbcmpricingcalculatorbillestimate.DataAwsccBcmpricingcalculatorBillEstimateConfig {
 	Connection: interface{},
@@ -888,7 +888,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBcmpricingcalculatorBillEstimate.DataAwsccBcmpricingcalculatorBillEstimateTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmpricingcalculatorbillestimate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmpricingcalculator/v3/dataawsccbcmpricingcalculatorbillestimate"
 
 &dataawsccbcmpricingcalculatorbillestimate.DataAwsccBcmpricingcalculatorBillEstimateTags {
 
@@ -903,7 +903,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmpricing
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBcmpricingcalculatorBillEstimate.DataAwsccBcmpricingcalculatorBillEstimateBillIntervalOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmpricingcalculatorbillestimate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmpricingcalculator/v3/dataawsccbcmpricingcalculatorbillestimate"
 
 dataawsccbcmpricingcalculatorbillestimate.NewDataAwsccBcmpricingcalculatorBillEstimateBillIntervalOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccBcmpricingcalculatorBillEstimateBillIntervalOutputReference
 ```
@@ -1174,7 +1174,7 @@ func InternalValue() DataAwsccBcmpricingcalculatorBillEstimateBillInterval
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBcmpricingcalculatorBillEstimate.DataAwsccBcmpricingcalculatorBillEstimateTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmpricingcalculatorbillestimate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmpricingcalculator/v3/dataawsccbcmpricingcalculatorbillestimate"
 
 dataawsccbcmpricingcalculatorbillestimate.NewDataAwsccBcmpricingcalculatorBillEstimateTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccBcmpricingcalculatorBillEstimateTagsList
 ```
@@ -1323,7 +1323,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBcmpricingcalculatorBillEstimate.DataAwsccBcmpricingcalculatorBillEstimateTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmpricingcalculatorbillestimate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmpricingcalculator/v3/dataawsccbcmpricingcalculatorbillestimate"
 
 dataawsccbcmpricingcalculatorbillestimate.NewDataAwsccBcmpricingcalculatorBillEstimateTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccBcmpricingcalculatorBillEstimateTagsOutputReference
 ```

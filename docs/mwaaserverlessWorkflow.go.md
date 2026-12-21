@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflow.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 mwaaserverlessworkflow.NewMwaaserverlessWorkflow(scope Construct, id *string, config MwaaserverlessWorkflowConfig) MwaaserverlessWorkflow
 ```
@@ -576,7 +576,7 @@ func ResetTriggerMode()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflow.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 mwaaserverlessworkflow.MwaaserverlessWorkflow_IsConstruct(x interface{}) *bool
 ```
@@ -608,7 +608,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflow.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 mwaaserverlessworkflow.MwaaserverlessWorkflow_IsTerraformElement(x interface{}) *bool
 ```
@@ -622,7 +622,7 @@ mwaaserverlessworkflow.MwaaserverlessWorkflow_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflow.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 mwaaserverlessworkflow.MwaaserverlessWorkflow_IsTerraformResource(x interface{}) *bool
 ```
@@ -636,7 +636,7 @@ mwaaserverlessworkflow.MwaaserverlessWorkflow_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflow.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 mwaaserverlessworkflow.MwaaserverlessWorkflow_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1195,10 +1195,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflowCode.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 &mwaaserverlessworkflow.MwaaserverlessWorkflowCode {
-	S3Location: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mwaaserverlessWorkflow.MwaaserverlessWorkflowCodeS3Location,
+	S3Location: github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3.mwaaserverlessWorkflow.MwaaserverlessWorkflowCodeS3Location,
 }
 ```
 
@@ -1227,7 +1227,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflowCodeS3Location.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 &mwaaserverlessworkflow.MwaaserverlessWorkflowCodeS3Location {
 	Bucket: *string,
@@ -1287,7 +1287,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflowConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 &mwaaserverlessworkflow.MwaaserverlessWorkflowConfig {
 	Connection: interface{},
@@ -1297,15 +1297,15 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkf
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	DefinitionS3Location: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mwaaserverlessWorkflow.MwaaserverlessWorkflowDefinitionS3Location,
+	DefinitionS3Location: github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3.mwaaserverlessWorkflow.MwaaserverlessWorkflowDefinitionS3Location,
 	RoleArn: *string,
-	Code: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mwaaserverlessWorkflow.MwaaserverlessWorkflowCode,
+	Code: github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3.mwaaserverlessWorkflow.MwaaserverlessWorkflowCode,
 	Description: *string,
-	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mwaaserverlessWorkflow.MwaaserverlessWorkflowEncryptionConfiguration,
-	Environment: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mwaaserverlessWorkflow.MwaaserverlessWorkflowEnvironment,
-	LoggingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mwaaserverlessWorkflow.MwaaserverlessWorkflowLoggingConfiguration,
+	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3.mwaaserverlessWorkflow.MwaaserverlessWorkflowEncryptionConfiguration,
+	Environment: github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3.mwaaserverlessWorkflow.MwaaserverlessWorkflowEnvironment,
+	LoggingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3.mwaaserverlessWorkflow.MwaaserverlessWorkflowLoggingConfiguration,
 	Name: *string,
-	NetworkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mwaaserverlessWorkflow.MwaaserverlessWorkflowNetworkConfiguration,
+	NetworkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3.mwaaserverlessWorkflow.MwaaserverlessWorkflowNetworkConfiguration,
 	Tags: *map[string]*string,
 	TriggerMode: *string,
 }
@@ -1551,7 +1551,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflowDefinitionS3Location.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 &mwaaserverlessworkflow.MwaaserverlessWorkflowDefinitionS3Location {
 	Bucket: *string,
@@ -1611,7 +1611,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflowEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 &mwaaserverlessworkflow.MwaaserverlessWorkflowEncryptionConfiguration {
 	KmsKeyId: *string,
@@ -1657,7 +1657,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflowEnvironment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 &mwaaserverlessworkflow.MwaaserverlessWorkflowEnvironment {
 	Variables: *map[string]*string,
@@ -1693,7 +1693,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflowLoggingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 &mwaaserverlessworkflow.MwaaserverlessWorkflowLoggingConfiguration {
 	LogGroupName: *string,
@@ -1725,7 +1725,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflowNetworkConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 &mwaaserverlessworkflow.MwaaserverlessWorkflowNetworkConfiguration {
 	SecurityGroupIds: *[]*string,
@@ -1771,7 +1771,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflowScheduleConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 &mwaaserverlessworkflow.MwaaserverlessWorkflowScheduleConfiguration {
 
@@ -1786,7 +1786,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkf
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflowCodeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 mwaaserverlessworkflow.NewMwaaserverlessWorkflowCodeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MwaaserverlessWorkflowCodeOutputReference
 ```
@@ -2077,7 +2077,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflowCodeS3LocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 mwaaserverlessworkflow.NewMwaaserverlessWorkflowCodeS3LocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MwaaserverlessWorkflowCodeS3LocationOutputReference
 ```
@@ -2413,7 +2413,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflowDefinitionS3LocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 mwaaserverlessworkflow.NewMwaaserverlessWorkflowDefinitionS3LocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MwaaserverlessWorkflowDefinitionS3LocationOutputReference
 ```
@@ -2735,7 +2735,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflowEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 mwaaserverlessworkflow.NewMwaaserverlessWorkflowEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MwaaserverlessWorkflowEncryptionConfigurationOutputReference
 ```
@@ -3042,7 +3042,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflowEnvironmentOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 mwaaserverlessworkflow.NewMwaaserverlessWorkflowEnvironmentOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MwaaserverlessWorkflowEnvironmentOutputReference
 ```
@@ -3320,7 +3320,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflowLoggingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 mwaaserverlessworkflow.NewMwaaserverlessWorkflowLoggingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MwaaserverlessWorkflowLoggingConfigurationOutputReference
 ```
@@ -3598,7 +3598,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflowNetworkConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 mwaaserverlessworkflow.NewMwaaserverlessWorkflowNetworkConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MwaaserverlessWorkflowNetworkConfigurationOutputReference
 ```
@@ -3905,7 +3905,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mwaaserverlessWorkflow.MwaaserverlessWorkflowScheduleConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mwaaserverlessworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mwaaserverless/v3/mwaaserverlessworkflow"
 
 mwaaserverlessworkflow.NewMwaaserverlessWorkflowScheduleConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MwaaserverlessWorkflowScheduleConfigurationOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkenvironment"
 
 elasticbeanstalkenvironment.NewElasticbeanstalkEnvironment(scope Construct, id *string, config ElasticbeanstalkEnvironmentConfig) ElasticbeanstalkEnvironment
 ```
@@ -551,7 +551,7 @@ func ResetVersionLabel()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkenvironment"
 
 elasticbeanstalkenvironment.ElasticbeanstalkEnvironment_IsConstruct(x interface{}) *bool
 ```
@@ -583,7 +583,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkenvironment"
 
 elasticbeanstalkenvironment.ElasticbeanstalkEnvironment_IsTerraformElement(x interface{}) *bool
 ```
@@ -597,7 +597,7 @@ elasticbeanstalkenvironment.ElasticbeanstalkEnvironment_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkenvironment"
 
 elasticbeanstalkenvironment.ElasticbeanstalkEnvironment_IsTerraformResource(x interface{}) *bool
 ```
@@ -611,7 +611,7 @@ elasticbeanstalkenvironment.ElasticbeanstalkEnvironment_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkenvironment"
 
 elasticbeanstalkenvironment.ElasticbeanstalkEnvironment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1126,7 +1126,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkenvironment"
 
 &elasticbeanstalkenvironment.ElasticbeanstalkEnvironmentConfig {
 	Connection: interface{},
@@ -1146,7 +1146,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkenv
 	SolutionStackName: *string,
 	Tags: interface{},
 	TemplateName: *string,
-	Tier: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentTier,
+	Tier: github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentTier,
 	VersionLabel: *string,
 }
 ```
@@ -1424,7 +1424,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentOptionSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkenvironment"
 
 &elasticbeanstalkenvironment.ElasticbeanstalkEnvironmentOptionSettings {
 	Namespace: *string,
@@ -1506,7 +1506,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkenvironment"
 
 &elasticbeanstalkenvironment.ElasticbeanstalkEnvironmentTags {
 	Key: *string,
@@ -1556,7 +1556,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentTier.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkenvironment"
 
 &elasticbeanstalkenvironment.ElasticbeanstalkEnvironmentTier {
 	Name: *string,
@@ -1626,7 +1626,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentOptionSettingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkenvironment"
 
 elasticbeanstalkenvironment.NewElasticbeanstalkEnvironmentOptionSettingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ElasticbeanstalkEnvironmentOptionSettingsList
 ```
@@ -1786,7 +1786,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentOptionSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkenvironment"
 
 elasticbeanstalkenvironment.NewElasticbeanstalkEnvironmentOptionSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ElasticbeanstalkEnvironmentOptionSettingsOutputReference
 ```
@@ -2169,7 +2169,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkenvironment"
 
 elasticbeanstalkenvironment.NewElasticbeanstalkEnvironmentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ElasticbeanstalkEnvironmentTagsList
 ```
@@ -2329,7 +2329,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkenvironment"
 
 elasticbeanstalkenvironment.NewElasticbeanstalkEnvironmentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ElasticbeanstalkEnvironmentTagsOutputReference
 ```
@@ -2654,7 +2654,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentTierOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticbeanstalkenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticbeanstalk/v3/elasticbeanstalkenvironment"
 
 elasticbeanstalkenvironment.NewElasticbeanstalkEnvironmentTierOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ElasticbeanstalkEnvironmentTierOutputReference
 ```

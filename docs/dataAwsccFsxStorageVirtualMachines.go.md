@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachines.DataAwsccFsxStorageVirtualMachines.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstoragevirtualmachines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxstoragevirtualmachines"
 
 dataawsccfsxstoragevirtualmachines.NewDataAwsccFsxStorageVirtualMachines(scope Construct, id *string, config DataAwsccFsxStorageVirtualMachinesConfig) DataAwsccFsxStorageVirtualMachines
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachines.DataAwsccFsxStorageVirtualMachines.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstoragevirtualmachines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxstoragevirtualmachines"
 
 dataawsccfsxstoragevirtualmachines.DataAwsccFsxStorageVirtualMachines_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachines.DataAwsccFsxStorageVirtualMachines.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstoragevirtualmachines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxstoragevirtualmachines"
 
 dataawsccfsxstoragevirtualmachines.DataAwsccFsxStorageVirtualMachines_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccfsxstoragevirtualmachines.DataAwsccFsxStorageVirtualMachines_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachines.DataAwsccFsxStorageVirtualMachines.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstoragevirtualmachines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxstoragevirtualmachines"
 
 dataawsccfsxstoragevirtualmachines.DataAwsccFsxStorageVirtualMachines_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccfsxstoragevirtualmachines.DataAwsccFsxStorageVirtualMachines_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachines.DataAwsccFsxStorageVirtualMachines.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstoragevirtualmachines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxstoragevirtualmachines"
 
 dataawsccfsxstoragevirtualmachines.DataAwsccFsxStorageVirtualMachines_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachines.DataAwsccFsxStorageVirtualMachinesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstoragevirtualmachines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxstoragevirtualmachines"
 
 &dataawsccfsxstoragevirtualmachines.DataAwsccFsxStorageVirtualMachinesConfig {
 	Connection: interface{},

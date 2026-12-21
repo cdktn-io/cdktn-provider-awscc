@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverQueryLoggingConfigAssociation.DataAwsccRoute53ResolverResolverQueryLoggingConfigAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverqueryloggingconfigassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverqueryloggingconfigassociation"
 
 dataawsccroute53resolverresolverqueryloggingconfigassociation.NewDataAwsccRoute53ResolverResolverQueryLoggingConfigAssociation(scope Construct, id *string, config DataAwsccRoute53ResolverResolverQueryLoggingConfigAssociationConfig) DataAwsccRoute53ResolverResolverQueryLoggingConfigAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverQueryLoggingConfigAssociation.DataAwsccRoute53ResolverResolverQueryLoggingConfigAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverqueryloggingconfigassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverqueryloggingconfigassociation"
 
 dataawsccroute53resolverresolverqueryloggingconfigassociation.DataAwsccRoute53ResolverResolverQueryLoggingConfigAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverQueryLoggingConfigAssociation.DataAwsccRoute53ResolverResolverQueryLoggingConfigAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverqueryloggingconfigassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverqueryloggingconfigassociation"
 
 dataawsccroute53resolverresolverqueryloggingconfigassociation.DataAwsccRoute53ResolverResolverQueryLoggingConfigAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53resolverresolverqueryloggingconfigassociation.DataAwsccRoute53Re
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverQueryLoggingConfigAssociation.DataAwsccRoute53ResolverResolverQueryLoggingConfigAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverqueryloggingconfigassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverqueryloggingconfigassociation"
 
 dataawsccroute53resolverresolverqueryloggingconfigassociation.DataAwsccRoute53ResolverResolverQueryLoggingConfigAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53resolverresolverqueryloggingconfigassociation.DataAwsccRoute53Re
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverQueryLoggingConfigAssociation.DataAwsccRoute53ResolverResolverQueryLoggingConfigAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverqueryloggingconfigassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverqueryloggingconfigassociation"
 
 dataawsccroute53resolverresolverqueryloggingconfigassociation.DataAwsccRoute53ResolverResolverQueryLoggingConfigAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverQueryLoggingConfigAssociation.DataAwsccRoute53ResolverResolverQueryLoggingConfigAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverresolverqueryloggingconfigassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverresolverqueryloggingconfigassociation"
 
 &dataawsccroute53resolverresolverqueryloggingconfigassociation.DataAwsccRoute53ResolverResolverQueryLoggingConfigAssociationConfig {
 	Connection: interface{},

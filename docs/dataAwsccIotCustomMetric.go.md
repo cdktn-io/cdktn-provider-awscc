@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotCustomMetric.DataAwsccIotCustomMetric.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotcustommetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotcustommetric"
 
 dataawscciotcustommetric.NewDataAwsccIotCustomMetric(scope Construct, id *string, config DataAwsccIotCustomMetricConfig) DataAwsccIotCustomMetric
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotCustomMetric.DataAwsccIotCustomMetric.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotcustommetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotcustommetric"
 
 dataawscciotcustommetric.DataAwsccIotCustomMetric_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotCustomMetric.DataAwsccIotCustomMetric.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotcustommetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotcustommetric"
 
 dataawscciotcustommetric.DataAwsccIotCustomMetric_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotcustommetric.DataAwsccIotCustomMetric_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotCustomMetric.DataAwsccIotCustomMetric.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotcustommetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotcustommetric"
 
 dataawscciotcustommetric.DataAwsccIotCustomMetric_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotcustommetric.DataAwsccIotCustomMetric_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotCustomMetric.DataAwsccIotCustomMetric.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotcustommetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotcustommetric"
 
 dataawscciotcustommetric.DataAwsccIotCustomMetric_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotCustomMetric.DataAwsccIotCustomMetricConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotcustommetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotcustommetric"
 
 &dataawscciotcustommetric.DataAwsccIotCustomMetricConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotCustomMetric.DataAwsccIotCustomMetricTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotcustommetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotcustommetric"
 
 &dataawscciotcustommetric.DataAwsccIotCustomMetricTags {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotcustomm
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotCustomMetric.DataAwsccIotCustomMetricTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotcustommetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotcustommetric"
 
 dataawscciotcustommetric.NewDataAwsccIotCustomMetricTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotCustomMetricTagsList
 ```
@@ -962,7 +962,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotCustomMetric.DataAwsccIotCustomMetricTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotcustommetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotcustommetric"
 
 dataawscciotcustommetric.NewDataAwsccIotCustomMetricTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotCustomMetricTagsOutputReference
 ```

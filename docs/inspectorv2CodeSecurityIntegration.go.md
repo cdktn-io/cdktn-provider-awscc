@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityintegration"
 
 inspectorv2codesecurityintegration.NewInspectorv2CodeSecurityIntegration(scope Construct, id *string, config Inspectorv2CodeSecurityIntegrationConfig) Inspectorv2CodeSecurityIntegration
 ```
@@ -496,7 +496,7 @@ func ResetUpdateIntegrationDetails()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityintegration"
 
 inspectorv2codesecurityintegration.Inspectorv2CodeSecurityIntegration_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityintegration"
 
 inspectorv2codesecurityintegration.Inspectorv2CodeSecurityIntegration_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ inspectorv2codesecurityintegration.Inspectorv2CodeSecurityIntegration_IsTerrafor
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityintegration"
 
 inspectorv2codesecurityintegration.Inspectorv2CodeSecurityIntegration_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ inspectorv2codesecurityintegration.Inspectorv2CodeSecurityIntegration_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityintegration"
 
 inspectorv2codesecurityintegration.Inspectorv2CodeSecurityIntegration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -972,7 +972,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityintegration"
 
 &inspectorv2codesecurityintegration.Inspectorv2CodeSecurityIntegrationConfig {
 	Connection: interface{},
@@ -982,11 +982,11 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecu
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	CreateIntegrationDetails: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationCreateIntegrationDetails,
+	CreateIntegrationDetails: github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationCreateIntegrationDetails,
 	Name: *string,
 	Tags: *map[string]*string,
 	Type: *string,
-	UpdateIntegrationDetails: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationUpdateIntegrationDetails,
+	UpdateIntegrationDetails: github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationUpdateIntegrationDetails,
 }
 ```
 
@@ -1152,10 +1152,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationCreateIntegrationDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityintegration"
 
 &inspectorv2codesecurityintegration.Inspectorv2CodeSecurityIntegrationCreateIntegrationDetails {
-	GitlabSelfManaged: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationCreateIntegrationDetailsGitlabSelfManaged,
+	GitlabSelfManaged: github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationCreateIntegrationDetailsGitlabSelfManaged,
 }
 ```
 
@@ -1184,7 +1184,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationCreateIntegrationDetailsGitlabSelfManaged.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityintegration"
 
 &inspectorv2codesecurityintegration.Inspectorv2CodeSecurityIntegrationCreateIntegrationDetailsGitlabSelfManaged {
 	AccessToken: *string,
@@ -1230,11 +1230,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationUpdateIntegrationDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityintegration"
 
 &inspectorv2codesecurityintegration.Inspectorv2CodeSecurityIntegrationUpdateIntegrationDetails {
-	Github: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationUpdateIntegrationDetailsGithub,
-	GitlabSelfManaged: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationUpdateIntegrationDetailsGitlabSelfManaged,
+	Github: github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationUpdateIntegrationDetailsGithub,
+	GitlabSelfManaged: github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationUpdateIntegrationDetailsGitlabSelfManaged,
 }
 ```
 
@@ -1276,7 +1276,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationUpdateIntegrationDetailsGithub.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityintegration"
 
 &inspectorv2codesecurityintegration.Inspectorv2CodeSecurityIntegrationUpdateIntegrationDetailsGithub {
 	Code: *string,
@@ -1322,7 +1322,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationUpdateIntegrationDetailsGitlabSelfManaged.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityintegration"
 
 &inspectorv2codesecurityintegration.Inspectorv2CodeSecurityIntegrationUpdateIntegrationDetailsGitlabSelfManaged {
 	AuthCode: *string,
@@ -1356,7 +1356,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationCreateIntegrationDetailsGitlabSelfManagedOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityintegration"
 
 inspectorv2codesecurityintegration.NewInspectorv2CodeSecurityIntegrationCreateIntegrationDetailsGitlabSelfManagedOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Inspectorv2CodeSecurityIntegrationCreateIntegrationDetailsGitlabSelfManagedOutputReference
 ```
@@ -1663,7 +1663,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationCreateIntegrationDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityintegration"
 
 inspectorv2codesecurityintegration.NewInspectorv2CodeSecurityIntegrationCreateIntegrationDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Inspectorv2CodeSecurityIntegrationCreateIntegrationDetailsOutputReference
 ```
@@ -1954,7 +1954,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationUpdateIntegrationDetailsGithubOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityintegration"
 
 inspectorv2codesecurityintegration.NewInspectorv2CodeSecurityIntegrationUpdateIntegrationDetailsGithubOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Inspectorv2CodeSecurityIntegrationUpdateIntegrationDetailsGithubOutputReference
 ```
@@ -2261,7 +2261,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationUpdateIntegrationDetailsGitlabSelfManagedOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityintegration"
 
 inspectorv2codesecurityintegration.NewInspectorv2CodeSecurityIntegrationUpdateIntegrationDetailsGitlabSelfManagedOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Inspectorv2CodeSecurityIntegrationUpdateIntegrationDetailsGitlabSelfManagedOutputReference
 ```
@@ -2539,7 +2539,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.inspectorv2CodeSecurityIntegration.Inspectorv2CodeSecurityIntegrationUpdateIntegrationDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorv2codesecurityintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/inspectorv2codesecurityintegration"
 
 inspectorv2codesecurityintegration.NewInspectorv2CodeSecurityIntegrationUpdateIntegrationDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Inspectorv2CodeSecurityIntegrationUpdateIntegrationDetailsOutputReference
 ```

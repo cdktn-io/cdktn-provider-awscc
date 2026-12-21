@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaCodeSigningConfigs.DataAwsccLambdaCodeSigningConfigs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdacodesigningconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdacodesigningconfigs"
 
 dataawscclambdacodesigningconfigs.NewDataAwsccLambdaCodeSigningConfigs(scope Construct, id *string, config DataAwsccLambdaCodeSigningConfigsConfig) DataAwsccLambdaCodeSigningConfigs
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLambdaCodeSigningConfigs.DataAwsccLambdaCodeSigningConfigs.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdacodesigningconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdacodesigningconfigs"
 
 dataawscclambdacodesigningconfigs.DataAwsccLambdaCodeSigningConfigs_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLambdaCodeSigningConfigs.DataAwsccLambdaCodeSigningConfigs.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdacodesigningconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdacodesigningconfigs"
 
 dataawscclambdacodesigningconfigs.DataAwsccLambdaCodeSigningConfigs_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclambdacodesigningconfigs.DataAwsccLambdaCodeSigningConfigs_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLambdaCodeSigningConfigs.DataAwsccLambdaCodeSigningConfigs.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdacodesigningconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdacodesigningconfigs"
 
 dataawscclambdacodesigningconfigs.DataAwsccLambdaCodeSigningConfigs_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclambdacodesigningconfigs.DataAwsccLambdaCodeSigningConfigs_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLambdaCodeSigningConfigs.DataAwsccLambdaCodeSigningConfigs.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdacodesigningconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdacodesigningconfigs"
 
 dataawscclambdacodesigningconfigs.DataAwsccLambdaCodeSigningConfigs_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLambdaCodeSigningConfigs.DataAwsccLambdaCodeSigningConfigsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdacodesigningconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdacodesigningconfigs"
 
 &dataawscclambdacodesigningconfigs.DataAwsccLambdaCodeSigningConfigsConfig {
 	Connection: interface{},

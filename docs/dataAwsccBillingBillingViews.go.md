@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingBillingViews.DataAwsccBillingBillingViews.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingbillingviews"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billing/v3/dataawsccbillingbillingviews"
 
 dataawsccbillingbillingviews.NewDataAwsccBillingBillingViews(scope Construct, id *string, config DataAwsccBillingBillingViewsConfig) DataAwsccBillingBillingViews
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBillingBillingViews.DataAwsccBillingBillingViews.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingbillingviews"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billing/v3/dataawsccbillingbillingviews"
 
 dataawsccbillingbillingviews.DataAwsccBillingBillingViews_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBillingBillingViews.DataAwsccBillingBillingViews.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingbillingviews"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billing/v3/dataawsccbillingbillingviews"
 
 dataawsccbillingbillingviews.DataAwsccBillingBillingViews_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbillingbillingviews.DataAwsccBillingBillingViews_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBillingBillingViews.DataAwsccBillingBillingViews.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingbillingviews"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billing/v3/dataawsccbillingbillingviews"
 
 dataawsccbillingbillingviews.DataAwsccBillingBillingViews_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbillingbillingviews.DataAwsccBillingBillingViews_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBillingBillingViews.DataAwsccBillingBillingViews.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingbillingviews"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billing/v3/dataawsccbillingbillingviews"
 
 dataawsccbillingbillingviews.DataAwsccBillingBillingViews_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBillingBillingViews.DataAwsccBillingBillingViewsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingbillingviews"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billing/v3/dataawsccbillingbillingviews"
 
 &dataawsccbillingbillingviews.DataAwsccBillingBillingViewsConfig {
 	Connection: interface{},

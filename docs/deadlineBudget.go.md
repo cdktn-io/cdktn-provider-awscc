@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineBudget.DeadlineBudget.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinebudget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinebudget"
 
 deadlinebudget.NewDeadlineBudget(scope Construct, id *string, config DeadlineBudgetConfig) DeadlineBudget
 ```
@@ -501,7 +501,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.deadlineBudget.DeadlineBudget.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinebudget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinebudget"
 
 deadlinebudget.DeadlineBudget_IsConstruct(x interface{}) *bool
 ```
@@ -533,7 +533,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.deadlineBudget.DeadlineBudget.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinebudget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinebudget"
 
 deadlinebudget.DeadlineBudget_IsTerraformElement(x interface{}) *bool
 ```
@@ -547,7 +547,7 @@ deadlinebudget.DeadlineBudget_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.deadlineBudget.DeadlineBudget.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinebudget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinebudget"
 
 deadlinebudget.DeadlineBudget_IsTerraformResource(x interface{}) *bool
 ```
@@ -561,7 +561,7 @@ deadlinebudget.DeadlineBudget_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.deadlineBudget.DeadlineBudget.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinebudget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinebudget"
 
 deadlinebudget.DeadlineBudget_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1010,7 +1010,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineBudget.DeadlineBudgetActions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinebudget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinebudget"
 
 &deadlinebudget.DeadlineBudgetActions {
 	ThresholdPercentage: *f64,
@@ -1076,7 +1076,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineBudget.DeadlineBudgetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinebudget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinebudget"
 
 &deadlinebudget.DeadlineBudgetConfig {
 	Connection: interface{},
@@ -1090,8 +1090,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinebudget"
 	ApproximateDollarLimit: *f64,
 	DisplayName: *string,
 	FarmId: *string,
-	Schedule: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.deadlineBudget.DeadlineBudgetSchedule,
-	UsageTrackingResource: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.deadlineBudget.DeadlineBudgetUsageTrackingResource,
+	Schedule: github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3.deadlineBudget.DeadlineBudgetSchedule,
+	UsageTrackingResource: github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3.deadlineBudget.DeadlineBudgetUsageTrackingResource,
 	Description: *string,
 	Tags: interface{},
 }
@@ -1306,10 +1306,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineBudget.DeadlineBudgetSchedule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinebudget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinebudget"
 
 &deadlinebudget.DeadlineBudgetSchedule {
-	Fixed: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.deadlineBudget.DeadlineBudgetScheduleFixed,
+	Fixed: github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3.deadlineBudget.DeadlineBudgetScheduleFixed,
 }
 ```
 
@@ -1340,7 +1340,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineBudget.DeadlineBudgetScheduleFixed.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinebudget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinebudget"
 
 &deadlinebudget.DeadlineBudgetScheduleFixed {
 	EndTime: *string,
@@ -1390,7 +1390,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineBudget.DeadlineBudgetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinebudget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinebudget"
 
 &deadlinebudget.DeadlineBudgetTags {
 	Key: *string,
@@ -1440,7 +1440,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.deadlineBudget.DeadlineBudgetUsageTrackingResource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinebudget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinebudget"
 
 &deadlinebudget.DeadlineBudgetUsageTrackingResource {
 	QueueId: *string,
@@ -1476,7 +1476,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineBudget.DeadlineBudgetActionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinebudget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinebudget"
 
 deadlinebudget.NewDeadlineBudgetActionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DeadlineBudgetActionsList
 ```
@@ -1636,7 +1636,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineBudget.DeadlineBudgetActionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinebudget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinebudget"
 
 deadlinebudget.NewDeadlineBudgetActionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DeadlineBudgetActionsOutputReference
 ```
@@ -1976,7 +1976,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineBudget.DeadlineBudgetScheduleFixedOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinebudget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinebudget"
 
 deadlinebudget.NewDeadlineBudgetScheduleFixedOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DeadlineBudgetScheduleFixedOutputReference
 ```
@@ -2269,7 +2269,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineBudget.DeadlineBudgetScheduleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinebudget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinebudget"
 
 deadlinebudget.NewDeadlineBudgetScheduleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DeadlineBudgetScheduleOutputReference
 ```
@@ -2553,7 +2553,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineBudget.DeadlineBudgetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinebudget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinebudget"
 
 deadlinebudget.NewDeadlineBudgetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DeadlineBudgetTagsList
 ```
@@ -2713,7 +2713,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineBudget.DeadlineBudgetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinebudget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinebudget"
 
 deadlinebudget.NewDeadlineBudgetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DeadlineBudgetTagsOutputReference
 ```
@@ -3038,7 +3038,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineBudget.DeadlineBudgetUsageTrackingResourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/deadlinebudget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/deadlinebudget"
 
 deadlinebudget.NewDeadlineBudgetUsageTrackingResourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DeadlineBudgetUsageTrackingResourceOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.drsSourceNetwork.DrsSourceNetwork.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drssourcenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drssourcenetwork"
 
 drssourcenetwork.NewDrsSourceNetwork(scope Construct, id *string, config DrsSourceNetworkConfig) DrsSourceNetwork
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.drsSourceNetwork.DrsSourceNetwork.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drssourcenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drssourcenetwork"
 
 drssourcenetwork.DrsSourceNetwork_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.drsSourceNetwork.DrsSourceNetwork.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drssourcenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drssourcenetwork"
 
 drssourcenetwork.DrsSourceNetwork_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ drssourcenetwork.DrsSourceNetwork_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.drsSourceNetwork.DrsSourceNetwork.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drssourcenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drssourcenetwork"
 
 drssourcenetwork.DrsSourceNetwork_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ drssourcenetwork.DrsSourceNetwork_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.drsSourceNetwork.DrsSourceNetwork.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drssourcenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drssourcenetwork"
 
 drssourcenetwork.DrsSourceNetwork_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -865,7 +865,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.drsSourceNetwork.DrsSourceNetworkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drssourcenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drssourcenetwork"
 
 &drssourcenetwork.DrsSourceNetworkConfig {
 	Connection: interface{},
@@ -1031,7 +1031,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.drsSourceNetwork.DrsSourceNetworkTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drssourcenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drssourcenetwork"
 
 &drssourcenetwork.DrsSourceNetworkTags {
 	Key: *string,
@@ -1079,7 +1079,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.drsSourceNetwork.DrsSourceNetworkTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drssourcenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drssourcenetwork"
 
 drssourcenetwork.NewDrsSourceNetworkTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DrsSourceNetworkTagsList
 ```
@@ -1239,7 +1239,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.drsSourceNetwork.DrsSourceNetworkTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drssourcenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drssourcenetwork"
 
 drssourcenetwork.NewDrsSourceNetworkTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DrsSourceNetworkTagsOutputReference
 ```

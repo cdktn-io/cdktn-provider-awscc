@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnection(scope Construct, id *string, config DatazoneConnectionConfig) DatazoneConnection
 ```
@@ -530,7 +530,7 @@ func ResetScope()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnection.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.DatazoneConnection_IsConstruct(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnection.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.DatazoneConnection_IsTerraformElement(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ datazoneconnection.DatazoneConnection_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnection.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.DatazoneConnection_IsTerraformResource(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ datazoneconnection.DatazoneConnection_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnection.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.DatazoneConnection_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1127,7 +1127,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionAwsLocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionAwsLocation {
 	AccessRole: *string,
@@ -1201,7 +1201,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionConfig {
 	Connection: interface{},
@@ -1213,13 +1213,13 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
 	Provisioners: *[]interface{},
 	DomainIdentifier: *string,
 	Name: *string,
-	AwsLocation: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionAwsLocation,
+	AwsLocation: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionAwsLocation,
 	Configurations: interface{},
 	Description: *string,
 	EnableTrustedIdentityPropagation: interface{},
 	EnvironmentIdentifier: *string,
 	ProjectIdentifier: *string,
-	Props: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionProps,
+	Props: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionProps,
 	Scope: *string,
 }
 ```
@@ -1461,7 +1461,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionConfigurations {
 	Classification: *string,
@@ -1511,21 +1511,21 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionProps.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionProps {
-	AmazonQProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsAmazonQProperties,
-	AthenaProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsAthenaProperties,
-	GlueProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsGlueProperties,
-	HyperPodProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsHyperPodProperties,
-	IamProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsIamProperties,
-	LakehouseProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsLakehouseProperties,
-	MlflowProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsMlflowProperties,
-	RedshiftProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsRedshiftProperties,
-	S3Properties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsS3Properties,
-	SparkEmrProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsSparkEmrProperties,
-	SparkGlueProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsSparkGlueProperties,
-	WorkflowsMwaaProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsWorkflowsMwaaProperties,
+	AmazonQProperties: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsAmazonQProperties,
+	AthenaProperties: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsAthenaProperties,
+	GlueProperties: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsGlueProperties,
+	HyperPodProperties: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsHyperPodProperties,
+	IamProperties: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsIamProperties,
+	LakehouseProperties: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsLakehouseProperties,
+	MlflowProperties: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsMlflowProperties,
+	RedshiftProperties: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsRedshiftProperties,
+	S3Properties: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsS3Properties,
+	SparkEmrProperties: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsSparkEmrProperties,
+	SparkGlueProperties: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsSparkGlueProperties,
+	WorkflowsMwaaProperties: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsWorkflowsMwaaProperties,
 	WorkflowsServerlessProperties: *string,
 }
 ```
@@ -1737,7 +1737,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsAmazonQProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsAmazonQProperties {
 	AuthMode: *string,
@@ -1801,7 +1801,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsAthenaProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsAthenaProperties {
 	WorkgroupName: *string,
@@ -1833,10 +1833,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsGlueProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsGlueProperties {
-	GlueConnectionInput: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInput,
+	GlueConnectionInput: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInput,
 }
 ```
 
@@ -1867,17 +1867,17 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInput.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInput {
 	AthenaProperties: *map[string]*string,
-	AuthenticationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfiguration,
+	AuthenticationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfiguration,
 	ConnectionProperties: *map[string]*string,
 	ConnectionType: *string,
 	Description: *string,
 	MatchCriteria: *string,
 	Name: *string,
-	PhysicalConnectionRequirements: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputPhysicalConnectionRequirements,
+	PhysicalConnectionRequirements: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputPhysicalConnectionRequirements,
 	PythonProperties: *map[string]*string,
 	SparkProperties: *map[string]*string,
 	ValidateCredentials: interface{},
@@ -2067,14 +2067,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfiguration {
 	AuthenticationType: *string,
-	BasicAuthenticationCredentials: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationBasicAuthenticationCredentials,
+	BasicAuthenticationCredentials: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationBasicAuthenticationCredentials,
 	CustomAuthenticationCredentials: *map[string]*string,
 	KmsKeyArn: *string,
-	OAuth2Properties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2Properties,
+	OAuth2Properties: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2Properties,
 	SecretArn: *string,
 }
 ```
@@ -2177,7 +2177,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationBasicAuthenticationCredentials.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationBasicAuthenticationCredentials {
 	Password: *string,
@@ -2223,12 +2223,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2Properties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2Properties {
-	AuthorizationCodeProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties,
-	OAuth2ClientApplication: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplication,
-	OAuth2Credentials: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2Credentials,
+	AuthorizationCodeProperties: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties,
+	OAuth2ClientApplication: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplication,
+	OAuth2Credentials: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2Credentials,
 	OAuth2GrantType: *string,
 	TokenUrl: *string,
 	TokenUrlParametersMap: *map[string]*string,
@@ -2335,7 +2335,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties {
 	AuthorizationCode: *string,
@@ -2381,7 +2381,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplication {
 	AwsManagedClientApplicationReference: *string,
@@ -2427,7 +2427,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2Credentials.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2Credentials {
 	AccessToken: *string,
@@ -2501,7 +2501,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputPhysicalConnectionRequirements.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputPhysicalConnectionRequirements {
 	AvailabilityZone: *string,
@@ -2575,7 +2575,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsHyperPodProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsHyperPodProperties {
 	ClusterName: *string,
@@ -2607,7 +2607,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsIamProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsIamProperties {
 	GlueLineageSyncEnabled: interface{},
@@ -2655,7 +2655,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsLakehouseProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsLakehouseProperties {
 	GlueLineageSyncEnabled: interface{},
@@ -2689,7 +2689,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsMlflowProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsMlflowProperties {
 	TrackingServerArn: *string,
@@ -2723,15 +2723,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsRedshiftProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsRedshiftProperties {
-	Credentials: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesCredentials,
+	Credentials: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesCredentials,
 	DatabaseName: *string,
 	Host: *string,
-	LineageSync: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesLineageSync,
+	LineageSync: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesLineageSync,
 	Port: *f64,
-	Storage: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesStorage,
+	Storage: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesStorage,
 }
 ```
 
@@ -2827,11 +2827,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesCredentials.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsRedshiftPropertiesCredentials {
 	SecretArn: *string,
-	UsernamePassword: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesCredentialsUsernamePassword,
+	UsernamePassword: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesCredentialsUsernamePassword,
 }
 ```
 
@@ -2875,7 +2875,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesCredentialsUsernamePassword.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsRedshiftPropertiesCredentialsUsernamePassword {
 	Password: *string,
@@ -2921,11 +2921,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesLineageSync.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsRedshiftPropertiesLineageSync {
 	Enabled: interface{},
-	Schedule: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesLineageSyncSchedule,
+	Schedule: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesLineageSyncSchedule,
 }
 ```
 
@@ -2969,7 +2969,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesLineageSyncSchedule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsRedshiftPropertiesLineageSyncSchedule {
 	Schedule: *string,
@@ -3001,7 +3001,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesStorage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsRedshiftPropertiesStorage {
 	ClusterName: *string,
@@ -3047,7 +3047,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsS3Properties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsS3Properties {
 	RegisterS3AccessGrantLocation: interface{},
@@ -3113,7 +3113,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsSparkEmrProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsSparkEmrProperties {
 	ComputeArn: *string,
@@ -3243,10 +3243,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsSparkGlueProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsSparkGlueProperties {
-	AdditionalArgs: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneConnection.DatazoneConnectionPropsSparkGluePropertiesAdditionalArgs,
+	AdditionalArgs: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneConnection.DatazoneConnectionPropsSparkGluePropertiesAdditionalArgs,
 	GlueConnectionName: *string,
 	GlueVersion: *string,
 	IdleTimeout: *f64,
@@ -3375,7 +3375,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsSparkGluePropertiesAdditionalArgs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsSparkGluePropertiesAdditionalArgs {
 	Connection: *string,
@@ -3407,7 +3407,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsWorkflowsMwaaProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 &datazoneconnection.DatazoneConnectionPropsWorkflowsMwaaProperties {
 	MwaaEnvironmentName: *string,
@@ -3443,7 +3443,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionAwsLocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionAwsLocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionAwsLocationOutputReference
 ```
@@ -3808,7 +3808,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatazoneConnectionConfigurationsList
 ```
@@ -3968,7 +3968,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatazoneConnectionConfigurationsOutputReference
 ```
@@ -4293,7 +4293,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsAmazonQPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsAmazonQPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsAmazonQPropertiesOutputReference
 ```
@@ -4629,7 +4629,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsAthenaPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsAthenaPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsAthenaPropertiesOutputReference
 ```
@@ -4907,7 +4907,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationBasicAuthenticationCredentialsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationBasicAuthenticationCredentialsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationBasicAuthenticationCredentialsOutputReference
 ```
@@ -5214,7 +5214,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesOutputReference
 ```
@@ -5521,7 +5521,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplicationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplicationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplicationOutputReference
 ```
@@ -5828,7 +5828,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2CredentialsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2CredentialsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2CredentialsOutputReference
 ```
@@ -6193,7 +6193,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOAuth2PropertiesOutputReference
 ```
@@ -6655,7 +6655,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsGluePropertiesGlueConnectionInputAuthenticationConfigurationOutputReference
 ```
@@ -7104,7 +7104,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsGluePropertiesGlueConnectionInputOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsGluePropertiesGlueConnectionInputOutputReference
 ```
@@ -7727,7 +7727,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsGluePropertiesGlueConnectionInputPhysicalConnectionRequirementsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsGluePropertiesGlueConnectionInputPhysicalConnectionRequirementsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsGluePropertiesGlueConnectionInputPhysicalConnectionRequirementsOutputReference
 ```
@@ -8092,7 +8092,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsGluePropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsGluePropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsGluePropertiesOutputReference
 ```
@@ -8383,7 +8383,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsHyperPodPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsHyperPodPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsHyperPodPropertiesOutputReference
 ```
@@ -8661,7 +8661,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsIamPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsIamPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsIamPropertiesOutputReference
 ```
@@ -8968,7 +8968,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsLakehousePropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsLakehousePropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsLakehousePropertiesOutputReference
 ```
@@ -9246,7 +9246,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsMlflowPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsMlflowPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsMlflowPropertiesOutputReference
 ```
@@ -9524,7 +9524,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsOutputReference
 ```
@@ -10306,7 +10306,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesCredentialsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsRedshiftPropertiesCredentialsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsRedshiftPropertiesCredentialsOutputReference
 ```
@@ -10626,7 +10626,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesCredentialsUsernamePasswordOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsRedshiftPropertiesCredentialsUsernamePasswordOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsRedshiftPropertiesCredentialsUsernamePasswordOutputReference
 ```
@@ -10933,7 +10933,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesLineageSyncOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsRedshiftPropertiesLineageSyncOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsRedshiftPropertiesLineageSyncOutputReference
 ```
@@ -11253,7 +11253,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesLineageSyncScheduleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsRedshiftPropertiesLineageSyncScheduleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsRedshiftPropertiesLineageSyncScheduleOutputReference
 ```
@@ -11531,7 +11531,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsRedshiftPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsRedshiftPropertiesOutputReference
 ```
@@ -11993,7 +11993,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsRedshiftPropertiesStorageOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsRedshiftPropertiesStorageOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsRedshiftPropertiesStorageOutputReference
 ```
@@ -12300,7 +12300,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsS3PropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsS3PropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsS3PropertiesOutputReference
 ```
@@ -12636,7 +12636,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsSparkEmrPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsSparkEmrPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsSparkEmrPropertiesOutputReference
 ```
@@ -13117,7 +13117,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsSparkGluePropertiesAdditionalArgsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsSparkGluePropertiesAdditionalArgsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsSparkGluePropertiesAdditionalArgsOutputReference
 ```
@@ -13395,7 +13395,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsSparkGluePropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsSparkGluePropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsSparkGluePropertiesOutputReference
 ```
@@ -13889,7 +13889,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneConnection.DatazoneConnectionPropsWorkflowsMwaaPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneconnection"
 
 datazoneconnection.NewDatazoneConnectionPropsWorkflowsMwaaPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneConnectionPropsWorkflowsMwaaPropertiesOutputReference
 ```

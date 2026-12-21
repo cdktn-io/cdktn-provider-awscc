@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3OutpostsEndpoint.DataAwsccS3OutpostsEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/dataawsccs3outpostsendpoint"
 
 dataawsccs3outpostsendpoint.NewDataAwsccS3OutpostsEndpoint(scope Construct, id *string, config DataAwsccS3OutpostsEndpointConfig) DataAwsccS3OutpostsEndpoint
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccS3OutpostsEndpoint.DataAwsccS3OutpostsEndpoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/dataawsccs3outpostsendpoint"
 
 dataawsccs3outpostsendpoint.DataAwsccS3OutpostsEndpoint_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccS3OutpostsEndpoint.DataAwsccS3OutpostsEndpoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/dataawsccs3outpostsendpoint"
 
 dataawsccs3outpostsendpoint.DataAwsccS3OutpostsEndpoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccs3outpostsendpoint.DataAwsccS3OutpostsEndpoint_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccS3OutpostsEndpoint.DataAwsccS3OutpostsEndpoint.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/dataawsccs3outpostsendpoint"
 
 dataawsccs3outpostsendpoint.DataAwsccS3OutpostsEndpoint_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccs3outpostsendpoint.DataAwsccS3OutpostsEndpoint_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccS3OutpostsEndpoint.DataAwsccS3OutpostsEndpoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/dataawsccs3outpostsendpoint"
 
 dataawsccs3outpostsendpoint.DataAwsccS3OutpostsEndpoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3OutpostsEndpoint.DataAwsccS3OutpostsEndpointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/dataawsccs3outpostsendpoint"
 
 &dataawsccs3outpostsendpoint.DataAwsccS3OutpostsEndpointConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3OutpostsEndpoint.DataAwsccS3OutpostsEndpointFailedReason.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/dataawsccs3outpostsendpoint"
 
 &dataawsccs3outpostsendpoint.DataAwsccS3OutpostsEndpointFailedReason {
 
@@ -888,7 +888,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3outposts
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3OutpostsEndpoint.DataAwsccS3OutpostsEndpointNetworkInterfaces.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/dataawsccs3outpostsendpoint"
 
 &dataawsccs3outpostsendpoint.DataAwsccS3OutpostsEndpointNetworkInterfaces {
 
@@ -903,7 +903,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3outposts
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3OutpostsEndpoint.DataAwsccS3OutpostsEndpointFailedReasonOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/dataawsccs3outpostsendpoint"
 
 dataawsccs3outpostsendpoint.NewDataAwsccS3OutpostsEndpointFailedReasonOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccS3OutpostsEndpointFailedReasonOutputReference
 ```
@@ -1174,7 +1174,7 @@ func InternalValue() DataAwsccS3OutpostsEndpointFailedReason
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3OutpostsEndpoint.DataAwsccS3OutpostsEndpointNetworkInterfacesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/dataawsccs3outpostsendpoint"
 
 dataawsccs3outpostsendpoint.NewDataAwsccS3OutpostsEndpointNetworkInterfacesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccS3OutpostsEndpointNetworkInterfacesList
 ```
@@ -1323,7 +1323,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3OutpostsEndpoint.DataAwsccS3OutpostsEndpointNetworkInterfacesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3outpostsendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/dataawsccs3outpostsendpoint"
 
 dataawsccs3outpostsendpoint.NewDataAwsccS3OutpostsEndpointNetworkInterfacesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccS3OutpostsEndpointNetworkInterfacesOutputReference
 ```

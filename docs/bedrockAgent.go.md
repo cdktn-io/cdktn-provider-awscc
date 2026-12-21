@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgent(scope Construct, id *string, config BedrockAgentConfig) BedrockAgent
 ```
@@ -659,7 +659,7 @@ func ResetTestAliasTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgent.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.BedrockAgent_IsConstruct(x interface{}) *bool
 ```
@@ -691,7 +691,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgent.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.BedrockAgent_IsTerraformElement(x interface{}) *bool
 ```
@@ -705,7 +705,7 @@ bedrockagent.BedrockAgent_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgent.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.BedrockAgent_IsTerraformResource(x interface{}) *bool
 ```
@@ -719,7 +719,7 @@ bedrockagent.BedrockAgent_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgent.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.BedrockAgent_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1498,15 +1498,15 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentActionGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 &bedrockagent.BedrockAgentActionGroups {
-	ActionGroupExecutor: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockAgent.BedrockAgentActionGroupsActionGroupExecutor,
+	ActionGroupExecutor: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockAgent.BedrockAgentActionGroupsActionGroupExecutor,
 	ActionGroupName: *string,
 	ActionGroupState: *string,
-	ApiSchema: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockAgent.BedrockAgentActionGroupsApiSchema,
+	ApiSchema: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockAgent.BedrockAgentActionGroupsApiSchema,
 	Description: *string,
-	FunctionSchema: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockAgent.BedrockAgentActionGroupsFunctionSchema,
+	FunctionSchema: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockAgent.BedrockAgentActionGroupsFunctionSchema,
 	ParentActionGroupSignature: *string,
 	SkipResourceInUseCheckOnDelete: interface{},
 }
@@ -1644,7 +1644,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentActionGroupsActionGroupExecutor.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 &bedrockagent.BedrockAgentActionGroupsActionGroupExecutor {
 	CustomControl: *string,
@@ -1694,11 +1694,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentActionGroupsApiSchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 &bedrockagent.BedrockAgentActionGroupsApiSchema {
 	Payload: *string,
-	S3: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockAgent.BedrockAgentActionGroupsApiSchemaS3,
+	S3: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockAgent.BedrockAgentActionGroupsApiSchemaS3,
 }
 ```
 
@@ -1744,7 +1744,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentActionGroupsApiSchemaS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 &bedrockagent.BedrockAgentActionGroupsApiSchemaS3 {
 	S3BucketName: *string,
@@ -1794,7 +1794,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentActionGroupsFunctionSchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 &bedrockagent.BedrockAgentActionGroupsFunctionSchema {
 	Functions: interface{},
@@ -1828,7 +1828,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentActionGroupsFunctionSchemaFunctions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 &bedrockagent.BedrockAgentActionGroupsFunctionSchemaFunctions {
 	Description: *string,
@@ -1910,7 +1910,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentActionGroupsFunctionSchemaFunctionsParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 &bedrockagent.BedrockAgentActionGroupsFunctionSchemaFunctionsParameters {
 	Description: *string,
@@ -1976,10 +1976,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentAgentCollaborators.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 &bedrockagent.BedrockAgentAgentCollaborators {
-	AgentDescriptor: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockAgent.BedrockAgentAgentCollaboratorsAgentDescriptor,
+	AgentDescriptor: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockAgent.BedrockAgentAgentCollaboratorsAgentDescriptor,
 	CollaborationInstruction: *string,
 	CollaboratorName: *string,
 	RelayConversationHistory: *string,
@@ -2058,7 +2058,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentAgentCollaboratorsAgentDescriptor.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 &bedrockagent.BedrockAgentAgentCollaboratorsAgentDescriptor {
 	AliasArn: *string,
@@ -2092,7 +2092,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 &bedrockagent.BedrockAgentConfig {
 	Connection: interface{},
@@ -2109,16 +2109,16 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
 	AgentResourceRoleArn: *string,
 	AutoPrepare: interface{},
 	CustomerEncryptionKeyArn: *string,
-	CustomOrchestration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockAgent.BedrockAgentCustomOrchestration,
+	CustomOrchestration: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockAgent.BedrockAgentCustomOrchestration,
 	Description: *string,
 	FoundationModel: *string,
-	GuardrailConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockAgent.BedrockAgentGuardrailConfiguration,
+	GuardrailConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockAgent.BedrockAgentGuardrailConfiguration,
 	IdleSessionTtlInSeconds: *f64,
 	Instruction: *string,
 	KnowledgeBases: interface{},
-	MemoryConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockAgent.BedrockAgentMemoryConfiguration,
+	MemoryConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockAgent.BedrockAgentMemoryConfiguration,
 	OrchestrationType: *string,
-	PromptOverrideConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockAgent.BedrockAgentPromptOverrideConfiguration,
+	PromptOverrideConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockAgent.BedrockAgentPromptOverrideConfiguration,
 	SkipResourceInUseCheckOnDelete: interface{},
 	Tags: *map[string]*string,
 	TestAliasTags: *map[string]*string,
@@ -2514,10 +2514,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentCustomOrchestration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 &bedrockagent.BedrockAgentCustomOrchestration {
-	Executor: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockAgent.BedrockAgentCustomOrchestrationExecutor,
+	Executor: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockAgent.BedrockAgentCustomOrchestrationExecutor,
 }
 ```
 
@@ -2548,7 +2548,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentCustomOrchestrationExecutor.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 &bedrockagent.BedrockAgentCustomOrchestrationExecutor {
 	Lambda: *string,
@@ -2582,7 +2582,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentGuardrailConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 &bedrockagent.BedrockAgentGuardrailConfiguration {
 	GuardrailIdentifier: *string,
@@ -2632,7 +2632,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentKnowledgeBases.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 &bedrockagent.BedrockAgentKnowledgeBases {
 	Description: *string,
@@ -2698,11 +2698,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentMemoryConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 &bedrockagent.BedrockAgentMemoryConfiguration {
 	EnabledMemoryTypes: *[]*string,
-	SessionSummaryConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockAgent.BedrockAgentMemoryConfigurationSessionSummaryConfiguration,
+	SessionSummaryConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockAgent.BedrockAgentMemoryConfigurationSessionSummaryConfiguration,
 	StorageDays: *f64,
 }
 ```
@@ -2764,7 +2764,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentMemoryConfigurationSessionSummaryConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 &bedrockagent.BedrockAgentMemoryConfigurationSessionSummaryConfiguration {
 	MaxRecentSessions: *f64,
@@ -2798,7 +2798,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentPromptOverrideConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 &bedrockagent.BedrockAgentPromptOverrideConfiguration {
 	OverrideLambda: *string,
@@ -2848,13 +2848,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentPromptOverrideConfigurationPromptConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 &bedrockagent.BedrockAgentPromptOverrideConfigurationPromptConfigurations {
 	AdditionalModelRequestFields: *string,
 	BasePromptTemplate: *string,
 	FoundationModel: *string,
-	InferenceConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockAgent.BedrockAgentPromptOverrideConfigurationPromptConfigurationsInferenceConfiguration,
+	InferenceConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockAgent.BedrockAgentPromptOverrideConfigurationPromptConfigurationsInferenceConfiguration,
 	ParserMode: *string,
 	PromptCreationMode: *string,
 	PromptState: *string,
@@ -2994,7 +2994,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentPromptOverrideConfigurationPromptConfigurationsInferenceConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 &bedrockagent.BedrockAgentPromptOverrideConfigurationPromptConfigurationsInferenceConfiguration {
 	MaximumLength: *f64,
@@ -3094,7 +3094,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentActionGroupsActionGroupExecutorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentActionGroupsActionGroupExecutorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockAgentActionGroupsActionGroupExecutorOutputReference
 ```
@@ -3401,7 +3401,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentActionGroupsApiSchemaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentActionGroupsApiSchemaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockAgentActionGroupsApiSchemaOutputReference
 ```
@@ -3721,7 +3721,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentActionGroupsApiSchemaS3OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentActionGroupsApiSchemaS3OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockAgentActionGroupsApiSchemaS3OutputReference
 ```
@@ -4028,7 +4028,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentActionGroupsFunctionSchemaFunctionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentActionGroupsFunctionSchemaFunctionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockAgentActionGroupsFunctionSchemaFunctionsList
 ```
@@ -4188,7 +4188,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentActionGroupsFunctionSchemaFunctionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentActionGroupsFunctionSchemaFunctionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockAgentActionGroupsFunctionSchemaFunctionsOutputReference
 ```
@@ -4584,7 +4584,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentActionGroupsFunctionSchemaFunctionsParametersMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentActionGroupsFunctionSchemaFunctionsParametersMap(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockAgentActionGroupsFunctionSchemaFunctionsParametersMap
 ```
@@ -4731,7 +4731,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentActionGroupsFunctionSchemaFunctionsParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentActionGroupsFunctionSchemaFunctionsParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectKey *string) BedrockAgentActionGroupsFunctionSchemaFunctionsParametersOutputReference
 ```
@@ -5076,7 +5076,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentActionGroupsFunctionSchemaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentActionGroupsFunctionSchemaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockAgentActionGroupsFunctionSchemaOutputReference
 ```
@@ -5367,7 +5367,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentActionGroupsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentActionGroupsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockAgentActionGroupsList
 ```
@@ -5527,7 +5527,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentActionGroupsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentActionGroupsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockAgentActionGroupsOutputReference
 ```
@@ -6065,7 +6065,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentAgentCollaboratorsAgentDescriptorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentAgentCollaboratorsAgentDescriptorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockAgentAgentCollaboratorsAgentDescriptorOutputReference
 ```
@@ -6343,7 +6343,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentAgentCollaboratorsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentAgentCollaboratorsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockAgentAgentCollaboratorsList
 ```
@@ -6503,7 +6503,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentAgentCollaboratorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentAgentCollaboratorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockAgentAgentCollaboratorsOutputReference
 ```
@@ -6899,7 +6899,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentCustomOrchestrationExecutorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentCustomOrchestrationExecutorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockAgentCustomOrchestrationExecutorOutputReference
 ```
@@ -7177,7 +7177,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentCustomOrchestrationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentCustomOrchestrationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockAgentCustomOrchestrationOutputReference
 ```
@@ -7468,7 +7468,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentGuardrailConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentGuardrailConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockAgentGuardrailConfigurationOutputReference
 ```
@@ -7775,7 +7775,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentKnowledgeBasesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentKnowledgeBasesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockAgentKnowledgeBasesList
 ```
@@ -7935,7 +7935,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentKnowledgeBasesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentKnowledgeBasesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockAgentKnowledgeBasesOutputReference
 ```
@@ -8289,7 +8289,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentMemoryConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentMemoryConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockAgentMemoryConfigurationOutputReference
 ```
@@ -8638,7 +8638,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentMemoryConfigurationSessionSummaryConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentMemoryConfigurationSessionSummaryConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockAgentMemoryConfigurationSessionSummaryConfigurationOutputReference
 ```
@@ -8916,7 +8916,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentPromptOverrideConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentPromptOverrideConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockAgentPromptOverrideConfigurationOutputReference
 ```
@@ -9236,7 +9236,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentPromptOverrideConfigurationPromptConfigurationsInferenceConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentPromptOverrideConfigurationPromptConfigurationsInferenceConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockAgentPromptOverrideConfigurationPromptConfigurationsInferenceConfigurationOutputReference
 ```
@@ -9630,7 +9630,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentPromptOverrideConfigurationPromptConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentPromptOverrideConfigurationPromptConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockAgentPromptOverrideConfigurationPromptConfigurationsList
 ```
@@ -9790,7 +9790,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockAgent.BedrockAgentPromptOverrideConfigurationPromptConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockagent"
 
 bedrockagent.NewBedrockAgentPromptOverrideConfigurationPromptConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockAgentPromptOverrideConfigurationPromptConfigurationsOutputReference
 ```

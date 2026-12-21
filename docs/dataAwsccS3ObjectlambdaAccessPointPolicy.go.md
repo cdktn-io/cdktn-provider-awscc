@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3ObjectlambdaAccessPointPolicy.DataAwsccS3ObjectlambdaAccessPointPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3objectlambdaaccesspointpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/dataawsccs3objectlambdaaccesspointpolicy"
 
 dataawsccs3objectlambdaaccesspointpolicy.NewDataAwsccS3ObjectlambdaAccessPointPolicy(scope Construct, id *string, config DataAwsccS3ObjectlambdaAccessPointPolicyConfig) DataAwsccS3ObjectlambdaAccessPointPolicy
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccS3ObjectlambdaAccessPointPolicy.DataAwsccS3ObjectlambdaAccessPointPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3objectlambdaaccesspointpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/dataawsccs3objectlambdaaccesspointpolicy"
 
 dataawsccs3objectlambdaaccesspointpolicy.DataAwsccS3ObjectlambdaAccessPointPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccS3ObjectlambdaAccessPointPolicy.DataAwsccS3ObjectlambdaAccessPointPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3objectlambdaaccesspointpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/dataawsccs3objectlambdaaccesspointpolicy"
 
 dataawsccs3objectlambdaaccesspointpolicy.DataAwsccS3ObjectlambdaAccessPointPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccs3objectlambdaaccesspointpolicy.DataAwsccS3ObjectlambdaAccessPointPolic
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccS3ObjectlambdaAccessPointPolicy.DataAwsccS3ObjectlambdaAccessPointPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3objectlambdaaccesspointpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/dataawsccs3objectlambdaaccesspointpolicy"
 
 dataawsccs3objectlambdaaccesspointpolicy.DataAwsccS3ObjectlambdaAccessPointPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccs3objectlambdaaccesspointpolicy.DataAwsccS3ObjectlambdaAccessPointPolic
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccS3ObjectlambdaAccessPointPolicy.DataAwsccS3ObjectlambdaAccessPointPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3objectlambdaaccesspointpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/dataawsccs3objectlambdaaccesspointpolicy"
 
 dataawsccs3objectlambdaaccesspointpolicy.DataAwsccS3ObjectlambdaAccessPointPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -644,7 +644,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3ObjectlambdaAccessPointPolicy.DataAwsccS3ObjectlambdaAccessPointPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3objectlambdaaccesspointpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/dataawsccs3objectlambdaaccesspointpolicy"
 
 &dataawsccs3objectlambdaaccesspointpolicy.DataAwsccS3ObjectlambdaAccessPointPolicyConfig {
 	Connection: interface{},

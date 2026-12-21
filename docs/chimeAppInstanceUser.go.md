@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeAppInstanceUser.ChimeAppInstanceUser.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstanceuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstanceuser"
 
 chimeappinstanceuser.NewChimeAppInstanceUser(scope Construct, id *string, config ChimeAppInstanceUserConfig) ChimeAppInstanceUser
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.chimeAppInstanceUser.ChimeAppInstanceUser.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstanceuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstanceuser"
 
 chimeappinstanceuser.ChimeAppInstanceUser_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.chimeAppInstanceUser.ChimeAppInstanceUser.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstanceuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstanceuser"
 
 chimeappinstanceuser.ChimeAppInstanceUser_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ chimeappinstanceuser.ChimeAppInstanceUser_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.chimeAppInstanceUser.ChimeAppInstanceUser.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstanceuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstanceuser"
 
 chimeappinstanceuser.ChimeAppInstanceUser_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ chimeappinstanceuser.ChimeAppInstanceUser_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.chimeAppInstanceUser.ChimeAppInstanceUser.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstanceuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstanceuser"
 
 chimeappinstanceuser.ChimeAppInstanceUser_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -932,7 +932,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeAppInstanceUser.ChimeAppInstanceUserConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstanceuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstanceuser"
 
 &chimeappinstanceuser.ChimeAppInstanceUserConfig {
 	Connection: interface{},
@@ -944,7 +944,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstanceuse
 	Provisioners: *[]interface{},
 	AppInstanceArn: *string,
 	AppInstanceUserId: *string,
-	ExpirationSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.chimeAppInstanceUser.ChimeAppInstanceUserExpirationSettings,
+	ExpirationSettings: github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3.chimeAppInstanceUser.ChimeAppInstanceUserExpirationSettings,
 	Metadata: *string,
 	Name: *string,
 	Tags: interface{},
@@ -1118,7 +1118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeAppInstanceUser.ChimeAppInstanceUserExpirationSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstanceuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstanceuser"
 
 &chimeappinstanceuser.ChimeAppInstanceUserExpirationSettings {
 	ExpirationCriterion: *string,
@@ -1164,7 +1164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeAppInstanceUser.ChimeAppInstanceUserTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstanceuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstanceuser"
 
 &chimeappinstanceuser.ChimeAppInstanceUserTags {
 	Key: *string,
@@ -1212,7 +1212,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeAppInstanceUser.ChimeAppInstanceUserExpirationSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstanceuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstanceuser"
 
 chimeappinstanceuser.NewChimeAppInstanceUserExpirationSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ChimeAppInstanceUserExpirationSettingsOutputReference
 ```
@@ -1519,7 +1519,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeAppInstanceUser.ChimeAppInstanceUserTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstanceuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstanceuser"
 
 chimeappinstanceuser.NewChimeAppInstanceUserTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ChimeAppInstanceUserTagsList
 ```
@@ -1679,7 +1679,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeAppInstanceUser.ChimeAppInstanceUserTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstanceuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstanceuser"
 
 chimeappinstanceuser.NewChimeAppInstanceUserTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ChimeAppInstanceUserTagsOutputReference
 ```

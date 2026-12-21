@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeResourceConfiguration.VpclatticeResourceConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeresourceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeresourceconfiguration"
 
 vpclatticeresourceconfiguration.NewVpclatticeResourceConfiguration(scope Construct, id *string, config VpclatticeResourceConfigurationConfig) VpclatticeResourceConfiguration
 ```
@@ -538,7 +538,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.vpclatticeResourceConfiguration.VpclatticeResourceConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeresourceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeresourceconfiguration"
 
 vpclatticeresourceconfiguration.VpclatticeResourceConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -570,7 +570,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.vpclatticeResourceConfiguration.VpclatticeResourceConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeresourceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeresourceconfiguration"
 
 vpclatticeresourceconfiguration.VpclatticeResourceConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -584,7 +584,7 @@ vpclatticeresourceconfiguration.VpclatticeResourceConfiguration_IsTerraformEleme
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.vpclatticeResourceConfiguration.VpclatticeResourceConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeresourceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeresourceconfiguration"
 
 vpclatticeresourceconfiguration.VpclatticeResourceConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -598,7 +598,7 @@ vpclatticeresourceconfiguration.VpclatticeResourceConfiguration_IsTerraformResou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.vpclatticeResourceConfiguration.VpclatticeResourceConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeresourceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeresourceconfiguration"
 
 vpclatticeresourceconfiguration.VpclatticeResourceConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1146,7 +1146,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeResourceConfiguration.VpclatticeResourceConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeresourceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeresourceconfiguration"
 
 &vpclatticeresourceconfiguration.VpclatticeResourceConfigurationConfig {
 	Connection: interface{},
@@ -1165,7 +1165,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeresourcec
 	PortRanges: *[]*string,
 	ProtocolType: *string,
 	ResourceConfigurationAuthType: *string,
-	ResourceConfigurationDefinition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.vpclatticeResourceConfiguration.VpclatticeResourceConfigurationResourceConfigurationDefinition,
+	ResourceConfigurationDefinition: github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3.vpclatticeResourceConfiguration.VpclatticeResourceConfigurationResourceConfigurationDefinition,
 	ResourceConfigurationGroupId: *string,
 	ResourceGatewayId: *string,
 	Tags: interface{},
@@ -1438,12 +1438,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeResourceConfiguration.VpclatticeResourceConfigurationResourceConfigurationDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeresourceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeresourceconfiguration"
 
 &vpclatticeresourceconfiguration.VpclatticeResourceConfigurationResourceConfigurationDefinition {
 	ArnResource: *string,
-	CidrResource: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.vpclatticeResourceConfiguration.VpclatticeResourceConfigurationResourceConfigurationDefinitionCidrResource,
-	DnsResource: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.vpclatticeResourceConfiguration.VpclatticeResourceConfigurationResourceConfigurationDefinitionDnsResource,
+	CidrResource: github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3.vpclatticeResourceConfiguration.VpclatticeResourceConfigurationResourceConfigurationDefinitionCidrResource,
+	DnsResource: github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3.vpclatticeResourceConfiguration.VpclatticeResourceConfigurationResourceConfigurationDefinitionDnsResource,
 	IpResource: *string,
 }
 ```
@@ -1516,7 +1516,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeResourceConfiguration.VpclatticeResourceConfigurationResourceConfigurationDefinitionCidrResource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeresourceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeresourceconfiguration"
 
 &vpclatticeresourceconfiguration.VpclatticeResourceConfigurationResourceConfigurationDefinitionCidrResource {
 	CidrRanges: *[]*string,
@@ -1550,7 +1550,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeResourceConfiguration.VpclatticeResourceConfigurationResourceConfigurationDefinitionDnsResource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeresourceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeresourceconfiguration"
 
 &vpclatticeresourceconfiguration.VpclatticeResourceConfigurationResourceConfigurationDefinitionDnsResource {
 	DomainName: *string,
@@ -1596,7 +1596,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeResourceConfiguration.VpclatticeResourceConfigurationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeresourceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeresourceconfiguration"
 
 &vpclatticeresourceconfiguration.VpclatticeResourceConfigurationTags {
 	Key: *string,
@@ -1644,7 +1644,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeResourceConfiguration.VpclatticeResourceConfigurationResourceConfigurationDefinitionCidrResourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeresourceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeresourceconfiguration"
 
 vpclatticeresourceconfiguration.NewVpclatticeResourceConfigurationResourceConfigurationDefinitionCidrResourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VpclatticeResourceConfigurationResourceConfigurationDefinitionCidrResourceOutputReference
 ```
@@ -1922,7 +1922,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeResourceConfiguration.VpclatticeResourceConfigurationResourceConfigurationDefinitionDnsResourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeresourceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeresourceconfiguration"
 
 vpclatticeresourceconfiguration.NewVpclatticeResourceConfigurationResourceConfigurationDefinitionDnsResourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VpclatticeResourceConfigurationResourceConfigurationDefinitionDnsResourceOutputReference
 ```
@@ -2229,7 +2229,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeResourceConfiguration.VpclatticeResourceConfigurationResourceConfigurationDefinitionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeresourceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeresourceconfiguration"
 
 vpclatticeresourceconfiguration.NewVpclatticeResourceConfigurationResourceConfigurationDefinitionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VpclatticeResourceConfigurationResourceConfigurationDefinitionOutputReference
 ```
@@ -2620,7 +2620,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeResourceConfiguration.VpclatticeResourceConfigurationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeresourceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeresourceconfiguration"
 
 vpclatticeresourceconfiguration.NewVpclatticeResourceConfigurationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VpclatticeResourceConfigurationTagsList
 ```
@@ -2780,7 +2780,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeResourceConfiguration.VpclatticeResourceConfigurationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeresourceconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeresourceconfiguration"
 
 vpclatticeresourceconfiguration.NewVpclatticeResourceConfigurationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VpclatticeResourceConfigurationTagsOutputReference
 ```

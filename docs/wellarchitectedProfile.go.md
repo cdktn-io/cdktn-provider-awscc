@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedProfile.WellarchitectedProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedprofile"
 
 wellarchitectedprofile.NewWellarchitectedProfile(scope Construct, id *string, config WellarchitectedProfileConfig) WellarchitectedProfile
 ```
@@ -468,7 +468,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.wellarchitectedProfile.WellarchitectedProfile.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedprofile"
 
 wellarchitectedprofile.WellarchitectedProfile_IsConstruct(x interface{}) *bool
 ```
@@ -500,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.wellarchitectedProfile.WellarchitectedProfile.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedprofile"
 
 wellarchitectedprofile.WellarchitectedProfile_IsTerraformElement(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ wellarchitectedprofile.WellarchitectedProfile_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.wellarchitectedProfile.WellarchitectedProfile.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedprofile"
 
 wellarchitectedprofile.WellarchitectedProfile_IsTerraformResource(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ wellarchitectedprofile.WellarchitectedProfile_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.wellarchitectedProfile.WellarchitectedProfile.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedprofile"
 
 wellarchitectedprofile.WellarchitectedProfile_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -911,7 +911,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wellarchitectedProfile.WellarchitectedProfileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedprofile"
 
 &wellarchitectedprofile.WellarchitectedProfileConfig {
 	Connection: interface{},
@@ -1077,7 +1077,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wellarchitectedProfile.WellarchitectedProfileProfileQuestions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedprofile"
 
 &wellarchitectedprofile.WellarchitectedProfileProfileQuestions {
 	QuestionId: *string,
@@ -1127,7 +1127,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wellarchitectedProfile.WellarchitectedProfileTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedprofile"
 
 &wellarchitectedprofile.WellarchitectedProfileTags {
 	Key: *string,
@@ -1179,7 +1179,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedProfile.WellarchitectedProfileProfileQuestionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedprofile"
 
 wellarchitectedprofile.NewWellarchitectedProfileProfileQuestionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WellarchitectedProfileProfileQuestionsList
 ```
@@ -1339,7 +1339,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedProfile.WellarchitectedProfileProfileQuestionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedprofile"
 
 wellarchitectedprofile.NewWellarchitectedProfileProfileQuestionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WellarchitectedProfileProfileQuestionsOutputReference
 ```
@@ -1664,7 +1664,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedProfile.WellarchitectedProfileTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedprofile"
 
 wellarchitectedprofile.NewWellarchitectedProfileTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WellarchitectedProfileTagsList
 ```
@@ -1824,7 +1824,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedProfile.WellarchitectedProfileTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedprofile"
 
 wellarchitectedprofile.NewWellarchitectedProfileTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WellarchitectedProfileTagsOutputReference
 ```

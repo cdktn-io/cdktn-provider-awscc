@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cognitoUserPoolClient.CognitoUserPoolClient.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclient"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolclient"
 
 cognitouserpoolclient.NewCognitoUserPoolClient(scope Construct, id *string, config CognitoUserPoolClientConfig) CognitoUserPoolClient
 ```
@@ -628,7 +628,7 @@ func ResetWriteAttributes()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cognitoUserPoolClient.CognitoUserPoolClient.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclient"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolclient"
 
 cognitouserpoolclient.CognitoUserPoolClient_IsConstruct(x interface{}) *bool
 ```
@@ -660,7 +660,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cognitoUserPoolClient.CognitoUserPoolClient.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclient"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolclient"
 
 cognitouserpoolclient.CognitoUserPoolClient_IsTerraformElement(x interface{}) *bool
 ```
@@ -674,7 +674,7 @@ cognitouserpoolclient.CognitoUserPoolClient_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cognitoUserPoolClient.CognitoUserPoolClient.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclient"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolclient"
 
 cognitouserpoolclient.CognitoUserPoolClient_IsTerraformResource(x interface{}) *bool
 ```
@@ -688,7 +688,7 @@ cognitouserpoolclient.CognitoUserPoolClient_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cognitoUserPoolClient.CognitoUserPoolClient.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclient"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolclient"
 
 cognitouserpoolclient.CognitoUserPoolClient_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1467,7 +1467,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cognitoUserPoolClient.CognitoUserPoolClientAnalyticsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclient"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolclient"
 
 &cognitouserpoolclient.CognitoUserPoolClientAnalyticsConfiguration {
 	ApplicationArn: *string,
@@ -1555,7 +1555,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cognitoUserPoolClient.CognitoUserPoolClientConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclient"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolclient"
 
 &cognitouserpoolclient.CognitoUserPoolClientConfig {
 	Connection: interface{},
@@ -1570,7 +1570,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclie
 	AllowedOAuthFlows: *[]*string,
 	AllowedOAuthFlowsUserPoolClient: interface{},
 	AllowedOAuthScopes: *[]*string,
-	AnalyticsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cognitoUserPoolClient.CognitoUserPoolClientAnalyticsConfiguration,
+	AnalyticsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3.cognitoUserPoolClient.CognitoUserPoolClientAnalyticsConfiguration,
 	AuthSessionValidity: *f64,
 	CallbackUrLs: *[]*string,
 	ClientName: *string,
@@ -1583,10 +1583,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclie
 	LogoutUrLs: *[]*string,
 	PreventUserExistenceErrors: *string,
 	ReadAttributes: *[]*string,
-	RefreshTokenRotation: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cognitoUserPoolClient.CognitoUserPoolClientRefreshTokenRotation,
+	RefreshTokenRotation: github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3.cognitoUserPoolClient.CognitoUserPoolClientRefreshTokenRotation,
 	RefreshTokenValidity: *f64,
 	SupportedIdentityProviders: *[]*string,
-	TokenValidityUnits: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cognitoUserPoolClient.CognitoUserPoolClientTokenValidityUnits,
+	TokenValidityUnits: github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3.cognitoUserPoolClient.CognitoUserPoolClientTokenValidityUnits,
 	WriteAttributes: *[]*string,
 }
 ```
@@ -1979,7 +1979,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cognitoUserPoolClient.CognitoUserPoolClientRefreshTokenRotation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclient"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolclient"
 
 &cognitouserpoolclient.CognitoUserPoolClientRefreshTokenRotation {
 	Feature: *string,
@@ -2025,7 +2025,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cognitoUserPoolClient.CognitoUserPoolClientTokenValidityUnits.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclient"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolclient"
 
 &cognitouserpoolclient.CognitoUserPoolClientTokenValidityUnits {
 	AccessToken: *string,
@@ -2087,7 +2087,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cognitoUserPoolClient.CognitoUserPoolClientAnalyticsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclient"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolclient"
 
 cognitouserpoolclient.NewCognitoUserPoolClientAnalyticsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CognitoUserPoolClientAnalyticsConfigurationOutputReference
 ```
@@ -2481,7 +2481,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cognitoUserPoolClient.CognitoUserPoolClientRefreshTokenRotationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclient"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolclient"
 
 cognitouserpoolclient.NewCognitoUserPoolClientRefreshTokenRotationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CognitoUserPoolClientRefreshTokenRotationOutputReference
 ```
@@ -2788,7 +2788,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cognitoUserPoolClient.CognitoUserPoolClientTokenValidityUnitsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpoolclient"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpoolclient"
 
 cognitouserpoolclient.NewCognitoUserPoolClientTokenValidityUnitsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CognitoUserPoolClientTokenValidityUnitsOutputReference
 ```

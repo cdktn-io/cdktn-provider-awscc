@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsRuleGroupsNamespace.ApsRuleGroupsNamespace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsrulegroupsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsrulegroupsnamespace"
 
 apsrulegroupsnamespace.NewApsRuleGroupsNamespace(scope Construct, id *string, config ApsRuleGroupsNamespaceConfig) ApsRuleGroupsNamespace
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apsRuleGroupsNamespace.ApsRuleGroupsNamespace.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsrulegroupsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsrulegroupsnamespace"
 
 apsrulegroupsnamespace.ApsRuleGroupsNamespace_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apsRuleGroupsNamespace.ApsRuleGroupsNamespace.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsrulegroupsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsrulegroupsnamespace"
 
 apsrulegroupsnamespace.ApsRuleGroupsNamespace_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ apsrulegroupsnamespace.ApsRuleGroupsNamespace_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apsRuleGroupsNamespace.ApsRuleGroupsNamespace.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsrulegroupsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsrulegroupsnamespace"
 
 apsrulegroupsnamespace.ApsRuleGroupsNamespace_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ apsrulegroupsnamespace.ApsRuleGroupsNamespace_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apsRuleGroupsNamespace.ApsRuleGroupsNamespace.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsrulegroupsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsrulegroupsnamespace"
 
 apsrulegroupsnamespace.ApsRuleGroupsNamespace_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -854,7 +854,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apsRuleGroupsNamespace.ApsRuleGroupsNamespaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsrulegroupsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsrulegroupsnamespace"
 
 &apsrulegroupsnamespace.ApsRuleGroupsNamespaceConfig {
 	Connection: interface{},
@@ -1020,7 +1020,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apsRuleGroupsNamespace.ApsRuleGroupsNamespaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsrulegroupsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsrulegroupsnamespace"
 
 &apsrulegroupsnamespace.ApsRuleGroupsNamespaceTags {
 	Key: *string,
@@ -1076,7 +1076,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsRuleGroupsNamespace.ApsRuleGroupsNamespaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsrulegroupsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsrulegroupsnamespace"
 
 apsrulegroupsnamespace.NewApsRuleGroupsNamespaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApsRuleGroupsNamespaceTagsList
 ```
@@ -1236,7 +1236,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsRuleGroupsNamespace.ApsRuleGroupsNamespaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsrulegroupsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsrulegroupsnamespace"
 
 apsrulegroupsnamespace.NewApsRuleGroupsNamespaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApsRuleGroupsNamespaceTagsOutputReference
 ```

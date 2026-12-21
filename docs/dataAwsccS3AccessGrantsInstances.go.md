@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3AccessGrantsInstances.DataAwsccS3AccessGrantsInstances.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgrantsinstances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3accessgrantsinstances"
 
 dataawsccs3accessgrantsinstances.NewDataAwsccS3AccessGrantsInstances(scope Construct, id *string, config DataAwsccS3AccessGrantsInstancesConfig) DataAwsccS3AccessGrantsInstances
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccS3AccessGrantsInstances.DataAwsccS3AccessGrantsInstances.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgrantsinstances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3accessgrantsinstances"
 
 dataawsccs3accessgrantsinstances.DataAwsccS3AccessGrantsInstances_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccS3AccessGrantsInstances.DataAwsccS3AccessGrantsInstances.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgrantsinstances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3accessgrantsinstances"
 
 dataawsccs3accessgrantsinstances.DataAwsccS3AccessGrantsInstances_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccs3accessgrantsinstances.DataAwsccS3AccessGrantsInstances_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccS3AccessGrantsInstances.DataAwsccS3AccessGrantsInstances.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgrantsinstances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3accessgrantsinstances"
 
 dataawsccs3accessgrantsinstances.DataAwsccS3AccessGrantsInstances_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccs3accessgrantsinstances.DataAwsccS3AccessGrantsInstances_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccS3AccessGrantsInstances.DataAwsccS3AccessGrantsInstances.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgrantsinstances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3accessgrantsinstances"
 
 dataawsccs3accessgrantsinstances.DataAwsccS3AccessGrantsInstances_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3AccessGrantsInstances.DataAwsccS3AccessGrantsInstancesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgrantsinstances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3accessgrantsinstances"
 
 &dataawsccs3accessgrantsinstances.DataAwsccS3AccessGrantsInstancesConfig {
 	Connection: interface{},

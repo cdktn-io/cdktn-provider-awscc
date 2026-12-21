@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 s3objectlambdaaccesspoint.NewS3ObjectlambdaAccessPoint(scope Construct, id *string, config S3ObjectlambdaAccessPointConfig) S3ObjectlambdaAccessPoint
 ```
@@ -455,7 +455,7 @@ func ResetName()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 s3objectlambdaaccesspoint.S3ObjectlambdaAccessPoint_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 s3objectlambdaaccesspoint.S3ObjectlambdaAccessPoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ s3objectlambdaaccesspoint.S3ObjectlambdaAccessPoint_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPoint.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 s3objectlambdaaccesspoint.S3ObjectlambdaAccessPoint_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ s3objectlambdaaccesspoint.S3ObjectlambdaAccessPoint_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 s3objectlambdaaccesspoint.S3ObjectlambdaAccessPoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -854,7 +854,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointAlias.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 &s3objectlambdaaccesspoint.S3ObjectlambdaAccessPointAlias {
 
@@ -867,7 +867,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaacces
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 &s3objectlambdaaccesspoint.S3ObjectlambdaAccessPointConfig {
 	Connection: interface{},
@@ -877,7 +877,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaacces
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	ObjectLambdaConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointObjectLambdaConfiguration,
+	ObjectLambdaConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointObjectLambdaConfiguration,
 	Name: *string,
 }
 ```
@@ -1001,7 +1001,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointObjectLambdaConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 &s3objectlambdaaccesspoint.S3ObjectlambdaAccessPointObjectLambdaConfiguration {
 	SupportingAccessPoint: *string,
@@ -1075,11 +1075,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 &s3objectlambdaaccesspoint.S3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurations {
 	Actions: *[]*string,
-	ContentTransformation: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurationsContentTransformation,
+	ContentTransformation: github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurationsContentTransformation,
 }
 ```
 
@@ -1121,10 +1121,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurationsContentTransformation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 &s3objectlambdaaccesspoint.S3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurationsContentTransformation {
-	AwsLambda: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurationsContentTransformationAwsLambda,
+	AwsLambda: github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurationsContentTransformationAwsLambda,
 }
 ```
 
@@ -1153,7 +1153,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurationsContentTransformationAwsLambda.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 &s3objectlambdaaccesspoint.S3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurationsContentTransformationAwsLambda {
 	FunctionArn: *string,
@@ -1199,7 +1199,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointPolicyStatus.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 &s3objectlambdaaccesspoint.S3ObjectlambdaAccessPointPolicyStatus {
 
@@ -1212,7 +1212,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaacces
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointPublicAccessBlockConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 &s3objectlambdaaccesspoint.S3ObjectlambdaAccessPointPublicAccessBlockConfiguration {
 
@@ -1227,7 +1227,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaacces
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointAliasOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 s3objectlambdaaccesspoint.NewS3ObjectlambdaAccessPointAliasOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3ObjectlambdaAccessPointAliasOutputReference
 ```
@@ -1498,7 +1498,7 @@ func InternalValue() S3ObjectlambdaAccessPointAlias
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointObjectLambdaConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 s3objectlambdaaccesspoint.NewS3ObjectlambdaAccessPointObjectLambdaConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3ObjectlambdaAccessPointObjectLambdaConfigurationOutputReference
 ```
@@ -1862,7 +1862,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurationsContentTransformationAwsLambdaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 s3objectlambdaaccesspoint.NewS3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurationsContentTransformationAwsLambdaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurationsContentTransformationAwsLambdaOutputReference
 ```
@@ -2169,7 +2169,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurationsContentTransformationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 s3objectlambdaaccesspoint.NewS3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurationsContentTransformationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurationsContentTransformationOutputReference
 ```
@@ -2460,7 +2460,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 s3objectlambdaaccesspoint.NewS3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurationsList
 ```
@@ -2620,7 +2620,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 s3objectlambdaaccesspoint.NewS3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3ObjectlambdaAccessPointObjectLambdaConfigurationTransformationConfigurationsOutputReference
 ```
@@ -2944,7 +2944,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointPolicyStatusOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 s3objectlambdaaccesspoint.NewS3ObjectlambdaAccessPointPolicyStatusOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3ObjectlambdaAccessPointPolicyStatusOutputReference
 ```
@@ -3204,7 +3204,7 @@ func InternalValue() S3ObjectlambdaAccessPointPolicyStatus
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ObjectlambdaAccessPoint.S3ObjectlambdaAccessPointPublicAccessBlockConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3objectlambdaaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3objectlambda/v3/s3objectlambdaaccesspoint"
 
 s3objectlambdaaccesspoint.NewS3ObjectlambdaAccessPointPublicAccessBlockConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3ObjectlambdaAccessPointPublicAccessBlockConfigurationOutputReference
 ```

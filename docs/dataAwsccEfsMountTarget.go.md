@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEfsMountTarget.DataAwsccEfsMountTarget.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsmounttarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsmounttarget"
 
 dataawsccefsmounttarget.NewDataAwsccEfsMountTarget(scope Construct, id *string, config DataAwsccEfsMountTargetConfig) DataAwsccEfsMountTarget
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEfsMountTarget.DataAwsccEfsMountTarget.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsmounttarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsmounttarget"
 
 dataawsccefsmounttarget.DataAwsccEfsMountTarget_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEfsMountTarget.DataAwsccEfsMountTarget.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsmounttarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsmounttarget"
 
 dataawsccefsmounttarget.DataAwsccEfsMountTarget_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccefsmounttarget.DataAwsccEfsMountTarget_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEfsMountTarget.DataAwsccEfsMountTarget.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsmounttarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsmounttarget"
 
 dataawsccefsmounttarget.DataAwsccEfsMountTarget_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccefsmounttarget.DataAwsccEfsMountTarget_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEfsMountTarget.DataAwsccEfsMountTarget.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsmounttarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsmounttarget"
 
 dataawsccefsmounttarget.DataAwsccEfsMountTarget_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEfsMountTarget.DataAwsccEfsMountTargetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsmounttarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsmounttarget"
 
 &dataawsccefsmounttarget.DataAwsccEfsMountTargetConfig {
 	Connection: interface{},

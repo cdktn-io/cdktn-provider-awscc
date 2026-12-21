@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotThingGroup.DataAwsccIotThingGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotthinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotthinggroup"
 
 dataawscciotthinggroup.NewDataAwsccIotThingGroup(scope Construct, id *string, config DataAwsccIotThingGroupConfig) DataAwsccIotThingGroup
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotThingGroup.DataAwsccIotThingGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotthinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotthinggroup"
 
 dataawscciotthinggroup.DataAwsccIotThingGroup_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotThingGroup.DataAwsccIotThingGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotthinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotthinggroup"
 
 dataawscciotthinggroup.DataAwsccIotThingGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotthinggroup.DataAwsccIotThingGroup_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotThingGroup.DataAwsccIotThingGroup.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotthinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotthinggroup"
 
 dataawscciotthinggroup.DataAwsccIotThingGroup_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotthinggroup.DataAwsccIotThingGroup_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotThingGroup.DataAwsccIotThingGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotthinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotthinggroup"
 
 dataawscciotthinggroup.DataAwsccIotThingGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotThingGroup.DataAwsccIotThingGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotthinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotthinggroup"
 
 &dataawscciotthinggroup.DataAwsccIotThingGroupConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotThingGroup.DataAwsccIotThingGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotthinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotthinggroup"
 
 &dataawscciotthinggroup.DataAwsccIotThingGroupTags {
 
@@ -833,7 +833,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotthinggr
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotThingGroup.DataAwsccIotThingGroupThingGroupProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotthinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotthinggroup"
 
 &dataawscciotthinggroup.DataAwsccIotThingGroupThingGroupProperties {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotthinggr
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotThingGroup.DataAwsccIotThingGroupThingGroupPropertiesAttributePayload.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotthinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotthinggroup"
 
 &dataawscciotthinggroup.DataAwsccIotThingGroupThingGroupPropertiesAttributePayload {
 
@@ -861,7 +861,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotthinggr
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotThingGroup.DataAwsccIotThingGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotthinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotthinggroup"
 
 dataawscciotthinggroup.NewDataAwsccIotThingGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotThingGroupTagsList
 ```
@@ -1010,7 +1010,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotThingGroup.DataAwsccIotThingGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotthinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotthinggroup"
 
 dataawscciotthinggroup.NewDataAwsccIotThingGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotThingGroupTagsOutputReference
 ```
@@ -1299,7 +1299,7 @@ func InternalValue() DataAwsccIotThingGroupTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotThingGroup.DataAwsccIotThingGroupThingGroupPropertiesAttributePayloadOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotthinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotthinggroup"
 
 dataawscciotthinggroup.NewDataAwsccIotThingGroupThingGroupPropertiesAttributePayloadOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotThingGroupThingGroupPropertiesAttributePayloadOutputReference
 ```
@@ -1559,7 +1559,7 @@ func InternalValue() DataAwsccIotThingGroupThingGroupPropertiesAttributePayload
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotThingGroup.DataAwsccIotThingGroupThingGroupPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotthinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotthinggroup"
 
 dataawscciotthinggroup.NewDataAwsccIotThingGroupThingGroupPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotThingGroupThingGroupPropertiesOutputReference
 ```

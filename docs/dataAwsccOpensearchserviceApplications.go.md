@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpensearchserviceApplications.DataAwsccOpensearchserviceApplications.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserviceapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchservice/v3/dataawsccopensearchserviceapplications"
 
 dataawsccopensearchserviceapplications.NewDataAwsccOpensearchserviceApplications(scope Construct, id *string, config DataAwsccOpensearchserviceApplicationsConfig) DataAwsccOpensearchserviceApplications
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccOpensearchserviceApplications.DataAwsccOpensearchserviceApplications.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserviceapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchservice/v3/dataawsccopensearchserviceapplications"
 
 dataawsccopensearchserviceapplications.DataAwsccOpensearchserviceApplications_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccOpensearchserviceApplications.DataAwsccOpensearchserviceApplications.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserviceapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchservice/v3/dataawsccopensearchserviceapplications"
 
 dataawsccopensearchserviceapplications.DataAwsccOpensearchserviceApplications_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccopensearchserviceapplications.DataAwsccOpensearchserviceApplications_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccOpensearchserviceApplications.DataAwsccOpensearchserviceApplications.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserviceapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchservice/v3/dataawsccopensearchserviceapplications"
 
 dataawsccopensearchserviceapplications.DataAwsccOpensearchserviceApplications_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccopensearchserviceapplications.DataAwsccOpensearchserviceApplications_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccOpensearchserviceApplications.DataAwsccOpensearchserviceApplications.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserviceapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchservice/v3/dataawsccopensearchserviceapplications"
 
 dataawsccopensearchserviceapplications.DataAwsccOpensearchserviceApplications_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOpensearchserviceApplications.DataAwsccOpensearchserviceApplicationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserviceapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchservice/v3/dataawsccopensearchserviceapplications"
 
 &dataawsccopensearchserviceapplications.DataAwsccOpensearchserviceApplicationsConfig {
 	Connection: interface{},

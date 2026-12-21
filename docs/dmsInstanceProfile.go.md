@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsInstanceProfile.DmsInstanceProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsinstanceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsinstanceprofile"
 
 dmsinstanceprofile.NewDmsInstanceProfile(scope Construct, id *string, config DmsInstanceProfileConfig) DmsInstanceProfile
 ```
@@ -518,7 +518,7 @@ func ResetVpcSecurityGroups()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dmsInstanceProfile.DmsInstanceProfile.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsinstanceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsinstanceprofile"
 
 dmsinstanceprofile.DmsInstanceProfile_IsConstruct(x interface{}) *bool
 ```
@@ -550,7 +550,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dmsInstanceProfile.DmsInstanceProfile.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsinstanceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsinstanceprofile"
 
 dmsinstanceprofile.DmsInstanceProfile_IsTerraformElement(x interface{}) *bool
 ```
@@ -564,7 +564,7 @@ dmsinstanceprofile.DmsInstanceProfile_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.dmsInstanceProfile.DmsInstanceProfile.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsinstanceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsinstanceprofile"
 
 dmsinstanceprofile.DmsInstanceProfile_IsTerraformResource(x interface{}) *bool
 ```
@@ -578,7 +578,7 @@ dmsinstanceprofile.DmsInstanceProfile_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dmsInstanceProfile.DmsInstanceProfile.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsinstanceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsinstanceprofile"
 
 dmsinstanceprofile.DmsInstanceProfile_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1060,7 +1060,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsInstanceProfile.DmsInstanceProfileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsinstanceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsinstanceprofile"
 
 &dmsinstanceprofile.DmsInstanceProfileConfig {
 	Connection: interface{},
@@ -1324,7 +1324,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsInstanceProfile.DmsInstanceProfileTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsinstanceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsinstanceprofile"
 
 &dmsinstanceprofile.DmsInstanceProfileTags {
 	Key: *string,
@@ -1380,7 +1380,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsInstanceProfile.DmsInstanceProfileTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsinstanceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsinstanceprofile"
 
 dmsinstanceprofile.NewDmsInstanceProfileTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DmsInstanceProfileTagsList
 ```
@@ -1540,7 +1540,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsInstanceProfile.DmsInstanceProfileTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsinstanceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsinstanceprofile"
 
 dmsinstanceprofile.NewDmsInstanceProfileTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DmsInstanceProfileTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetworkResourceAssociations.DataAwsccVpclatticeServiceNetworkResourceAssociations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetworkresourceassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetworkresourceassociations"
 
 dataawsccvpclatticeservicenetworkresourceassociations.NewDataAwsccVpclatticeServiceNetworkResourceAssociations(scope Construct, id *string, config DataAwsccVpclatticeServiceNetworkResourceAssociationsConfig) DataAwsccVpclatticeServiceNetworkResourceAssociations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetworkResourceAssociations.DataAwsccVpclatticeServiceNetworkResourceAssociations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetworkresourceassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetworkresourceassociations"
 
 dataawsccvpclatticeservicenetworkresourceassociations.DataAwsccVpclatticeServiceNetworkResourceAssociations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetworkResourceAssociations.DataAwsccVpclatticeServiceNetworkResourceAssociations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetworkresourceassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetworkresourceassociations"
 
 dataawsccvpclatticeservicenetworkresourceassociations.DataAwsccVpclatticeServiceNetworkResourceAssociations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccvpclatticeservicenetworkresourceassociations.DataAwsccVpclatticeService
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetworkResourceAssociations.DataAwsccVpclatticeServiceNetworkResourceAssociations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetworkresourceassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetworkresourceassociations"
 
 dataawsccvpclatticeservicenetworkresourceassociations.DataAwsccVpclatticeServiceNetworkResourceAssociations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccvpclatticeservicenetworkresourceassociations.DataAwsccVpclatticeService
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetworkResourceAssociations.DataAwsccVpclatticeServiceNetworkResourceAssociations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetworkresourceassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetworkresourceassociations"
 
 dataawsccvpclatticeservicenetworkresourceassociations.DataAwsccVpclatticeServiceNetworkResourceAssociations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetworkResourceAssociations.DataAwsccVpclatticeServiceNetworkResourceAssociationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetworkresourceassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetworkresourceassociations"
 
 &dataawsccvpclatticeservicenetworkresourceassociations.DataAwsccVpclatticeServiceNetworkResourceAssociationsConfig {
 	Connection: interface{},

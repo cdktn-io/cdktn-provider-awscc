@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBotAliases.DataAwsccLexBotAliases.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclexbotaliases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/dataawscclexbotaliases"
 
 dataawscclexbotaliases.NewDataAwsccLexBotAliases(scope Construct, id *string, config DataAwsccLexBotAliasesConfig) DataAwsccLexBotAliases
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLexBotAliases.DataAwsccLexBotAliases.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclexbotaliases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/dataawscclexbotaliases"
 
 dataawscclexbotaliases.DataAwsccLexBotAliases_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLexBotAliases.DataAwsccLexBotAliases.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclexbotaliases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/dataawscclexbotaliases"
 
 dataawscclexbotaliases.DataAwsccLexBotAliases_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclexbotaliases.DataAwsccLexBotAliases_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLexBotAliases.DataAwsccLexBotAliases.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclexbotaliases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/dataawscclexbotaliases"
 
 dataawscclexbotaliases.DataAwsccLexBotAliases_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclexbotaliases.DataAwsccLexBotAliases_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLexBotAliases.DataAwsccLexBotAliases.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclexbotaliases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/dataawscclexbotaliases"
 
 dataawscclexbotaliases.DataAwsccLexBotAliases_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLexBotAliases.DataAwsccLexBotAliasesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclexbotaliases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/dataawscclexbotaliases"
 
 &dataawscclexbotaliases.DataAwsccLexBotAliasesConfig {
 	Connection: interface{},

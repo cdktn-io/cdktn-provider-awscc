@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2WebAclAssociation.Wafv2WebAclAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2webaclassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2webaclassociation"
 
 wafv2webaclassociation.NewWafv2WebAclAssociation(scope Construct, id *string, config Wafv2WebAclAssociationConfig) Wafv2WebAclAssociation
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.wafv2WebAclAssociation.Wafv2WebAclAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2webaclassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2webaclassociation"
 
 wafv2webaclassociation.Wafv2WebAclAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.wafv2WebAclAssociation.Wafv2WebAclAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2webaclassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2webaclassociation"
 
 wafv2webaclassociation.Wafv2WebAclAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ wafv2webaclassociation.Wafv2WebAclAssociation_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.wafv2WebAclAssociation.Wafv2WebAclAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2webaclassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2webaclassociation"
 
 wafv2webaclassociation.Wafv2WebAclAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ wafv2webaclassociation.Wafv2WebAclAssociation_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.wafv2WebAclAssociation.Wafv2WebAclAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2webaclassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2webaclassociation"
 
 wafv2webaclassociation.Wafv2WebAclAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -779,7 +779,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wafv2WebAclAssociation.Wafv2WebAclAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2webaclassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2webaclassociation"
 
 &wafv2webaclassociation.Wafv2WebAclAssociationConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRamPermission.DataAwsccRamPermission.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrampermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccrampermission"
 
 dataawsccrampermission.NewDataAwsccRamPermission(scope Construct, id *string, config DataAwsccRamPermissionConfig) DataAwsccRamPermission
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRamPermission.DataAwsccRamPermission.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrampermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccrampermission"
 
 dataawsccrampermission.DataAwsccRamPermission_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRamPermission.DataAwsccRamPermission.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrampermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccrampermission"
 
 dataawsccrampermission.DataAwsccRamPermission_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccrampermission.DataAwsccRamPermission_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRamPermission.DataAwsccRamPermission.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrampermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccrampermission"
 
 dataawsccrampermission.DataAwsccRamPermission_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccrampermission.DataAwsccRamPermission_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRamPermission.DataAwsccRamPermission.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrampermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccrampermission"
 
 dataawsccrampermission.DataAwsccRamPermission_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRamPermission.DataAwsccRamPermissionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrampermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccrampermission"
 
 &dataawsccrampermission.DataAwsccRamPermissionConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRamPermission.DataAwsccRamPermissionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrampermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccrampermission"
 
 &dataawsccrampermission.DataAwsccRamPermissionTags {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrampermiss
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRamPermission.DataAwsccRamPermissionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrampermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccrampermission"
 
 dataawsccrampermission.NewDataAwsccRamPermissionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRamPermissionTagsList
 ```
@@ -995,7 +995,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRamPermission.DataAwsccRamPermissionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrampermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccrampermission"
 
 dataawsccrampermission.NewDataAwsccRamPermissionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRamPermissionTagsOutputReference
 ```

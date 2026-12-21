@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeChannelFlow.ChimeChannelFlow.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimechannelflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimechannelflow"
 
 chimechannelflow.NewChimeChannelFlow(scope Construct, id *string, config ChimeChannelFlowConfig) ChimeChannelFlow
 ```
@@ -468,7 +468,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.chimeChannelFlow.ChimeChannelFlow.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimechannelflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimechannelflow"
 
 chimechannelflow.ChimeChannelFlow_IsConstruct(x interface{}) *bool
 ```
@@ -500,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.chimeChannelFlow.ChimeChannelFlow.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimechannelflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimechannelflow"
 
 chimechannelflow.ChimeChannelFlow_IsTerraformElement(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ chimechannelflow.ChimeChannelFlow_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.chimeChannelFlow.ChimeChannelFlow.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimechannelflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimechannelflow"
 
 chimechannelflow.ChimeChannelFlow_IsTerraformResource(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ chimechannelflow.ChimeChannelFlow_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.chimeChannelFlow.ChimeChannelFlow.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimechannelflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimechannelflow"
 
 chimechannelflow.ChimeChannelFlow_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -911,7 +911,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeChannelFlow.ChimeChannelFlowConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimechannelflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimechannelflow"
 
 &chimechannelflow.ChimeChannelFlowConfig {
 	Connection: interface{},
@@ -1077,10 +1077,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeChannelFlow.ChimeChannelFlowProcessors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimechannelflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimechannelflow"
 
 &chimechannelflow.ChimeChannelFlowProcessors {
-	Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.chimeChannelFlow.ChimeChannelFlowProcessorsConfiguration,
+	Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3.chimeChannelFlow.ChimeChannelFlowProcessorsConfiguration,
 	ExecutionOrder: *f64,
 	FallbackAction: *string,
 	Name: *string,
@@ -1159,10 +1159,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeChannelFlow.ChimeChannelFlowProcessorsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimechannelflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimechannelflow"
 
 &chimechannelflow.ChimeChannelFlowProcessorsConfiguration {
-	Lambda: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.chimeChannelFlow.ChimeChannelFlowProcessorsConfigurationLambda,
+	Lambda: github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3.chimeChannelFlow.ChimeChannelFlowProcessorsConfigurationLambda,
 }
 ```
 
@@ -1193,7 +1193,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeChannelFlow.ChimeChannelFlowProcessorsConfigurationLambda.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimechannelflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimechannelflow"
 
 &chimechannelflow.ChimeChannelFlowProcessorsConfigurationLambda {
 	InvocationType: *string,
@@ -1243,7 +1243,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeChannelFlow.ChimeChannelFlowTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimechannelflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimechannelflow"
 
 &chimechannelflow.ChimeChannelFlowTags {
 	Key: *string,
@@ -1295,7 +1295,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeChannelFlow.ChimeChannelFlowProcessorsConfigurationLambdaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimechannelflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimechannelflow"
 
 chimechannelflow.NewChimeChannelFlowProcessorsConfigurationLambdaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ChimeChannelFlowProcessorsConfigurationLambdaOutputReference
 ```
@@ -1588,7 +1588,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeChannelFlow.ChimeChannelFlowProcessorsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimechannelflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimechannelflow"
 
 chimechannelflow.NewChimeChannelFlowProcessorsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ChimeChannelFlowProcessorsConfigurationOutputReference
 ```
@@ -1872,7 +1872,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeChannelFlow.ChimeChannelFlowProcessorsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimechannelflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimechannelflow"
 
 chimechannelflow.NewChimeChannelFlowProcessorsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ChimeChannelFlowProcessorsList
 ```
@@ -2032,7 +2032,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeChannelFlow.ChimeChannelFlowProcessorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimechannelflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimechannelflow"
 
 chimechannelflow.NewChimeChannelFlowProcessorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ChimeChannelFlowProcessorsOutputReference
 ```
@@ -2400,7 +2400,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeChannelFlow.ChimeChannelFlowTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimechannelflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimechannelflow"
 
 chimechannelflow.NewChimeChannelFlowTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ChimeChannelFlowTagsList
 ```
@@ -2560,7 +2560,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeChannelFlow.ChimeChannelFlowTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimechannelflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimechannelflow"
 
 chimechannelflow.NewChimeChannelFlowTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ChimeChannelFlowTagsOutputReference
 ```

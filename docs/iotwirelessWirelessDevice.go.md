@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDevice.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 iotwirelesswirelessdevice.NewIotwirelessWirelessDevice(scope Construct, id *string, config IotwirelessWirelessDeviceConfig) IotwirelessWirelessDevice
 ```
@@ -510,7 +510,7 @@ func ResetThingArn()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDevice.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 iotwirelesswirelessdevice.IotwirelessWirelessDevice_IsConstruct(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDevice.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 iotwirelesswirelessdevice.IotwirelessWirelessDevice_IsTerraformElement(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ iotwirelesswirelessdevice.IotwirelessWirelessDevice_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDevice.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 iotwirelesswirelessdevice.IotwirelessWirelessDevice_IsTerraformResource(x interface{}) *bool
 ```
@@ -570,7 +570,7 @@ iotwirelesswirelessdevice.IotwirelessWirelessDevice_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDevice.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 iotwirelesswirelessdevice.IotwirelessWirelessDevice_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1041,7 +1041,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 &iotwirelesswirelessdevice.IotwirelessWirelessDeviceConfig {
 	Connection: interface{},
@@ -1055,7 +1055,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswireless
 	Type: *string,
 	Description: *string,
 	LastUplinkReceivedAt: *string,
-	LoRaWan: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWan,
+	LoRaWan: github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWan,
 	Name: *string,
 	Positioning: *string,
 	Tags: interface{},
@@ -1289,16 +1289,16 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWan.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 &iotwirelesswirelessdevice.IotwirelessWirelessDeviceLoRaWan {
-	AbpV10X: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanAbpV10X,
-	AbpV11: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanAbpV11,
+	AbpV10X: github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanAbpV10X,
+	AbpV11: github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanAbpV11,
 	DevEui: *string,
 	DeviceProfileId: *string,
-	FPorts: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanFPorts,
-	OtaaV10X: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanOtaaV10X,
-	OtaaV11: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanOtaaV11,
+	FPorts: github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanFPorts,
+	OtaaV10X: github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanOtaaV10X,
+	OtaaV11: github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanOtaaV11,
 	ServiceProfileId: *string,
 }
 ```
@@ -1419,11 +1419,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanAbpV10X.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 &iotwirelesswirelessdevice.IotwirelessWirelessDeviceLoRaWanAbpV10X {
 	DevAddr: *string,
-	SessionKeys: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanAbpV10XSessionKeys,
+	SessionKeys: github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanAbpV10XSessionKeys,
 }
 ```
 
@@ -1465,7 +1465,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanAbpV10XSessionKeys.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 &iotwirelesswirelessdevice.IotwirelessWirelessDeviceLoRaWanAbpV10XSessionKeys {
 	AppSKey: *string,
@@ -1511,11 +1511,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanAbpV11.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 &iotwirelesswirelessdevice.IotwirelessWirelessDeviceLoRaWanAbpV11 {
 	DevAddr: *string,
-	SessionKeys: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanAbpV11SessionKeys,
+	SessionKeys: github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanAbpV11SessionKeys,
 }
 ```
 
@@ -1557,7 +1557,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanAbpV11SessionKeys.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 &iotwirelesswirelessdevice.IotwirelessWirelessDeviceLoRaWanAbpV11SessionKeys {
 	AppSKey: *string,
@@ -1631,7 +1631,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanFPorts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 &iotwirelesswirelessdevice.IotwirelessWirelessDeviceLoRaWanFPorts {
 	Applications: interface{},
@@ -1665,7 +1665,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanFPortsApplications.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 &iotwirelesswirelessdevice.IotwirelessWirelessDeviceLoRaWanFPortsApplications {
 	DestinationName: *string,
@@ -1731,7 +1731,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanOtaaV10X.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 &iotwirelesswirelessdevice.IotwirelessWirelessDeviceLoRaWanOtaaV10X {
 	AppEui: *string,
@@ -1777,7 +1777,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanOtaaV11.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 &iotwirelesswirelessdevice.IotwirelessWirelessDeviceLoRaWanOtaaV11 {
 	AppKey: *string,
@@ -1837,7 +1837,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 &iotwirelesswirelessdevice.IotwirelessWirelessDeviceTags {
 	Key: *string,
@@ -1885,7 +1885,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanAbpV10XOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 iotwirelesswirelessdevice.NewIotwirelessWirelessDeviceLoRaWanAbpV10XOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotwirelessWirelessDeviceLoRaWanAbpV10XOutputReference
 ```
@@ -2205,7 +2205,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanAbpV10XSessionKeysOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 iotwirelesswirelessdevice.NewIotwirelessWirelessDeviceLoRaWanAbpV10XSessionKeysOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotwirelessWirelessDeviceLoRaWanAbpV10XSessionKeysOutputReference
 ```
@@ -2512,7 +2512,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanAbpV11OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 iotwirelesswirelessdevice.NewIotwirelessWirelessDeviceLoRaWanAbpV11OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotwirelessWirelessDeviceLoRaWanAbpV11OutputReference
 ```
@@ -2832,7 +2832,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanAbpV11SessionKeysOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 iotwirelesswirelessdevice.NewIotwirelessWirelessDeviceLoRaWanAbpV11SessionKeysOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotwirelessWirelessDeviceLoRaWanAbpV11SessionKeysOutputReference
 ```
@@ -3197,7 +3197,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanFPortsApplicationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 iotwirelesswirelessdevice.NewIotwirelessWirelessDeviceLoRaWanFPortsApplicationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotwirelessWirelessDeviceLoRaWanFPortsApplicationsList
 ```
@@ -3357,7 +3357,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanFPortsApplicationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 iotwirelesswirelessdevice.NewIotwirelessWirelessDeviceLoRaWanFPortsApplicationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotwirelessWirelessDeviceLoRaWanFPortsApplicationsOutputReference
 ```
@@ -3711,7 +3711,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanFPortsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 iotwirelesswirelessdevice.NewIotwirelessWirelessDeviceLoRaWanFPortsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotwirelessWirelessDeviceLoRaWanFPortsOutputReference
 ```
@@ -4002,7 +4002,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanOtaaV10XOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 iotwirelesswirelessdevice.NewIotwirelessWirelessDeviceLoRaWanOtaaV10XOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotwirelessWirelessDeviceLoRaWanOtaaV10XOutputReference
 ```
@@ -4309,7 +4309,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanOtaaV11OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 iotwirelesswirelessdevice.NewIotwirelessWirelessDeviceLoRaWanOtaaV11OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotwirelessWirelessDeviceLoRaWanOtaaV11OutputReference
 ```
@@ -4645,7 +4645,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceLoRaWanOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 iotwirelesswirelessdevice.NewIotwirelessWirelessDeviceLoRaWanOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotwirelessWirelessDeviceLoRaWanOutputReference
 ```
@@ -5191,7 +5191,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 iotwirelesswirelessdevice.NewIotwirelessWirelessDeviceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotwirelessWirelessDeviceTagsList
 ```
@@ -5351,7 +5351,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessWirelessDevice.IotwirelessWirelessDeviceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelesswirelessdevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelesswirelessdevice"
 
 iotwirelesswirelessdevice.NewIotwirelessWirelessDeviceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotwirelessWirelessDeviceTagsOutputReference
 ```

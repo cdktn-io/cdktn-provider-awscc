@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDirectconnectDirectConnectGateways.DataAwsccDirectconnectDirectConnectGateways.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectdirectconnectgateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectdirectconnectgateways"
 
 dataawsccdirectconnectdirectconnectgateways.NewDataAwsccDirectconnectDirectConnectGateways(scope Construct, id *string, config DataAwsccDirectconnectDirectConnectGatewaysConfig) DataAwsccDirectconnectDirectConnectGateways
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDirectconnectDirectConnectGateways.DataAwsccDirectconnectDirectConnectGateways.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectdirectconnectgateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectdirectconnectgateways"
 
 dataawsccdirectconnectdirectconnectgateways.DataAwsccDirectconnectDirectConnectGateways_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDirectconnectDirectConnectGateways.DataAwsccDirectconnectDirectConnectGateways.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectdirectconnectgateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectdirectconnectgateways"
 
 dataawsccdirectconnectdirectconnectgateways.DataAwsccDirectconnectDirectConnectGateways_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdirectconnectdirectconnectgateways.DataAwsccDirectconnectDirectConnectG
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDirectconnectDirectConnectGateways.DataAwsccDirectconnectDirectConnectGateways.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectdirectconnectgateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectdirectconnectgateways"
 
 dataawsccdirectconnectdirectconnectgateways.DataAwsccDirectconnectDirectConnectGateways_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdirectconnectdirectconnectgateways.DataAwsccDirectconnectDirectConnectG
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDirectconnectDirectConnectGateways.DataAwsccDirectconnectDirectConnectGateways.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectdirectconnectgateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectdirectconnectgateways"
 
 dataawsccdirectconnectdirectconnectgateways.DataAwsccDirectconnectDirectConnectGateways_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDirectconnectDirectConnectGateways.DataAwsccDirectconnectDirectConnectGatewaysConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnectdirectconnectgateways"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnectdirectconnectgateways"
 
 &dataawsccdirectconnectdirectconnectgateways.DataAwsccDirectconnectDirectConnectGatewaysConfig {
 	Connection: interface{},

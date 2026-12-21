@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessFuotaTask.IotwirelessFuotaTask.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessfuotatask"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessfuotatask"
 
 iotwirelessfuotatask.NewIotwirelessFuotaTask(scope Construct, id *string, config IotwirelessFuotaTaskConfig) IotwirelessFuotaTask
 ```
@@ -510,7 +510,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotwirelessFuotaTask.IotwirelessFuotaTask.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessfuotatask"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessfuotatask"
 
 iotwirelessfuotatask.IotwirelessFuotaTask_IsConstruct(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotwirelessFuotaTask.IotwirelessFuotaTask.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessfuotatask"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessfuotatask"
 
 iotwirelessfuotatask.IotwirelessFuotaTask_IsTerraformElement(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ iotwirelessfuotatask.IotwirelessFuotaTask_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotwirelessFuotaTask.IotwirelessFuotaTask.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessfuotatask"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessfuotatask"
 
 iotwirelessfuotatask.IotwirelessFuotaTask_IsTerraformResource(x interface{}) *bool
 ```
@@ -570,7 +570,7 @@ iotwirelessfuotatask.IotwirelessFuotaTask_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotwirelessFuotaTask.IotwirelessFuotaTask.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessfuotatask"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessfuotatask"
 
 iotwirelessfuotatask.IotwirelessFuotaTask_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1063,7 +1063,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessFuotaTask.IotwirelessFuotaTaskConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessfuotatask"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessfuotatask"
 
 &iotwirelessfuotatask.IotwirelessFuotaTaskConfig {
 	Connection: interface{},
@@ -1075,7 +1075,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessfuotatas
 	Provisioners: *[]interface{},
 	FirmwareUpdateImage: *string,
 	FirmwareUpdateRole: *string,
-	LoRaWan: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotwirelessFuotaTask.IotwirelessFuotaTaskLoRaWan,
+	LoRaWan: github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3.iotwirelessFuotaTask.IotwirelessFuotaTaskLoRaWan,
 	AssociateMulticastGroup: *string,
 	AssociateWirelessDevice: *string,
 	Description: *string,
@@ -1325,7 +1325,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessFuotaTask.IotwirelessFuotaTaskLoRaWan.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessfuotatask"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessfuotatask"
 
 &iotwirelessfuotatask.IotwirelessFuotaTaskLoRaWan {
 	RfRegion: *string,
@@ -1359,7 +1359,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessFuotaTask.IotwirelessFuotaTaskTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessfuotatask"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessfuotatask"
 
 &iotwirelessfuotatask.IotwirelessFuotaTaskTags {
 	Key: *string,
@@ -1407,7 +1407,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessFuotaTask.IotwirelessFuotaTaskLoRaWanOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessfuotatask"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessfuotatask"
 
 iotwirelessfuotatask.NewIotwirelessFuotaTaskLoRaWanOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotwirelessFuotaTaskLoRaWanOutputReference
 ```
@@ -1689,7 +1689,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessFuotaTask.IotwirelessFuotaTaskTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessfuotatask"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessfuotatask"
 
 iotwirelessfuotatask.NewIotwirelessFuotaTaskTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotwirelessFuotaTaskTagsList
 ```
@@ -1849,7 +1849,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessFuotaTask.IotwirelessFuotaTaskTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessfuotatask"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessfuotatask"
 
 iotwirelessfuotatask.NewIotwirelessFuotaTaskTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotwirelessFuotaTaskTagsOutputReference
 ```

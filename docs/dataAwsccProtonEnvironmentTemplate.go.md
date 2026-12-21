@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccProtonEnvironmentTemplate.DataAwsccProtonEnvironmentTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccprotonenvironmenttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/proton/v3/dataawsccprotonenvironmenttemplate"
 
 dataawsccprotonenvironmenttemplate.NewDataAwsccProtonEnvironmentTemplate(scope Construct, id *string, config DataAwsccProtonEnvironmentTemplateConfig) DataAwsccProtonEnvironmentTemplate
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccProtonEnvironmentTemplate.DataAwsccProtonEnvironmentTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccprotonenvironmenttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/proton/v3/dataawsccprotonenvironmenttemplate"
 
 dataawsccprotonenvironmenttemplate.DataAwsccProtonEnvironmentTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccProtonEnvironmentTemplate.DataAwsccProtonEnvironmentTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccprotonenvironmenttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/proton/v3/dataawsccprotonenvironmenttemplate"
 
 dataawsccprotonenvironmenttemplate.DataAwsccProtonEnvironmentTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccprotonenvironmenttemplate.DataAwsccProtonEnvironmentTemplate_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccProtonEnvironmentTemplate.DataAwsccProtonEnvironmentTemplate.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccprotonenvironmenttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/proton/v3/dataawsccprotonenvironmenttemplate"
 
 dataawsccprotonenvironmenttemplate.DataAwsccProtonEnvironmentTemplate_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccprotonenvironmenttemplate.DataAwsccProtonEnvironmentTemplate_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccProtonEnvironmentTemplate.DataAwsccProtonEnvironmentTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccprotonenvironmenttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/proton/v3/dataawsccprotonenvironmenttemplate"
 
 dataawsccprotonenvironmenttemplate.DataAwsccProtonEnvironmentTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccProtonEnvironmentTemplate.DataAwsccProtonEnvironmentTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccprotonenvironmenttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/proton/v3/dataawsccprotonenvironmenttemplate"
 
 &dataawsccprotonenvironmenttemplate.DataAwsccProtonEnvironmentTemplateConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccProtonEnvironmentTemplate.DataAwsccProtonEnvironmentTemplateTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccprotonenvironmenttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/proton/v3/dataawsccprotonenvironmenttemplate"
 
 &dataawsccprotonenvironmenttemplate.DataAwsccProtonEnvironmentTemplateTags {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccprotonenvi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccProtonEnvironmentTemplate.DataAwsccProtonEnvironmentTemplateTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccprotonenvironmenttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/proton/v3/dataawsccprotonenvironmenttemplate"
 
 dataawsccprotonenvironmenttemplate.NewDataAwsccProtonEnvironmentTemplateTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccProtonEnvironmentTemplateTagsList
 ```
@@ -984,7 +984,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccProtonEnvironmentTemplate.DataAwsccProtonEnvironmentTemplateTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccprotonenvironmenttemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/proton/v3/dataawsccprotonenvironmenttemplate"
 
 dataawsccprotonenvironmenttemplate.NewDataAwsccProtonEnvironmentTemplateTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccProtonEnvironmentTemplateTagsOutputReference
 ```

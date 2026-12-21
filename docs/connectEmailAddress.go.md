@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectEmailAddress.ConnectEmailAddress.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectemailaddress"
 
 connectemailaddress.NewConnectEmailAddress(scope Construct, id *string, config ConnectEmailAddressConfig) ConnectEmailAddress
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.connectEmailAddress.ConnectEmailAddress.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectemailaddress"
 
 connectemailaddress.ConnectEmailAddress_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.connectEmailAddress.ConnectEmailAddress.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectemailaddress"
 
 connectemailaddress.ConnectEmailAddress_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ connectemailaddress.ConnectEmailAddress_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.connectEmailAddress.ConnectEmailAddress.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectemailaddress"
 
 connectemailaddress.ConnectEmailAddress_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ connectemailaddress.ConnectEmailAddress_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.connectEmailAddress.ConnectEmailAddress.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectemailaddress"
 
 connectemailaddress.ConnectEmailAddress_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -932,7 +932,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectEmailAddress.ConnectEmailAddressAliasConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectemailaddress"
 
 &connectemailaddress.ConnectEmailAddressAliasConfigurations {
 	EmailAddressArn: *string,
@@ -966,7 +966,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectEmailAddress.ConnectEmailAddressConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectemailaddress"
 
 &connectemailaddress.ConnectEmailAddressConfig {
 	Connection: interface{},
@@ -1164,7 +1164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectEmailAddress.ConnectEmailAddressTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectemailaddress"
 
 &connectemailaddress.ConnectEmailAddressTags {
 	Key: *string,
@@ -1220,7 +1220,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectEmailAddress.ConnectEmailAddressAliasConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectemailaddress"
 
 connectemailaddress.NewConnectEmailAddressAliasConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ConnectEmailAddressAliasConfigurationsList
 ```
@@ -1380,7 +1380,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectEmailAddress.ConnectEmailAddressAliasConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectemailaddress"
 
 connectemailaddress.NewConnectEmailAddressAliasConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ConnectEmailAddressAliasConfigurationsOutputReference
 ```
@@ -1676,7 +1676,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectEmailAddress.ConnectEmailAddressTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectemailaddress"
 
 connectemailaddress.NewConnectEmailAddressTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ConnectEmailAddressTagsList
 ```
@@ -1836,7 +1836,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectEmailAddress.ConnectEmailAddressTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectemailaddress"
 
 connectemailaddress.NewConnectEmailAddressTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ConnectEmailAddressTagsOutputReference
 ```

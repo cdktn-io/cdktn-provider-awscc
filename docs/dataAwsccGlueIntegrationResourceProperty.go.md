@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueIntegrationResourceProperty.DataAwsccGlueIntegrationResourceProperty.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegrationresourceproperty"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueintegrationresourceproperty"
 
 dataawsccglueintegrationresourceproperty.NewDataAwsccGlueIntegrationResourceProperty(scope Construct, id *string, config DataAwsccGlueIntegrationResourcePropertyConfig) DataAwsccGlueIntegrationResourceProperty
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGlueIntegrationResourceProperty.DataAwsccGlueIntegrationResourceProperty.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegrationresourceproperty"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueintegrationresourceproperty"
 
 dataawsccglueintegrationresourceproperty.DataAwsccGlueIntegrationResourceProperty_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGlueIntegrationResourceProperty.DataAwsccGlueIntegrationResourceProperty.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegrationresourceproperty"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueintegrationresourceproperty"
 
 dataawsccglueintegrationresourceproperty.DataAwsccGlueIntegrationResourceProperty_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccglueintegrationresourceproperty.DataAwsccGlueIntegrationResourcePropert
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGlueIntegrationResourceProperty.DataAwsccGlueIntegrationResourceProperty.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegrationresourceproperty"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueintegrationresourceproperty"
 
 dataawsccglueintegrationresourceproperty.DataAwsccGlueIntegrationResourceProperty_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccglueintegrationresourceproperty.DataAwsccGlueIntegrationResourcePropert
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGlueIntegrationResourceProperty.DataAwsccGlueIntegrationResourceProperty.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegrationresourceproperty"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueintegrationresourceproperty"
 
 dataawsccglueintegrationresourceproperty.DataAwsccGlueIntegrationResourceProperty_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueIntegrationResourceProperty.DataAwsccGlueIntegrationResourcePropertyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegrationresourceproperty"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueintegrationresourceproperty"
 
 &dataawsccglueintegrationresourceproperty.DataAwsccGlueIntegrationResourcePropertyConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueIntegrationResourceProperty.DataAwsccGlueIntegrationResourcePropertySourceProcessingProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegrationresourceproperty"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueintegrationresourceproperty"
 
 &dataawsccglueintegrationresourceproperty.DataAwsccGlueIntegrationResourcePropertySourceProcessingProperties {
 
@@ -811,7 +811,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegr
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueIntegrationResourceProperty.DataAwsccGlueIntegrationResourcePropertyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegrationresourceproperty"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueintegrationresourceproperty"
 
 &dataawsccglueintegrationresourceproperty.DataAwsccGlueIntegrationResourcePropertyTags {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegr
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueIntegrationResourceProperty.DataAwsccGlueIntegrationResourcePropertyTargetProcessingProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegrationresourceproperty"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueintegrationresourceproperty"
 
 &dataawsccglueintegrationresourceproperty.DataAwsccGlueIntegrationResourcePropertyTargetProcessingProperties {
 
@@ -839,7 +839,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegr
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueIntegrationResourceProperty.DataAwsccGlueIntegrationResourcePropertySourceProcessingPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegrationresourceproperty"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueintegrationresourceproperty"
 
 dataawsccglueintegrationresourceproperty.NewDataAwsccGlueIntegrationResourcePropertySourceProcessingPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueIntegrationResourcePropertySourceProcessingPropertiesOutputReference
 ```
@@ -1099,7 +1099,7 @@ func InternalValue() DataAwsccGlueIntegrationResourcePropertySourceProcessingPro
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueIntegrationResourceProperty.DataAwsccGlueIntegrationResourcePropertyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegrationresourceproperty"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueintegrationresourceproperty"
 
 dataawsccglueintegrationresourceproperty.NewDataAwsccGlueIntegrationResourcePropertyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccGlueIntegrationResourcePropertyTagsList
 ```
@@ -1248,7 +1248,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueIntegrationResourceProperty.DataAwsccGlueIntegrationResourcePropertyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegrationresourceproperty"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueintegrationresourceproperty"
 
 dataawsccglueintegrationresourceproperty.NewDataAwsccGlueIntegrationResourcePropertyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccGlueIntegrationResourcePropertyTagsOutputReference
 ```
@@ -1537,7 +1537,7 @@ func InternalValue() DataAwsccGlueIntegrationResourcePropertyTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueIntegrationResourceProperty.DataAwsccGlueIntegrationResourcePropertyTargetProcessingPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegrationresourceproperty"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueintegrationresourceproperty"
 
 dataawsccglueintegrationresourceproperty.NewDataAwsccGlueIntegrationResourcePropertyTargetProcessingPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueIntegrationResourcePropertyTargetProcessingPropertiesOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchJobQueue.BatchJobQueue.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchjobqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchjobqueue"
 
 batchjobqueue.NewBatchJobQueue(scope Construct, id *string, config BatchJobQueueConfig) BatchJobQueue
 ```
@@ -530,7 +530,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.batchJobQueue.BatchJobQueue.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchjobqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchjobqueue"
 
 batchjobqueue.BatchJobQueue_IsConstruct(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.batchJobQueue.BatchJobQueue.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchjobqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchjobqueue"
 
 batchjobqueue.BatchJobQueue_IsTerraformElement(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ batchjobqueue.BatchJobQueue_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.batchJobQueue.BatchJobQueue.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchjobqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchjobqueue"
 
 batchjobqueue.BatchJobQueue_IsTerraformResource(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ batchjobqueue.BatchJobQueue_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.batchJobQueue.BatchJobQueue.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchjobqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchjobqueue"
 
 batchjobqueue.BatchJobQueue_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1039,7 +1039,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchJobQueue.BatchJobQueueComputeEnvironmentOrder.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchjobqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchjobqueue"
 
 &batchjobqueue.BatchJobQueueComputeEnvironmentOrder {
 	ComputeEnvironment: *string,
@@ -1085,7 +1085,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchJobQueue.BatchJobQueueConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchjobqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchjobqueue"
 
 &batchjobqueue.BatchJobQueueConfig {
 	Connection: interface{},
@@ -1315,7 +1315,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchJobQueue.BatchJobQueueJobStateTimeLimitActions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchjobqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchjobqueue"
 
 &batchjobqueue.BatchJobQueueJobStateTimeLimitActions {
 	Action: *string,
@@ -1389,7 +1389,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchJobQueue.BatchJobQueueServiceEnvironmentOrder.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchjobqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchjobqueue"
 
 &batchjobqueue.BatchJobQueueServiceEnvironmentOrder {
 	Order: *f64,
@@ -1437,7 +1437,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchJobQueue.BatchJobQueueComputeEnvironmentOrderList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchjobqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchjobqueue"
 
 batchjobqueue.NewBatchJobQueueComputeEnvironmentOrderList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BatchJobQueueComputeEnvironmentOrderList
 ```
@@ -1597,7 +1597,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchJobQueue.BatchJobQueueComputeEnvironmentOrderOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchjobqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchjobqueue"
 
 batchjobqueue.NewBatchJobQueueComputeEnvironmentOrderOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BatchJobQueueComputeEnvironmentOrderOutputReference
 ```
@@ -1922,7 +1922,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchJobQueue.BatchJobQueueJobStateTimeLimitActionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchjobqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchjobqueue"
 
 batchjobqueue.NewBatchJobQueueJobStateTimeLimitActionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BatchJobQueueJobStateTimeLimitActionsList
 ```
@@ -2082,7 +2082,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchJobQueue.BatchJobQueueJobStateTimeLimitActionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchjobqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchjobqueue"
 
 batchjobqueue.NewBatchJobQueueJobStateTimeLimitActionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BatchJobQueueJobStateTimeLimitActionsOutputReference
 ```
@@ -2465,7 +2465,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchJobQueue.BatchJobQueueServiceEnvironmentOrderList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchjobqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchjobqueue"
 
 batchjobqueue.NewBatchJobQueueServiceEnvironmentOrderList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BatchJobQueueServiceEnvironmentOrderList
 ```
@@ -2625,7 +2625,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchJobQueue.BatchJobQueueServiceEnvironmentOrderOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchjobqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchjobqueue"
 
 batchjobqueue.NewBatchJobQueueServiceEnvironmentOrderOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BatchJobQueueServiceEnvironmentOrderOutputReference
 ```

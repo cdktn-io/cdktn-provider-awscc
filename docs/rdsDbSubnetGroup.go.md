@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbSubnetGroup.RdsDbSubnetGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbsubnetgroup"
 
 rdsdbsubnetgroup.NewRdsDbSubnetGroup(scope Construct, id *string, config RdsDbSubnetGroupConfig) RdsDbSubnetGroup
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.rdsDbSubnetGroup.RdsDbSubnetGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbsubnetgroup"
 
 rdsdbsubnetgroup.RdsDbSubnetGroup_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.rdsDbSubnetGroup.RdsDbSubnetGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbsubnetgroup"
 
 rdsdbsubnetgroup.RdsDbSubnetGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ rdsdbsubnetgroup.RdsDbSubnetGroup_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.rdsDbSubnetGroup.RdsDbSubnetGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbsubnetgroup"
 
 rdsdbsubnetgroup.RdsDbSubnetGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ rdsdbsubnetgroup.RdsDbSubnetGroup_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.rdsDbSubnetGroup.RdsDbSubnetGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbsubnetgroup"
 
 rdsdbsubnetgroup.RdsDbSubnetGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -861,7 +861,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsDbSubnetGroup.RdsDbSubnetGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbsubnetgroup"
 
 &rdsdbsubnetgroup.RdsDbSubnetGroupConfig {
 	Connection: interface{},
@@ -1036,7 +1036,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsDbSubnetGroup.RdsDbSubnetGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbsubnetgroup"
 
 &rdsdbsubnetgroup.RdsDbSubnetGroupTags {
 	Key: *string,
@@ -1092,7 +1092,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbSubnetGroup.RdsDbSubnetGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbsubnetgroup"
 
 rdsdbsubnetgroup.NewRdsDbSubnetGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RdsDbSubnetGroupTagsList
 ```
@@ -1252,7 +1252,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbSubnetGroup.RdsDbSubnetGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbsubnetgroup"
 
 rdsdbsubnetgroup.NewRdsDbSubnetGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RdsDbSubnetGroupTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexResourcePolicy.DataAwsccLexResourcePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclexresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/dataawscclexresourcepolicy"
 
 dataawscclexresourcepolicy.NewDataAwsccLexResourcePolicy(scope Construct, id *string, config DataAwsccLexResourcePolicyConfig) DataAwsccLexResourcePolicy
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLexResourcePolicy.DataAwsccLexResourcePolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclexresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/dataawscclexresourcepolicy"
 
 dataawscclexresourcepolicy.DataAwsccLexResourcePolicy_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLexResourcePolicy.DataAwsccLexResourcePolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclexresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/dataawscclexresourcepolicy"
 
 dataawscclexresourcepolicy.DataAwsccLexResourcePolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclexresourcepolicy.DataAwsccLexResourcePolicy_IsTerraformElement(x inter
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLexResourcePolicy.DataAwsccLexResourcePolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclexresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/dataawscclexresourcepolicy"
 
 dataawscclexresourcepolicy.DataAwsccLexResourcePolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclexresourcepolicy.DataAwsccLexResourcePolicy_IsTerraformDataSource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLexResourcePolicy.DataAwsccLexResourcePolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclexresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/dataawscclexresourcepolicy"
 
 dataawscclexresourcepolicy.DataAwsccLexResourcePolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLexResourcePolicy.DataAwsccLexResourcePolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclexresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/dataawscclexresourcepolicy"
 
 &dataawscclexresourcepolicy.DataAwsccLexResourcePolicyConfig {
 	Connection: interface{},

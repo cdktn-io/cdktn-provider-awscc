@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.drsReplicationConfigurationTemplate.DrsReplicationConfigurationTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsreplicationconfigurationtemplate"
 
 drsreplicationconfigurationtemplate.NewDrsReplicationConfigurationTemplate(scope Construct, id *string, config DrsReplicationConfigurationTemplateConfig) DrsReplicationConfigurationTemplate
 ```
@@ -531,7 +531,7 @@ func ResetUseDedicatedReplicationServer()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.drsReplicationConfigurationTemplate.DrsReplicationConfigurationTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsreplicationconfigurationtemplate"
 
 drsreplicationconfigurationtemplate.DrsReplicationConfigurationTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.drsReplicationConfigurationTemplate.DrsReplicationConfigurationTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsreplicationconfigurationtemplate"
 
 drsreplicationconfigurationtemplate.DrsReplicationConfigurationTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ drsreplicationconfigurationtemplate.DrsReplicationConfigurationTemplate_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.drsReplicationConfigurationTemplate.DrsReplicationConfigurationTemplate.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsreplicationconfigurationtemplate"
 
 drsreplicationconfigurationtemplate.DrsReplicationConfigurationTemplate_IsTerraformResource(x interface{}) *bool
 ```
@@ -591,7 +591,7 @@ drsreplicationconfigurationtemplate.DrsReplicationConfigurationTemplate_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.drsReplicationConfigurationTemplate.DrsReplicationConfigurationTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsreplicationconfigurationtemplate"
 
 drsreplicationconfigurationtemplate.DrsReplicationConfigurationTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1205,7 +1205,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.drsReplicationConfigurationTemplate.DrsReplicationConfigurationTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsreplicationconfigurationtemplate"
 
 &drsreplicationconfigurationtemplate.DrsReplicationConfigurationTemplateConfig {
 	Connection: interface{},
@@ -1563,7 +1563,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.drsReplicationConfigurationTemplate.DrsReplicationConfigurationTemplatePitPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsreplicationconfigurationtemplate"
 
 &drsreplicationconfigurationtemplate.DrsReplicationConfigurationTemplatePitPolicy {
 	Interval: *f64,
@@ -1661,7 +1661,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.drsReplicationConfigurationTemplate.DrsReplicationConfigurationTemplateTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsreplicationconfigurationtemplate"
 
 &drsreplicationconfigurationtemplate.DrsReplicationConfigurationTemplateTags {
 	Key: *string,
@@ -1713,7 +1713,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.drsReplicationConfigurationTemplate.DrsReplicationConfigurationTemplatePitPolicyList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsreplicationconfigurationtemplate"
 
 drsreplicationconfigurationtemplate.NewDrsReplicationConfigurationTemplatePitPolicyList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DrsReplicationConfigurationTemplatePitPolicyList
 ```
@@ -1873,7 +1873,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.drsReplicationConfigurationTemplate.DrsReplicationConfigurationTemplatePitPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsreplicationconfigurationtemplate"
 
 drsreplicationconfigurationtemplate.NewDrsReplicationConfigurationTemplatePitPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DrsReplicationConfigurationTemplatePitPolicyOutputReference
 ```
@@ -2264,7 +2264,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.drsReplicationConfigurationTemplate.DrsReplicationConfigurationTemplateTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsreplicationconfigurationtemplate"
 
 drsreplicationconfigurationtemplate.NewDrsReplicationConfigurationTemplateTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DrsReplicationConfigurationTemplateTagsList
 ```
@@ -2424,7 +2424,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.drsReplicationConfigurationTemplate.DrsReplicationConfigurationTemplateTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsreplicationconfigurationtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsreplicationconfigurationtemplate"
 
 drsreplicationconfigurationtemplate.NewDrsReplicationConfigurationTemplateTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DrsReplicationConfigurationTemplateTagsOutputReference
 ```

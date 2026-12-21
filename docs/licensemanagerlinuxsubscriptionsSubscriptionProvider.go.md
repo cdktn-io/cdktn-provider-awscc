@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerlinuxsubscriptionsSubscriptionProvider.LicensemanagerlinuxsubscriptionsSubscriptionProvider.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlinuxsubscriptionssubscriptionprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerlinuxsubscriptions/v3/licensemanagerlinuxsubscriptionssubscriptionprovider"
 
 licensemanagerlinuxsubscriptionssubscriptionprovider.NewLicensemanagerlinuxsubscriptionsSubscriptionProvider(scope Construct, id *string, config LicensemanagerlinuxsubscriptionsSubscriptionProviderConfig) LicensemanagerlinuxsubscriptionsSubscriptionProvider
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.licensemanagerlinuxsubscriptionsSubscriptionProvider.LicensemanagerlinuxsubscriptionsSubscriptionProvider.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlinuxsubscriptionssubscriptionprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerlinuxsubscriptions/v3/licensemanagerlinuxsubscriptionssubscriptionprovider"
 
 licensemanagerlinuxsubscriptionssubscriptionprovider.LicensemanagerlinuxsubscriptionsSubscriptionProvider_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.licensemanagerlinuxsubscriptionsSubscriptionProvider.LicensemanagerlinuxsubscriptionsSubscriptionProvider.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlinuxsubscriptionssubscriptionprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerlinuxsubscriptions/v3/licensemanagerlinuxsubscriptionssubscriptionprovider"
 
 licensemanagerlinuxsubscriptionssubscriptionprovider.LicensemanagerlinuxsubscriptionsSubscriptionProvider_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ licensemanagerlinuxsubscriptionssubscriptionprovider.Licensemanagerlinuxsubscrip
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.licensemanagerlinuxsubscriptionsSubscriptionProvider.LicensemanagerlinuxsubscriptionsSubscriptionProvider.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlinuxsubscriptionssubscriptionprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerlinuxsubscriptions/v3/licensemanagerlinuxsubscriptionssubscriptionprovider"
 
 licensemanagerlinuxsubscriptionssubscriptionprovider.LicensemanagerlinuxsubscriptionsSubscriptionProvider_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ licensemanagerlinuxsubscriptionssubscriptionprovider.Licensemanagerlinuxsubscrip
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.licensemanagerlinuxsubscriptionsSubscriptionProvider.LicensemanagerlinuxsubscriptionsSubscriptionProvider.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlinuxsubscriptionssubscriptionprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerlinuxsubscriptions/v3/licensemanagerlinuxsubscriptionssubscriptionprovider"
 
 licensemanagerlinuxsubscriptionssubscriptionprovider.LicensemanagerlinuxsubscriptionsSubscriptionProvider_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -865,7 +865,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerlinuxsubscriptionsSubscriptionProvider.LicensemanagerlinuxsubscriptionsSubscriptionProviderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlinuxsubscriptionssubscriptionprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerlinuxsubscriptions/v3/licensemanagerlinuxsubscriptionssubscriptionprovider"
 
 &licensemanagerlinuxsubscriptionssubscriptionprovider.LicensemanagerlinuxsubscriptionsSubscriptionProviderConfig {
 	Connection: interface{},
@@ -1015,7 +1015,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerlinuxsubscriptionsSubscriptionProvider.LicensemanagerlinuxsubscriptionsSubscriptionProviderTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlinuxsubscriptionssubscriptionprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerlinuxsubscriptions/v3/licensemanagerlinuxsubscriptionssubscriptionprovider"
 
 &licensemanagerlinuxsubscriptionssubscriptionprovider.LicensemanagerlinuxsubscriptionsSubscriptionProviderTags {
 	Key: *string,
@@ -1069,7 +1069,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerlinuxsubscriptionsSubscriptionProvider.LicensemanagerlinuxsubscriptionsSubscriptionProviderTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlinuxsubscriptionssubscriptionprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerlinuxsubscriptions/v3/licensemanagerlinuxsubscriptionssubscriptionprovider"
 
 licensemanagerlinuxsubscriptionssubscriptionprovider.NewLicensemanagerlinuxsubscriptionsSubscriptionProviderTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LicensemanagerlinuxsubscriptionsSubscriptionProviderTagsList
 ```
@@ -1229,7 +1229,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerlinuxsubscriptionsSubscriptionProvider.LicensemanagerlinuxsubscriptionsSubscriptionProviderTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerlinuxsubscriptionssubscriptionprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerlinuxsubscriptions/v3/licensemanagerlinuxsubscriptionssubscriptionprovider"
 
 licensemanagerlinuxsubscriptionssubscriptionprovider.NewLicensemanagerlinuxsubscriptionsSubscriptionProviderTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LicensemanagerlinuxsubscriptionsSubscriptionProviderTagsOutputReference
 ```

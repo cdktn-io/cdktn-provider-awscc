@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeAppInstanceBot.ChimeAppInstanceBot.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstancebot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstancebot"
 
 chimeappinstancebot.NewChimeAppInstanceBot(scope Construct, id *string, config ChimeAppInstanceBotConfig) ChimeAppInstanceBot
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.chimeAppInstanceBot.ChimeAppInstanceBot.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstancebot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstancebot"
 
 chimeappinstancebot.ChimeAppInstanceBot_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.chimeAppInstanceBot.ChimeAppInstanceBot.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstancebot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstancebot"
 
 chimeappinstancebot.ChimeAppInstanceBot_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ chimeappinstancebot.ChimeAppInstanceBot_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.chimeAppInstanceBot.ChimeAppInstanceBot.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstancebot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstancebot"
 
 chimeappinstancebot.ChimeAppInstanceBot_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ chimeappinstancebot.ChimeAppInstanceBot_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.chimeAppInstanceBot.ChimeAppInstanceBot.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstancebot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstancebot"
 
 chimeappinstancebot.ChimeAppInstanceBot_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -925,7 +925,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeAppInstanceBot.ChimeAppInstanceBotConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstancebot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstancebot"
 
 &chimeappinstancebot.ChimeAppInstanceBotConfig {
 	Connection: interface{},
@@ -936,7 +936,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstancebot
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	AppInstanceArn: *string,
-	Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.chimeAppInstanceBot.ChimeAppInstanceBotConfiguration,
+	Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3.chimeAppInstanceBot.ChimeAppInstanceBotConfiguration,
 	Metadata: *string,
 	Name: *string,
 	Tags: interface{},
@@ -1107,10 +1107,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeAppInstanceBot.ChimeAppInstanceBotConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstancebot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstancebot"
 
 &chimeappinstancebot.ChimeAppInstanceBotConfiguration {
-	Lex: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.chimeAppInstanceBot.ChimeAppInstanceBotConfigurationLex,
+	Lex: github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3.chimeAppInstanceBot.ChimeAppInstanceBotConfigurationLex,
 }
 ```
 
@@ -1141,12 +1141,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeAppInstanceBot.ChimeAppInstanceBotConfigurationLex.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstancebot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstancebot"
 
 &chimeappinstancebot.ChimeAppInstanceBotConfigurationLex {
 	LexBotAliasArn: *string,
 	LocaleId: *string,
-	InvokedBy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.chimeAppInstanceBot.ChimeAppInstanceBotConfigurationLexInvokedBy,
+	InvokedBy: github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3.chimeAppInstanceBot.ChimeAppInstanceBotConfigurationLexInvokedBy,
 	RespondsTo: *string,
 	WelcomeIntent: *string,
 }
@@ -1239,7 +1239,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeAppInstanceBot.ChimeAppInstanceBotConfigurationLexInvokedBy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstancebot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstancebot"
 
 &chimeappinstancebot.ChimeAppInstanceBotConfigurationLexInvokedBy {
 	StandardMessages: *string,
@@ -1289,7 +1289,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeAppInstanceBot.ChimeAppInstanceBotTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstancebot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstancebot"
 
 &chimeappinstancebot.ChimeAppInstanceBotTags {
 	Key: *string,
@@ -1341,7 +1341,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeAppInstanceBot.ChimeAppInstanceBotConfigurationLexInvokedByOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstancebot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstancebot"
 
 chimeappinstancebot.NewChimeAppInstanceBotConfigurationLexInvokedByOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ChimeAppInstanceBotConfigurationLexInvokedByOutputReference
 ```
@@ -1648,7 +1648,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeAppInstanceBot.ChimeAppInstanceBotConfigurationLexOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstancebot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstancebot"
 
 chimeappinstancebot.NewChimeAppInstanceBotConfigurationLexOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ChimeAppInstanceBotConfigurationLexOutputReference
 ```
@@ -2041,7 +2041,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeAppInstanceBot.ChimeAppInstanceBotConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstancebot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstancebot"
 
 chimeappinstancebot.NewChimeAppInstanceBotConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ChimeAppInstanceBotConfigurationOutputReference
 ```
@@ -2325,7 +2325,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeAppInstanceBot.ChimeAppInstanceBotTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstancebot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstancebot"
 
 chimeappinstancebot.NewChimeAppInstanceBotTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ChimeAppInstanceBotTagsList
 ```
@@ -2485,7 +2485,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeAppInstanceBot.ChimeAppInstanceBotTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimeappinstancebot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimeappinstancebot"
 
 chimeappinstancebot.NewChimeAppInstanceBotTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ChimeAppInstanceBotTagsOutputReference
 ```

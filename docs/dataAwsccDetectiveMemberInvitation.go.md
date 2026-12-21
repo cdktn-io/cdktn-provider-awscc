@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDetectiveMemberInvitation.DataAwsccDetectiveMemberInvitation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdetectivememberinvitation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/dataawsccdetectivememberinvitation"
 
 dataawsccdetectivememberinvitation.NewDataAwsccDetectiveMemberInvitation(scope Construct, id *string, config DataAwsccDetectiveMemberInvitationConfig) DataAwsccDetectiveMemberInvitation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDetectiveMemberInvitation.DataAwsccDetectiveMemberInvitation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdetectivememberinvitation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/dataawsccdetectivememberinvitation"
 
 dataawsccdetectivememberinvitation.DataAwsccDetectiveMemberInvitation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDetectiveMemberInvitation.DataAwsccDetectiveMemberInvitation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdetectivememberinvitation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/dataawsccdetectivememberinvitation"
 
 dataawsccdetectivememberinvitation.DataAwsccDetectiveMemberInvitation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdetectivememberinvitation.DataAwsccDetectiveMemberInvitation_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDetectiveMemberInvitation.DataAwsccDetectiveMemberInvitation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdetectivememberinvitation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/dataawsccdetectivememberinvitation"
 
 dataawsccdetectivememberinvitation.DataAwsccDetectiveMemberInvitation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdetectivememberinvitation.DataAwsccDetectiveMemberInvitation_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDetectiveMemberInvitation.DataAwsccDetectiveMemberInvitation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdetectivememberinvitation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/dataawsccdetectivememberinvitation"
 
 dataawsccdetectivememberinvitation.DataAwsccDetectiveMemberInvitation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDetectiveMemberInvitation.DataAwsccDetectiveMemberInvitationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdetectivememberinvitation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/dataawsccdetectivememberinvitation"
 
 &dataawsccdetectivememberinvitation.DataAwsccDetectiveMemberInvitationConfig {
 	Connection: interface{},

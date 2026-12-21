@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccUxcAccountCustomization.DataAwsccUxcAccountCustomization.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccuxcaccountcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/uxc/v3/dataawsccuxcaccountcustomization"
 
 dataawsccuxcaccountcustomization.NewDataAwsccUxcAccountCustomization(scope Construct, id *string, config DataAwsccUxcAccountCustomizationConfig) DataAwsccUxcAccountCustomization
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccUxcAccountCustomization.DataAwsccUxcAccountCustomization.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccuxcaccountcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/uxc/v3/dataawsccuxcaccountcustomization"
 
 dataawsccuxcaccountcustomization.DataAwsccUxcAccountCustomization_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccUxcAccountCustomization.DataAwsccUxcAccountCustomization.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccuxcaccountcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/uxc/v3/dataawsccuxcaccountcustomization"
 
 dataawsccuxcaccountcustomization.DataAwsccUxcAccountCustomization_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccuxcaccountcustomization.DataAwsccUxcAccountCustomization_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccUxcAccountCustomization.DataAwsccUxcAccountCustomization.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccuxcaccountcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/uxc/v3/dataawsccuxcaccountcustomization"
 
 dataawsccuxcaccountcustomization.DataAwsccUxcAccountCustomization_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccuxcaccountcustomization.DataAwsccUxcAccountCustomization_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccUxcAccountCustomization.DataAwsccUxcAccountCustomization.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccuxcaccountcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/uxc/v3/dataawsccuxcaccountcustomization"
 
 dataawsccuxcaccountcustomization.DataAwsccUxcAccountCustomization_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccUxcAccountCustomization.DataAwsccUxcAccountCustomizationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccuxcaccountcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/uxc/v3/dataawsccuxcaccountcustomization"
 
 &dataawsccuxcaccountcustomization.DataAwsccUxcAccountCustomizationConfig {
 	Connection: interface{},

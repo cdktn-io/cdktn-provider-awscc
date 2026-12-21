@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetwork.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2secondarynetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2secondarynetwork"
 
 dataawsccec2secondarynetwork.NewDataAwsccEc2SecondaryNetwork(scope Construct, id *string, config DataAwsccEc2SecondaryNetworkConfig) DataAwsccEc2SecondaryNetwork
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetwork.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2secondarynetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2secondarynetwork"
 
 dataawsccec2secondarynetwork.DataAwsccEc2SecondaryNetwork_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetwork.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2secondarynetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2secondarynetwork"
 
 dataawsccec2secondarynetwork.DataAwsccEc2SecondaryNetwork_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2secondarynetwork.DataAwsccEc2SecondaryNetwork_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetwork.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2secondarynetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2secondarynetwork"
 
 dataawsccec2secondarynetwork.DataAwsccEc2SecondaryNetwork_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2secondarynetwork.DataAwsccEc2SecondaryNetwork_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetwork.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2secondarynetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2secondarynetwork"
 
 dataawsccec2secondarynetwork.DataAwsccEc2SecondaryNetwork_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetworkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2secondarynetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2secondarynetwork"
 
 &dataawsccec2secondarynetwork.DataAwsccEc2SecondaryNetworkConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetworkIpv4CidrBlockAssociations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2secondarynetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2secondarynetwork"
 
 &dataawsccec2secondarynetwork.DataAwsccEc2SecondaryNetworkIpv4CidrBlockAssociations {
 
@@ -833,7 +833,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2seconda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetworkTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2secondarynetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2secondarynetwork"
 
 &dataawsccec2secondarynetwork.DataAwsccEc2SecondaryNetworkTags {
 
@@ -848,7 +848,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2seconda
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetworkIpv4CidrBlockAssociationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2secondarynetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2secondarynetwork"
 
 dataawsccec2secondarynetwork.NewDataAwsccEc2SecondaryNetworkIpv4CidrBlockAssociationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2SecondaryNetworkIpv4CidrBlockAssociationsList
 ```
@@ -997,7 +997,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetworkIpv4CidrBlockAssociationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2secondarynetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2secondarynetwork"
 
 dataawsccec2secondarynetwork.NewDataAwsccEc2SecondaryNetworkIpv4CidrBlockAssociationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2SecondaryNetworkIpv4CidrBlockAssociationsOutputReference
 ```
@@ -1297,7 +1297,7 @@ func InternalValue() DataAwsccEc2SecondaryNetworkIpv4CidrBlockAssociations
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetworkTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2secondarynetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2secondarynetwork"
 
 dataawsccec2secondarynetwork.NewDataAwsccEc2SecondaryNetworkTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2SecondaryNetworkTagsList
 ```
@@ -1446,7 +1446,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetworkTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2secondarynetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2secondarynetwork"
 
 dataawsccec2secondarynetwork.NewDataAwsccEc2SecondaryNetworkTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2SecondaryNetworkTagsOutputReference
 ```

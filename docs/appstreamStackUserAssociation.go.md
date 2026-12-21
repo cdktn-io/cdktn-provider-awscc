@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStackUserAssociation.AppstreamStackUserAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstackuserassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstackuserassociation"
 
 appstreamstackuserassociation.NewAppstreamStackUserAssociation(scope Construct, id *string, config AppstreamStackUserAssociationConfig) AppstreamStackUserAssociation
 ```
@@ -442,7 +442,7 @@ func ResetSendEmailNotification()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.appstreamStackUserAssociation.AppstreamStackUserAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstackuserassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstackuserassociation"
 
 appstreamstackuserassociation.AppstreamStackUserAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.appstreamStackUserAssociation.AppstreamStackUserAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstackuserassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstackuserassociation"
 
 appstreamstackuserassociation.AppstreamStackUserAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ appstreamstackuserassociation.AppstreamStackUserAssociation_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.appstreamStackUserAssociation.AppstreamStackUserAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstackuserassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstackuserassociation"
 
 appstreamstackuserassociation.AppstreamStackUserAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ appstreamstackuserassociation.AppstreamStackUserAssociation_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.appstreamStackUserAssociation.AppstreamStackUserAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstackuserassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstackuserassociation"
 
 appstreamstackuserassociation.AppstreamStackUserAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -830,7 +830,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamStackUserAssociation.AppstreamStackUserAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstackuserassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstackuserassociation"
 
 &appstreamstackuserassociation.AppstreamStackUserAssociationConfig {
 	Connection: interface{},

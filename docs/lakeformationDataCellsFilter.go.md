@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lakeformationDataCellsFilter.LakeformationDataCellsFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationdatacellsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationdatacellsfilter"
 
 lakeformationdatacellsfilter.NewLakeformationDataCellsFilter(scope Construct, id *string, config LakeformationDataCellsFilterConfig) LakeformationDataCellsFilter
 ```
@@ -482,7 +482,7 @@ func ResetRowFilter()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lakeformationDataCellsFilter.LakeformationDataCellsFilter.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationdatacellsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationdatacellsfilter"
 
 lakeformationdatacellsfilter.LakeformationDataCellsFilter_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lakeformationDataCellsFilter.LakeformationDataCellsFilter.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationdatacellsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationdatacellsfilter"
 
 lakeformationdatacellsfilter.LakeformationDataCellsFilter_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ lakeformationdatacellsfilter.LakeformationDataCellsFilter_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lakeformationDataCellsFilter.LakeformationDataCellsFilter.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationdatacellsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationdatacellsfilter"
 
 lakeformationdatacellsfilter.LakeformationDataCellsFilter_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ lakeformationdatacellsfilter.LakeformationDataCellsFilter_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lakeformationDataCellsFilter.LakeformationDataCellsFilter.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationdatacellsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationdatacellsfilter"
 
 lakeformationdatacellsfilter.LakeformationDataCellsFilter_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -936,7 +936,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lakeformationDataCellsFilter.LakeformationDataCellsFilterColumnWildcard.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationdatacellsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationdatacellsfilter"
 
 &lakeformationdatacellsfilter.LakeformationDataCellsFilterColumnWildcard {
 	ExcludedColumnNames: *[]*string,
@@ -970,7 +970,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lakeformationDataCellsFilter.LakeformationDataCellsFilterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationdatacellsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationdatacellsfilter"
 
 &lakeformationdatacellsfilter.LakeformationDataCellsFilterConfig {
 	Connection: interface{},
@@ -985,8 +985,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationdatace
 	TableCatalogId: *string,
 	TableName: *string,
 	ColumnNames: *[]*string,
-	ColumnWildcard: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lakeformationDataCellsFilter.LakeformationDataCellsFilterColumnWildcard,
-	RowFilter: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lakeformationDataCellsFilter.LakeformationDataCellsFilterRowFilter,
+	ColumnWildcard: github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3.lakeformationDataCellsFilter.LakeformationDataCellsFilterColumnWildcard,
+	RowFilter: github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3.lakeformationDataCellsFilter.LakeformationDataCellsFilterRowFilter,
 }
 ```
 
@@ -1184,7 +1184,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lakeformationDataCellsFilter.LakeformationDataCellsFilterRowFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationdatacellsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationdatacellsfilter"
 
 &lakeformationdatacellsfilter.LakeformationDataCellsFilterRowFilter {
 	AllRowsWildcard: *string,
@@ -1236,7 +1236,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lakeformationDataCellsFilter.LakeformationDataCellsFilterColumnWildcardOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationdatacellsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationdatacellsfilter"
 
 lakeformationdatacellsfilter.NewLakeformationDataCellsFilterColumnWildcardOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LakeformationDataCellsFilterColumnWildcardOutputReference
 ```
@@ -1514,7 +1514,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lakeformationDataCellsFilter.LakeformationDataCellsFilterRowFilterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationdatacellsfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationdatacellsfilter"
 
 lakeformationdatacellsfilter.NewLakeformationDataCellsFilterRowFilterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LakeformationDataCellsFilterRowFilterOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneEnvironmentBlueprintConfiguration.DatazoneEnvironmentBlueprintConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneenvironmentblueprintconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneenvironmentblueprintconfiguration"
 
 datazoneenvironmentblueprintconfiguration.NewDatazoneEnvironmentBlueprintConfiguration(scope Construct, id *string, config DatazoneEnvironmentBlueprintConfigurationConfig) DatazoneEnvironmentBlueprintConfiguration
 ```
@@ -503,7 +503,7 @@ func ResetRegionalParameters()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.datazoneEnvironmentBlueprintConfiguration.DatazoneEnvironmentBlueprintConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneenvironmentblueprintconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneenvironmentblueprintconfiguration"
 
 datazoneenvironmentblueprintconfiguration.DatazoneEnvironmentBlueprintConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.datazoneEnvironmentBlueprintConfiguration.DatazoneEnvironmentBlueprintConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneenvironmentblueprintconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneenvironmentblueprintconfiguration"
 
 datazoneenvironmentblueprintconfiguration.DatazoneEnvironmentBlueprintConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ datazoneenvironmentblueprintconfiguration.DatazoneEnvironmentBlueprintConfigurat
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.datazoneEnvironmentBlueprintConfiguration.DatazoneEnvironmentBlueprintConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneenvironmentblueprintconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneenvironmentblueprintconfiguration"
 
 datazoneenvironmentblueprintconfiguration.DatazoneEnvironmentBlueprintConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ datazoneenvironmentblueprintconfiguration.DatazoneEnvironmentBlueprintConfigurat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.datazoneEnvironmentBlueprintConfiguration.DatazoneEnvironmentBlueprintConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneenvironmentblueprintconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneenvironmentblueprintconfiguration"
 
 datazoneenvironmentblueprintconfiguration.DatazoneEnvironmentBlueprintConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1045,7 +1045,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneEnvironmentBlueprintConfiguration.DatazoneEnvironmentBlueprintConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneenvironmentblueprintconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneenvironmentblueprintconfiguration"
 
 &datazoneenvironmentblueprintconfiguration.DatazoneEnvironmentBlueprintConfigurationConfig {
 	Connection: interface{},
@@ -1275,10 +1275,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneEnvironmentBlueprintConfiguration.DatazoneEnvironmentBlueprintConfigurationProvisioningConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneenvironmentblueprintconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneenvironmentblueprintconfiguration"
 
 &datazoneenvironmentblueprintconfiguration.DatazoneEnvironmentBlueprintConfigurationProvisioningConfigurations {
-	LakeFormationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneEnvironmentBlueprintConfiguration.DatazoneEnvironmentBlueprintConfigurationProvisioningConfigurationsLakeFormationConfiguration,
+	LakeFormationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneEnvironmentBlueprintConfiguration.DatazoneEnvironmentBlueprintConfigurationProvisioningConfigurationsLakeFormationConfiguration,
 }
 ```
 
@@ -1307,7 +1307,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneEnvironmentBlueprintConfiguration.DatazoneEnvironmentBlueprintConfigurationProvisioningConfigurationsLakeFormationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneenvironmentblueprintconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneenvironmentblueprintconfiguration"
 
 &datazoneenvironmentblueprintconfiguration.DatazoneEnvironmentBlueprintConfigurationProvisioningConfigurationsLakeFormationConfiguration {
 	LocationRegistrationExcludeS3Locations: *[]*string,
@@ -1353,7 +1353,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneEnvironmentBlueprintConfiguration.DatazoneEnvironmentBlueprintConfigurationRegionalParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneenvironmentblueprintconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneenvironmentblueprintconfiguration"
 
 &datazoneenvironmentblueprintconfiguration.DatazoneEnvironmentBlueprintConfigurationRegionalParameters {
 	Parameters: *map[string]*string,
@@ -1401,7 +1401,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneEnvironmentBlueprintConfiguration.DatazoneEnvironmentBlueprintConfigurationProvisioningConfigurationsLakeFormationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneenvironmentblueprintconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneenvironmentblueprintconfiguration"
 
 datazoneenvironmentblueprintconfiguration.NewDatazoneEnvironmentBlueprintConfigurationProvisioningConfigurationsLakeFormationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneEnvironmentBlueprintConfigurationProvisioningConfigurationsLakeFormationConfigurationOutputReference
 ```
@@ -1708,7 +1708,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneEnvironmentBlueprintConfiguration.DatazoneEnvironmentBlueprintConfigurationProvisioningConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneenvironmentblueprintconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneenvironmentblueprintconfiguration"
 
 datazoneenvironmentblueprintconfiguration.NewDatazoneEnvironmentBlueprintConfigurationProvisioningConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatazoneEnvironmentBlueprintConfigurationProvisioningConfigurationsList
 ```
@@ -1868,7 +1868,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneEnvironmentBlueprintConfiguration.DatazoneEnvironmentBlueprintConfigurationProvisioningConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneenvironmentblueprintconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneenvironmentblueprintconfiguration"
 
 datazoneenvironmentblueprintconfiguration.NewDatazoneEnvironmentBlueprintConfigurationProvisioningConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatazoneEnvironmentBlueprintConfigurationProvisioningConfigurationsOutputReference
 ```
@@ -2177,7 +2177,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneEnvironmentBlueprintConfiguration.DatazoneEnvironmentBlueprintConfigurationRegionalParametersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneenvironmentblueprintconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneenvironmentblueprintconfiguration"
 
 datazoneenvironmentblueprintconfiguration.NewDatazoneEnvironmentBlueprintConfigurationRegionalParametersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatazoneEnvironmentBlueprintConfigurationRegionalParametersList
 ```
@@ -2337,7 +2337,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneEnvironmentBlueprintConfiguration.DatazoneEnvironmentBlueprintConfigurationRegionalParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneenvironmentblueprintconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneenvironmentblueprintconfiguration"
 
 datazoneenvironmentblueprintconfiguration.NewDatazoneEnvironmentBlueprintConfigurationRegionalParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatazoneEnvironmentBlueprintConfigurationRegionalParametersOutputReference
 ```

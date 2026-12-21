@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightCustomPermissions.QuicksightCustomPermissions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustompermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightcustompermissions"
 
 quicksightcustompermissions.NewQuicksightCustomPermissions(scope Construct, id *string, config QuicksightCustomPermissionsConfig) QuicksightCustomPermissions
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.quicksightCustomPermissions.QuicksightCustomPermissions.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustompermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightcustompermissions"
 
 quicksightcustompermissions.QuicksightCustomPermissions_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.quicksightCustomPermissions.QuicksightCustomPermissions.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustompermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightcustompermissions"
 
 quicksightcustompermissions.QuicksightCustomPermissions_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ quicksightcustompermissions.QuicksightCustomPermissions_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.quicksightCustomPermissions.QuicksightCustomPermissions.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustompermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightcustompermissions"
 
 quicksightcustompermissions.QuicksightCustomPermissions_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ quicksightcustompermissions.QuicksightCustomPermissions_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.quicksightCustomPermissions.QuicksightCustomPermissions.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustompermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightcustompermissions"
 
 quicksightcustompermissions.QuicksightCustomPermissions_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -874,7 +874,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightCustomPermissions.QuicksightCustomPermissionsCapabilities.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustompermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightcustompermissions"
 
 &quicksightcustompermissions.QuicksightCustomPermissionsCapabilities {
 	AccessAppsNativeDataStore: *string,
@@ -7262,7 +7262,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightCustomPermissions.QuicksightCustomPermissionsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustompermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightcustompermissions"
 
 &quicksightcustompermissions.QuicksightCustomPermissionsConfig {
 	Connection: interface{},
@@ -7274,7 +7274,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustomper
 	Provisioners: *[]interface{},
 	AwsAccountId: *string,
 	CustomPermissionsName: *string,
-	Capabilities: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightCustomPermissions.QuicksightCustomPermissionsCapabilities,
+	Capabilities: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightCustomPermissions.QuicksightCustomPermissionsCapabilities,
 	Tags: interface{},
 }
 ```
@@ -7420,7 +7420,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightCustomPermissions.QuicksightCustomPermissionsTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustompermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightcustompermissions"
 
 &quicksightcustompermissions.QuicksightCustomPermissionsTags {
 	Key: *string,
@@ -7472,7 +7472,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightCustomPermissions.QuicksightCustomPermissionsCapabilitiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustompermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightcustompermissions"
 
 quicksightcustompermissions.NewQuicksightCustomPermissionsCapabilitiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightCustomPermissionsCapabilitiesOutputReference
 ```
@@ -20916,7 +20916,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightCustomPermissions.QuicksightCustomPermissionsTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustompermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightcustompermissions"
 
 quicksightcustompermissions.NewQuicksightCustomPermissionsTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightCustomPermissionsTagsList
 ```
@@ -21076,7 +21076,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightCustomPermissions.QuicksightCustomPermissionsTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustompermissions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightcustompermissions"
 
 quicksightcustompermissions.NewQuicksightCustomPermissionsTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightCustomPermissionsTagsOutputReference
 ```

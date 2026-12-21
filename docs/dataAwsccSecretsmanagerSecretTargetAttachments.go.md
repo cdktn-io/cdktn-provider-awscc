@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerSecretTargetAttachments.DataAwsccSecretsmanagerSecretTargetAttachments.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagersecrettargetattachments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagersecrettargetattachments"
 
 dataawsccsecretsmanagersecrettargetattachments.NewDataAwsccSecretsmanagerSecretTargetAttachments(scope Construct, id *string, config DataAwsccSecretsmanagerSecretTargetAttachmentsConfig) DataAwsccSecretsmanagerSecretTargetAttachments
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerSecretTargetAttachments.DataAwsccSecretsmanagerSecretTargetAttachments.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagersecrettargetattachments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagersecrettargetattachments"
 
 dataawsccsecretsmanagersecrettargetattachments.DataAwsccSecretsmanagerSecretTargetAttachments_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerSecretTargetAttachments.DataAwsccSecretsmanagerSecretTargetAttachments.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagersecrettargetattachments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagersecrettargetattachments"
 
 dataawsccsecretsmanagersecrettargetattachments.DataAwsccSecretsmanagerSecretTargetAttachments_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsecretsmanagersecrettargetattachments.DataAwsccSecretsmanagerSecretTarg
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerSecretTargetAttachments.DataAwsccSecretsmanagerSecretTargetAttachments.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagersecrettargetattachments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagersecrettargetattachments"
 
 dataawsccsecretsmanagersecrettargetattachments.DataAwsccSecretsmanagerSecretTargetAttachments_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsecretsmanagersecrettargetattachments.DataAwsccSecretsmanagerSecretTarg
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerSecretTargetAttachments.DataAwsccSecretsmanagerSecretTargetAttachments.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagersecrettargetattachments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagersecrettargetattachments"
 
 dataawsccsecretsmanagersecrettargetattachments.DataAwsccSecretsmanagerSecretTargetAttachments_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecretsmanagerSecretTargetAttachments.DataAwsccSecretsmanagerSecretTargetAttachmentsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecretsmanagersecrettargetattachments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/dataawsccsecretsmanagersecrettargetattachments"
 
 &dataawsccsecretsmanagersecrettargetattachments.DataAwsccSecretsmanagerSecretTargetAttachmentsConfig {
 	Connection: interface{},

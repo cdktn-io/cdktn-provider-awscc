@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2RouteServerPeer.DataAwsccEc2RouteServerPeer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routeserverpeer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2routeserverpeer"
 
 dataawsccec2routeserverpeer.NewDataAwsccEc2RouteServerPeer(scope Construct, id *string, config DataAwsccEc2RouteServerPeerConfig) DataAwsccEc2RouteServerPeer
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2RouteServerPeer.DataAwsccEc2RouteServerPeer.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routeserverpeer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2routeserverpeer"
 
 dataawsccec2routeserverpeer.DataAwsccEc2RouteServerPeer_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2RouteServerPeer.DataAwsccEc2RouteServerPeer.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routeserverpeer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2routeserverpeer"
 
 dataawsccec2routeserverpeer.DataAwsccEc2RouteServerPeer_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2routeserverpeer.DataAwsccEc2RouteServerPeer_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2RouteServerPeer.DataAwsccEc2RouteServerPeer.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routeserverpeer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2routeserverpeer"
 
 dataawsccec2routeserverpeer.DataAwsccEc2RouteServerPeer_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2routeserverpeer.DataAwsccEc2RouteServerPeer_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2RouteServerPeer.DataAwsccEc2RouteServerPeer.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routeserverpeer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2routeserverpeer"
 
 dataawsccec2routeserverpeer.DataAwsccEc2RouteServerPeer_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2RouteServerPeer.DataAwsccEc2RouteServerPeerBgpOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routeserverpeer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2routeserverpeer"
 
 &dataawsccec2routeserverpeer.DataAwsccEc2RouteServerPeerBgpOptions {
 
@@ -756,7 +756,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routese
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2RouteServerPeer.DataAwsccEc2RouteServerPeerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routeserverpeer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2routeserverpeer"
 
 &dataawsccec2routeserverpeer.DataAwsccEc2RouteServerPeerConfig {
 	Connection: interface{},
@@ -877,7 +877,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2RouteServerPeer.DataAwsccEc2RouteServerPeerTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routeserverpeer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2routeserverpeer"
 
 &dataawsccec2routeserverpeer.DataAwsccEc2RouteServerPeerTags {
 
@@ -892,7 +892,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routese
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2RouteServerPeer.DataAwsccEc2RouteServerPeerBgpOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routeserverpeer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2routeserverpeer"
 
 dataawsccec2routeserverpeer.NewDataAwsccEc2RouteServerPeerBgpOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEc2RouteServerPeerBgpOptionsOutputReference
 ```
@@ -1163,7 +1163,7 @@ func InternalValue() DataAwsccEc2RouteServerPeerBgpOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2RouteServerPeer.DataAwsccEc2RouteServerPeerTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routeserverpeer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2routeserverpeer"
 
 dataawsccec2routeserverpeer.NewDataAwsccEc2RouteServerPeerTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2RouteServerPeerTagsList
 ```
@@ -1312,7 +1312,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2RouteServerPeer.DataAwsccEc2RouteServerPeerTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2routeserverpeer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2routeserverpeer"
 
 dataawsccec2routeserverpeer.NewDataAwsccEc2RouteServerPeerTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2RouteServerPeerTagsOutputReference
 ```

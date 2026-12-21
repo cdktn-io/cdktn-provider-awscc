@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamEntitlement.AppstreamEntitlement.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamentitlement"
 
 appstreamentitlement.NewAppstreamEntitlement(scope Construct, id *string, config AppstreamEntitlementConfig) AppstreamEntitlement
 ```
@@ -455,7 +455,7 @@ func ResetDescription()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.appstreamEntitlement.AppstreamEntitlement.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamentitlement"
 
 appstreamentitlement.AppstreamEntitlement_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.appstreamEntitlement.AppstreamEntitlement.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamentitlement"
 
 appstreamentitlement.AppstreamEntitlement_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ appstreamentitlement.AppstreamEntitlement_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.appstreamEntitlement.AppstreamEntitlement.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamentitlement"
 
 appstreamentitlement.AppstreamEntitlement_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ appstreamentitlement.AppstreamEntitlement_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.appstreamEntitlement.AppstreamEntitlement.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamentitlement"
 
 appstreamentitlement.AppstreamEntitlement_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -887,7 +887,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamEntitlement.AppstreamEntitlementAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamentitlement"
 
 &appstreamentitlement.AppstreamEntitlementAttributes {
 	Name: *string,
@@ -933,7 +933,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamEntitlement.AppstreamEntitlementConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamentitlement"
 
 &appstreamentitlement.AppstreamEntitlementConfig {
 	Connection: interface{},
@@ -1107,7 +1107,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamEntitlement.AppstreamEntitlementAttributesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamentitlement"
 
 appstreamentitlement.NewAppstreamEntitlementAttributesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AppstreamEntitlementAttributesList
 ```
@@ -1267,7 +1267,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamEntitlement.AppstreamEntitlementAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamentitlement"
 
 appstreamentitlement.NewAppstreamEntitlementAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AppstreamEntitlementAttributesOutputReference
 ```

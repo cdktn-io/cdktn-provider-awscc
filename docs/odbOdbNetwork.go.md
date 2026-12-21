@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetwork.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 odbodbnetwork.NewOdbOdbNetwork(scope Construct, id *string, config OdbOdbNetworkConfig) OdbOdbNetwork
 ```
@@ -567,7 +567,7 @@ func ResetZeroEtlAccess()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetwork.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 odbodbnetwork.OdbOdbNetwork_IsConstruct(x interface{}) *bool
 ```
@@ -599,7 +599,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetwork.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 odbodbnetwork.OdbOdbNetwork_IsTerraformElement(x interface{}) *bool
 ```
@@ -613,7 +613,7 @@ odbodbnetwork.OdbOdbNetwork_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetwork.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 odbodbnetwork.OdbOdbNetwork_IsTerraformResource(x interface{}) *bool
 ```
@@ -627,7 +627,7 @@ odbodbnetwork.OdbOdbNetwork_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetwork.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 odbodbnetwork.OdbOdbNetwork_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1318,7 +1318,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 &odbodbnetwork.OdbOdbNetworkConfig {
 	Connection: interface{},
@@ -1692,7 +1692,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServices.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 &odbodbnetwork.OdbOdbNetworkManagedServices {
 
@@ -1705,7 +1705,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesCrossRegionS3RestoreSourcesAccess.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 &odbodbnetwork.OdbOdbNetworkManagedServicesCrossRegionS3RestoreSourcesAccess {
 
@@ -1718,7 +1718,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesKmsAccess.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 &odbodbnetwork.OdbOdbNetworkManagedServicesKmsAccess {
 
@@ -1731,7 +1731,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesManagedS3BackupAccess.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 &odbodbnetwork.OdbOdbNetworkManagedServicesManagedS3BackupAccess {
 
@@ -1744,7 +1744,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesS3Access.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 &odbodbnetwork.OdbOdbNetworkManagedServicesS3Access {
 
@@ -1757,7 +1757,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesServiceNetworkEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 &odbodbnetwork.OdbOdbNetworkManagedServicesServiceNetworkEndpoint {
 
@@ -1770,7 +1770,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesStsAccess.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 &odbodbnetwork.OdbOdbNetworkManagedServicesStsAccess {
 
@@ -1783,7 +1783,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesZeroEtlAccess.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 &odbodbnetwork.OdbOdbNetworkManagedServicesZeroEtlAccess {
 
@@ -1796,7 +1796,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 &odbodbnetwork.OdbOdbNetworkTags {
 	Key: *string,
@@ -1850,7 +1850,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesCrossRegionS3RestoreSourcesAccessList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 odbodbnetwork.NewOdbOdbNetworkManagedServicesCrossRegionS3RestoreSourcesAccessList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) OdbOdbNetworkManagedServicesCrossRegionS3RestoreSourcesAccessList
 ```
@@ -1999,7 +1999,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesCrossRegionS3RestoreSourcesAccessOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 odbodbnetwork.NewOdbOdbNetworkManagedServicesCrossRegionS3RestoreSourcesAccessOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) OdbOdbNetworkManagedServicesCrossRegionS3RestoreSourcesAccessOutputReference
 ```
@@ -2299,7 +2299,7 @@ func InternalValue() OdbOdbNetworkManagedServicesCrossRegionS3RestoreSourcesAcce
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesKmsAccessOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 odbodbnetwork.NewOdbOdbNetworkManagedServicesKmsAccessOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OdbOdbNetworkManagedServicesKmsAccessOutputReference
 ```
@@ -2592,7 +2592,7 @@ func InternalValue() OdbOdbNetworkManagedServicesKmsAccess
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesManagedS3BackupAccessOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 odbodbnetwork.NewOdbOdbNetworkManagedServicesManagedS3BackupAccessOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OdbOdbNetworkManagedServicesManagedS3BackupAccessOutputReference
 ```
@@ -2863,7 +2863,7 @@ func InternalValue() OdbOdbNetworkManagedServicesManagedS3BackupAccess
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 odbodbnetwork.NewOdbOdbNetworkManagedServicesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OdbOdbNetworkManagedServicesOutputReference
 ```
@@ -3222,7 +3222,7 @@ func InternalValue() OdbOdbNetworkManagedServices
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesS3AccessOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 odbodbnetwork.NewOdbOdbNetworkManagedServicesS3AccessOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OdbOdbNetworkManagedServicesS3AccessOutputReference
 ```
@@ -3515,7 +3515,7 @@ func InternalValue() OdbOdbNetworkManagedServicesS3Access
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesServiceNetworkEndpointOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 odbodbnetwork.NewOdbOdbNetworkManagedServicesServiceNetworkEndpointOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OdbOdbNetworkManagedServicesServiceNetworkEndpointOutputReference
 ```
@@ -3786,7 +3786,7 @@ func InternalValue() OdbOdbNetworkManagedServicesServiceNetworkEndpoint
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesStsAccessOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 odbodbnetwork.NewOdbOdbNetworkManagedServicesStsAccessOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OdbOdbNetworkManagedServicesStsAccessOutputReference
 ```
@@ -4079,7 +4079,7 @@ func InternalValue() OdbOdbNetworkManagedServicesStsAccess
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesZeroEtlAccessOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 odbodbnetwork.NewOdbOdbNetworkManagedServicesZeroEtlAccessOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OdbOdbNetworkManagedServicesZeroEtlAccessOutputReference
 ```
@@ -4350,7 +4350,7 @@ func InternalValue() OdbOdbNetworkManagedServicesZeroEtlAccess
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 odbodbnetwork.NewOdbOdbNetworkTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) OdbOdbNetworkTagsList
 ```
@@ -4510,7 +4510,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbnetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbnetwork"
 
 odbodbnetwork.NewOdbOdbNetworkTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) OdbOdbNetworkTagsOutputReference
 ```

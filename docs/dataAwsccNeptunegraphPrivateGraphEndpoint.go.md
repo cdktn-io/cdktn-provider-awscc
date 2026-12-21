@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNeptunegraphPrivateGraphEndpoint.DataAwsccNeptunegraphPrivateGraphEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunegraphprivategraphendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/dataawsccneptunegraphprivategraphendpoint"
 
 dataawsccneptunegraphprivategraphendpoint.NewDataAwsccNeptunegraphPrivateGraphEndpoint(scope Construct, id *string, config DataAwsccNeptunegraphPrivateGraphEndpointConfig) DataAwsccNeptunegraphPrivateGraphEndpoint
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNeptunegraphPrivateGraphEndpoint.DataAwsccNeptunegraphPrivateGraphEndpoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunegraphprivategraphendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/dataawsccneptunegraphprivategraphendpoint"
 
 dataawsccneptunegraphprivategraphendpoint.DataAwsccNeptunegraphPrivateGraphEndpoint_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNeptunegraphPrivateGraphEndpoint.DataAwsccNeptunegraphPrivateGraphEndpoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunegraphprivategraphendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/dataawsccneptunegraphprivategraphendpoint"
 
 dataawsccneptunegraphprivategraphendpoint.DataAwsccNeptunegraphPrivateGraphEndpoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccneptunegraphprivategraphendpoint.DataAwsccNeptunegraphPrivateGraphEndpo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNeptunegraphPrivateGraphEndpoint.DataAwsccNeptunegraphPrivateGraphEndpoint.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunegraphprivategraphendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/dataawsccneptunegraphprivategraphendpoint"
 
 dataawsccneptunegraphprivategraphendpoint.DataAwsccNeptunegraphPrivateGraphEndpoint_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccneptunegraphprivategraphendpoint.DataAwsccNeptunegraphPrivateGraphEndpo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNeptunegraphPrivateGraphEndpoint.DataAwsccNeptunegraphPrivateGraphEndpoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunegraphprivategraphendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/dataawsccneptunegraphprivategraphendpoint"
 
 dataawsccneptunegraphprivategraphendpoint.DataAwsccNeptunegraphPrivateGraphEndpoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNeptunegraphPrivateGraphEndpoint.DataAwsccNeptunegraphPrivateGraphEndpointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunegraphprivategraphendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/dataawsccneptunegraphprivategraphendpoint"
 
 &dataawsccneptunegraphprivategraphendpoint.DataAwsccNeptunegraphPrivateGraphEndpointConfig {
 	Connection: interface{},

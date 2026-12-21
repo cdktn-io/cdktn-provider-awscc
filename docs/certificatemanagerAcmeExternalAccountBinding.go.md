@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.certificatemanagerAcmeExternalAccountBinding.CertificatemanagerAcmeExternalAccountBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/certificatemanageracmeexternalaccountbinding"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/certificatemanageracmeexternalaccountbinding"
 
 certificatemanageracmeexternalaccountbinding.NewCertificatemanagerAcmeExternalAccountBinding(scope Construct, id *string, config CertificatemanagerAcmeExternalAccountBindingConfig) CertificatemanagerAcmeExternalAccountBinding
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.certificatemanagerAcmeExternalAccountBinding.CertificatemanagerAcmeExternalAccountBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/certificatemanageracmeexternalaccountbinding"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/certificatemanageracmeexternalaccountbinding"
 
 certificatemanageracmeexternalaccountbinding.CertificatemanagerAcmeExternalAccountBinding_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.certificatemanagerAcmeExternalAccountBinding.CertificatemanagerAcmeExternalAccountBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/certificatemanageracmeexternalaccountbinding"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/certificatemanageracmeexternalaccountbinding"
 
 certificatemanageracmeexternalaccountbinding.CertificatemanagerAcmeExternalAccountBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ certificatemanageracmeexternalaccountbinding.CertificatemanagerAcmeExternalAccou
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.certificatemanagerAcmeExternalAccountBinding.CertificatemanagerAcmeExternalAccountBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/certificatemanageracmeexternalaccountbinding"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/certificatemanageracmeexternalaccountbinding"
 
 certificatemanageracmeexternalaccountbinding.CertificatemanagerAcmeExternalAccountBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ certificatemanageracmeexternalaccountbinding.CertificatemanagerAcmeExternalAccou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.certificatemanagerAcmeExternalAccountBinding.CertificatemanagerAcmeExternalAccountBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/certificatemanageracmeexternalaccountbinding"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/certificatemanageracmeexternalaccountbinding"
 
 certificatemanageracmeexternalaccountbinding.CertificatemanagerAcmeExternalAccountBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -874,7 +874,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.certificatemanagerAcmeExternalAccountBinding.CertificatemanagerAcmeExternalAccountBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/certificatemanageracmeexternalaccountbinding"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/certificatemanageracmeexternalaccountbinding"
 
 &certificatemanageracmeexternalaccountbinding.CertificatemanagerAcmeExternalAccountBindingConfig {
 	Connection: interface{},
@@ -886,7 +886,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/certificatemanagera
 	Provisioners: *[]interface{},
 	AcmeEndpointArn: *string,
 	RoleArn: *string,
-	Expiration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.certificatemanagerAcmeExternalAccountBinding.CertificatemanagerAcmeExternalAccountBindingExpiration,
+	Expiration: github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3.certificatemanagerAcmeExternalAccountBinding.CertificatemanagerAcmeExternalAccountBindingExpiration,
 	Tags: interface{},
 }
 ```
@@ -1040,7 +1040,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.certificatemanagerAcmeExternalAccountBinding.CertificatemanagerAcmeExternalAccountBindingExpiration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/certificatemanageracmeexternalaccountbinding"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/certificatemanageracmeexternalaccountbinding"
 
 &certificatemanageracmeexternalaccountbinding.CertificatemanagerAcmeExternalAccountBindingExpiration {
 	Type: *string,
@@ -1090,7 +1090,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.certificatemanagerAcmeExternalAccountBinding.CertificatemanagerAcmeExternalAccountBindingTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/certificatemanageracmeexternalaccountbinding"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/certificatemanageracmeexternalaccountbinding"
 
 &certificatemanageracmeexternalaccountbinding.CertificatemanagerAcmeExternalAccountBindingTags {
 	Key: *string,
@@ -1142,7 +1142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.certificatemanagerAcmeExternalAccountBinding.CertificatemanagerAcmeExternalAccountBindingExpirationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/certificatemanageracmeexternalaccountbinding"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/certificatemanageracmeexternalaccountbinding"
 
 certificatemanageracmeexternalaccountbinding.NewCertificatemanagerAcmeExternalAccountBindingExpirationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CertificatemanagerAcmeExternalAccountBindingExpirationOutputReference
 ```
@@ -1449,7 +1449,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.certificatemanagerAcmeExternalAccountBinding.CertificatemanagerAcmeExternalAccountBindingTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/certificatemanageracmeexternalaccountbinding"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/certificatemanageracmeexternalaccountbinding"
 
 certificatemanageracmeexternalaccountbinding.NewCertificatemanagerAcmeExternalAccountBindingTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CertificatemanagerAcmeExternalAccountBindingTagsList
 ```
@@ -1609,7 +1609,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.certificatemanagerAcmeExternalAccountBinding.CertificatemanagerAcmeExternalAccountBindingTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/certificatemanageracmeexternalaccountbinding"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/certificatemanager/v3/certificatemanageracmeexternalaccountbinding"
 
 certificatemanageracmeexternalaccountbinding.NewCertificatemanagerAcmeExternalAccountBindingTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CertificatemanagerAcmeExternalAccountBindingTagsOutputReference
 ```

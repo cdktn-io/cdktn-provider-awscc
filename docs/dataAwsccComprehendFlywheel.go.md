@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheel.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 dataawscccomprehendflywheel.NewDataAwsccComprehendFlywheel(scope Construct, id *string, config DataAwsccComprehendFlywheelConfig) DataAwsccComprehendFlywheel
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheel.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 dataawscccomprehendflywheel.DataAwsccComprehendFlywheel_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheel.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 dataawscccomprehendflywheel.DataAwsccComprehendFlywheel_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccomprehendflywheel.DataAwsccComprehendFlywheel_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheel.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 dataawscccomprehendflywheel.DataAwsccComprehendFlywheel_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccomprehendflywheel.DataAwsccComprehendFlywheel_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheel.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 dataawscccomprehendflywheel.DataAwsccComprehendFlywheel_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheelConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 &dataawscccomprehendflywheel.DataAwsccComprehendFlywheelConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheelDataSecurityConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 &dataawscccomprehendflywheel.DataAwsccComprehendFlywheelDataSecurityConfig {
 
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehend
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheelDataSecurityConfigVpcConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 &dataawscccomprehendflywheel.DataAwsccComprehendFlywheelDataSecurityConfigVpcConfig {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehend
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheelTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 &dataawscccomprehendflywheel.DataAwsccComprehendFlywheelTags {
 
@@ -881,7 +881,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehend
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheelTaskConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 &dataawscccomprehendflywheel.DataAwsccComprehendFlywheelTaskConfig {
 
@@ -894,7 +894,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehend
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheelTaskConfigDocumentClassificationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 &dataawscccomprehendflywheel.DataAwsccComprehendFlywheelTaskConfigDocumentClassificationConfig {
 
@@ -907,7 +907,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehend
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheelTaskConfigEntityRecognitionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 &dataawscccomprehendflywheel.DataAwsccComprehendFlywheelTaskConfigEntityRecognitionConfig {
 
@@ -920,7 +920,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehend
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheelTaskConfigEntityRecognitionConfigEntityTypes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 &dataawscccomprehendflywheel.DataAwsccComprehendFlywheelTaskConfigEntityRecognitionConfigEntityTypes {
 
@@ -935,7 +935,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehend
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheelDataSecurityConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 dataawscccomprehendflywheel.NewDataAwsccComprehendFlywheelDataSecurityConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccComprehendFlywheelDataSecurityConfigOutputReference
 ```
@@ -1228,7 +1228,7 @@ func InternalValue() DataAwsccComprehendFlywheelDataSecurityConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheelDataSecurityConfigVpcConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 dataawscccomprehendflywheel.NewDataAwsccComprehendFlywheelDataSecurityConfigVpcConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccComprehendFlywheelDataSecurityConfigVpcConfigOutputReference
 ```
@@ -1499,7 +1499,7 @@ func InternalValue() DataAwsccComprehendFlywheelDataSecurityConfigVpcConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheelTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 dataawscccomprehendflywheel.NewDataAwsccComprehendFlywheelTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccComprehendFlywheelTagsList
 ```
@@ -1648,7 +1648,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheelTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 dataawscccomprehendflywheel.NewDataAwsccComprehendFlywheelTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccComprehendFlywheelTagsOutputReference
 ```
@@ -1937,7 +1937,7 @@ func InternalValue() DataAwsccComprehendFlywheelTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheelTaskConfigDocumentClassificationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 dataawscccomprehendflywheel.NewDataAwsccComprehendFlywheelTaskConfigDocumentClassificationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccComprehendFlywheelTaskConfigDocumentClassificationConfigOutputReference
 ```
@@ -2208,7 +2208,7 @@ func InternalValue() DataAwsccComprehendFlywheelTaskConfigDocumentClassification
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheelTaskConfigEntityRecognitionConfigEntityTypesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 dataawscccomprehendflywheel.NewDataAwsccComprehendFlywheelTaskConfigEntityRecognitionConfigEntityTypesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccComprehendFlywheelTaskConfigEntityRecognitionConfigEntityTypesList
 ```
@@ -2357,7 +2357,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheelTaskConfigEntityRecognitionConfigEntityTypesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 dataawscccomprehendflywheel.NewDataAwsccComprehendFlywheelTaskConfigEntityRecognitionConfigEntityTypesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccComprehendFlywheelTaskConfigEntityRecognitionConfigEntityTypesOutputReference
 ```
@@ -2635,7 +2635,7 @@ func InternalValue() DataAwsccComprehendFlywheelTaskConfigEntityRecognitionConfi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheelTaskConfigEntityRecognitionConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 dataawscccomprehendflywheel.NewDataAwsccComprehendFlywheelTaskConfigEntityRecognitionConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccComprehendFlywheelTaskConfigEntityRecognitionConfigOutputReference
 ```
@@ -2895,7 +2895,7 @@ func InternalValue() DataAwsccComprehendFlywheelTaskConfigEntityRecognitionConfi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheel.DataAwsccComprehendFlywheelTaskConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendflywheel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendflywheel"
 
 dataawscccomprehendflywheel.NewDataAwsccComprehendFlywheelTaskConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccComprehendFlywheelTaskConfigOutputReference
 ```

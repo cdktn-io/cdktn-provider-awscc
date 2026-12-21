@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayDocumentationVersion.ApigatewayDocumentationVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydocumentationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydocumentationversion"
 
 apigatewaydocumentationversion.NewApigatewayDocumentationVersion(scope Construct, id *string, config ApigatewayDocumentationVersionConfig) ApigatewayDocumentationVersion
 ```
@@ -442,7 +442,7 @@ func ResetDescription()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apigatewayDocumentationVersion.ApigatewayDocumentationVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydocumentationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydocumentationversion"
 
 apigatewaydocumentationversion.ApigatewayDocumentationVersion_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apigatewayDocumentationVersion.ApigatewayDocumentationVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydocumentationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydocumentationversion"
 
 apigatewaydocumentationversion.ApigatewayDocumentationVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ apigatewaydocumentationversion.ApigatewayDocumentationVersion_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apigatewayDocumentationVersion.ApigatewayDocumentationVersion.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydocumentationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydocumentationversion"
 
 apigatewaydocumentationversion.ApigatewayDocumentationVersion_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ apigatewaydocumentationversion.ApigatewayDocumentationVersion_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apigatewayDocumentationVersion.ApigatewayDocumentationVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydocumentationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydocumentationversion"
 
 apigatewaydocumentationversion.ApigatewayDocumentationVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -808,7 +808,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayDocumentationVersion.ApigatewayDocumentationVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydocumentationversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydocumentationversion"
 
 &apigatewaydocumentationversion.ApigatewayDocumentationVersionConfig {
 	Connection: interface{},

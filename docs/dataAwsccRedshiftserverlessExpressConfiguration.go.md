@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfiguration.DataAwsccRedshiftserverlessExpressConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfiguration"
 
 dataawsccredshiftserverlessexpressconfiguration.NewDataAwsccRedshiftserverlessExpressConfiguration(scope Construct, id *string, config DataAwsccRedshiftserverlessExpressConfigurationConfig) DataAwsccRedshiftserverlessExpressConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfiguration.DataAwsccRedshiftserverlessExpressConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfiguration"
 
 dataawsccredshiftserverlessexpressconfiguration.DataAwsccRedshiftserverlessExpressConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfiguration.DataAwsccRedshiftserverlessExpressConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfiguration"
 
 dataawsccredshiftserverlessexpressconfiguration.DataAwsccRedshiftserverlessExpressConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccredshiftserverlessexpressconfiguration.DataAwsccRedshiftserverlessExpre
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfiguration.DataAwsccRedshiftserverlessExpressConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfiguration"
 
 dataawsccredshiftserverlessexpressconfiguration.DataAwsccRedshiftserverlessExpressConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccredshiftserverlessexpressconfiguration.DataAwsccRedshiftserverlessExpre
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfiguration.DataAwsccRedshiftserverlessExpressConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfiguration"
 
 dataawsccredshiftserverlessexpressconfiguration.DataAwsccRedshiftserverlessExpressConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfiguration.DataAwsccRedshiftserverlessExpressConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfiguration"
 
 &dataawsccredshiftserverlessexpressconfiguration.DataAwsccRedshiftserverlessExpressConfigurationConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfiguration.DataAwsccRedshiftserverlessExpressConfigurationConfigParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfiguration"
 
 &dataawsccredshiftserverlessexpressconfiguration.DataAwsccRedshiftserverlessExpressConfigurationConfigParameters {
 
@@ -833,7 +833,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfiguration.DataAwsccRedshiftserverlessExpressConfigurationEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfiguration"
 
 &dataawsccredshiftserverlessexpressconfiguration.DataAwsccRedshiftserverlessExpressConfigurationEndpoint {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfiguration.DataAwsccRedshiftserverlessExpressConfigurationLoggingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfiguration"
 
 &dataawsccredshiftserverlessexpressconfiguration.DataAwsccRedshiftserverlessExpressConfigurationLoggingConfiguration {
 
@@ -859,7 +859,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfiguration.DataAwsccRedshiftserverlessExpressConfigurationLoggingConfigurationS3TablePublishStatus.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfiguration"
 
 &dataawsccredshiftserverlessexpressconfiguration.DataAwsccRedshiftserverlessExpressConfigurationLoggingConfigurationS3TablePublishStatus {
 
@@ -874,7 +874,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftse
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfiguration.DataAwsccRedshiftserverlessExpressConfigurationConfigParametersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfiguration"
 
 dataawsccredshiftserverlessexpressconfiguration.NewDataAwsccRedshiftserverlessExpressConfigurationConfigParametersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRedshiftserverlessExpressConfigurationConfigParametersList
 ```
@@ -1023,7 +1023,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfiguration.DataAwsccRedshiftserverlessExpressConfigurationConfigParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfiguration"
 
 dataawsccredshiftserverlessexpressconfiguration.NewDataAwsccRedshiftserverlessExpressConfigurationConfigParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRedshiftserverlessExpressConfigurationConfigParametersOutputReference
 ```
@@ -1312,7 +1312,7 @@ func InternalValue() DataAwsccRedshiftserverlessExpressConfigurationConfigParame
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfiguration.DataAwsccRedshiftserverlessExpressConfigurationEndpointOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfiguration"
 
 dataawsccredshiftserverlessexpressconfiguration.NewDataAwsccRedshiftserverlessExpressConfigurationEndpointOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRedshiftserverlessExpressConfigurationEndpointOutputReference
 ```
@@ -1583,7 +1583,7 @@ func InternalValue() DataAwsccRedshiftserverlessExpressConfigurationEndpoint
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfiguration.DataAwsccRedshiftserverlessExpressConfigurationLoggingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfiguration"
 
 dataawsccredshiftserverlessexpressconfiguration.NewDataAwsccRedshiftserverlessExpressConfigurationLoggingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRedshiftserverlessExpressConfigurationLoggingConfigurationOutputReference
 ```
@@ -1909,7 +1909,7 @@ func InternalValue() DataAwsccRedshiftserverlessExpressConfigurationLoggingConfi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessExpressConfiguration.DataAwsccRedshiftserverlessExpressConfigurationLoggingConfigurationS3TablePublishStatusOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftserverlessexpressconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/dataawsccredshiftserverlessexpressconfiguration"
 
 dataawsccredshiftserverlessexpressconfiguration.NewDataAwsccRedshiftserverlessExpressConfigurationLoggingConfigurationS3TablePublishStatusOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccRedshiftserverlessExpressConfigurationLoggingConfigurationS3TablePublishStatusOutputReference
 ```

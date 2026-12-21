@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLogsSubscriptionFilter.DataAwsccLogsSubscriptionFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogssubscriptionfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogssubscriptionfilter"
 
 dataawscclogssubscriptionfilter.NewDataAwsccLogsSubscriptionFilter(scope Construct, id *string, config DataAwsccLogsSubscriptionFilterConfig) DataAwsccLogsSubscriptionFilter
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLogsSubscriptionFilter.DataAwsccLogsSubscriptionFilter.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogssubscriptionfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogssubscriptionfilter"
 
 dataawscclogssubscriptionfilter.DataAwsccLogsSubscriptionFilter_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLogsSubscriptionFilter.DataAwsccLogsSubscriptionFilter.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogssubscriptionfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogssubscriptionfilter"
 
 dataawscclogssubscriptionfilter.DataAwsccLogsSubscriptionFilter_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclogssubscriptionfilter.DataAwsccLogsSubscriptionFilter_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLogsSubscriptionFilter.DataAwsccLogsSubscriptionFilter.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogssubscriptionfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogssubscriptionfilter"
 
 dataawscclogssubscriptionfilter.DataAwsccLogsSubscriptionFilter_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclogssubscriptionfilter.DataAwsccLogsSubscriptionFilter_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLogsSubscriptionFilter.DataAwsccLogsSubscriptionFilter.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogssubscriptionfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogssubscriptionfilter"
 
 dataawscclogssubscriptionfilter.DataAwsccLogsSubscriptionFilter_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLogsSubscriptionFilter.DataAwsccLogsSubscriptionFilterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogssubscriptionfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogssubscriptionfilter"
 
 &dataawscclogssubscriptionfilter.DataAwsccLogsSubscriptionFilterConfig {
 	Connection: interface{},

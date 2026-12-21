@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailDashboard.CloudtrailDashboard.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraildashboard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraildashboard"
 
 cloudtraildashboard.NewCloudtrailDashboard(scope Construct, id *string, config CloudtrailDashboardConfig) CloudtrailDashboard
 ```
@@ -509,7 +509,7 @@ func ResetWidgets()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cloudtrailDashboard.CloudtrailDashboard.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraildashboard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraildashboard"
 
 cloudtraildashboard.CloudtrailDashboard_IsConstruct(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cloudtrailDashboard.CloudtrailDashboard.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraildashboard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraildashboard"
 
 cloudtraildashboard.CloudtrailDashboard_IsTerraformElement(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ cloudtraildashboard.CloudtrailDashboard_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cloudtrailDashboard.CloudtrailDashboard.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraildashboard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraildashboard"
 
 cloudtraildashboard.CloudtrailDashboard_IsTerraformResource(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ cloudtraildashboard.CloudtrailDashboard_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cloudtrailDashboard.CloudtrailDashboard.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraildashboard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraildashboard"
 
 cloudtraildashboard.CloudtrailDashboard_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -974,7 +974,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudtrailDashboard.CloudtrailDashboardConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraildashboard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraildashboard"
 
 &cloudtraildashboard.CloudtrailDashboardConfig {
 	Connection: interface{},
@@ -985,7 +985,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraildashboard
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Name: *string,
-	RefreshSchedule: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudtrailDashboard.CloudtrailDashboardRefreshSchedule,
+	RefreshSchedule: github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3.cloudtrailDashboard.CloudtrailDashboardRefreshSchedule,
 	Tags: interface{},
 	TerminationProtectionEnabled: interface{},
 	Widgets: interface{},
@@ -1156,10 +1156,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudtrailDashboard.CloudtrailDashboardRefreshSchedule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraildashboard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraildashboard"
 
 &cloudtraildashboard.CloudtrailDashboardRefreshSchedule {
-	Frequency: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudtrailDashboard.CloudtrailDashboardRefreshScheduleFrequency,
+	Frequency: github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3.cloudtrailDashboard.CloudtrailDashboardRefreshScheduleFrequency,
 	Status: *string,
 	TimeOfDay: *string,
 }
@@ -1220,7 +1220,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudtrailDashboard.CloudtrailDashboardRefreshScheduleFrequency.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraildashboard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraildashboard"
 
 &cloudtraildashboard.CloudtrailDashboardRefreshScheduleFrequency {
 	Unit: *string,
@@ -1270,7 +1270,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudtrailDashboard.CloudtrailDashboardTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraildashboard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraildashboard"
 
 &cloudtraildashboard.CloudtrailDashboardTags {
 	Key: *string,
@@ -1324,7 +1324,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudtrailDashboard.CloudtrailDashboardWidgets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraildashboard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraildashboard"
 
 &cloudtraildashboard.CloudtrailDashboardWidgets {
 	QueryParameters: *[]*string,
@@ -1392,7 +1392,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailDashboard.CloudtrailDashboardRefreshScheduleFrequencyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraildashboard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraildashboard"
 
 cloudtraildashboard.NewCloudtrailDashboardRefreshScheduleFrequencyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudtrailDashboardRefreshScheduleFrequencyOutputReference
 ```
@@ -1699,7 +1699,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailDashboard.CloudtrailDashboardRefreshScheduleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraildashboard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraildashboard"
 
 cloudtraildashboard.NewCloudtrailDashboardRefreshScheduleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudtrailDashboardRefreshScheduleOutputReference
 ```
@@ -2048,7 +2048,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailDashboard.CloudtrailDashboardTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraildashboard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraildashboard"
 
 cloudtraildashboard.NewCloudtrailDashboardTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CloudtrailDashboardTagsList
 ```
@@ -2208,7 +2208,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailDashboard.CloudtrailDashboardTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraildashboard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraildashboard"
 
 cloudtraildashboard.NewCloudtrailDashboardTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CloudtrailDashboardTagsOutputReference
 ```
@@ -2533,7 +2533,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailDashboard.CloudtrailDashboardWidgetsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraildashboard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraildashboard"
 
 cloudtraildashboard.NewCloudtrailDashboardWidgetsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CloudtrailDashboardWidgetsList
 ```
@@ -2693,7 +2693,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailDashboard.CloudtrailDashboardWidgetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraildashboard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraildashboard"
 
 cloudtraildashboard.NewCloudtrailDashboardWidgetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CloudtrailDashboardWidgetsOutputReference
 ```

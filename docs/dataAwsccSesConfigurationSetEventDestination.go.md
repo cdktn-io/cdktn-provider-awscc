@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSetEventDestination.DataAwsccSesConfigurationSetEventDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationseteventdestination"
 
 dataawsccsesconfigurationseteventdestination.NewDataAwsccSesConfigurationSetEventDestination(scope Construct, id *string, config DataAwsccSesConfigurationSetEventDestinationConfig) DataAwsccSesConfigurationSetEventDestination
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSetEventDestination.DataAwsccSesConfigurationSetEventDestination.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationseteventdestination"
 
 dataawsccsesconfigurationseteventdestination.DataAwsccSesConfigurationSetEventDestination_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSetEventDestination.DataAwsccSesConfigurationSetEventDestination.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationseteventdestination"
 
 dataawsccsesconfigurationseteventdestination.DataAwsccSesConfigurationSetEventDestination_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsesconfigurationseteventdestination.DataAwsccSesConfigurationSetEventDe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSetEventDestination.DataAwsccSesConfigurationSetEventDestination.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationseteventdestination"
 
 dataawsccsesconfigurationseteventdestination.DataAwsccSesConfigurationSetEventDestination_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsesconfigurationseteventdestination.DataAwsccSesConfigurationSetEventDe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSetEventDestination.DataAwsccSesConfigurationSetEventDestination.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationseteventdestination"
 
 dataawsccsesconfigurationseteventdestination.DataAwsccSesConfigurationSetEventDestination_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSetEventDestination.DataAwsccSesConfigurationSetEventDestinationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationseteventdestination"
 
 &dataawsccsesconfigurationseteventdestination.DataAwsccSesConfigurationSetEventDestinationConfig {
 	Connection: interface{},
@@ -776,7 +776,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSetEventDestination.DataAwsccSesConfigurationSetEventDestinationEventDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationseteventdestination"
 
 &dataawsccsesconfigurationseteventdestination.DataAwsccSesConfigurationSetEventDestinationEventDestination {
 
@@ -789,7 +789,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigu
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSetEventDestination.DataAwsccSesConfigurationSetEventDestinationEventDestinationCloudwatchDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationseteventdestination"
 
 &dataawsccsesconfigurationseteventdestination.DataAwsccSesConfigurationSetEventDestinationEventDestinationCloudwatchDestination {
 
@@ -802,7 +802,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigu
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSetEventDestination.DataAwsccSesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationDimensionConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationseteventdestination"
 
 &dataawsccsesconfigurationseteventdestination.DataAwsccSesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationDimensionConfigurations {
 
@@ -815,7 +815,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigu
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSetEventDestination.DataAwsccSesConfigurationSetEventDestinationEventDestinationEventBridgeDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationseteventdestination"
 
 &dataawsccsesconfigurationseteventdestination.DataAwsccSesConfigurationSetEventDestinationEventDestinationEventBridgeDestination {
 
@@ -828,7 +828,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigu
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSetEventDestination.DataAwsccSesConfigurationSetEventDestinationEventDestinationKinesisFirehoseDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationseteventdestination"
 
 &dataawsccsesconfigurationseteventdestination.DataAwsccSesConfigurationSetEventDestinationEventDestinationKinesisFirehoseDestination {
 
@@ -841,7 +841,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigu
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSetEventDestination.DataAwsccSesConfigurationSetEventDestinationEventDestinationSnsDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationseteventdestination"
 
 &dataawsccsesconfigurationseteventdestination.DataAwsccSesConfigurationSetEventDestinationEventDestinationSnsDestination {
 
@@ -856,7 +856,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigu
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSetEventDestination.DataAwsccSesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationDimensionConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationseteventdestination"
 
 dataawsccsesconfigurationseteventdestination.NewDataAwsccSesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationDimensionConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationDimensionConfigurationsList
 ```
@@ -1005,7 +1005,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSetEventDestination.DataAwsccSesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationDimensionConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationseteventdestination"
 
 dataawsccsesconfigurationseteventdestination.NewDataAwsccSesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationDimensionConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationDimensionConfigurationsOutputReference
 ```
@@ -1305,7 +1305,7 @@ func InternalValue() DataAwsccSesConfigurationSetEventDestinationEventDestinatio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSetEventDestination.DataAwsccSesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationseteventdestination"
 
 dataawsccsesconfigurationseteventdestination.NewDataAwsccSesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationOutputReference
 ```
@@ -1565,7 +1565,7 @@ func InternalValue() DataAwsccSesConfigurationSetEventDestinationEventDestinatio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSetEventDestination.DataAwsccSesConfigurationSetEventDestinationEventDestinationEventBridgeDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationseteventdestination"
 
 dataawsccsesconfigurationseteventdestination.NewDataAwsccSesConfigurationSetEventDestinationEventDestinationEventBridgeDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesConfigurationSetEventDestinationEventDestinationEventBridgeDestinationOutputReference
 ```
@@ -1825,7 +1825,7 @@ func InternalValue() DataAwsccSesConfigurationSetEventDestinationEventDestinatio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSetEventDestination.DataAwsccSesConfigurationSetEventDestinationEventDestinationKinesisFirehoseDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationseteventdestination"
 
 dataawsccsesconfigurationseteventdestination.NewDataAwsccSesConfigurationSetEventDestinationEventDestinationKinesisFirehoseDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesConfigurationSetEventDestinationEventDestinationKinesisFirehoseDestinationOutputReference
 ```
@@ -2096,7 +2096,7 @@ func InternalValue() DataAwsccSesConfigurationSetEventDestinationEventDestinatio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSetEventDestination.DataAwsccSesConfigurationSetEventDestinationEventDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationseteventdestination"
 
 dataawsccsesconfigurationseteventdestination.NewDataAwsccSesConfigurationSetEventDestinationEventDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesConfigurationSetEventDestinationEventDestinationOutputReference
 ```
@@ -2422,7 +2422,7 @@ func InternalValue() DataAwsccSesConfigurationSetEventDestinationEventDestinatio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSetEventDestination.DataAwsccSesConfigurationSetEventDestinationEventDestinationSnsDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationseteventdestination"
 
 dataawsccsesconfigurationseteventdestination.NewDataAwsccSesConfigurationSetEventDestinationEventDestinationSnsDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesConfigurationSetEventDestinationEventDestinationSnsDestinationOutputReference
 ```

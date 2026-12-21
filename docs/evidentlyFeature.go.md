@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyFeature.EvidentlyFeature.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyfeature"
 
 evidentlyfeature.NewEvidentlyFeature(scope Construct, id *string, config EvidentlyFeatureConfig) EvidentlyFeature
 ```
@@ -509,7 +509,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.evidentlyFeature.EvidentlyFeature.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyfeature"
 
 evidentlyfeature.EvidentlyFeature_IsConstruct(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.evidentlyFeature.EvidentlyFeature.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyfeature"
 
 evidentlyfeature.EvidentlyFeature_IsTerraformElement(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ evidentlyfeature.EvidentlyFeature_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.evidentlyFeature.EvidentlyFeature.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyfeature"
 
 evidentlyfeature.EvidentlyFeature_IsTerraformResource(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ evidentlyfeature.EvidentlyFeature_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.evidentlyFeature.EvidentlyFeature.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyfeature"
 
 evidentlyfeature.EvidentlyFeature_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -996,7 +996,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.evidentlyFeature.EvidentlyFeatureConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyfeature"
 
 &evidentlyfeature.EvidentlyFeatureConfig {
 	Connection: interface{},
@@ -1212,7 +1212,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.evidentlyFeature.EvidentlyFeatureEntityOverrides.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyfeature"
 
 &evidentlyfeature.EvidentlyFeatureEntityOverrides {
 	EntityId: *string,
@@ -1258,7 +1258,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.evidentlyFeature.EvidentlyFeatureTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyfeature"
 
 &evidentlyfeature.EvidentlyFeatureTags {
 	Key: *string,
@@ -1312,7 +1312,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.evidentlyFeature.EvidentlyFeatureVariations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyfeature"
 
 &evidentlyfeature.EvidentlyFeatureVariations {
 	BooleanValue: interface{},
@@ -1402,7 +1402,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyFeature.EvidentlyFeatureEntityOverridesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyfeature"
 
 evidentlyfeature.NewEvidentlyFeatureEntityOverridesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EvidentlyFeatureEntityOverridesList
 ```
@@ -1562,7 +1562,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyFeature.EvidentlyFeatureEntityOverridesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyfeature"
 
 evidentlyfeature.NewEvidentlyFeatureEntityOverridesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EvidentlyFeatureEntityOverridesOutputReference
 ```
@@ -1887,7 +1887,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyFeature.EvidentlyFeatureTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyfeature"
 
 evidentlyfeature.NewEvidentlyFeatureTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EvidentlyFeatureTagsList
 ```
@@ -2047,7 +2047,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyFeature.EvidentlyFeatureTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyfeature"
 
 evidentlyfeature.NewEvidentlyFeatureTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EvidentlyFeatureTagsOutputReference
 ```
@@ -2372,7 +2372,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyFeature.EvidentlyFeatureVariationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyfeature"
 
 evidentlyfeature.NewEvidentlyFeatureVariationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EvidentlyFeatureVariationsList
 ```
@@ -2532,7 +2532,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyFeature.EvidentlyFeatureVariationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyfeature"
 
 evidentlyfeature.NewEvidentlyFeatureVariationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EvidentlyFeatureVariationsOutputReference
 ```

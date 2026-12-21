@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationFsxLustre.DatasyncLocationFsxLustre.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxlustre"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxlustre"
 
 datasynclocationfsxlustre.NewDatasyncLocationFsxLustre(scope Construct, id *string, config DatasyncLocationFsxLustreConfig) DatasyncLocationFsxLustre
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.datasyncLocationFsxLustre.DatasyncLocationFsxLustre.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxlustre"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxlustre"
 
 datasynclocationfsxlustre.DatasyncLocationFsxLustre_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.datasyncLocationFsxLustre.DatasyncLocationFsxLustre.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxlustre"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxlustre"
 
 datasynclocationfsxlustre.DatasyncLocationFsxLustre_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ datasynclocationfsxlustre.DatasyncLocationFsxLustre_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.datasyncLocationFsxLustre.DatasyncLocationFsxLustre.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxlustre"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxlustre"
 
 datasynclocationfsxlustre.DatasyncLocationFsxLustre_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ datasynclocationfsxlustre.DatasyncLocationFsxLustre_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.datasyncLocationFsxLustre.DatasyncLocationFsxLustre.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxlustre"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxlustre"
 
 datasynclocationfsxlustre.DatasyncLocationFsxLustre_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -879,7 +879,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationFsxLustre.DatasyncLocationFsxLustreConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxlustre"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxlustre"
 
 &datasynclocationfsxlustre.DatasyncLocationFsxLustreConfig {
 	Connection: interface{},
@@ -1045,7 +1045,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationFsxLustre.DatasyncLocationFsxLustreTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxlustre"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxlustre"
 
 &datasynclocationfsxlustre.DatasyncLocationFsxLustreTags {
 	Key: *string,
@@ -1097,7 +1097,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationFsxLustre.DatasyncLocationFsxLustreTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxlustre"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxlustre"
 
 datasynclocationfsxlustre.NewDatasyncLocationFsxLustreTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatasyncLocationFsxLustreTagsList
 ```
@@ -1257,7 +1257,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationFsxLustre.DatasyncLocationFsxLustreTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxlustre"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxlustre"
 
 datasynclocationfsxlustre.NewDatasyncLocationFsxLustreTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatasyncLocationFsxLustreTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunction(scope Construct, id *string, config LambdaFunctionConfig) LambdaFunction
 ```
@@ -846,7 +846,7 @@ func ResetVpcConfig()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunction.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.LambdaFunction_IsConstruct(x interface{}) *bool
 ```
@@ -878,7 +878,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunction.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.LambdaFunction_IsTerraformElement(x interface{}) *bool
 ```
@@ -892,7 +892,7 @@ lambdafunction.LambdaFunction_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunction.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.LambdaFunction_IsTerraformResource(x interface{}) *bool
 ```
@@ -906,7 +906,7 @@ lambdafunction.LambdaFunction_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunction.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.LambdaFunction_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1850,10 +1850,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionCapacityProviderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 &lambdafunction.LambdaFunctionCapacityProviderConfig {
-	LambdaManagedInstancesCapacityProviderConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaFunction.LambdaFunctionCapacityProviderConfigLambdaManagedInstancesCapacityProviderConfig,
+	LambdaManagedInstancesCapacityProviderConfig: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaFunction.LambdaFunctionCapacityProviderConfigLambdaManagedInstancesCapacityProviderConfig,
 }
 ```
 
@@ -1884,7 +1884,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionCapacityProviderConfigLambdaManagedInstancesCapacityProviderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 &lambdafunction.LambdaFunctionCapacityProviderConfigLambdaManagedInstancesCapacityProviderConfig {
 	CapacityProviderArn: *string,
@@ -1950,7 +1950,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionCode.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 &lambdafunction.LambdaFunctionCode {
 	ImageUri: *string,
@@ -2078,7 +2078,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 &lambdafunction.LambdaFunctionConfig {
 	Connection: interface{},
@@ -2088,37 +2088,37 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Code: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaFunction.LambdaFunctionCode,
+	Code: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaFunction.LambdaFunctionCode,
 	Role: *string,
 	Architectures: *[]*string,
-	CapacityProviderConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaFunction.LambdaFunctionCapacityProviderConfig,
+	CapacityProviderConfig: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaFunction.LambdaFunctionCapacityProviderConfig,
 	CodeSigningConfigArn: *string,
-	DeadLetterConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaFunction.LambdaFunctionDeadLetterConfig,
+	DeadLetterConfig: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaFunction.LambdaFunctionDeadLetterConfig,
 	Description: *string,
-	DurableConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaFunction.LambdaFunctionDurableConfig,
-	Environment: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaFunction.LambdaFunctionEnvironment,
-	EphemeralStorage: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaFunction.LambdaFunctionEphemeralStorage,
+	DurableConfig: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaFunction.LambdaFunctionDurableConfig,
+	Environment: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaFunction.LambdaFunctionEnvironment,
+	EphemeralStorage: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaFunction.LambdaFunctionEphemeralStorage,
 	FileSystemConfigs: interface{},
 	FunctionName: *string,
-	FunctionScalingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaFunction.LambdaFunctionFunctionScalingConfig,
+	FunctionScalingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaFunction.LambdaFunctionFunctionScalingConfig,
 	Handler: *string,
-	ImageConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaFunction.LambdaFunctionImageConfig,
+	ImageConfig: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaFunction.LambdaFunctionImageConfig,
 	KmsKeyArn: *string,
 	Layers: *[]*string,
-	LoggingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaFunction.LambdaFunctionLoggingConfig,
+	LoggingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaFunction.LambdaFunctionLoggingConfig,
 	MemorySize: *f64,
 	PackageType: *string,
 	PublishToLatestPublished: interface{},
 	RecursiveLoop: *string,
 	ReservedConcurrentExecutions: *f64,
 	Runtime: *string,
-	RuntimeManagementConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaFunction.LambdaFunctionRuntimeManagementConfig,
-	SnapStart: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaFunction.LambdaFunctionSnapStart,
+	RuntimeManagementConfig: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaFunction.LambdaFunctionRuntimeManagementConfig,
+	SnapStart: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaFunction.LambdaFunctionSnapStart,
 	Tags: interface{},
-	TenancyConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaFunction.LambdaFunctionTenancyConfig,
+	TenancyConfig: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaFunction.LambdaFunctionTenancyConfig,
 	Timeout: *f64,
-	TracingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaFunction.LambdaFunctionTracingConfig,
-	VpcConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaFunction.LambdaFunctionVpcConfig,
+	TracingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaFunction.LambdaFunctionTracingConfig,
+	VpcConfig: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaFunction.LambdaFunctionVpcConfig,
 }
 ```
 
@@ -2705,7 +2705,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionDeadLetterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 &lambdafunction.LambdaFunctionDeadLetterConfig {
 	TargetArn: *string,
@@ -2739,7 +2739,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionDurableConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 &lambdafunction.LambdaFunctionDurableConfig {
 	ExecutionTimeout: *f64,
@@ -2793,7 +2793,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionEnvironment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 &lambdafunction.LambdaFunctionEnvironment {
 	Variables: *map[string]*string,
@@ -2830,7 +2830,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionEphemeralStorage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 &lambdafunction.LambdaFunctionEphemeralStorage {
 	Size: *f64,
@@ -2864,7 +2864,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionFileSystemConfigs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 &lambdafunction.LambdaFunctionFileSystemConfigs {
 	Arn: *string,
@@ -2914,7 +2914,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionFunctionScalingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 &lambdafunction.LambdaFunctionFunctionScalingConfig {
 	MaxExecutionEnvironments: *f64,
@@ -2964,7 +2964,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionImageConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 &lambdafunction.LambdaFunctionImageConfig {
 	Command: *[]*string,
@@ -3034,7 +3034,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionLoggingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 &lambdafunction.LambdaFunctionLoggingConfig {
 	ApplicationLogLevel: *string,
@@ -3124,7 +3124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionRuntimeManagementConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 &lambdafunction.LambdaFunctionRuntimeManagementConfig {
 	RuntimeVersionArn: *string,
@@ -3182,7 +3182,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionSnapStart.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 &lambdafunction.LambdaFunctionSnapStart {
 	ApplyOn: *string,
@@ -3216,7 +3216,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionSnapStartResponse.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 &lambdafunction.LambdaFunctionSnapStartResponse {
 
@@ -3229,7 +3229,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 &lambdafunction.LambdaFunctionTags {
 	Key: *string,
@@ -3279,7 +3279,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionTenancyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 &lambdafunction.LambdaFunctionTenancyConfig {
 	TenantIsolationMode: *string,
@@ -3313,7 +3313,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionTracingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 &lambdafunction.LambdaFunctionTracingConfig {
 	Mode: *string,
@@ -3347,7 +3347,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionVpcConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 &lambdafunction.LambdaFunctionVpcConfig {
 	Ipv6AllowedForDualStack: interface{},
@@ -3415,7 +3415,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionCapacityProviderConfigLambdaManagedInstancesCapacityProviderConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunctionCapacityProviderConfigLambdaManagedInstancesCapacityProviderConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaFunctionCapacityProviderConfigLambdaManagedInstancesCapacityProviderConfigOutputReference
 ```
@@ -3751,7 +3751,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionCapacityProviderConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunctionCapacityProviderConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaFunctionCapacityProviderConfigOutputReference
 ```
@@ -4042,7 +4042,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionCodeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunctionCodeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaFunctionCodeOutputReference
 ```
@@ -4494,7 +4494,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionDeadLetterConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunctionDeadLetterConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaFunctionDeadLetterConfigOutputReference
 ```
@@ -4772,7 +4772,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionDurableConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunctionDurableConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaFunctionDurableConfigOutputReference
 ```
@@ -5079,7 +5079,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionEnvironmentOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunctionEnvironmentOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaFunctionEnvironmentOutputReference
 ```
@@ -5357,7 +5357,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionEphemeralStorageOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunctionEphemeralStorageOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaFunctionEphemeralStorageOutputReference
 ```
@@ -5635,7 +5635,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionFileSystemConfigsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunctionFileSystemConfigsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdaFunctionFileSystemConfigsList
 ```
@@ -5795,7 +5795,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionFileSystemConfigsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunctionFileSystemConfigsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdaFunctionFileSystemConfigsOutputReference
 ```
@@ -6120,7 +6120,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionFunctionScalingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunctionFunctionScalingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaFunctionFunctionScalingConfigOutputReference
 ```
@@ -6427,7 +6427,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionImageConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunctionImageConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaFunctionImageConfigOutputReference
 ```
@@ -6763,7 +6763,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionLoggingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunctionLoggingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaFunctionLoggingConfigOutputReference
 ```
@@ -7128,7 +7128,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionRuntimeManagementConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunctionRuntimeManagementConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaFunctionRuntimeManagementConfigOutputReference
 ```
@@ -7435,7 +7435,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionSnapStartOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunctionSnapStartOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaFunctionSnapStartOutputReference
 ```
@@ -7713,7 +7713,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionSnapStartResponseOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunctionSnapStartResponseOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaFunctionSnapStartResponseOutputReference
 ```
@@ -7984,7 +7984,7 @@ func InternalValue() LambdaFunctionSnapStartResponse
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunctionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdaFunctionTagsList
 ```
@@ -8144,7 +8144,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunctionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdaFunctionTagsOutputReference
 ```
@@ -8469,7 +8469,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionTenancyConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunctionTenancyConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaFunctionTenancyConfigOutputReference
 ```
@@ -8747,7 +8747,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionTracingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunctionTracingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaFunctionTracingConfigOutputReference
 ```
@@ -9025,7 +9025,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaFunction.LambdaFunctionVpcConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdafunction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdafunction"
 
 lambdafunction.NewLambdaFunctionVpcConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaFunctionVpcConfigOutputReference
 ```

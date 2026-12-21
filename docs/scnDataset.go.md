@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDataset.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 scndataset.NewScnDataset(scope Construct, id *string, config ScnDatasetConfig) ScnDataset
 ```
@@ -502,7 +502,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.scnDataset.ScnDataset.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 scndataset.ScnDataset_IsConstruct(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.scnDataset.ScnDataset.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 scndataset.ScnDataset_IsTerraformElement(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ scndataset.ScnDataset_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.scnDataset.ScnDataset.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 scndataset.ScnDataset_IsTerraformResource(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ scndataset.ScnDataset_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.scnDataset.ScnDataset.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 scndataset.ScnDataset_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -989,7 +989,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.scnDataset.ScnDatasetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 &scndataset.ScnDatasetConfig {
 	Connection: interface{},
@@ -1003,8 +1003,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
 	Name: *string,
 	Namespace: *string,
 	Description: *string,
-	PartitionSpec: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.scnDataset.ScnDatasetPartitionSpec,
-	Schema: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.scnDataset.ScnDatasetSchema,
+	PartitionSpec: github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3.scnDataset.ScnDatasetPartitionSpec,
+	Schema: github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3.scnDataset.ScnDatasetSchema,
 	Tags: interface{},
 }
 ```
@@ -1203,7 +1203,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.scnDataset.ScnDatasetPartitionSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 &scndataset.ScnDatasetPartitionSpec {
 	Fields: interface{},
@@ -1237,11 +1237,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.scnDataset.ScnDatasetPartitionSpecFields.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 &scndataset.ScnDatasetPartitionSpecFields {
 	Name: *string,
-	Transform: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.scnDataset.ScnDatasetPartitionSpecFieldsTransform,
+	Transform: github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3.scnDataset.ScnDatasetPartitionSpecFieldsTransform,
 }
 ```
 
@@ -1287,7 +1287,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.scnDataset.ScnDatasetPartitionSpecFieldsTransform.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 &scndataset.ScnDatasetPartitionSpecFieldsTransform {
 	Type: *string,
@@ -1321,7 +1321,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.scnDataset.ScnDatasetSchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 &scndataset.ScnDatasetSchema {
 	Fields: interface{},
@@ -1387,7 +1387,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.scnDataset.ScnDatasetSchemaFields.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 &scndataset.ScnDatasetSchemaFields {
 	IsRequired: interface{},
@@ -1453,7 +1453,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.scnDataset.ScnDatasetSchemaPrimaryKeys.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 &scndataset.ScnDatasetSchemaPrimaryKeys {
 	Name: *string,
@@ -1487,7 +1487,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.scnDataset.ScnDatasetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 &scndataset.ScnDatasetTags {
 	Key: *string,
@@ -1539,7 +1539,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetPartitionSpecFieldsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 scndataset.NewScnDatasetPartitionSpecFieldsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ScnDatasetPartitionSpecFieldsList
 ```
@@ -1699,7 +1699,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetPartitionSpecFieldsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 scndataset.NewScnDatasetPartitionSpecFieldsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ScnDatasetPartitionSpecFieldsOutputReference
 ```
@@ -2037,7 +2037,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetPartitionSpecFieldsTransformOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 scndataset.NewScnDatasetPartitionSpecFieldsTransformOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ScnDatasetPartitionSpecFieldsTransformOutputReference
 ```
@@ -2315,7 +2315,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetPartitionSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 scndataset.NewScnDatasetPartitionSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ScnDatasetPartitionSpecOutputReference
 ```
@@ -2606,7 +2606,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetSchemaFieldsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 scndataset.NewScnDatasetSchemaFieldsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ScnDatasetSchemaFieldsList
 ```
@@ -2766,7 +2766,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetSchemaFieldsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 scndataset.NewScnDatasetSchemaFieldsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ScnDatasetSchemaFieldsOutputReference
 ```
@@ -3120,7 +3120,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetSchemaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 scndataset.NewScnDatasetSchemaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ScnDatasetSchemaOutputReference
 ```
@@ -3482,7 +3482,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetSchemaPrimaryKeysList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 scndataset.NewScnDatasetSchemaPrimaryKeysList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ScnDatasetSchemaPrimaryKeysList
 ```
@@ -3642,7 +3642,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetSchemaPrimaryKeysOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 scndataset.NewScnDatasetSchemaPrimaryKeysOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ScnDatasetSchemaPrimaryKeysOutputReference
 ```
@@ -3938,7 +3938,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 scndataset.NewScnDatasetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ScnDatasetTagsList
 ```
@@ -4098,7 +4098,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/scndataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/scndataset"
 
 scndataset.NewScnDatasetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ScnDatasetTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2EnclaveCertificateIamRoleAssociations.DataAwsccEc2EnclaveCertificateIamRoleAssociations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2enclavecertificateiamroleassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2enclavecertificateiamroleassociations"
 
 dataawsccec2enclavecertificateiamroleassociations.NewDataAwsccEc2EnclaveCertificateIamRoleAssociations(scope Construct, id *string, config DataAwsccEc2EnclaveCertificateIamRoleAssociationsConfig) DataAwsccEc2EnclaveCertificateIamRoleAssociations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2EnclaveCertificateIamRoleAssociations.DataAwsccEc2EnclaveCertificateIamRoleAssociations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2enclavecertificateiamroleassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2enclavecertificateiamroleassociations"
 
 dataawsccec2enclavecertificateiamroleassociations.DataAwsccEc2EnclaveCertificateIamRoleAssociations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2EnclaveCertificateIamRoleAssociations.DataAwsccEc2EnclaveCertificateIamRoleAssociations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2enclavecertificateiamroleassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2enclavecertificateiamroleassociations"
 
 dataawsccec2enclavecertificateiamroleassociations.DataAwsccEc2EnclaveCertificateIamRoleAssociations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2enclavecertificateiamroleassociations.DataAwsccEc2EnclaveCertificate
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2EnclaveCertificateIamRoleAssociations.DataAwsccEc2EnclaveCertificateIamRoleAssociations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2enclavecertificateiamroleassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2enclavecertificateiamroleassociations"
 
 dataawsccec2enclavecertificateiamroleassociations.DataAwsccEc2EnclaveCertificateIamRoleAssociations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2enclavecertificateiamroleassociations.DataAwsccEc2EnclaveCertificate
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2EnclaveCertificateIamRoleAssociations.DataAwsccEc2EnclaveCertificateIamRoleAssociations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2enclavecertificateiamroleassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2enclavecertificateiamroleassociations"
 
 dataawsccec2enclavecertificateiamroleassociations.DataAwsccEc2EnclaveCertificateIamRoleAssociations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2EnclaveCertificateIamRoleAssociations.DataAwsccEc2EnclaveCertificateIamRoleAssociationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2enclavecertificateiamroleassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2enclavecertificateiamroleassociations"
 
 &dataawsccec2enclavecertificateiamroleassociations.DataAwsccEc2EnclaveCertificateIamRoleAssociationsConfig {
 	Connection: interface{},

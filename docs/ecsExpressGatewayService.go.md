@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayService.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayService(scope Construct, id *string, config EcsExpressGatewayServiceConfig) EcsExpressGatewayService
 ```
@@ -571,7 +571,7 @@ func ResetTaskRoleArn()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayService.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.EcsExpressGatewayService_IsConstruct(x interface{}) *bool
 ```
@@ -603,7 +603,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayService.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.EcsExpressGatewayService_IsTerraformElement(x interface{}) *bool
 ```
@@ -617,7 +617,7 @@ ecsexpressgatewayservice.EcsExpressGatewayService_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayService.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.EcsExpressGatewayService_IsTerraformResource(x interface{}) *bool
 ```
@@ -631,7 +631,7 @@ ecsexpressgatewayservice.EcsExpressGatewayService_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayService.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.EcsExpressGatewayService_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1234,7 +1234,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServiceActiveConfigurations {
 
@@ -1247,7 +1247,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsIngressPaths.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServiceActiveConfigurationsIngressPaths {
 
@@ -1260,7 +1260,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsNetworkConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServiceActiveConfigurationsNetworkConfiguration {
 
@@ -1273,7 +1273,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsPrimaryContainer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServiceActiveConfigurationsPrimaryContainer {
 
@@ -1286,7 +1286,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerAwsLogsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerAwsLogsConfiguration {
 
@@ -1299,7 +1299,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerEnvironment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerEnvironment {
 
@@ -1312,7 +1312,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerRepositoryCredentials.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerRepositoryCredentials {
 
@@ -1325,7 +1325,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerSecrets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerSecrets {
 
@@ -1338,7 +1338,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsScalingTarget.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServiceActiveConfigurationsScalingTarget {
 
@@ -1351,7 +1351,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServiceConfig {
 	Connection: interface{},
@@ -1367,9 +1367,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayse
 	ExecutionRoleArn: *string,
 	HealthCheckPath: *string,
 	Memory: *string,
-	NetworkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsExpressGatewayService.EcsExpressGatewayServiceNetworkConfiguration,
-	PrimaryContainer: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsExpressGatewayService.EcsExpressGatewayServicePrimaryContainer,
-	ScalingTarget: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsExpressGatewayService.EcsExpressGatewayServiceScalingTarget,
+	NetworkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsExpressGatewayService.EcsExpressGatewayServiceNetworkConfiguration,
+	PrimaryContainer: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsExpressGatewayService.EcsExpressGatewayServicePrimaryContainer,
+	ScalingTarget: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsExpressGatewayService.EcsExpressGatewayServiceScalingTarget,
 	ServiceName: *string,
 	Tags: interface{},
 	TaskDefinitionArn: *string,
@@ -1635,7 +1635,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceEcsManagedResourceArns.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServiceEcsManagedResourceArns {
 
@@ -1648,7 +1648,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceEcsManagedResourceArnsAutoScaling.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServiceEcsManagedResourceArnsAutoScaling {
 
@@ -1661,7 +1661,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceEcsManagedResourceArnsIngressPath.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServiceEcsManagedResourceArnsIngressPath {
 
@@ -1674,7 +1674,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceNetworkConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServiceNetworkConfiguration {
 	SecurityGroups: *[]*string,
@@ -1720,15 +1720,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServicePrimaryContainer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServicePrimaryContainer {
-	AwsLogsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsExpressGatewayService.EcsExpressGatewayServicePrimaryContainerAwsLogsConfiguration,
+	AwsLogsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsExpressGatewayService.EcsExpressGatewayServicePrimaryContainerAwsLogsConfiguration,
 	Command: *[]*string,
 	ContainerPort: *f64,
 	Environment: interface{},
 	Image: *string,
-	RepositoryCredentials: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsExpressGatewayService.EcsExpressGatewayServicePrimaryContainerRepositoryCredentials,
+	RepositoryCredentials: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsExpressGatewayService.EcsExpressGatewayServicePrimaryContainerRepositoryCredentials,
 	Secrets: interface{},
 }
 ```
@@ -1836,7 +1836,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServicePrimaryContainerAwsLogsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServicePrimaryContainerAwsLogsConfiguration {
 	LogGroup: *string,
@@ -1882,7 +1882,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServicePrimaryContainerEnvironment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServicePrimaryContainerEnvironment {
 	Name: *string,
@@ -1928,7 +1928,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServicePrimaryContainerRepositoryCredentials.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServicePrimaryContainerRepositoryCredentials {
 	CredentialsParameter: *string,
@@ -1960,7 +1960,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServicePrimaryContainerSecrets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServicePrimaryContainerSecrets {
 	Name: *string,
@@ -2006,7 +2006,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceScalingTarget.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServiceScalingTarget {
 	AutoScalingMetric: *string,
@@ -2080,7 +2080,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceStatus.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServiceStatus {
 
@@ -2093,7 +2093,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayse
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 &ecsexpressgatewayservice.EcsExpressGatewayServiceTags {
 	Key: *string,
@@ -2141,7 +2141,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsIngressPathsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceActiveConfigurationsIngressPathsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsExpressGatewayServiceActiveConfigurationsIngressPathsList
 ```
@@ -2290,7 +2290,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsIngressPathsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceActiveConfigurationsIngressPathsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsExpressGatewayServiceActiveConfigurationsIngressPathsOutputReference
 ```
@@ -2579,7 +2579,7 @@ func InternalValue() EcsExpressGatewayServiceActiveConfigurationsIngressPaths
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceActiveConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsExpressGatewayServiceActiveConfigurationsList
 ```
@@ -2728,7 +2728,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsNetworkConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceActiveConfigurationsNetworkConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsExpressGatewayServiceActiveConfigurationsNetworkConfigurationOutputReference
 ```
@@ -2999,7 +2999,7 @@ func InternalValue() EcsExpressGatewayServiceActiveConfigurationsNetworkConfigur
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceActiveConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsExpressGatewayServiceActiveConfigurationsOutputReference
 ```
@@ -3398,7 +3398,7 @@ func InternalValue() EcsExpressGatewayServiceActiveConfigurations
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerAwsLogsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerAwsLogsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerAwsLogsConfigurationOutputReference
 ```
@@ -3669,7 +3669,7 @@ func InternalValue() EcsExpressGatewayServiceActiveConfigurationsPrimaryContaine
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerEnvironmentList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerEnvironmentList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerEnvironmentList
 ```
@@ -3818,7 +3818,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerEnvironmentOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerEnvironmentOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerEnvironmentOutputReference
 ```
@@ -4107,7 +4107,7 @@ func InternalValue() EcsExpressGatewayServiceActiveConfigurationsPrimaryContaine
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerOutputReference
 ```
@@ -4433,7 +4433,7 @@ func InternalValue() EcsExpressGatewayServiceActiveConfigurationsPrimaryContaine
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerRepositoryCredentialsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerRepositoryCredentialsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerRepositoryCredentialsOutputReference
 ```
@@ -4693,7 +4693,7 @@ func InternalValue() EcsExpressGatewayServiceActiveConfigurationsPrimaryContaine
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerSecretsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerSecretsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerSecretsList
 ```
@@ -4842,7 +4842,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerSecretsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerSecretsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsExpressGatewayServiceActiveConfigurationsPrimaryContainerSecretsOutputReference
 ```
@@ -5131,7 +5131,7 @@ func InternalValue() EcsExpressGatewayServiceActiveConfigurationsPrimaryContaine
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceActiveConfigurationsScalingTargetOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceActiveConfigurationsScalingTargetOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsExpressGatewayServiceActiveConfigurationsScalingTargetOutputReference
 ```
@@ -5424,7 +5424,7 @@ func InternalValue() EcsExpressGatewayServiceActiveConfigurationsScalingTarget
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceEcsManagedResourceArnsAutoScalingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceEcsManagedResourceArnsAutoScalingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsExpressGatewayServiceEcsManagedResourceArnsAutoScalingOutputReference
 ```
@@ -5695,7 +5695,7 @@ func InternalValue() EcsExpressGatewayServiceEcsManagedResourceArnsAutoScaling
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceEcsManagedResourceArnsIngressPathOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceEcsManagedResourceArnsIngressPathOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsExpressGatewayServiceEcsManagedResourceArnsIngressPathOutputReference
 ```
@@ -6010,7 +6010,7 @@ func InternalValue() EcsExpressGatewayServiceEcsManagedResourceArnsIngressPath
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceEcsManagedResourceArnsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceEcsManagedResourceArnsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsExpressGatewayServiceEcsManagedResourceArnsOutputReference
 ```
@@ -6314,7 +6314,7 @@ func InternalValue() EcsExpressGatewayServiceEcsManagedResourceArns
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceNetworkConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceNetworkConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsExpressGatewayServiceNetworkConfigurationOutputReference
 ```
@@ -6621,7 +6621,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServicePrimaryContainerAwsLogsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServicePrimaryContainerAwsLogsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsExpressGatewayServicePrimaryContainerAwsLogsConfigurationOutputReference
 ```
@@ -6928,7 +6928,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServicePrimaryContainerEnvironmentList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServicePrimaryContainerEnvironmentList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsExpressGatewayServicePrimaryContainerEnvironmentList
 ```
@@ -7088,7 +7088,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServicePrimaryContainerEnvironmentOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServicePrimaryContainerEnvironmentOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsExpressGatewayServicePrimaryContainerEnvironmentOutputReference
 ```
@@ -7413,7 +7413,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServicePrimaryContainerOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServicePrimaryContainerOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsExpressGatewayServicePrimaryContainerOutputReference
 ```
@@ -7917,7 +7917,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServicePrimaryContainerRepositoryCredentialsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServicePrimaryContainerRepositoryCredentialsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsExpressGatewayServicePrimaryContainerRepositoryCredentialsOutputReference
 ```
@@ -8195,7 +8195,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServicePrimaryContainerSecretsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServicePrimaryContainerSecretsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsExpressGatewayServicePrimaryContainerSecretsList
 ```
@@ -8355,7 +8355,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServicePrimaryContainerSecretsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServicePrimaryContainerSecretsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsExpressGatewayServicePrimaryContainerSecretsOutputReference
 ```
@@ -8680,7 +8680,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceScalingTargetOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceScalingTargetOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsExpressGatewayServiceScalingTargetOutputReference
 ```
@@ -9045,7 +9045,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceStatusOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceStatusOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsExpressGatewayServiceStatusOutputReference
 ```
@@ -9305,7 +9305,7 @@ func InternalValue() EcsExpressGatewayServiceStatus
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsExpressGatewayServiceTagsList
 ```
@@ -9465,7 +9465,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsExpressGatewayService.EcsExpressGatewayServiceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsexpressgatewayservice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsexpressgatewayservice"
 
 ecsexpressgatewayservice.NewEcsExpressGatewayServiceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsExpressGatewayServiceTagsOutputReference
 ```

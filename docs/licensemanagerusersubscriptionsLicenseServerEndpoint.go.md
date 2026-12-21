@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 licensemanagerusersubscriptionslicenseserverendpoint.NewLicensemanagerusersubscriptionsLicenseServerEndpoint(scope Construct, id *string, config LicensemanagerusersubscriptionsLicenseServerEndpointConfig) LicensemanagerusersubscriptionsLicenseServerEndpoint
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 licensemanagerusersubscriptionslicenseserverendpoint.LicensemanagerusersubscriptionsLicenseServerEndpoint_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 licensemanagerusersubscriptionslicenseserverendpoint.LicensemanagerusersubscriptionsLicenseServerEndpoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ licensemanagerusersubscriptionslicenseserverendpoint.Licensemanagerusersubscript
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpoint.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 licensemanagerusersubscriptionslicenseserverendpoint.LicensemanagerusersubscriptionsLicenseServerEndpoint_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ licensemanagerusersubscriptionslicenseserverendpoint.Licensemanagerusersubscript
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 licensemanagerusersubscriptionslicenseserverendpoint.LicensemanagerusersubscriptionsLicenseServerEndpoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -918,7 +918,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 &licensemanagerusersubscriptionslicenseserverendpoint.LicensemanagerusersubscriptionsLicenseServerEndpointConfig {
 	Connection: interface{},
@@ -929,7 +929,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusers
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	IdentityProviderArn: *string,
-	LicenseServerSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettings,
+	LicenseServerSettings: github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettings,
 	Tags: interface{},
 }
 ```
@@ -1070,7 +1070,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 &licensemanagerusersubscriptionslicenseserverendpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServers {
 
@@ -1083,10 +1083,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusers
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 &licensemanagerusersubscriptionslicenseserverendpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettings {
-	ServerSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettings,
+	ServerSettings: github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettings,
 	ServerType: *string,
 }
 ```
@@ -1133,10 +1133,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 &licensemanagerusersubscriptionslicenseserverendpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettings {
-	RdsSalSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettings,
+	RdsSalSettings: github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettings,
 }
 ```
 
@@ -1167,10 +1167,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 &licensemanagerusersubscriptionslicenseserverendpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettings {
-	RdsSalCredentialsProvider: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettingsRdsSalCredentialsProvider,
+	RdsSalCredentialsProvider: github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettingsRdsSalCredentialsProvider,
 }
 ```
 
@@ -1201,10 +1201,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettingsRdsSalCredentialsProvider.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 &licensemanagerusersubscriptionslicenseserverendpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettingsRdsSalCredentialsProvider {
-	SecretsManagerCredentialsProvider: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettingsRdsSalCredentialsProviderSecretsManagerCredentialsProvider,
+	SecretsManagerCredentialsProvider: github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettingsRdsSalCredentialsProviderSecretsManagerCredentialsProvider,
 }
 ```
 
@@ -1235,7 +1235,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettingsRdsSalCredentialsProviderSecretsManagerCredentialsProvider.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 &licensemanagerusersubscriptionslicenseserverendpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettingsRdsSalCredentialsProviderSecretsManagerCredentialsProvider {
 	SecretId: *string,
@@ -1271,7 +1271,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointServerEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 &licensemanagerusersubscriptionslicenseserverendpoint.LicensemanagerusersubscriptionsLicenseServerEndpointServerEndpoint {
 
@@ -1284,7 +1284,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusers
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 &licensemanagerusersubscriptionslicenseserverendpoint.LicensemanagerusersubscriptionsLicenseServerEndpointTags {
 	Key: *string,
@@ -1336,7 +1336,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 licensemanagerusersubscriptionslicenseserverendpoint.NewLicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsOutputReference
 ```
@@ -1656,7 +1656,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 licensemanagerusersubscriptionslicenseserverendpoint.NewLicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsOutputReference
 ```
@@ -1947,7 +1947,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 licensemanagerusersubscriptionslicenseserverendpoint.NewLicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettingsOutputReference
 ```
@@ -2238,7 +2238,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettingsRdsSalCredentialsProviderOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 licensemanagerusersubscriptionslicenseserverendpoint.NewLicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettingsRdsSalCredentialsProviderOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettingsRdsSalCredentialsProviderOutputReference
 ```
@@ -2529,7 +2529,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettingsRdsSalCredentialsProviderSecretsManagerCredentialsProviderOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 licensemanagerusersubscriptionslicenseserverendpoint.NewLicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettingsRdsSalCredentialsProviderSecretsManagerCredentialsProviderOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServerSettingsServerSettingsRdsSalSettingsRdsSalCredentialsProviderSecretsManagerCredentialsProviderOutputReference
 ```
@@ -2807,7 +2807,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 licensemanagerusersubscriptionslicenseserverendpoint.NewLicensemanagerusersubscriptionsLicenseServerEndpointLicenseServersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServersList
 ```
@@ -2956,7 +2956,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 licensemanagerusersubscriptionslicenseserverendpoint.NewLicensemanagerusersubscriptionsLicenseServerEndpointLicenseServersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LicensemanagerusersubscriptionsLicenseServerEndpointLicenseServersOutputReference
 ```
@@ -3267,7 +3267,7 @@ func InternalValue() LicensemanagerusersubscriptionsLicenseServerEndpointLicense
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointServerEndpointOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 licensemanagerusersubscriptionslicenseserverendpoint.NewLicensemanagerusersubscriptionsLicenseServerEndpointServerEndpointOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LicensemanagerusersubscriptionsLicenseServerEndpointServerEndpointOutputReference
 ```
@@ -3527,7 +3527,7 @@ func InternalValue() LicensemanagerusersubscriptionsLicenseServerEndpointServerE
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 licensemanagerusersubscriptionslicenseserverendpoint.NewLicensemanagerusersubscriptionsLicenseServerEndpointTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LicensemanagerusersubscriptionsLicenseServerEndpointTagsList
 ```
@@ -3687,7 +3687,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerusersubscriptionsLicenseServerEndpoint.LicensemanagerusersubscriptionsLicenseServerEndpointTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagerusersubscriptionslicenseserverendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanagerusersubscriptions/v3/licensemanagerusersubscriptionslicenseserverendpoint"
 
 licensemanagerusersubscriptionslicenseserverendpoint.NewLicensemanagerusersubscriptionsLicenseServerEndpointTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LicensemanagerusersubscriptionsLicenseServerEndpointTagsOutputReference
 ```

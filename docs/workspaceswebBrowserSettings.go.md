@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspaceswebBrowserSettings.WorkspaceswebBrowserSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebbrowsersettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebbrowsersettings"
 
 workspaceswebbrowsersettings.NewWorkspaceswebBrowserSettings(scope Construct, id *string, config WorkspaceswebBrowserSettingsConfig) WorkspaceswebBrowserSettings
 ```
@@ -496,7 +496,7 @@ func ResetWebContentFilteringPolicy()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.workspaceswebBrowserSettings.WorkspaceswebBrowserSettings.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebbrowsersettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebbrowsersettings"
 
 workspaceswebbrowsersettings.WorkspaceswebBrowserSettings_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.workspaceswebBrowserSettings.WorkspaceswebBrowserSettings.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebbrowsersettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebbrowsersettings"
 
 workspaceswebbrowsersettings.WorkspaceswebBrowserSettings_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ workspaceswebbrowsersettings.WorkspaceswebBrowserSettings_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.workspaceswebBrowserSettings.WorkspaceswebBrowserSettings.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebbrowsersettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebbrowsersettings"
 
 workspaceswebbrowsersettings.WorkspaceswebBrowserSettings_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ workspaceswebbrowsersettings.WorkspaceswebBrowserSettings_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.workspaceswebBrowserSettings.WorkspaceswebBrowserSettings.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebbrowsersettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebbrowsersettings"
 
 workspaceswebbrowsersettings.WorkspaceswebBrowserSettings_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -928,7 +928,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspaceswebBrowserSettings.WorkspaceswebBrowserSettingsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebbrowsersettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebbrowsersettings"
 
 &workspaceswebbrowsersettings.WorkspaceswebBrowserSettingsConfig {
 	Connection: interface{},
@@ -942,7 +942,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebbrowse
 	BrowserPolicy: *string,
 	CustomerManagedKey: *string,
 	Tags: interface{},
-	WebContentFilteringPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.workspaceswebBrowserSettings.WorkspaceswebBrowserSettingsWebContentFilteringPolicy,
+	WebContentFilteringPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3.workspaceswebBrowserSettings.WorkspaceswebBrowserSettingsWebContentFilteringPolicy,
 }
 ```
 
@@ -1100,7 +1100,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspaceswebBrowserSettings.WorkspaceswebBrowserSettingsTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebbrowsersettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebbrowsersettings"
 
 &workspaceswebbrowsersettings.WorkspaceswebBrowserSettingsTags {
 	Key: *string,
@@ -1146,7 +1146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspaceswebBrowserSettings.WorkspaceswebBrowserSettingsWebContentFilteringPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebbrowsersettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebbrowsersettings"
 
 &workspaceswebbrowsersettings.WorkspaceswebBrowserSettingsWebContentFilteringPolicy {
 	AllowedUrls: *[]*string,
@@ -1208,7 +1208,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspaceswebBrowserSettings.WorkspaceswebBrowserSettingsTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebbrowsersettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebbrowsersettings"
 
 workspaceswebbrowsersettings.NewWorkspaceswebBrowserSettingsTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WorkspaceswebBrowserSettingsTagsList
 ```
@@ -1368,7 +1368,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspaceswebBrowserSettings.WorkspaceswebBrowserSettingsTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebbrowsersettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebbrowsersettings"
 
 workspaceswebbrowsersettings.NewWorkspaceswebBrowserSettingsTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WorkspaceswebBrowserSettingsTagsOutputReference
 ```
@@ -1693,7 +1693,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspaceswebBrowserSettings.WorkspaceswebBrowserSettingsWebContentFilteringPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspaceswebbrowsersettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/workspaceswebbrowsersettings"
 
 workspaceswebbrowsersettings.NewWorkspaceswebBrowserSettingsWebContentFilteringPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WorkspaceswebBrowserSettingsWebContentFilteringPolicyOutputReference
 ```

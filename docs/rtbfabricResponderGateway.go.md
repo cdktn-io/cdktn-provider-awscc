@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGateway.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 rtbfabricrespondergateway.NewRtbfabricResponderGateway(scope Construct, id *string, config RtbfabricResponderGatewayConfig) RtbfabricResponderGateway
 ```
@@ -543,7 +543,7 @@ func ResetTrustStoreConfiguration()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGateway.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 rtbfabricrespondergateway.RtbfabricResponderGateway_IsConstruct(x interface{}) *bool
 ```
@@ -575,7 +575,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGateway.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 rtbfabricrespondergateway.RtbfabricResponderGateway_IsTerraformElement(x interface{}) *bool
 ```
@@ -589,7 +589,7 @@ rtbfabricrespondergateway.RtbfabricResponderGateway_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGateway.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 rtbfabricrespondergateway.RtbfabricResponderGateway_IsTerraformResource(x interface{}) *bool
 ```
@@ -603,7 +603,7 @@ rtbfabricrespondergateway.RtbfabricResponderGateway_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGateway.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 rtbfabricrespondergateway.RtbfabricResponderGateway_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1206,7 +1206,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGatewayConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 &rtbfabricrespondergateway.RtbfabricResponderGatewayConfig {
 	Connection: interface{},
@@ -1225,10 +1225,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricresponderg
 	Description: *string,
 	DomainName: *string,
 	GatewayType: *string,
-	ListenerConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rtbfabricResponderGateway.RtbfabricResponderGatewayListenerConfig,
-	ManagedEndpointConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rtbfabricResponderGateway.RtbfabricResponderGatewayManagedEndpointConfiguration,
+	ListenerConfig: github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3.rtbfabricResponderGateway.RtbfabricResponderGatewayListenerConfig,
+	ManagedEndpointConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3.rtbfabricResponderGateway.RtbfabricResponderGatewayManagedEndpointConfiguration,
 	Tags: interface{},
-	TrustStoreConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rtbfabricResponderGateway.RtbfabricResponderGatewayTrustStoreConfiguration,
+	TrustStoreConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3.rtbfabricResponderGateway.RtbfabricResponderGatewayTrustStoreConfiguration,
 }
 ```
 
@@ -1496,7 +1496,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGatewayListenerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 &rtbfabricrespondergateway.RtbfabricResponderGatewayListenerConfig {
 	Protocols: *[]*string,
@@ -1528,11 +1528,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGatewayManagedEndpointConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 &rtbfabricrespondergateway.RtbfabricResponderGatewayManagedEndpointConfiguration {
-	AutoScalingGroupsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rtbfabricResponderGateway.RtbfabricResponderGatewayManagedEndpointConfigurationAutoScalingGroupsConfiguration,
-	EksEndpointsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rtbfabricResponderGateway.RtbfabricResponderGatewayManagedEndpointConfigurationEksEndpointsConfiguration,
+	AutoScalingGroupsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3.rtbfabricResponderGateway.RtbfabricResponderGatewayManagedEndpointConfigurationAutoScalingGroupsConfiguration,
+	EksEndpointsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3.rtbfabricResponderGateway.RtbfabricResponderGatewayManagedEndpointConfigurationEksEndpointsConfiguration,
 }
 ```
 
@@ -1574,11 +1574,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGatewayManagedEndpointConfigurationAutoScalingGroupsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 &rtbfabricrespondergateway.RtbfabricResponderGatewayManagedEndpointConfigurationAutoScalingGroupsConfiguration {
 	AutoScalingGroupNameList: *[]*string,
-	HealthCheckConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rtbfabricResponderGateway.RtbfabricResponderGatewayManagedEndpointConfigurationAutoScalingGroupsConfigurationHealthCheckConfig,
+	HealthCheckConfig: github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3.rtbfabricResponderGateway.RtbfabricResponderGatewayManagedEndpointConfigurationAutoScalingGroupsConfigurationHealthCheckConfig,
 	RoleArn: *string,
 }
 ```
@@ -1634,7 +1634,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGatewayManagedEndpointConfigurationAutoScalingGroupsConfigurationHealthCheckConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 &rtbfabricrespondergateway.RtbfabricResponderGatewayManagedEndpointConfigurationAutoScalingGroupsConfigurationHealthCheckConfig {
 	HealthyThresholdCount: *f64,
@@ -1764,7 +1764,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGatewayManagedEndpointConfigurationEksEndpointsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 &rtbfabricrespondergateway.RtbfabricResponderGatewayManagedEndpointConfigurationEksEndpointsConfiguration {
 	ClusterApiServerCaCertificateChain: *string,
@@ -1866,7 +1866,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGatewayTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 &rtbfabricrespondergateway.RtbfabricResponderGatewayTags {
 	Key: *string,
@@ -1920,7 +1920,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGatewayTrustStoreConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 &rtbfabricrespondergateway.RtbfabricResponderGatewayTrustStoreConfiguration {
 	CertificateAuthorityCertificates: *[]*string,
@@ -1954,7 +1954,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGatewayListenerConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 rtbfabricrespondergateway.NewRtbfabricResponderGatewayListenerConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RtbfabricResponderGatewayListenerConfigOutputReference
 ```
@@ -2232,7 +2232,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGatewayManagedEndpointConfigurationAutoScalingGroupsConfigurationHealthCheckConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 rtbfabricrespondergateway.NewRtbfabricResponderGatewayManagedEndpointConfigurationAutoScalingGroupsConfigurationHealthCheckConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RtbfabricResponderGatewayManagedEndpointConfigurationAutoScalingGroupsConfigurationHealthCheckConfigOutputReference
 ```
@@ -2713,7 +2713,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGatewayManagedEndpointConfigurationAutoScalingGroupsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 rtbfabricrespondergateway.NewRtbfabricResponderGatewayManagedEndpointConfigurationAutoScalingGroupsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RtbfabricResponderGatewayManagedEndpointConfigurationAutoScalingGroupsConfigurationOutputReference
 ```
@@ -3062,7 +3062,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGatewayManagedEndpointConfigurationEksEndpointsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 rtbfabricrespondergateway.NewRtbfabricResponderGatewayManagedEndpointConfigurationEksEndpointsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RtbfabricResponderGatewayManagedEndpointConfigurationEksEndpointsConfigurationOutputReference
 ```
@@ -3485,7 +3485,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGatewayManagedEndpointConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 rtbfabricrespondergateway.NewRtbfabricResponderGatewayManagedEndpointConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RtbfabricResponderGatewayManagedEndpointConfigurationOutputReference
 ```
@@ -3818,7 +3818,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGatewayTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 rtbfabricrespondergateway.NewRtbfabricResponderGatewayTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RtbfabricResponderGatewayTagsList
 ```
@@ -3978,7 +3978,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGatewayTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 rtbfabricrespondergateway.NewRtbfabricResponderGatewayTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RtbfabricResponderGatewayTagsOutputReference
 ```
@@ -4303,7 +4303,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricResponderGateway.RtbfabricResponderGatewayTrustStoreConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrespondergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrespondergateway"
 
 rtbfabricrespondergateway.NewRtbfabricResponderGatewayTrustStoreConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RtbfabricResponderGatewayTrustStoreConfigurationOutputReference
 ```

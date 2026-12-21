@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectDataTable.DataAwsccConnectDataTable.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatable"
 
 dataawsccconnectdatatable.NewDataAwsccConnectDataTable(scope Construct, id *string, config DataAwsccConnectDataTableConfig) DataAwsccConnectDataTable
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConnectDataTable.DataAwsccConnectDataTable.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatable"
 
 dataawsccconnectdatatable.DataAwsccConnectDataTable_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConnectDataTable.DataAwsccConnectDataTable.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatable"
 
 dataawsccconnectdatatable.DataAwsccConnectDataTable_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconnectdatatable.DataAwsccConnectDataTable_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConnectDataTable.DataAwsccConnectDataTable.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatable"
 
 dataawsccconnectdatatable.DataAwsccConnectDataTable_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconnectdatatable.DataAwsccConnectDataTable_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConnectDataTable.DataAwsccConnectDataTable.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatable"
 
 dataawsccconnectdatatable.DataAwsccConnectDataTable_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectDataTable.DataAwsccConnectDataTableConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatable"
 
 &dataawsccconnectdatatable.DataAwsccConnectDataTableConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectDataTable.DataAwsccConnectDataTableLockVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatable"
 
 &dataawsccconnectdatatable.DataAwsccConnectDataTableLockVersion {
 
@@ -888,7 +888,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdat
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectDataTable.DataAwsccConnectDataTableTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatable"
 
 &dataawsccconnectdatatable.DataAwsccConnectDataTableTags {
 
@@ -903,7 +903,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdat
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectDataTable.DataAwsccConnectDataTableLockVersionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatable"
 
 dataawsccconnectdatatable.NewDataAwsccConnectDataTableLockVersionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConnectDataTableLockVersionOutputReference
 ```
@@ -1163,7 +1163,7 @@ func InternalValue() DataAwsccConnectDataTableLockVersion
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectDataTable.DataAwsccConnectDataTableTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatable"
 
 dataawsccconnectdatatable.NewDataAwsccConnectDataTableTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccConnectDataTableTagsList
 ```
@@ -1312,7 +1312,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectDataTable.DataAwsccConnectDataTableTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectdatatable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectdatatable"
 
 dataawsccconnectdatatable.NewDataAwsccConnectDataTableTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccConnectDataTableTagsOutputReference
 ```

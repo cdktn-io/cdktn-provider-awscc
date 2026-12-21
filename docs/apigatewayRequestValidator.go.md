@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayRequestValidator.ApigatewayRequestValidator.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayrequestvalidator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayrequestvalidator"
 
 apigatewayrequestvalidator.NewApigatewayRequestValidator(scope Construct, id *string, config ApigatewayRequestValidatorConfig) ApigatewayRequestValidator
 ```
@@ -456,7 +456,7 @@ func ResetValidateRequestParameters()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apigatewayRequestValidator.ApigatewayRequestValidator.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayrequestvalidator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayrequestvalidator"
 
 apigatewayrequestvalidator.ApigatewayRequestValidator_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apigatewayRequestValidator.ApigatewayRequestValidator.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayrequestvalidator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayrequestvalidator"
 
 apigatewayrequestvalidator.ApigatewayRequestValidator_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ apigatewayrequestvalidator.ApigatewayRequestValidator_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apigatewayRequestValidator.ApigatewayRequestValidator.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayrequestvalidator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayrequestvalidator"
 
 apigatewayrequestvalidator.ApigatewayRequestValidator_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ apigatewayrequestvalidator.ApigatewayRequestValidator_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apigatewayRequestValidator.ApigatewayRequestValidator.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayrequestvalidator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayrequestvalidator"
 
 apigatewayrequestvalidator.ApigatewayRequestValidator_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -855,7 +855,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayRequestValidator.ApigatewayRequestValidatorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayrequestvalidator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayrequestvalidator"
 
 &apigatewayrequestvalidator.ApigatewayRequestValidatorConfig {
 	Connection: interface{},

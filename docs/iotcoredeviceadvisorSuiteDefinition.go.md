@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotcoredeviceadvisorSuiteDefinition.IotcoredeviceadvisorSuiteDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotcoredeviceadvisorsuitedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotcoredeviceadvisor/v3/iotcoredeviceadvisorsuitedefinition"
 
 iotcoredeviceadvisorsuitedefinition.NewIotcoredeviceadvisorSuiteDefinition(scope Construct, id *string, config IotcoredeviceadvisorSuiteDefinitionConfig) IotcoredeviceadvisorSuiteDefinition
 ```
@@ -468,7 +468,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotcoredeviceadvisorSuiteDefinition.IotcoredeviceadvisorSuiteDefinition.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotcoredeviceadvisorsuitedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotcoredeviceadvisor/v3/iotcoredeviceadvisorsuitedefinition"
 
 iotcoredeviceadvisorsuitedefinition.IotcoredeviceadvisorSuiteDefinition_IsConstruct(x interface{}) *bool
 ```
@@ -500,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotcoredeviceadvisorSuiteDefinition.IotcoredeviceadvisorSuiteDefinition.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotcoredeviceadvisorsuitedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotcoredeviceadvisor/v3/iotcoredeviceadvisorsuitedefinition"
 
 iotcoredeviceadvisorsuitedefinition.IotcoredeviceadvisorSuiteDefinition_IsTerraformElement(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ iotcoredeviceadvisorsuitedefinition.IotcoredeviceadvisorSuiteDefinition_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotcoredeviceadvisorSuiteDefinition.IotcoredeviceadvisorSuiteDefinition.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotcoredeviceadvisorsuitedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotcoredeviceadvisor/v3/iotcoredeviceadvisorsuitedefinition"
 
 iotcoredeviceadvisorsuitedefinition.IotcoredeviceadvisorSuiteDefinition_IsTerraformResource(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ iotcoredeviceadvisorsuitedefinition.IotcoredeviceadvisorSuiteDefinition_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotcoredeviceadvisorSuiteDefinition.IotcoredeviceadvisorSuiteDefinition.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotcoredeviceadvisorsuitedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotcoredeviceadvisor/v3/iotcoredeviceadvisorsuitedefinition"
 
 iotcoredeviceadvisorsuitedefinition.IotcoredeviceadvisorSuiteDefinition_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -845,7 +845,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotcoredeviceadvisorSuiteDefinition.IotcoredeviceadvisorSuiteDefinitionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotcoredeviceadvisorsuitedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotcoredeviceadvisor/v3/iotcoredeviceadvisorsuitedefinition"
 
 &iotcoredeviceadvisorsuitedefinition.IotcoredeviceadvisorSuiteDefinitionConfig {
 	Connection: interface{},
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotcoredeviceadviso
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	SuiteDefinitionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotcoredeviceadvisorSuiteDefinition.IotcoredeviceadvisorSuiteDefinitionSuiteDefinitionConfiguration,
+	SuiteDefinitionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/iotcoredeviceadvisor/v3.iotcoredeviceadvisorSuiteDefinition.IotcoredeviceadvisorSuiteDefinitionSuiteDefinitionConfiguration,
 	Tags: interface{},
 }
 ```
@@ -977,7 +977,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotcoredeviceadvisorSuiteDefinition.IotcoredeviceadvisorSuiteDefinitionSuiteDefinitionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotcoredeviceadvisorsuitedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotcoredeviceadvisor/v3/iotcoredeviceadvisorsuitedefinition"
 
 &iotcoredeviceadvisorsuitedefinition.IotcoredeviceadvisorSuiteDefinitionSuiteDefinitionConfiguration {
 	DevicePermissionRoleArn: *string,
@@ -1075,7 +1075,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotcoredeviceadvisorSuiteDefinition.IotcoredeviceadvisorSuiteDefinitionSuiteDefinitionConfigurationDevices.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotcoredeviceadvisorsuitedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotcoredeviceadvisor/v3/iotcoredeviceadvisorsuitedefinition"
 
 &iotcoredeviceadvisorsuitedefinition.IotcoredeviceadvisorSuiteDefinitionSuiteDefinitionConfigurationDevices {
 	CertificateArn: *string,
@@ -1121,7 +1121,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotcoredeviceadvisorSuiteDefinition.IotcoredeviceadvisorSuiteDefinitionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotcoredeviceadvisorsuitedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotcoredeviceadvisor/v3/iotcoredeviceadvisorsuitedefinition"
 
 &iotcoredeviceadvisorsuitedefinition.IotcoredeviceadvisorSuiteDefinitionTags {
 	Key: *string,
@@ -1177,7 +1177,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotcoredeviceadvisorSuiteDefinition.IotcoredeviceadvisorSuiteDefinitionSuiteDefinitionConfigurationDevicesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotcoredeviceadvisorsuitedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotcoredeviceadvisor/v3/iotcoredeviceadvisorsuitedefinition"
 
 iotcoredeviceadvisorsuitedefinition.NewIotcoredeviceadvisorSuiteDefinitionSuiteDefinitionConfigurationDevicesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotcoredeviceadvisorSuiteDefinitionSuiteDefinitionConfigurationDevicesList
 ```
@@ -1337,7 +1337,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotcoredeviceadvisorSuiteDefinition.IotcoredeviceadvisorSuiteDefinitionSuiteDefinitionConfigurationDevicesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotcoredeviceadvisorsuitedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotcoredeviceadvisor/v3/iotcoredeviceadvisorsuitedefinition"
 
 iotcoredeviceadvisorsuitedefinition.NewIotcoredeviceadvisorSuiteDefinitionSuiteDefinitionConfigurationDevicesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotcoredeviceadvisorSuiteDefinitionSuiteDefinitionConfigurationDevicesOutputReference
 ```
@@ -1662,7 +1662,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotcoredeviceadvisorSuiteDefinition.IotcoredeviceadvisorSuiteDefinitionSuiteDefinitionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotcoredeviceadvisorsuitedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotcoredeviceadvisor/v3/iotcoredeviceadvisorsuitedefinition"
 
 iotcoredeviceadvisorsuitedefinition.NewIotcoredeviceadvisorSuiteDefinitionSuiteDefinitionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotcoredeviceadvisorSuiteDefinitionSuiteDefinitionConfigurationOutputReference
 ```
@@ -2055,7 +2055,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotcoredeviceadvisorSuiteDefinition.IotcoredeviceadvisorSuiteDefinitionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotcoredeviceadvisorsuitedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotcoredeviceadvisor/v3/iotcoredeviceadvisorsuitedefinition"
 
 iotcoredeviceadvisorsuitedefinition.NewIotcoredeviceadvisorSuiteDefinitionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotcoredeviceadvisorSuiteDefinitionTagsList
 ```
@@ -2215,7 +2215,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotcoredeviceadvisorSuiteDefinition.IotcoredeviceadvisorSuiteDefinitionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotcoredeviceadvisorsuitedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotcoredeviceadvisor/v3/iotcoredeviceadvisorsuitedefinition"
 
 iotcoredeviceadvisorsuitedefinition.NewIotcoredeviceadvisorSuiteDefinitionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotcoredeviceadvisorSuiteDefinitionTagsOutputReference
 ```

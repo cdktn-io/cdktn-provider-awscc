@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLogsLogGroups.DataAwsccLogsLogGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsloggroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsloggroups"
 
 dataawscclogsloggroups.NewDataAwsccLogsLogGroups(scope Construct, id *string, config DataAwsccLogsLogGroupsConfig) DataAwsccLogsLogGroups
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLogsLogGroups.DataAwsccLogsLogGroups.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsloggroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsloggroups"
 
 dataawscclogsloggroups.DataAwsccLogsLogGroups_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLogsLogGroups.DataAwsccLogsLogGroups.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsloggroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsloggroups"
 
 dataawscclogsloggroups.DataAwsccLogsLogGroups_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclogsloggroups.DataAwsccLogsLogGroups_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLogsLogGroups.DataAwsccLogsLogGroups.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsloggroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsloggroups"
 
 dataawscclogsloggroups.DataAwsccLogsLogGroups_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclogsloggroups.DataAwsccLogsLogGroups_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLogsLogGroups.DataAwsccLogsLogGroups.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsloggroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsloggroups"
 
 dataawscclogsloggroups.DataAwsccLogsLogGroups_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLogsLogGroups.DataAwsccLogsLogGroupsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsloggroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsloggroups"
 
 &dataawscclogsloggroups.DataAwsccLogsLogGroupsConfig {
 	Connection: interface{},

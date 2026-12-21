@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftLocation.GameliftLocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftlocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftlocation"
 
 gameliftlocation.NewGameliftLocation(scope Construct, id *string, config GameliftLocationConfig) GameliftLocation
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.gameliftLocation.GameliftLocation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftlocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftlocation"
 
 gameliftlocation.GameliftLocation_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.gameliftLocation.GameliftLocation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftlocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftlocation"
 
 gameliftlocation.GameliftLocation_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ gameliftlocation.GameliftLocation_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.gameliftLocation.GameliftLocation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftlocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftlocation"
 
 gameliftlocation.GameliftLocation_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ gameliftlocation.GameliftLocation_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.gameliftLocation.GameliftLocation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftlocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftlocation"
 
 gameliftlocation.GameliftLocation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -810,7 +810,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftLocation.GameliftLocationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftlocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftlocation"
 
 &gameliftlocation.GameliftLocationConfig {
 	Connection: interface{},
@@ -942,7 +942,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftLocation.GameliftLocationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftlocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftlocation"
 
 &gameliftlocation.GameliftLocationTags {
 	Key: *string,
@@ -996,7 +996,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftLocation.GameliftLocationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftlocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftlocation"
 
 gameliftlocation.NewGameliftLocationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GameliftLocationTagsList
 ```
@@ -1156,7 +1156,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftLocation.GameliftLocationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftlocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftlocation"
 
 gameliftlocation.NewGameliftLocationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GameliftLocationTagsOutputReference
 ```

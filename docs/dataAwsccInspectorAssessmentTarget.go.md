@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccInspectorAssessmentTarget.DataAwsccInspectorAssessmentTarget.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorassessmenttarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspector/v3/dataawsccinspectorassessmenttarget"
 
 dataawsccinspectorassessmenttarget.NewDataAwsccInspectorAssessmentTarget(scope Construct, id *string, config DataAwsccInspectorAssessmentTargetConfig) DataAwsccInspectorAssessmentTarget
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccInspectorAssessmentTarget.DataAwsccInspectorAssessmentTarget.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorassessmenttarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspector/v3/dataawsccinspectorassessmenttarget"
 
 dataawsccinspectorassessmenttarget.DataAwsccInspectorAssessmentTarget_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccInspectorAssessmentTarget.DataAwsccInspectorAssessmentTarget.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorassessmenttarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspector/v3/dataawsccinspectorassessmenttarget"
 
 dataawsccinspectorassessmenttarget.DataAwsccInspectorAssessmentTarget_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccinspectorassessmenttarget.DataAwsccInspectorAssessmentTarget_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccInspectorAssessmentTarget.DataAwsccInspectorAssessmentTarget.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorassessmenttarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspector/v3/dataawsccinspectorassessmenttarget"
 
 dataawsccinspectorassessmenttarget.DataAwsccInspectorAssessmentTarget_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccinspectorassessmenttarget.DataAwsccInspectorAssessmentTarget_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccInspectorAssessmentTarget.DataAwsccInspectorAssessmentTarget.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorassessmenttarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspector/v3/dataawsccinspectorassessmenttarget"
 
 dataawsccinspectorassessmenttarget.DataAwsccInspectorAssessmentTarget_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccInspectorAssessmentTarget.DataAwsccInspectorAssessmentTargetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorassessmenttarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspector/v3/dataawsccinspectorassessmenttarget"
 
 &dataawsccinspectorassessmenttarget.DataAwsccInspectorAssessmentTargetConfig {
 	Connection: interface{},

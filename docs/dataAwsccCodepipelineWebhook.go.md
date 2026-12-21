@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodepipelineWebhook.DataAwsccCodepipelineWebhook.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/dataawscccodepipelinewebhook"
 
 dataawscccodepipelinewebhook.NewDataAwsccCodepipelineWebhook(scope Construct, id *string, config DataAwsccCodepipelineWebhookConfig) DataAwsccCodepipelineWebhook
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCodepipelineWebhook.DataAwsccCodepipelineWebhook.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/dataawscccodepipelinewebhook"
 
 dataawscccodepipelinewebhook.DataAwsccCodepipelineWebhook_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCodepipelineWebhook.DataAwsccCodepipelineWebhook.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/dataawscccodepipelinewebhook"
 
 dataawscccodepipelinewebhook.DataAwsccCodepipelineWebhook_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccodepipelinewebhook.DataAwsccCodepipelineWebhook_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCodepipelineWebhook.DataAwsccCodepipelineWebhook.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/dataawscccodepipelinewebhook"
 
 dataawscccodepipelinewebhook.DataAwsccCodepipelineWebhook_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccodepipelinewebhook.DataAwsccCodepipelineWebhook_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCodepipelineWebhook.DataAwsccCodepipelineWebhook.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/dataawscccodepipelinewebhook"
 
 dataawscccodepipelinewebhook.DataAwsccCodepipelineWebhook_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodepipelineWebhook.DataAwsccCodepipelineWebhookAuthenticationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/dataawscccodepipelinewebhook"
 
 &dataawscccodepipelinewebhook.DataAwsccCodepipelineWebhookAuthenticationConfiguration {
 
@@ -756,7 +756,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipeli
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodepipelineWebhook.DataAwsccCodepipelineWebhookConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/dataawscccodepipelinewebhook"
 
 &dataawscccodepipelinewebhook.DataAwsccCodepipelineWebhookConfig {
 	Connection: interface{},
@@ -877,7 +877,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodepipelineWebhook.DataAwsccCodepipelineWebhookFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/dataawscccodepipelinewebhook"
 
 &dataawscccodepipelinewebhook.DataAwsccCodepipelineWebhookFilters {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipeli
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodepipelineWebhook.DataAwsccCodepipelineWebhookTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/dataawscccodepipelinewebhook"
 
 &dataawscccodepipelinewebhook.DataAwsccCodepipelineWebhookTags {
 
@@ -905,7 +905,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipeli
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodepipelineWebhook.DataAwsccCodepipelineWebhookAuthenticationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/dataawscccodepipelinewebhook"
 
 dataawscccodepipelinewebhook.NewDataAwsccCodepipelineWebhookAuthenticationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCodepipelineWebhookAuthenticationConfigurationOutputReference
 ```
@@ -1176,7 +1176,7 @@ func InternalValue() DataAwsccCodepipelineWebhookAuthenticationConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodepipelineWebhook.DataAwsccCodepipelineWebhookFiltersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/dataawscccodepipelinewebhook"
 
 dataawscccodepipelinewebhook.NewDataAwsccCodepipelineWebhookFiltersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCodepipelineWebhookFiltersList
 ```
@@ -1325,7 +1325,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodepipelineWebhook.DataAwsccCodepipelineWebhookFiltersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/dataawscccodepipelinewebhook"
 
 dataawscccodepipelinewebhook.NewDataAwsccCodepipelineWebhookFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCodepipelineWebhookFiltersOutputReference
 ```
@@ -1614,7 +1614,7 @@ func InternalValue() DataAwsccCodepipelineWebhookFilters
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodepipelineWebhook.DataAwsccCodepipelineWebhookTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/dataawscccodepipelinewebhook"
 
 dataawscccodepipelinewebhook.NewDataAwsccCodepipelineWebhookTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCodepipelineWebhookTagsList
 ```
@@ -1763,7 +1763,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodepipelineWebhook.DataAwsccCodepipelineWebhookTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/dataawscccodepipelinewebhook"
 
 dataawscccodepipelinewebhook.NewDataAwsccCodepipelineWebhookTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCodepipelineWebhookTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodepipelinePipelines.DataAwsccCodepipelinePipelines.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipelinepipelines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/dataawscccodepipelinepipelines"
 
 dataawscccodepipelinepipelines.NewDataAwsccCodepipelinePipelines(scope Construct, id *string, config DataAwsccCodepipelinePipelinesConfig) DataAwsccCodepipelinePipelines
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCodepipelinePipelines.DataAwsccCodepipelinePipelines.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipelinepipelines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/dataawscccodepipelinepipelines"
 
 dataawscccodepipelinepipelines.DataAwsccCodepipelinePipelines_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCodepipelinePipelines.DataAwsccCodepipelinePipelines.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipelinepipelines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/dataawscccodepipelinepipelines"
 
 dataawscccodepipelinepipelines.DataAwsccCodepipelinePipelines_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccodepipelinepipelines.DataAwsccCodepipelinePipelines_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCodepipelinePipelines.DataAwsccCodepipelinePipelines.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipelinepipelines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/dataawscccodepipelinepipelines"
 
 dataawscccodepipelinepipelines.DataAwsccCodepipelinePipelines_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccodepipelinepipelines.DataAwsccCodepipelinePipelines_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCodepipelinePipelines.DataAwsccCodepipelinePipelines.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipelinepipelines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/dataawscccodepipelinepipelines"
 
 dataawscccodepipelinepipelines.DataAwsccCodepipelinePipelines_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodepipelinePipelines.DataAwsccCodepipelinePipelinesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodepipelinepipelines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/dataawscccodepipelinepipelines"
 
 &dataawscccodepipelinepipelines.DataAwsccCodepipelinePipelinesConfig {
 	Connection: interface{},

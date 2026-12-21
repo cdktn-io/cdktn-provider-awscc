@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectWorkerConfiguration.KafkaconnectWorkerConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectworkerconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectworkerconfiguration"
 
 kafkaconnectworkerconfiguration.NewKafkaconnectWorkerConfiguration(scope Construct, id *string, config KafkaconnectWorkerConfigurationConfig) KafkaconnectWorkerConfiguration
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.kafkaconnectWorkerConfiguration.KafkaconnectWorkerConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectworkerconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectworkerconfiguration"
 
 kafkaconnectworkerconfiguration.KafkaconnectWorkerConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.kafkaconnectWorkerConfiguration.KafkaconnectWorkerConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectworkerconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectworkerconfiguration"
 
 kafkaconnectworkerconfiguration.KafkaconnectWorkerConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ kafkaconnectworkerconfiguration.KafkaconnectWorkerConfiguration_IsTerraformEleme
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.kafkaconnectWorkerConfiguration.KafkaconnectWorkerConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectworkerconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectworkerconfiguration"
 
 kafkaconnectworkerconfiguration.KafkaconnectWorkerConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ kafkaconnectworkerconfiguration.KafkaconnectWorkerConfiguration_IsTerraformResou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.kafkaconnectWorkerConfiguration.KafkaconnectWorkerConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectworkerconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectworkerconfiguration"
 
 kafkaconnectworkerconfiguration.KafkaconnectWorkerConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -872,7 +872,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectWorkerConfiguration.KafkaconnectWorkerConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectworkerconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectworkerconfiguration"
 
 &kafkaconnectworkerconfiguration.KafkaconnectWorkerConfigurationConfig {
 	Connection: interface{},
@@ -1038,7 +1038,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectWorkerConfiguration.KafkaconnectWorkerConfigurationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectworkerconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectworkerconfiguration"
 
 &kafkaconnectworkerconfiguration.KafkaconnectWorkerConfigurationTags {
 	Key: *string,
@@ -1086,7 +1086,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectWorkerConfiguration.KafkaconnectWorkerConfigurationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectworkerconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectworkerconfiguration"
 
 kafkaconnectworkerconfiguration.NewKafkaconnectWorkerConfigurationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) KafkaconnectWorkerConfigurationTagsList
 ```
@@ -1246,7 +1246,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectWorkerConfiguration.KafkaconnectWorkerConfigurationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectworkerconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectworkerconfiguration"
 
 kafkaconnectworkerconfiguration.NewKafkaconnectWorkerConfigurationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) KafkaconnectWorkerConfigurationTagsOutputReference
 ```

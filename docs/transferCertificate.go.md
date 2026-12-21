@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferCertificate.TransferCertificate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transfercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transfercertificate"
 
 transfercertificate.NewTransferCertificate(scope Construct, id *string, config TransferCertificateConfig) TransferCertificate
 ```
@@ -490,7 +490,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.transferCertificate.TransferCertificate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transfercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transfercertificate"
 
 transfercertificate.TransferCertificate_IsConstruct(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.transferCertificate.TransferCertificate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transfercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transfercertificate"
 
 transfercertificate.TransferCertificate_IsTerraformElement(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ transfercertificate.TransferCertificate_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.transferCertificate.TransferCertificate.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transfercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transfercertificate"
 
 transfercertificate.TransferCertificate_IsTerraformResource(x interface{}) *bool
 ```
@@ -550,7 +550,7 @@ transfercertificate.TransferCertificate_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.transferCertificate.TransferCertificate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transfercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transfercertificate"
 
 transfercertificate.TransferCertificate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1043,7 +1043,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.transferCertificate.TransferCertificateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transfercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transfercertificate"
 
 &transfercertificate.TransferCertificateConfig {
 	Connection: interface{},
@@ -1275,7 +1275,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.transferCertificate.TransferCertificateTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transfercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transfercertificate"
 
 &transfercertificate.TransferCertificateTags {
 	Key: *string,
@@ -1331,7 +1331,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferCertificate.TransferCertificateTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transfercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transfercertificate"
 
 transfercertificate.NewTransferCertificateTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) TransferCertificateTagsList
 ```
@@ -1491,7 +1491,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferCertificate.TransferCertificateTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transfercertificate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transfercertificate"
 
 transfercertificate.NewTransferCertificateTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) TransferCertificateTagsOutputReference
 ```
