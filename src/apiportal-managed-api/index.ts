@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_managed_api
+// https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,13 +15,13 @@ export interface ApiportalManagedApiConfig extends cdktn.TerraformMetaArguments 
   /**
   * Identifies a discovered API by its source resource, method, hostname, port, and path.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_managed_api#api_signature ApiportalManagedApi#api_signature}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#api_signature ApiportalManagedApi#api_signature}
   */
   readonly apiSignature: ApiportalManagedApiApiSignature;
   /**
   * The tags associated with the managed API.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_managed_api#tags ApiportalManagedApi#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#tags ApiportalManagedApi#tags}
   */
   readonly tags?: ApiportalManagedApiTags[] | cdktn.IResolvable;
 }
@@ -29,31 +29,31 @@ export interface ApiportalManagedApiApiSignature {
   /**
   * The front-door hostname of the API.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_managed_api#hostname ApiportalManagedApi#hostname}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#hostname ApiportalManagedApi#hostname}
   */
   readonly hostname: string;
   /**
   * The HTTP method of the API.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_managed_api#method ApiportalManagedApi#method}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#method ApiportalManagedApi#method}
   */
   readonly method: string;
   /**
   * The route path of the API.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_managed_api#path ApiportalManagedApi#path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#path ApiportalManagedApi#path}
   */
   readonly path: string;
   /**
   * The port the API is served on.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_managed_api#port ApiportalManagedApi#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#port ApiportalManagedApi#port}
   */
   readonly port: number;
   /**
   * ARN of the source-service resource (API Gateway stage, load balancer, or CloudFront distribution).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_managed_api#resource_arn ApiportalManagedApi#resource_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#resource_arn ApiportalManagedApi#resource_arn}
   */
   readonly resourceArn: string;
 }
@@ -248,11 +248,11 @@ export class ApiportalManagedApiApiSignatureOutputReference extends cdktn.Comple
 }
 export interface ApiportalManagedApiTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_managed_api#key ApiportalManagedApi#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#key ApiportalManagedApi#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_managed_api#value ApiportalManagedApi#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#value ApiportalManagedApi#value}
   */
   readonly value?: string;
 }
@@ -397,7 +397,7 @@ export class ApiportalManagedApiTagsList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_managed_api awscc_apiportal_managed_api}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api awscc_apiportal_managed_api}
 */
 export class ApiportalManagedApi extends cdktn.TerraformResource {
 
@@ -413,7 +413,7 @@ export class ApiportalManagedApi extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a ApiportalManagedApi resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the ApiportalManagedApi to import
-  * @param importFromId The id of the existing ApiportalManagedApi that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_managed_api#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing ApiportalManagedApi that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the ApiportalManagedApi to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -425,7 +425,7 @@ export class ApiportalManagedApi extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_managed_api awscc_apiportal_managed_api} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api awscc_apiportal_managed_api} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -436,7 +436,7 @@ export class ApiportalManagedApi extends cdktn.TerraformResource {
       terraformResourceType: 'awscc_apiportal_managed_api',
       terraformGeneratorMetadata: {
         providerName: 'awscc',
-        providerVersion: '1.111.0',
+        providerVersion: '1.112.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,

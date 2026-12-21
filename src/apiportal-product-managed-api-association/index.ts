@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_managed_api_association
+// https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_managed_api_association
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,19 +15,19 @@ export interface ApiportalProductManagedApiAssociationConfig extends cdktn.Terra
   /**
   * The identifiers of the Managed APIs to associate with the product.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_managed_api_association#managed_api_ids ApiportalProductManagedApiAssociation#managed_api_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_managed_api_association#managed_api_ids ApiportalProductManagedApiAssociation#managed_api_ids}
   */
   readonly managedApiIds: string[];
   /**
   * The identifier of the product. The product must use CUSTOM API selection.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_managed_api_association#product_id ApiportalProductManagedApiAssociation#product_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_managed_api_association#product_id ApiportalProductManagedApiAssociation#product_id}
   */
   readonly productId: string;
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_managed_api_association awscc_apiportal_product_managed_api_association}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_managed_api_association awscc_apiportal_product_managed_api_association}
 */
 export class ApiportalProductManagedApiAssociation extends cdktn.TerraformResource {
 
@@ -43,7 +43,7 @@ export class ApiportalProductManagedApiAssociation extends cdktn.TerraformResour
   * Generates CDKTN code for importing a ApiportalProductManagedApiAssociation resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the ApiportalProductManagedApiAssociation to import
-  * @param importFromId The id of the existing ApiportalProductManagedApiAssociation that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_managed_api_association#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing ApiportalProductManagedApiAssociation that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_managed_api_association#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the ApiportalProductManagedApiAssociation to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -55,7 +55,7 @@ export class ApiportalProductManagedApiAssociation extends cdktn.TerraformResour
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_managed_api_association awscc_apiportal_product_managed_api_association} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_managed_api_association awscc_apiportal_product_managed_api_association} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -66,7 +66,7 @@ export class ApiportalProductManagedApiAssociation extends cdktn.TerraformResour
       terraformResourceType: 'awscc_apiportal_product_managed_api_association',
       terraformGeneratorMetadata: {
         providerName: 'awscc',
-        providerVersion: '1.111.0',
+        providerVersion: '1.112.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,

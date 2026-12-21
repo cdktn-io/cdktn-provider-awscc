@@ -21,6 +21,12 @@ Object.defineProperty(exports, 'amplifyApp', { get: function () { return require
 Object.defineProperty(exports, 'amplifyBranch', { get: function () { return require('./amplify-branch'); } });
 Object.defineProperty(exports, 'amplifyDomain', { get: function () { return require('./amplify-domain'); } });
 Object.defineProperty(exports, 'amplifyWebhook', { get: function () { return require('./amplify-webhook'); } });
+Object.defineProperty(exports, 'amplifygen3App', { get: function () { return require('./amplifygen3-app'); } });
+Object.defineProperty(exports, 'amplifygen3DomainAssociation', { get: function () { return require('./amplifygen3-domain-association'); } });
+Object.defineProperty(exports, 'amplifygen3Environment', { get: function () { return require('./amplifygen3-environment'); } });
+Object.defineProperty(exports, 'amplifygen3IntegrationConfiguration', { get: function () { return require('./amplifygen3-integration-configuration'); } });
+Object.defineProperty(exports, 'amplifygen3IntegrationConnection', { get: function () { return require('./amplifygen3-integration-connection'); } });
+Object.defineProperty(exports, 'amplifygen3NetworkConnector', { get: function () { return require('./amplifygen3-network-connector'); } });
 Object.defineProperty(exports, 'apigatewayAccount', { get: function () { return require('./apigateway-account'); } });
 Object.defineProperty(exports, 'apigatewayApiKey', { get: function () { return require('./apigateway-api-key'); } });
 Object.defineProperty(exports, 'apigatewayAuthorizer', { get: function () { return require('./apigateway-authorizer'); } });
@@ -135,6 +141,7 @@ Object.defineProperty(exports, 'apsScraper', { get: function () { return require
 Object.defineProperty(exports, 'apsWorkspace', { get: function () { return require('./aps-workspace'); } });
 Object.defineProperty(exports, 'arczonalshiftAutoshiftObserverNotificationStatus', { get: function () { return require('./arczonalshift-autoshift-observer-notification-status'); } });
 Object.defineProperty(exports, 'arczonalshiftZonalAutoshiftConfiguration', { get: function () { return require('./arczonalshift-zonal-autoshift-configuration'); } });
+Object.defineProperty(exports, 'assuranceEnvironment', { get: function () { return require('./assurance-environment'); } });
 Object.defineProperty(exports, 'athenaCapacityReservation', { get: function () { return require('./athena-capacity-reservation'); } });
 Object.defineProperty(exports, 'athenaDataCatalog', { get: function () { return require('./athena-data-catalog'); } });
 Object.defineProperty(exports, 'athenaNamedQuery', { get: function () { return require('./athena-named-query'); } });
@@ -276,6 +283,8 @@ Object.defineProperty(exports, 'cleanroomsmlConfiguredModelAlgorithm', { get: fu
 Object.defineProperty(exports, 'cleanroomsmlConfiguredModelAlgorithmAssociation', { get: function () { return require('./cleanroomsml-configured-model-algorithm-association'); } });
 Object.defineProperty(exports, 'cleanroomsmlTrainingDataset', { get: function () { return require('./cleanroomsml-training-dataset'); } });
 Object.defineProperty(exports, 'cloud9EnvironmentEc2', { get: function () { return require('./cloud9-environment-ec2'); } });
+Object.defineProperty(exports, 'cloudextensionsProfile', { get: function () { return require('./cloudextensions-profile'); } });
+Object.defineProperty(exports, 'cloudextensionsProfileEntry', { get: function () { return require('./cloudextensions-profile-entry'); } });
 Object.defineProperty(exports, 'cloudformationChangeSet', { get: function () { return require('./cloudformation-change-set'); } });
 Object.defineProperty(exports, 'cloudformationGeneratedTemplate', { get: function () { return require('./cloudformation-generated-template'); } });
 Object.defineProperty(exports, 'cloudformationGuardHook', { get: function () { return require('./cloudformation-guard-hook'); } });
@@ -327,6 +336,7 @@ Object.defineProperty(exports, 'cloudwatchDashboard', { get: function () { retur
 Object.defineProperty(exports, 'cloudwatchDomain', { get: function () { return require('./cloudwatch-domain'); } });
 Object.defineProperty(exports, 'cloudwatchDomainAccessGrantForOrganization', { get: function () { return require('./cloudwatch-domain-access-grant-for-organization'); } });
 Object.defineProperty(exports, 'cloudwatchDomainForOrganization', { get: function () { return require('./cloudwatch-domain-for-organization'); } });
+Object.defineProperty(exports, 'cloudwatchExperiment', { get: function () { return require('./cloudwatch-experiment'); } });
 Object.defineProperty(exports, 'cloudwatchInsightRule', { get: function () { return require('./cloudwatch-insight-rule'); } });
 Object.defineProperty(exports, 'cloudwatchIntegration', { get: function () { return require('./cloudwatch-integration'); } });
 Object.defineProperty(exports, 'cloudwatchLogAlarm', { get: function () { return require('./cloudwatch-log-alarm'); } });
@@ -436,6 +446,8 @@ Object.defineProperty(exports, 'connectcampaignsCampaign', { get: function () { 
 Object.defineProperty(exports, 'connectcampaignsv2Campaign', { get: function () { return require('./connectcampaignsv2-campaign'); } });
 Object.defineProperty(exports, 'controltowerEnabledControl', { get: function () { return require('./controltower-enabled-control'); } });
 Object.defineProperty(exports, 'controltowerLandingZone', { get: function () { return require('./controltower-landing-zone'); } });
+Object.defineProperty(exports, 'credentialbrokerCredentialProvider', { get: function () { return require('./credentialbroker-credential-provider'); } });
+Object.defineProperty(exports, 'credentialbrokerCredentialProviderPool', { get: function () { return require('./credentialbroker-credential-provider-pool'); } });
 Object.defineProperty(exports, 'curReportDefinition', { get: function () { return require('./cur-report-definition'); } });
 Object.defineProperty(exports, 'customerprofilesCalculatedAttributeDefinition', { get: function () { return require('./customerprofiles-calculated-attribute-definition'); } });
 Object.defineProperty(exports, 'customerprofilesDomain', { get: function () { return require('./customerprofiles-domain'); } });
@@ -677,6 +689,7 @@ Object.defineProperty(exports, 'ec2VpnConcentrator', { get: function () { return
 Object.defineProperty(exports, 'ec2VpnConnection', { get: function () { return require('./ec2-vpn-connection'); } });
 Object.defineProperty(exports, 'ec2VpnConnectionRoute', { get: function () { return require('./ec2-vpn-connection-route'); } });
 Object.defineProperty(exports, 'ec2VpnGateway', { get: function () { return require('./ec2-vpn-gateway'); } });
+Object.defineProperty(exports, 'ecrPublicPremiumRepository', { get: function () { return require('./ecr-public-premium-repository'); } });
 Object.defineProperty(exports, 'ecrPublicRepository', { get: function () { return require('./ecr-public-repository'); } });
 Object.defineProperty(exports, 'ecrPullThroughCacheRule', { get: function () { return require('./ecr-pull-through-cache-rule'); } });
 Object.defineProperty(exports, 'ecrPullTimeUpdateExclusion', { get: function () { return require('./ecr-pull-time-update-exclusion'); } });
@@ -724,6 +737,8 @@ Object.defineProperty(exports, 'elasticbeanstalkApplicationVersion', { get: func
 Object.defineProperty(exports, 'elasticbeanstalkConfigurationTemplate', { get: function () { return require('./elasticbeanstalk-configuration-template'); } });
 Object.defineProperty(exports, 'elasticbeanstalkEnvironment', { get: function () { return require('./elasticbeanstalk-environment'); } });
 Object.defineProperty(exports, 'elasticloadbalancingLoadBalancer', { get: function () { return require('./elasticloadbalancing-load-balancer'); } });
+Object.defineProperty(exports, 'elasticloadbalancingproxyCertificateAssociation', { get: function () { return require('./elasticloadbalancingproxy-certificate-association'); } });
+Object.defineProperty(exports, 'elasticloadbalancingproxyProxy', { get: function () { return require('./elasticloadbalancingproxy-proxy'); } });
 Object.defineProperty(exports, 'elasticloadbalancingv2Listener', { get: function () { return require('./elasticloadbalancingv2-listener'); } });
 Object.defineProperty(exports, 'elasticloadbalancingv2ListenerRule', { get: function () { return require('./elasticloadbalancingv2-listener-rule'); } });
 Object.defineProperty(exports, 'elasticloadbalancingv2LoadBalancer', { get: function () { return require('./elasticloadbalancingv2-load-balancer'); } });
@@ -1196,6 +1211,8 @@ Object.defineProperty(exports, 'networkmanagerLink', { get: function () { return
 Object.defineProperty(exports, 'networkmanagerLinkAssociation', { get: function () { return require('./networkmanager-link-association'); } });
 Object.defineProperty(exports, 'networkmanagerSite', { get: function () { return require('./networkmanager-site'); } });
 Object.defineProperty(exports, 'networkmanagerSiteToSiteVpnAttachment', { get: function () { return require('./networkmanager-site-to-site-vpn-attachment'); } });
+Object.defineProperty(exports, 'networkmanagerSseConnect', { get: function () { return require('./networkmanager-sse-connect'); } });
+Object.defineProperty(exports, 'networkmanagerSseConnectTransitGatewayAttachment', { get: function () { return require('./networkmanager-sse-connect-transit-gateway-attachment'); } });
 Object.defineProperty(exports, 'networkmanagerTransitGatewayPeering', { get: function () { return require('./networkmanager-transit-gateway-peering'); } });
 Object.defineProperty(exports, 'networkmanagerTransitGatewayRegistration', { get: function () { return require('./networkmanager-transit-gateway-registration'); } });
 Object.defineProperty(exports, 'networkmanagerTransitGatewayRouteTableAttachment', { get: function () { return require('./networkmanager-transit-gateway-route-table-attachment'); } });
@@ -1367,6 +1384,7 @@ Object.defineProperty(exports, 'redshiftSnapshot', { get: function () { return r
 Object.defineProperty(exports, 'redshiftSnapshotCopyGrant', { get: function () { return require('./redshift-snapshot-copy-grant'); } });
 Object.defineProperty(exports, 'redshiftSnapshotSchedule', { get: function () { return require('./redshift-snapshot-schedule'); } });
 Object.defineProperty(exports, 'redshiftUsageLimit', { get: function () { return require('./redshift-usage-limit'); } });
+Object.defineProperty(exports, 'redshiftserverlessExpressConfiguration', { get: function () { return require('./redshiftserverless-express-configuration'); } });
 Object.defineProperty(exports, 'redshiftserverlessNamespace', { get: function () { return require('./redshiftserverless-namespace'); } });
 Object.defineProperty(exports, 'redshiftserverlessSnapshot', { get: function () { return require('./redshiftserverless-snapshot'); } });
 Object.defineProperty(exports, 'redshiftserverlessWorkgroup', { get: function () { return require('./redshiftserverless-workgroup'); } });
@@ -1472,6 +1490,7 @@ Object.defineProperty(exports, 's3OutpostsBucket', { get: function () { return r
 Object.defineProperty(exports, 's3OutpostsBucketPolicy', { get: function () { return require('./s3outposts-bucket-policy'); } });
 Object.defineProperty(exports, 's3OutpostsEndpoint', { get: function () { return require('./s3outposts-endpoint'); } });
 Object.defineProperty(exports, 's3TablesNamespace', { get: function () { return require('./s3tables-namespace'); } });
+Object.defineProperty(exports, 's3TablesStorageLens', { get: function () { return require('./s3tables-storage-lens'); } });
 Object.defineProperty(exports, 's3TablesTable', { get: function () { return require('./s3tables-table'); } });
 Object.defineProperty(exports, 's3TablesTableBucket', { get: function () { return require('./s3tables-table-bucket'); } });
 Object.defineProperty(exports, 's3TablesTableBucketPolicy', { get: function () { return require('./s3tables-table-bucket-policy'); } });
@@ -1799,6 +1818,17 @@ Object.defineProperty(exports, 'dataAwsccAmplifyBranch', { get: function () { re
 Object.defineProperty(exports, 'dataAwsccAmplifyDomain', { get: function () { return require('./data-awscc-amplify-domain'); } });
 Object.defineProperty(exports, 'dataAwsccAmplifyDomains', { get: function () { return require('./data-awscc-amplify-domains'); } });
 Object.defineProperty(exports, 'dataAwsccAmplifyWebhook', { get: function () { return require('./data-awscc-amplify-webhook'); } });
+Object.defineProperty(exports, 'dataAwsccAmplifygen3App', { get: function () { return require('./data-awscc-amplifygen3-app'); } });
+Object.defineProperty(exports, 'dataAwsccAmplifygen3Apps', { get: function () { return require('./data-awscc-amplifygen3-apps'); } });
+Object.defineProperty(exports, 'dataAwsccAmplifygen3DomainAssociation', { get: function () { return require('./data-awscc-amplifygen3-domain-association'); } });
+Object.defineProperty(exports, 'dataAwsccAmplifygen3DomainAssociations', { get: function () { return require('./data-awscc-amplifygen3-domain-associations'); } });
+Object.defineProperty(exports, 'dataAwsccAmplifygen3Environment', { get: function () { return require('./data-awscc-amplifygen3-environment'); } });
+Object.defineProperty(exports, 'dataAwsccAmplifygen3IntegrationConfiguration', { get: function () { return require('./data-awscc-amplifygen3-integration-configuration'); } });
+Object.defineProperty(exports, 'dataAwsccAmplifygen3IntegrationConfigurations', { get: function () { return require('./data-awscc-amplifygen3-integration-configurations'); } });
+Object.defineProperty(exports, 'dataAwsccAmplifygen3IntegrationConnection', { get: function () { return require('./data-awscc-amplifygen3-integration-connection'); } });
+Object.defineProperty(exports, 'dataAwsccAmplifygen3IntegrationConnections', { get: function () { return require('./data-awscc-amplifygen3-integration-connections'); } });
+Object.defineProperty(exports, 'dataAwsccAmplifygen3NetworkConnector', { get: function () { return require('./data-awscc-amplifygen3-network-connector'); } });
+Object.defineProperty(exports, 'dataAwsccAmplifygen3NetworkConnectors', { get: function () { return require('./data-awscc-amplifygen3-network-connectors'); } });
 Object.defineProperty(exports, 'dataAwsccApigatewayAccount', { get: function () { return require('./data-awscc-apigateway-account'); } });
 Object.defineProperty(exports, 'dataAwsccApigatewayApiKey', { get: function () { return require('./data-awscc-apigateway-api-key'); } });
 Object.defineProperty(exports, 'dataAwsccApigatewayApiKeys', { get: function () { return require('./data-awscc-apigateway-api-keys'); } });
@@ -1974,6 +2004,8 @@ Object.defineProperty(exports, 'dataAwsccArczonalshiftAutoshiftObserverNotificat
 Object.defineProperty(exports, 'dataAwsccArczonalshiftAutoshiftObserverNotificationStatuses', { get: function () { return require('./data-awscc-arczonalshift-autoshift-observer-notification-statuses'); } });
 Object.defineProperty(exports, 'dataAwsccArczonalshiftZonalAutoshiftConfiguration', { get: function () { return require('./data-awscc-arczonalshift-zonal-autoshift-configuration'); } });
 Object.defineProperty(exports, 'dataAwsccArczonalshiftZonalAutoshiftConfigurations', { get: function () { return require('./data-awscc-arczonalshift-zonal-autoshift-configurations'); } });
+Object.defineProperty(exports, 'dataAwsccAssuranceEnvironment', { get: function () { return require('./data-awscc-assurance-environment'); } });
+Object.defineProperty(exports, 'dataAwsccAssuranceEnvironments', { get: function () { return require('./data-awscc-assurance-environments'); } });
 Object.defineProperty(exports, 'dataAwsccAthenaCapacityReservation', { get: function () { return require('./data-awscc-athena-capacity-reservation'); } });
 Object.defineProperty(exports, 'dataAwsccAthenaCapacityReservations', { get: function () { return require('./data-awscc-athena-capacity-reservations'); } });
 Object.defineProperty(exports, 'dataAwsccAthenaDataCatalog', { get: function () { return require('./data-awscc-athena-data-catalog'); } });
@@ -2223,6 +2255,9 @@ Object.defineProperty(exports, 'dataAwsccCleanroomsmlTrainingDataset', { get: fu
 Object.defineProperty(exports, 'dataAwsccCleanroomsmlTrainingDatasets', { get: function () { return require('./data-awscc-cleanroomsml-training-datasets'); } });
 Object.defineProperty(exports, 'dataAwsccCloud9EnvironmentEc2', { get: function () { return require('./data-awscc-cloud9-environment-ec2'); } });
 Object.defineProperty(exports, 'dataAwsccCloud9EnvironmentEc2S', { get: function () { return require('./data-awscc-cloud9-environment-ec2s'); } });
+Object.defineProperty(exports, 'dataAwsccCloudextensionsProfile', { get: function () { return require('./data-awscc-cloudextensions-profile'); } });
+Object.defineProperty(exports, 'dataAwsccCloudextensionsProfileEntry', { get: function () { return require('./data-awscc-cloudextensions-profile-entry'); } });
+Object.defineProperty(exports, 'dataAwsccCloudextensionsProfiles', { get: function () { return require('./data-awscc-cloudextensions-profiles'); } });
 Object.defineProperty(exports, 'dataAwsccCloudformationChangeSet', { get: function () { return require('./data-awscc-cloudformation-change-set'); } });
 Object.defineProperty(exports, 'dataAwsccCloudformationGeneratedTemplate', { get: function () { return require('./data-awscc-cloudformation-generated-template'); } });
 Object.defineProperty(exports, 'dataAwsccCloudformationGeneratedTemplates', { get: function () { return require('./data-awscc-cloudformation-generated-templates'); } });
@@ -2321,6 +2356,8 @@ Object.defineProperty(exports, 'dataAwsccCloudwatchDomainAccessGrantForOrganizat
 Object.defineProperty(exports, 'dataAwsccCloudwatchDomainForOrganization', { get: function () { return require('./data-awscc-cloudwatch-domain-for-organization'); } });
 Object.defineProperty(exports, 'dataAwsccCloudwatchDomainForOrganizations', { get: function () { return require('./data-awscc-cloudwatch-domain-for-organizations'); } });
 Object.defineProperty(exports, 'dataAwsccCloudwatchDomains', { get: function () { return require('./data-awscc-cloudwatch-domains'); } });
+Object.defineProperty(exports, 'dataAwsccCloudwatchExperiment', { get: function () { return require('./data-awscc-cloudwatch-experiment'); } });
+Object.defineProperty(exports, 'dataAwsccCloudwatchExperiments', { get: function () { return require('./data-awscc-cloudwatch-experiments'); } });
 Object.defineProperty(exports, 'dataAwsccCloudwatchInsightRule', { get: function () { return require('./data-awscc-cloudwatch-insight-rule'); } });
 Object.defineProperty(exports, 'dataAwsccCloudwatchInsightRules', { get: function () { return require('./data-awscc-cloudwatch-insight-rules'); } });
 Object.defineProperty(exports, 'dataAwsccCloudwatchIntegration', { get: function () { return require('./data-awscc-cloudwatch-integration'); } });
@@ -2486,6 +2523,9 @@ Object.defineProperty(exports, 'dataAwsccConnectcampaignsv2Campaign', { get: fun
 Object.defineProperty(exports, 'dataAwsccControltowerEnabledControl', { get: function () { return require('./data-awscc-controltower-enabled-control'); } });
 Object.defineProperty(exports, 'dataAwsccControltowerLandingZone', { get: function () { return require('./data-awscc-controltower-landing-zone'); } });
 Object.defineProperty(exports, 'dataAwsccControltowerLandingZones', { get: function () { return require('./data-awscc-controltower-landing-zones'); } });
+Object.defineProperty(exports, 'dataAwsccCredentialbrokerCredentialProvider', { get: function () { return require('./data-awscc-credentialbroker-credential-provider'); } });
+Object.defineProperty(exports, 'dataAwsccCredentialbrokerCredentialProviderPool', { get: function () { return require('./data-awscc-credentialbroker-credential-provider-pool'); } });
+Object.defineProperty(exports, 'dataAwsccCredentialbrokerCredentialProviderPools', { get: function () { return require('./data-awscc-credentialbroker-credential-provider-pools'); } });
 Object.defineProperty(exports, 'dataAwsccCurReportDefinition', { get: function () { return require('./data-awscc-cur-report-definition'); } });
 Object.defineProperty(exports, 'dataAwsccCurReportDefinitions', { get: function () { return require('./data-awscc-cur-report-definitions'); } });
 Object.defineProperty(exports, 'dataAwsccCustomerprofilesCalculatedAttributeDefinition', { get: function () { return require('./data-awscc-customerprofiles-calculated-attribute-definition'); } });
@@ -2914,6 +2954,8 @@ Object.defineProperty(exports, 'dataAwsccEc2VpnConnectionRoutes', { get: functio
 Object.defineProperty(exports, 'dataAwsccEc2VpnConnections', { get: function () { return require('./data-awscc-ec2-vpn-connections'); } });
 Object.defineProperty(exports, 'dataAwsccEc2VpnGateway', { get: function () { return require('./data-awscc-ec2-vpn-gateway'); } });
 Object.defineProperty(exports, 'dataAwsccEc2VpnGateways', { get: function () { return require('./data-awscc-ec2-vpn-gateways'); } });
+Object.defineProperty(exports, 'dataAwsccEcrPublicPremiumRepositories', { get: function () { return require('./data-awscc-ecr-public-premium-repositories'); } });
+Object.defineProperty(exports, 'dataAwsccEcrPublicPremiumRepository', { get: function () { return require('./data-awscc-ecr-public-premium-repository'); } });
 Object.defineProperty(exports, 'dataAwsccEcrPublicRepositories', { get: function () { return require('./data-awscc-ecr-public-repositories'); } });
 Object.defineProperty(exports, 'dataAwsccEcrPublicRepository', { get: function () { return require('./data-awscc-ecr-public-repository'); } });
 Object.defineProperty(exports, 'dataAwsccEcrPullThroughCacheRule', { get: function () { return require('./data-awscc-ecr-pull-through-cache-rule'); } });
@@ -2997,6 +3039,9 @@ Object.defineProperty(exports, 'dataAwsccElasticbeanstalkEnvironment', { get: fu
 Object.defineProperty(exports, 'dataAwsccElasticbeanstalkEnvironments', { get: function () { return require('./data-awscc-elasticbeanstalk-environments'); } });
 Object.defineProperty(exports, 'dataAwsccElasticloadbalancingLoadBalancer', { get: function () { return require('./data-awscc-elasticloadbalancing-load-balancer'); } });
 Object.defineProperty(exports, 'dataAwsccElasticloadbalancingLoadBalancers', { get: function () { return require('./data-awscc-elasticloadbalancing-load-balancers'); } });
+Object.defineProperty(exports, 'dataAwsccElasticloadbalancingproxyCertificateAssociation', { get: function () { return require('./data-awscc-elasticloadbalancingproxy-certificate-association'); } });
+Object.defineProperty(exports, 'dataAwsccElasticloadbalancingproxyProxies', { get: function () { return require('./data-awscc-elasticloadbalancingproxy-proxies'); } });
+Object.defineProperty(exports, 'dataAwsccElasticloadbalancingproxyProxy', { get: function () { return require('./data-awscc-elasticloadbalancingproxy-proxy'); } });
 Object.defineProperty(exports, 'dataAwsccElasticloadbalancingv2Listener', { get: function () { return require('./data-awscc-elasticloadbalancingv2-listener'); } });
 Object.defineProperty(exports, 'dataAwsccElasticloadbalancingv2ListenerRule', { get: function () { return require('./data-awscc-elasticloadbalancingv2-listener-rule'); } });
 Object.defineProperty(exports, 'dataAwsccElasticloadbalancingv2ListenerRules', { get: function () { return require('./data-awscc-elasticloadbalancingv2-listener-rules'); } });
@@ -3866,6 +3911,10 @@ Object.defineProperty(exports, 'dataAwsccNetworkmanagerLinkAssociation', { get: 
 Object.defineProperty(exports, 'dataAwsccNetworkmanagerSite', { get: function () { return require('./data-awscc-networkmanager-site'); } });
 Object.defineProperty(exports, 'dataAwsccNetworkmanagerSiteToSiteVpnAttachment', { get: function () { return require('./data-awscc-networkmanager-site-to-site-vpn-attachment'); } });
 Object.defineProperty(exports, 'dataAwsccNetworkmanagerSiteToSiteVpnAttachments', { get: function () { return require('./data-awscc-networkmanager-site-to-site-vpn-attachments'); } });
+Object.defineProperty(exports, 'dataAwsccNetworkmanagerSseConnect', { get: function () { return require('./data-awscc-networkmanager-sse-connect'); } });
+Object.defineProperty(exports, 'dataAwsccNetworkmanagerSseConnectTransitGatewayAttachment', { get: function () { return require('./data-awscc-networkmanager-sse-connect-transit-gateway-attachment'); } });
+Object.defineProperty(exports, 'dataAwsccNetworkmanagerSseConnectTransitGatewayAttachments', { get: function () { return require('./data-awscc-networkmanager-sse-connect-transit-gateway-attachments'); } });
+Object.defineProperty(exports, 'dataAwsccNetworkmanagerSseConnects', { get: function () { return require('./data-awscc-networkmanager-sse-connects'); } });
 Object.defineProperty(exports, 'dataAwsccNetworkmanagerTransitGatewayPeering', { get: function () { return require('./data-awscc-networkmanager-transit-gateway-peering'); } });
 Object.defineProperty(exports, 'dataAwsccNetworkmanagerTransitGatewayPeerings', { get: function () { return require('./data-awscc-networkmanager-transit-gateway-peerings'); } });
 Object.defineProperty(exports, 'dataAwsccNetworkmanagerTransitGatewayRegistration', { get: function () { return require('./data-awscc-networkmanager-transit-gateway-registration'); } });
@@ -4168,6 +4217,8 @@ Object.defineProperty(exports, 'dataAwsccRedshiftSnapshotSchedules', { get: func
 Object.defineProperty(exports, 'dataAwsccRedshiftSnapshots', { get: function () { return require('./data-awscc-redshift-snapshots'); } });
 Object.defineProperty(exports, 'dataAwsccRedshiftUsageLimit', { get: function () { return require('./data-awscc-redshift-usage-limit'); } });
 Object.defineProperty(exports, 'dataAwsccRedshiftUsageLimits', { get: function () { return require('./data-awscc-redshift-usage-limits'); } });
+Object.defineProperty(exports, 'dataAwsccRedshiftserverlessExpressConfiguration', { get: function () { return require('./data-awscc-redshiftserverless-express-configuration'); } });
+Object.defineProperty(exports, 'dataAwsccRedshiftserverlessExpressConfigurations', { get: function () { return require('./data-awscc-redshiftserverless-express-configurations'); } });
 Object.defineProperty(exports, 'dataAwsccRedshiftserverlessNamespace', { get: function () { return require('./data-awscc-redshiftserverless-namespace'); } });
 Object.defineProperty(exports, 'dataAwsccRedshiftserverlessNamespaces', { get: function () { return require('./data-awscc-redshiftserverless-namespaces'); } });
 Object.defineProperty(exports, 'dataAwsccRedshiftserverlessSnapshot', { get: function () { return require('./data-awscc-redshiftserverless-snapshot'); } });
@@ -4349,6 +4400,8 @@ Object.defineProperty(exports, 'dataAwsccS3OutpostsBucketPolicy', { get: functio
 Object.defineProperty(exports, 'dataAwsccS3OutpostsEndpoint', { get: function () { return require('./data-awscc-s3outposts-endpoint'); } });
 Object.defineProperty(exports, 'dataAwsccS3OutpostsEndpoints', { get: function () { return require('./data-awscc-s3outposts-endpoints'); } });
 Object.defineProperty(exports, 'dataAwsccS3TablesNamespace', { get: function () { return require('./data-awscc-s3tables-namespace'); } });
+Object.defineProperty(exports, 'dataAwsccS3TablesStorageLens', { get: function () { return require('./data-awscc-s3tables-storage-lens'); } });
+Object.defineProperty(exports, 'dataAwsccS3TablesStorageLenses', { get: function () { return require('./data-awscc-s3tables-storage-lenses'); } });
 Object.defineProperty(exports, 'dataAwsccS3TablesTable', { get: function () { return require('./data-awscc-s3tables-table'); } });
 Object.defineProperty(exports, 'dataAwsccS3TablesTableBucket', { get: function () { return require('./data-awscc-s3tables-table-bucket'); } });
 Object.defineProperty(exports, 'dataAwsccS3TablesTableBucketPolicies', { get: function () { return require('./data-awscc-s3tables-table-bucket-policies'); } });
